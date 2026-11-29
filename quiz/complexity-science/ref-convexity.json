@@ -1,0 +1,69 @@
+{
+ "page": "/complexity-science/ref-convexity.html",
+ "title": "凸性与 Jensen 不等式 · 参考库 · 复杂性科学",
+ "page_en": "/complexity-science/ref-convexity.en.html",
+ "title_en": "Convexity and Jensen's Inequality · Reference · Complexity Science",
+ "src_hash": "7d71775d6834",
+ "questions": [
+  {
+   "id": "b793457425",
+   "question": "服务器的排队延迟随利用率呈凸形上升。用平均利用率代入公式来估算平均延迟，结果会怎样？",
+   "options": [
+    "方向不确定：取决于利用率这次是向上还是向下波动",
+    "基本准确：只要平均利用率保持不变，平均延迟就不会发生任何变化",
+    "系统性偏悲观：凸函数下用平均值会高估真实的平均结果",
+    "系统性偏乐观：有波动时的平均延迟高于平均利用率对应的延迟"
+   ],
+   "answer": 3,
+   "explanation": "Jensen 不等式：f 凸时，结果的平均 ≥ 平均的结果，而且偏差方向固定。所以用平均利用率算出的延迟总是比实际平均延迟低，高峰体验被严重乐观估计。均值不动、只加大波动，凸响应的平均结果就一路上升。",
+   "question_en": "A server's queueing delay rises convexly with utilisation. If you plug average utilisation into the formula to estimate average delay, what happens?",
+   "options_en": [
+    "Direction uncertain: it depends on whether utilisation happens to swing up or down",
+    "Basically accurate: as long as average utilisation stays the same, average delay will not change",
+    "Systematically pessimistic: with a convex function, using the average overstates the true average outcome",
+    "Systematically optimistic: with fluctuation the average delay exceeds the delay at average utilisation"
+   ],
+   "explanation_en": "By Jensen's inequality, for convex f the average of outcomes ≥ the outcome of the average, with a fixed direction. So the delay computed from mean utilisation is always below the real mean delay, and peak experience is badly underestimated. Hold the mean fixed and widen the swings, and a convex response's average keeps climbing."
+  },
+  {
+   "id": "a358959e6f",
+   "question": "某人在一段区间里测出某个响应是凸的，便断言「这东西在任何波动中都获益」。这属于 Jensen 不等式最常见的哪种误用？",
+   "options": [
+    "凸性结论只在波动很小时成立，波动一大，不等号的方向就会反过来",
+    "Jensen 只能估计偏差的量级，并不能告诉你偏差朝哪个方向",
+    "凸凹往往只是局部性质，把一段的结论外推到全程，遇到 S 形曲线就会翻车",
+    "Jensen 只适用于正态分布，换成其他分布后偏差的方向就无法确定"
+   ],
+   "answer": 2,
+   "explanation": "同一条曲线可以一段凸、一段凹，把局部测出的凸性外推到全程，是「某某东西反脆弱」这类断言翻车的主要方式。Jensen 不依赖分布形状，也不会因波动变大而反向；它保证的是方向，恰恰不给量级。",
+   "question_en": "Someone measures a response as convex over one range and declares 'this benefits from any volatility'. Which common misuse of Jensen's inequality is this?",
+   "options_en": [
+    "Convexity results hold only for small swings; with large swings the inequality flips direction",
+    "Jensen gives only the magnitude of the gap and cannot tell you which way it points",
+    "Convexity is usually local; extrapolating one range to the whole curve fails on S-shaped curves",
+    "Jensen holds only for normal distributions, so with other distributions the direction is unknown"
+   ],
+   "explanation_en": "One curve can be convex in one stretch and concave in another, and extrapolating locally measured convexity to the whole range is the main way 'X is antifragile' claims come unstuck. Jensen does not depend on the distribution's shape and does not reverse with larger swings; it guarantees direction and, precisely, not magnitude."
+  },
+  {
+   "id": "716aa25451",
+   "question": "同样的放疗总剂量，分成几十次给，正常组织的损伤显著更小。用凸性怎么解释？",
+   "options": [
+    "损伤有一项随单次剂量平方增长，是凸的；拆小剂量，它降得比线性快",
+    "损伤对单次剂量是凹的，分次给药让平均效果更接近曲线的最高点",
+    "分次给药让肿瘤更难产生耐受，所以正常组织需要承受的总剂量变少了",
+    "总剂量相同，按 Jensen 不等式损伤也应相同，差别只能来自测量误差"
+   ],
+   "answer": 0,
+   "explanation": "单次剂量 d 的平方项是凸的：一次给 D 的平方项是 D²，分 n 次给只有 n·(D/n)² = D²/n。总量不变，凸的那一项随拆分迅速变小。这正是「弯曲的响应」让平均剂量不能代表结果的例子。",
+   "question_en": "Giving the same total radiotherapy dose in dozens of fractions causes markedly less damage to normal tissue. How does convexity explain this?",
+   "options_en": [
+    "One damage term grows with the square of each dose, which is convex; splitting a large dose shrinks it faster than linearly",
+    "Damage is concave in the single dose, so fractionating brings the average effect closer to the curve's peak",
+    "Fractionation makes tumours less able to develop tolerance, so normal tissue receives less total dose",
+    "With the same total dose Jensen implies equal damage, so any difference must come from measurement error"
+   ],
+   "explanation_en": "The squared term in single dose d is convex: one dose D gives D², while n fractions give n·(D/n)² = D²/n. With the total fixed, the convex term falls quickly as you split. It is a case where a curved response means the average dose cannot stand in for the outcome."
+  }
+ ]
+}

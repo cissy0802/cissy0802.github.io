@@ -1,0 +1,69 @@
+{
+ "page": "/ai-ml/ai-for-science-day46.html",
+ "title": "AI/ML 详解：AI for Science — Day 46",
+ "page_en": "/ai-ml/ai-for-science-day46.en.html",
+ "title_en": "AI/ML Explained: AI for Science — Day 46",
+ "src_hash": "4ad9c94b03bd",
+ "questions": [
+  {
+   "id": "72757ec55b",
+   "question": "FunSearch 这类「LLM 改写候选程序 + 自动评分 + 保留高分」的进化搜索，适合哪一类问题？",
+   "options": [
+    "需要严格证明的开放猜想，LLM 能一代代逼近完整证明",
+    "已有闭式解、只是计算量大的问题，用来替代数值求解",
+    "没有统一评分标准、只能靠专家逐个判断优劣的问题",
+    "解很难找，但候选的好坏能被自动、廉价地打分的问题"
+   ],
+   "answer": 3,
+   "explanation": "这套循环的前提是有一个廉价的自动 evaluator 充当适应度函数，比如 cap set 构造、装箱启发式。一旦问题需要人类严格证明、无法自动验证，它就用不上：它扩展的是搜索，不是证明。",
+   "question_en": "Evolutionary search in the style of FunSearch — an LLM rewrites candidate programs, an automatic scorer grades them, the best are kept — suits which kind of problem?",
+   "options_en": [
+    "Open conjectures needing rigorous proof, which the LLM approaches step by step over generations",
+    "Ones that already have closed-form solutions but are costly to compute, replacing numerical solvers",
+    "Ones with no common scoring standard, where experts must judge each candidate's merit by hand",
+    "Ones where solutions are hard to find but any candidate can be scored automatically and cheaply"
+   ],
+   "explanation_en": "The loop presupposes a cheap automatic evaluator acting as the fitness function, as with cap-set constructions or bin-packing heuristics. Once a problem needs rigorous human proof and cannot be checked automatically, the method does not apply: it extends search, not proof."
+  },
+  {
+   "id": "61af1d4c1d",
+   "question": "AlphaFold 靠多序列比对里的共进化信号预测结构，ESMFold 只看单条序列也能折叠蛋白。两者矛盾吗？",
+   "options": [
+    "矛盾：ESMFold 学的是氨基酸的理化性质，用的是另一种完全不同的信息",
+    "不矛盾：共变约束本就散在海量序列里，掩码预测把它隐式压进了权重",
+    "不矛盾：ESMFold 在推理时会在后台自动检索同源序列，只是用户看不到",
+    "矛盾：这说明共进化信号其实无关紧要，蛋白结构完全由物理规律决定"
+   ],
+   "answer": 1,
+   "explanation": "同一份信息，两种读法。AlphaFold 显式排好同源序列再读共变；ESM-2 在「猜被遮住的氨基酸」中隐式内化了整个序列宇宙的统计规律，规模够大时结构信息涌现。代价是精度略降，换来约一个数量级的速度，不用每次现搜同源库。",
+   "question_en": "AlphaFold predicts structure from co-evolution signals in multiple sequence alignments, while ESMFold folds proteins from a single sequence. Do the two contradict each other?",
+   "options_en": [
+    "Yes: ESMFold learns physicochemical properties of amino acids, an entirely different source of information",
+    "No: co-variation constraints are spread across huge numbers of sequences, and masked prediction packs them into the weights",
+    "No: ESMFold quietly retrieves homologous sequences in the background at inference time",
+    "Yes: it shows co-evolution signals are irrelevant and protein structure is decided by physics alone"
+   ],
+   "explanation_en": "It is one body of information read two ways. AlphaFold explicitly aligns homologues and reads co-variation; ESM-2, by guessing masked residues, implicitly absorbs the statistics of the whole sequence universe, and at sufficient scale structure emerges. It gives up a little accuracy for roughly tenfold speed, since it never searches for homologues per query."
+  },
+  {
+   "id": "edec27e2aa",
+   "question": "某团队打算用 GraphCast 这类数据驱动天气模型，去预测一场史无前例的极端天气。最该担心的是什么？",
+   "options": [
+    "它本质是高级插值，外推到训练分布之外没有物理定律保证",
+    "它只能预测气温这一类变量，处理不了降水和风这些要素",
+    "数据驱动模型推理太慢，赶不上极端天气预警所需的时限",
+    "它在常规天气上本就不如数值模式准确，到了极端天气只会更差"
+   ],
+   "answer": 0,
+   "explanation": "数据驱动模型在训练分布内极强，GraphCast 在约 90% 的指标上超过顶级数值系统、一分钟出十天预报；但它学到的是数据里出现过的规律，不是物理定律。面对史无前例的情况，它没有第一性原理那样的外推保证。",
+   "question_en": "A team plans to use a data-driven weather model such as GraphCast to forecast an unprecedented extreme event. What should worry them most?",
+   "options_en": [
+    "Such models are essentially sophisticated interpolation, with no physical-law guarantee outside the training distribution",
+    "They can forecast only temperature-type variables and cannot handle precipitation or wind",
+    "Data-driven models infer too slowly to meet the deadlines needed for extreme-weather warnings",
+    "They are already less accurate than numerical models on ordinary weather, and will be worse on extremes"
+   ],
+   "explanation_en": "Within their training distribution these models are very strong: GraphCast beats leading numerical systems on about 90% of metrics and produces a ten-day forecast in a minute. But they learn regularities that appeared in the data, not physical laws, so for unprecedented situations they lack the extrapolation guarantees of first-principles models."
+  }
+ ]
+}

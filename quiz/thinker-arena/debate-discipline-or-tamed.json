@@ -1,0 +1,69 @@
+{
+ "page": "/thinker-arena/debate.html?d=discipline-or-tamed",
+ "title": "辩论：自己管住自己，是成熟还是驯服？",
+ "page_en": "/thinker-arena/debate.en.html?d=discipline-or-tamed",
+ "title_en": "Is self-discipline maturity, or taming?",
+ "src_hash": "94b3562418e4",
+ "questions": [
+  {
+   "id": "7b28d86499",
+   "question": "一个人多年坚持五点起床、从不间断。要判断这是成熟还是驯服，按辩论最后的共识，最关键要看什么？",
+   "options": [
+    "规矩是不是自己定的，只要不是别人要求就算成熟",
+    "能不能说出这条规矩的理由，必要时能不能修改或拆掉它",
+    "坚持的时间够不够长，能不能做到多年一天都不间断",
+    "守规矩时心里是否轻松，没有挣扎就说明已经成熟"
+   ],
+   "answer": 1,
+   "explanation": "共识是约束多少不是关键，关键在说得出理由、改得掉它：矩可问，没人看见还守不守，写明期限再复盘，说的是同一件事。「是不是自己定的」恰是分歧所在，因为每种「想要」都可能有塑造者；而守得久、守得轻松从外面看与驯服无法区分。",
+   "question_en": "Someone has got up at five every day for years without a break. To judge whether this is maturity or domestication, what matters most according to the debate's final consensus?",
+   "options_en": [
+    "Whether the rule is self-chosen; as long as no one else imposed it, it is maturity",
+    "Whether they can state the reason for the rule, and revise or drop it when needed",
+    "Whether they have kept it long enough, without missing a single day for years",
+    "Whether keeping it feels effortless; no inner struggle means they have matured"
+   ],
+   "explanation_en": "The consensus is that the amount of constraint is not the point; what counts is being able to give its reasons and change it — questioning the rule, asking whether you'd keep it unobserved, setting a review date. 'Self-chosen' is exactly where the participants split, since any desire may have been shaped by someone; and long, effortless compliance looks the same as domestication from outside."
+  },
+  {
+   "id": "74ec392b6d",
+   "question": "辩论总结指出，大家都在找判断「成熟还是驯服」的内心判据，却漏掉了一个外部信号。它是什么？",
+   "options": [
+    "这个人给自己定的规矩是不是比身边的人更少",
+    "身边还有没有人敢说「这次你错了」，以及自己还听不听得进",
+    "这个人有没有因为破了规矩而真正受过惩罚",
+    "外人能不能看出这个人守规矩是出于真心还是在表演"
+   ],
+   "answer": 1,
+   "explanation": "被驯服的人往往不是规矩守得太多，而是丢了接收异议的能力。所以最清楚的分界在规矩真的错了的那一刻：能不能察觉、敢不敢说、说了还能不能留在队伍里。从外面看真心与表演是同一个样子，这恰恰是不能靠观察区分的。",
+   "question_en": "The debate summary notes that everyone looked for inner criteria to tell maturity from domestication, but missed one external signal. What is it?",
+   "options_en": [
+    "Whether the person has set themselves fewer rules than the people around them",
+    "Whether anyone around you still dares to say 'you're wrong this time', and whether you can still hear it",
+    "Whether the person has ever actually been punished for breaking one of their rules",
+    "Whether outsiders can tell if the person keeps their rules sincerely or as a performance"
+   ],
+   "explanation_en": "The domesticated are usually not those who keep too many rules but those who have lost the capacity to take in dissent. So the clearest line falls at the moment a rule is actually wrong: can you notice, dare you say so, and can you stay in the group afterwards? From outside, sincerity and performance look identical, so observation cannot settle it."
+  },
+  {
+   "id": "eb2879038c",
+   "question": "一位员工说：「长期加班完全是我自愿的。」按辩论总结的思路，判断这份「自愿」时还必须追问什么？",
+   "options": [
+    "只要他本人真诚认同、心甘情愿，就可以认定这是成熟的自我管理",
+    "加班有没有给他带来更高的收入和更快的晋升，回报是否对得上付出",
+    "有没有真实替代、退出代价能否承受、能否参与定规则",
+    "他的意志力是否足够强，能够长期维持这种节奏而不在中途崩溃"
+   ],
+   "answer": 2,
+   "explanation": "「这是我自己选的」不足以证明自由，因为选择会适应匮乏、恐惧和没有退路的处境。只查内心感受，容易把无奈误认成美德；若拒绝会失去生计或关系，问题就不能只靠加强意志，而要协商、互助或改变环境。",
+   "question_en": "An employee says: 'All my long overtime is entirely voluntary.' Following the debate summary, what else must be asked when judging this 'voluntary'?",
+   "options_en": [
+    "As long as he sincerely endorses it and does it gladly, it can be counted as mature self-management",
+    "Whether the overtime has brought him higher pay and faster promotion, so the reward matches the effort",
+    "Real alternatives, a bearable cost of exit, and a say in the rules",
+    "Whether his willpower is strong enough to sustain this pace over the long run without breaking down"
+   ],
+   "explanation_en": "'I chose this myself' does not prove freedom, because choices adapt to scarcity, fear and lack of exits. Checking only inner feelings easily mistakes resignation for virtue; if refusing would cost a livelihood or relationship, the problem cannot be solved by more willpower but needs negotiation, mutual support or a changed environment."
+  }
+ ]
+}

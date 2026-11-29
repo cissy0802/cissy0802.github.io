@@ -1,0 +1,69 @@
+{
+ "page": "/sociology-anthropology/original-affluent-society-day25.html",
+ "title": "社会学与人类学 Day 25：原初丰裕社会",
+ "page_en": "/sociology-anthropology/original-affluent-society-day25.en.html",
+ "title_en": "Sociology & Anthropology Day 25: The Original Affluent Society",
+ "src_hash": "972590fe781d",
+ "questions": [
+  {
+   "id": "a6ae801092",
+   "question": "萨林斯把采集者称为「原初的丰裕社会」。他论证中真正关键的一步是什么？",
+   "options": [
+    "证明采集者的人均热量和物质占有都明显高于早期农业社会的人群",
+    "证明算上加工和家务后，采集者的总工时仍远低于工业社会",
+    "把丰裕定义为手段与欲望之比，采集者走的是把欲望做小的路",
+    "论证采集者比农业人群更长寿、更健康，因而日子过得更好"
+   ],
+   "answer": 2,
+   "explanation": "萨林斯动的是定义：丰裕是手段除以欲望，于是有两条路，工业社会做大分子，采集者做小分母。工时数据只是素材，而且被修正掉不少：李把加工、修工具、家务、带孩子算进去后，总工时升到每周约四十小时，和工业社会相当。",
+   "question_en": "Sahlins called foragers 'the original affluent society'. What was the truly decisive move in his argument?",
+   "options_en": [
+    "Showing foragers had more calories and possessions per head than early farming populations",
+    "Showing foragers' total work hours stay far below industrial ones even counting processing and housework",
+    "Defining affluence as a ratio of means to wants, with foragers taking the road of wanting little",
+    "Arguing foragers lived longer and healthier lives than farmers, and so were better off"
+   ],
+   "explanation_en": "Sahlins changed the definition: affluence is means over wants, so there are two roads — industrial society enlarges the numerator, foragers shrink the denominator. The time data were only raw material and were heavily revised: once Lee added processing, tool upkeep, housework and childcare, the work week rose to about forty hours, comparable to industrial labour."
+  },
+  {
+   "id": "f4efc6424c",
+   "question": "在一些采集社群里，人们故意把别人带回的大猎物说得一文不值，分肉权归箭的主人而不是射手，礼物也一直在流动。对这套做法最贴切的理解是？",
+   "options": [
+    "它只是大家心照不宣的客套礼节，彼此都明白，不会真正影响资源的分配",
+    "它说明只要每个人自觉少买东西、压低欲望，就能在任何社会实现同样的平等",
+    "它说明这些人天性更无私、心地更好，平等是从善良的品格里自然长出来的",
+    "它是一套持续运转、要付成本的拉平装置；积累一旦变便宜，它就难以维持"
+   ],
+   "answer": 3,
+   "explanation": "平等不是因为心地好：嘲笑猎物、箭的规矩、停不下来的礼物流动，每一样都在拆掉积累和地位。按即时回报与延迟回报的区分，一旦出现可储藏的谷物、固定地块，产权和支配就会长出来。它是集体装置，不是个人修养，个人少买东西换不来。",
+   "question_en": "In some foraging groups people deliberately belittle a big kill, meat is distributed by the arrow's owner rather than the shooter, and gifts circulate constantly. What is the best way to understand this?",
+   "options_en": [
+    "A polite custom everyone sees through, which does not really affect how resources get distributed",
+    "Proof that if each person simply buys less and wants less, any society can reach the same equality",
+    "Proof that these people are by nature more selfless, with equality growing naturally out of good character",
+    "A costly levelling apparatus that must keep running, and that stops holding once accumulation gets cheap"
+   ],
+   "explanation_en": "Equality here is not good-heartedness: mocking the meat, the arrow rule and ceaseless gift flows each dismantle accumulation and status. On the immediate- versus delayed-return distinction, once storable grain or fixed plots appear, property and domination grow. It is a collective apparatus, not personal virtue, and an individual buying less cannot reproduce it."
+  },
+  {
+   "id": "2ecadd5e7b",
+   "question": "有材料显示，同一群人一年之内会按季节切换两套社会结构和权威形式。由此看，把人类过去排成「采集→农业→文明」一条直线，最大的代价是什么？",
+   "options": [
+    "它掩盖了一个事实：人类的过去其实整体上比现在过得更好",
+    "它让别的组织方式变得不可想象，凡不在线上的都被归为「还没走到那一步」",
+    "它低估了农业的贡献，农业事实上自动带来了更多闲暇与健康",
+    "它把先后顺序排错了，实际上采集社会是在农业社会之后才出现的"
+   ],
+   "answer": 1,
+   "explanation": "要带走的不是「过去更好」，而是更冷的一点：直线叙事最大的代价不是顺序排错，而是让别的做法变得不可想象。至于农业，多地骨骼显示转型期身高下降、龋齿增多，并不自动带来闲暇与健康。",
+   "question_en": "Evidence shows the same people switching between two social structures and forms of authority by season within a year. In that light, what is the biggest cost of lining up the human past as 'foraging → farming → civilisation'?",
+   "options_en": [
+    "It hides the fact that the human past was, on the whole, better than the present",
+    "It makes other arrangements unthinkable, filing anything off the line as 'not there yet'",
+    "It underrates farming, which in fact automatically brought more leisure and health",
+    "It gets the order wrong: foraging societies actually appeared after farming ones"
+   ],
+   "explanation_en": "The lesson is not that the past was better but something colder: the main cost of the single line is not wrong ordering but that it renders alternatives unthinkable. As for farming, skeletons from many regions show falling stature and more caries across the transition; it did not automatically bring leisure or health."
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "page": "/buddhism/karma-day10.html",
+ "title": "佛经精讲：因果与业力 · Day 10 · BigCat",
+ "page_en": "/buddhism/karma-day10.en.html",
+ "title_en": "Sutra Study: Karma & Causality · Day 10 · BigCat",
+ "src_hash": "a132d8ba8b9e",
+ "questions": [
+  {
+   "id": "c3a136a143",
+   "question": "有人说：「既然业不失坏、果报还自受，一切都是前世注定，努力也没用。」按佛教业论，这话错在哪？",
+   "options": [
+    "业只在今生起作用，并不跨越三世，所以和前世的所作所为无关",
+    "果报须因缘会遇才现行：已造之因改不了，缘却可造可转",
+    "业会随时间流逝逐渐抵销，所以过去造的业对今天的影响其实很小",
+    "只要事后诚心忏悔，过去造下的因就会被彻底撤销，不必承担"
+   ],
+   "answer": 1,
+   "explanation": "「业不失坏」讲的是责任不可推卸，不是宿命：业是潜伏的势能，要有缘才现行，而缘可以改，也可以从此刻造新业。说业会随时间抵销，正是「业不失坏」所否定的。",
+   "question_en": "Someone says: 'If karma is never lost and we reap what we sow, everything is fixed by past lives and effort is pointless.' According to Buddhist karma theory, where is the mistake?",
+   "options_en": [
+    "Karma operates only within this life and does not span three lifetimes, so past lives are irrelevant",
+    "Fruition needs conditions to come together: past causes can't be undone, but conditions can be made and changed, so the future is open",
+    "Karma gradually cancels out as time passes, so deeds done long ago have little effect on today",
+    "Sincere repentance afterwards completely revokes causes already made, so nothing need be borne"
+   ],
+   "explanation_en": "'Karma is never lost' means responsibility cannot be shirked, not fatalism: karma is latent potential that ripens only when conditions meet, and conditions can be changed, and new karma made from now on. Saying karma fades with time is precisely what that doctrine denies."
+  },
+  {
+   "id": "3d0d927232",
+   "question": "把「业」类比成强化学习里的信用分配，哪一处属于过度比附？",
+   "options": [
+    "RL 回报是设计者给的无善恶标量，丢掉了以动机为核心的业",
+    "两者都处理延迟后果怎么归因到先前行为，这一点本身就不成立",
+    "业的果报从不延迟，而强化学习里的奖励总是延迟才到",
+    "RL 能把回报归因到具体动作，业论则认为果报无从追溯"
+   ],
+   "answer": 0,
+   "explanation": "真的部分是结构同构：延迟、跨长时距的后果要归因到先前行动，异熟近乎延迟奖励。过度的部分在于业涉及伦理价值与意志，「思」（动机）是业的核心，而 RL 的奖励只是设计者给的标量，把业简化成奖励函数就丢了它的灵魂。",
+   "question_en": "When karma is compared to credit assignment in reinforcement learning, which part of the analogy is overstretched?",
+   "options_en": [
+    "RL reward is a value-neutral scalar set by a designer, which drops the intention at the heart of karma",
+    "Both deal with attributing delayed consequences to earlier actions, which itself does not hold",
+    "Karmic fruition is never delayed, whereas rewards in reinforcement learning always arrive late",
+    "RL can attribute reward to specific actions, while karma theory holds fruition cannot be traced"
+   ],
+   "explanation_en": "The genuine part is structural: delayed, long-horizon consequences must be attributed to earlier actions, and vipāka is close to delayed reward. The overreach is that karma carries ethical value and volition — cetanā, intention, is its core — while RL reward is just a scalar chosen by a designer. Reducing karma to a reward function loses its soul."
+  },
+  {
+   "id": "a22ae7b601",
+   "question": "佛教主张无我。那么「果报还自受」里受报的究竟是谁？唯识学的回答是：",
+   "options": [
+    "不是常住实体，而是阿赖耶识中刹那生灭、前后相续的业种子之流",
+    "由发愿的菩萨代为承受，众生只需回向功德即可免报",
+    "无人受报：既然无我，业果之说只是劝善的方便比喻",
+    "一个跨越生死、恒常不变的灵魂，承载着此人全部的业力"
+   ],
+   "answer": 0,
+   "explanation": "唯识以阿赖耶识作业种子之「藏」，刹那生灭却相续不断，种子遇缘现行：既没有常住之我，又能贯穿因果。受报者是一条流变而前后相续的「相续流」。设一个恒常灵魂正是无我所否定的，而取消受报者又会让「业不失」落空。",
+   "question_en": "Buddhism teaches no-self. Then who receives the fruit in 'one reaps what one sows'? Yogācāra's answer is:",
+   "options_en": [
+    "No permanent entity, but a stream of karmic seeds in the ālaya consciousness, arising and ceasing moment by moment in continuity",
+    "The vowing bodhisattva bears it on their behalf, so beings need only dedicate merit to escape it",
+    "No one: since there is no self, talk of karmic fruit is only a convenient metaphor to encourage goodness",
+    "An unchanging soul that persists through birth and death and carries all of that person's karma"
+   ],
+   "explanation_en": "Yogācāra makes the ālaya consciousness the storehouse of karmic seeds, ceasing each moment yet continuous, the seeds manifesting when conditions meet: no permanent self, yet causality carries through. The recipient is a changing but continuous stream. An eternal soul is exactly what no-self denies, while abolishing the recipient would empty 'karma is never lost'."
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "page": "/talk-deepread/gilbert-science-of-happiness-talk52.html",
+ "title": "Dan Gilbert ·《The surprising science of happiness》— 合成的幸福也是真的",
+ "page_en": "/talk-deepread/gilbert-science-of-happiness-talk52.en.html",
+ "title_en": "Dan Gilbert · The surprising science of happiness — synthetic happiness is real, but there is less of it",
+ "src_hash": "1e45b6a1f53a",
+ "questions": [
+  {
+   "id": "a8eabbb23b",
+   "question": "在 Gilbert 和 Ebert 的摄影课实验里，一半学生几天内可以调换留下的照片，另一半当场定死。结果说明「能反悔的自由」和满意度的关系是？",
+   "options": [
+    "它利于挑出最好的结局，却妨碍事后合成满意；定死的人更喜欢留下的",
+    "能反悔的人更满意，因为他们最后总能换到自己更喜欢的那一张照片上",
+    "两种条件下满意度差不多，学生事先「没区别」的预测其实是相当准确的",
+    "能反悔会提高满意度，但这个效应只在记忆正常的学生身上才会出现"
+   ],
+   "answer": 0,
+   "explanation": "能改主意的自由是自然幸福的朋友、合成幸福的敌人：定死的人很喜欢留下的那张，能反悔的人一直纠结，换期过了也不喜欢。学生事先预测两种条件差不多，而另一批人多数宁愿选能反悔的版本，这正是情感预测出错的地方。",
+   "question_en": "In Gilbert and Ebert's photography-class study, half the students could swap their kept print within days and half were locked in at once. What did it show about the freedom to change one's mind?",
+   "options_en": [
+    "It helps in picking the best outcome but hinders synthesising satisfaction afterwards; locked-in students liked their print more",
+    "Students who could swap were happier, because in the end they could always switch to the print they preferred",
+    "Satisfaction was about the same in both conditions, so the students' prediction of 'no difference' was accurate",
+    "Being able to swap raised satisfaction, but the effect appeared only in students whose memory was intact"
+   ],
+   "explanation_en": "The freedom to change your mind is a friend of natural happiness and an enemy of synthetic happiness: locked-in students grew fond of their print, while those who could swap kept agonising and still disliked it after the window closed. Students predicted no difference, and most in a separate group would choose the reversible version — exactly where affective forecasting goes wrong."
+  },
+  {
+   "id": "cbf7840ff0",
+   "question": "TED 台上说「失去双腿一年后和中彩票一年后的人一样满意」。回到 1978 年的原研究和后来的大样本数据，更准确的说法是？",
+   "options": [
+    "原研究确实显示两组一样幸福，只是后来的大样本追踪研究没能复现这一点",
+    "原研究显示彩票得主远比对照组幸福，而致瘫者与对照组之间并无显著差别",
+    "原研究与后续追踪都显示，两类重大事件的影响在一年之内就会完全消退",
+    "原研究里致瘫者就明显低于对照组；大样本显示残疾和大额中奖的影响都很持久"
+   ],
+   "answer": 3,
+   "explanation": "1978 年数据里致瘫者 2.96，显著低于得主 4.00 和对照 3.82；原研究真正惊人的是中奖没让人更快乐。后来德英追踪显示残疾带来的下降多年几乎不回升，瑞典彩票研究显示大奖对生活满意度的提升十几年不消退。「一样幸福」是台上的版本。",
+   "question_en": "On the TED stage it was claimed that a year after losing the use of their legs or winning the lottery, people are equally satisfied with life. Going back to the 1978 study and later large-sample data, what is more accurate?",
+   "options_en": [
+    "The original study really did show both groups equally happy; later large-sample tracking simply failed to replicate it",
+    "The original study showed winners far happier than controls, while the injured did not differ significantly from controls",
+    "Both the original study and later tracking show the effects of both major events fade completely within a year",
+    "In the original study the injured already scored clearly below controls; large samples show lasting effects of both disability and big wins"
+   ],
+   "explanation_en": "In the 1978 data the injured scored 2.96, significantly below winners at 4.00 and controls at 3.82; the study's real surprise was that winning did not make people happier. Later German and British panels found disability-related declines barely recover over years, and a Swedish lottery study found big wins raise life satisfaction for over a decade. 'Equally happy' is the stage version."
+  },
+  {
+   "id": "05f28bfea2",
+   "question": "失忆症病人不记得自己选了哪幅画，重新排序时却抬高了它。为什么这个实验证明不了「合成幸福」？",
+   "options": [
+    "后来的多项元分析表明「选择改变偏好」这个现象根本不存在，已被彻底否定",
+    "实验只测了失忆症病人、没有设置正常人对照组，因此结果无从比较",
+    "病人其实记得自己选了哪幅画，只是不愿意在研究者面前承认这一点",
+    "这套「评—选—再评」流程即使偏好不变也会造出假象，且假象不需要记忆"
+   ],
+   "answer": 3,
+   "explanation": "第一次打分带噪声，最终选哪个又暴露了真实偏好，所以哪怕偏好一点没变，这套流程也会自动产生「选完更喜欢」的数据；病人不记得选择因而不构成证据。现象本身没被否定：排除假象后的元分析仍得到 d=0.40，只是那项实验证明不了它。",
+   "question_en": "Amnesic patients who could not remember which print they chose still ranked it higher afterwards. Why does this study fail to prove 'synthetic happiness'?",
+   "options_en": [
+    "Later meta-analyses showed that choice-induced preference change does not exist at all and has been fully refuted",
+    "The study tested only amnesic patients and had no healthy control group, so the results cannot be compared",
+    "The patients actually did remember which print they chose but were unwilling to admit it in front of the researchers",
+    "The rate–choose–rerate procedure creates a 'like it more after choosing' artefact even with fixed preferences, and the artefact needs no memory"
+   ],
+   "explanation_en": "First ratings are noisy and the eventual choice reveals true preference, so the procedure manufactures 'liked more after choosing' even when preferences never move; the patients' amnesia is therefore no evidence. The phenomenon itself survives: a meta-analysis of artefact-free designs found d = 0.40. That particular study just cannot show it."
+  }
+ ]
+}

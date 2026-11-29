@@ -1,0 +1,69 @@
+{
+ "page": "/philosophy/real-virtual-day31.html",
+ "title": "哲学经典详解：虚实之间 · Day 31 — Philosophy",
+ "page_en": "/philosophy/real-virtual-day31.en.html",
+ "title_en": "Philosophy Classics: The Real & the Virtual · Day 31 — Philosophy",
+ "src_hash": "18d921a9f475",
+ "questions": [
+  {
+   "id": "00d7ebb475",
+   "question": "鲍德里亚的「超真实」被说成是对柏拉图「摹本」论的翻转。两者的关键区别是什么？",
+   "options": [
+    "两人都认为摹本偏离了原本，只是鲍德里亚把这种偏离主要归咎于大众传媒的扩张",
+    "柏拉图认为感官世界最真实，鲍德里亚认为不变的理念世界才最真实",
+    "鲍德里亚认为拟像终会被识破，人可以回到被它掩盖的那个真实",
+    "柏拉图：摹本背后有更真的原本；鲍德里亚：原本已消失，只剩符号自指"
+   ],
+   "answer": 3,
+   "explanation": "柏拉图是「双世界」：可感世界是理念的有缺陷摹本，真实在别处且可知。鲍德里亚说问题已不是摹本偏离原本，而是原本本身缺席，符号只与符号循环，地图先于疆域。所以「回到被掩盖的真实」正是他否认的。",
+   "question_en": "Baudrillard's 'hyperreal' is described as an inversion of Plato's theory of copies. What is the key difference?",
+   "options_en": [
+    "Both say copies deviate from an original; Baudrillard simply blames the deviation chiefly on the spread of mass media",
+    "Plato holds the sensible world is most real; Baudrillard holds the unchanging world of Forms is most real",
+    "Baudrillard holds simulacra will eventually be exposed, letting us return to the reality they concealed",
+    "Plato holds a truer original stands behind the copies; Baudrillard holds the original is gone, leaving signs referring to signs"
+   ],
+   "explanation_en": "Plato has two worlds: the sensible world is a flawed copy of the Forms, and the real lies elsewhere but can be known. For Baudrillard the problem is no longer copies straying from an original but the original itself being absent, signs circulating among signs, the map preceding the territory. A return to concealed reality is exactly what he denies."
+  },
+  {
+   "id": "90f5585add",
+   "question": "庄周梦蝶和笛卡尔式怀疑共享同一个困境：无法从体验内部证明此刻不是梦。为什么前者给人自由、后者给人焦虑？",
+   "options": [
+    "笛卡尔把怀疑当求确定的手段，未达便焦虑；庄子把「不知」当可安住之处",
+    "笛卡尔的论证存在逻辑漏洞，而庄子的论证更严密，所以更有说服力",
+    "庄子找到了一个区分梦与醒的可靠标志，所以他不必再为此感到焦虑和不安",
+    "庄子相信醒着的世界更真实，梦只是暂时的幻象，因而始终能够坦然处之"
+   ],
+   "answer": 0,
+   "explanation": "差别在目的：笛卡尔要找不可怀疑的阿基米德点，怀疑是手段、确定性是目的，找不到就焦虑。庄子的「不知」不是要克服的缺陷，放下对「唯一真实」的执着，便与化俱往。说庄子更相信醒着的世界，恰好与「齐物」相反。",
+   "question_en": "Zhuangzi's butterfly dream and Cartesian doubt share one predicament: from inside experience you cannot prove you are not dreaming. Why does the first bring freedom and the second anxiety?",
+   "options_en": [
+    "Descartes uses doubt as a means to certainty and is anxious until he finds it; Zhuangzi treats not-knowing as a place to rest",
+    "Descartes' argument has a logical gap while Zhuangzi's is more rigorous, which makes it more convincing",
+    "Zhuangzi found a reliable mark that tells dreaming from waking, so he had no need to be anxious about it",
+    "Zhuangzi believed the waking world is more real and dreams are passing illusions, so he could be at ease"
+   ],
+   "explanation_en": "The difference lies in purpose. Descartes seeks an indubitable Archimedean point; doubt is the means and certainty the goal, so falling short breeds anxiety. Zhuangzi's not-knowing is not a defect to overcome: letting go of the 'one reality', he moves with the transformation of things. Saying he privileged waking contradicts his levelling of distinctions."
+  },
+  {
+   "id": "13fe427de0",
+   "question": "按华严宗「事事无碍、一即一切」的思路，面对一段深度伪造视频，应当怎么看？",
+   "options": [
+    "深度伪造也是网中一珠，与真实影像同等，只需观照、无须辨伪",
+    "一切现象互即互入，真与假的区分因此失去意义，也就不必再去分辨它",
+    "事相上它确实骗人，真假之分要守住；只是不执任何一端为唯一真实",
+    "只有理体是真的，一切事相都是假的，所以视频和现实没有差别"
+   ],
+   "answer": 2,
+   "explanation": "华严的圆融不取消世俗谛的真假：深度伪造在事相上确实在骗人，辨伪有效且必要。它指出的是更高层次上一切现象缘起无自性、互即互入，执着任一端都是偏。把圆融读成「真假无所谓」是最常见的误读。",
+   "question_en": "Following the Huayan teaching of 'unobstructed interpenetration of phenomena, one is all', how should one regard a deepfake video?",
+   "options_en": [
+    "A deepfake is just another jewel in the net, equal to genuine footage; contemplate it rather than debunk it",
+    "Since all phenomena interpenetrate, the distinction between true and false loses its meaning and need not be drawn",
+    "At the level of phenomena it really deceives, so true and false must be kept apart, without clinging to either as the one reality",
+    "Only the underlying principle is real and all phenomena are false, so the video and reality do not differ"
+   ],
+   "explanation_en": "Huayan's harmony does not abolish conventional truth and falsehood: a deepfake really does deceive at the level of events, so debunking is valid and necessary. What it adds is that, at a higher level, all phenomena arise dependently, lack self-nature and interpenetrate, so clinging to either side is partial. Reading it as 'true or false doesn't matter' is the commonest misreading."
+  }
+ ]
+}

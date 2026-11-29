@@ -1,0 +1,69 @@
+{
+ "page": "/podcast-deepread/designing-data-intensive-applications-martin-kleppmann-pod17.html",
+ "title": "The Pragmatic Engineer × Martin Kleppmann — 把权衡讲给别人听，把难题留给自己",
+ "page_en": "/podcast-deepread/designing-data-intensive-applications-martin-kleppmann-pod17.en.html",
+ "title_en": "The Pragmatic Engineer × Martin Kleppmann — Explain the trade-offs, keep the hard problems",
+ "src_hash": "ba4bad17067e",
+ "questions": [
+  {
+   "id": "68e677d8e5",
+   "question": "在没有中心服务器的本地优先软件里，撤销某人的编辑权限和他的一次修改几乎同时发生。为什么不能靠时间戳来定先后？",
+   "options": [
+    "按时间戳排序必须先跑共识协议，而共识的速度实在太慢",
+    "时间戳可伪造：被撤权的人把修改时间往前改就能绕过权限",
+    "时间戳只精确到秒，并发事件常常拿到完全相同的时间戳",
+    "设备时钟总会漂移，只要把所有设备的时钟都精确同步就能解决"
+   ],
+   "answer": 1,
+   "explanation": "主持人正是顺着「时钟精确同步就行」来问的，而回答把问题推深了一层：即使时钟完美同步，时间戳也是设备自己报的，想破坏文档的人把修改日期往前改即可。这是访问控制的安全问题，不只是时钟精度问题。",
+   "question_en": "In local-first software with no central server, revoking someone's edit rights and one of their edits happen almost at once. Why can't timestamps decide which came first?",
+   "options_en": [
+    "Ordering by timestamp requires running a consensus protocol first, and consensus is too slow",
+    "Timestamps can be forged: the revoked user can backdate the edit and slip past access control",
+    "Timestamps are only accurate to the second, so concurrent events often get identical ones",
+    "Device clocks always drift, but precisely synchronising every device's clock would solve it"
+   ],
+   "explanation_en": "The host asked exactly 'wouldn't synchronised clocks fix it?', and the answer went a level deeper: even with perfect clocks, timestamps are reported by the devices themselves, so anyone wanting to sabotage the document can just backdate their edit. It is an access-control security problem, not merely a clock-precision one."
+  },
+  {
+   "id": "5486a6cf37",
+   "question": "谈到分片与扩展性，Kleppmann 给出的判断是？",
+   "options": [
+    "分片没那么迫切主要因为云服务包办了复制和扩容，工程师不必再操心了",
+    "数据库改建在对象存储上之后，分片反而变得比本地磁盘时代更迫切",
+    "分片不迫切主要因单机变强；云的新东西在「缩」，冷门服务近乎零成本",
+    "云的真正价值在于能无限「扩」，让任何规模的负载都永远不必再考虑分片"
+   ],
+   "answer": 2,
+   "explanation": "两个判断都和流行印象不同：分片不再迫切主要不是云的功劳，而是单台机器强到能跑下越来越多的负载；云带来的新东西在缩而不在扩，一天只处理三个请求的服务，在无服务器平台上可以便宜到几乎为零。",
+   "question_en": "On sharding and scalability, what was Kleppmann's view?",
+   "options_en": [
+    "Sharding is less urgent mainly because cloud services now handle replication and scaling, so engineers need not worry",
+    "Once databases are built on object storage, sharding becomes more urgent than in the local-disk era",
+    "Sharding is less urgent mainly because single machines got powerful; the cloud's real novelty is scaling down to near-zero cost",
+    "The cloud's real value is unlimited scale-out, so workloads of any size never need to consider sharding"
+   ],
+   "explanation_en": "Both points cut against popular belief: sharding is less pressing not mainly thanks to the cloud but because one machine can now handle more and more workloads; and what the cloud adds is scaling down rather than up — a service handling three requests a day can cost almost nothing on a serverless platform."
+  },
+  {
+   "id": "2f40d12024",
+   "question": "Kleppmann 预言 AI 会让形式化验证走向主流。他的理由是？",
+   "options": [
+    "LLM 让写证明变便宜；同时 LLM 成批生成代码，人工审查跟不上，成了瓶颈",
+    "LLM 写的代码比人写的更可靠，所以只需对少量关键部分做形式化验证",
+    "形式化验证可以完全取代测试，而 LLM 能把现有测试用例自动转成证明",
+    "现有大模型写证明已接近全自动，在各种证明语言上的成功率都超过八成"
+   ],
+   "answer": 0,
+   "explanation": "他说 LLM 从两头推：一头证明变便宜，以前不划算的场合变可行；另一头 AI 代码量暴增，靠人一行行审会成瓶颈。核查数据显示进步是真的，但离全自动还远：Dafny 上 82%，Verus/Rust 44%，Lean 只有 27%。",
+   "question_en": "Kleppmann predicts AI will bring formal verification into the mainstream. What is his reasoning?",
+   "options_en": [
+    "LLMs make proofs cheaper to write, while also generating so much code that human review can't keep up and becomes the bottleneck",
+    "LLM-written code is more reliable than human code, so only a few critical parts need formal verification",
+    "Formal verification can fully replace testing, and LLMs can automatically turn existing test cases into proofs",
+    "Today's models already write proofs almost fully automatically, succeeding over eighty percent of the time in every proof language"
+   ],
+   "explanation_en": "He sees LLMs pushing from both ends: proofs get cheaper, making them viable where they weren't worth it before, and AI code volume explodes, so line-by-line human review becomes the bottleneck. A fact-check shows real progress but far from full automation: 82% in Dafny, 44% in Verus/Rust, only 27% in Lean."
+  }
+ ]
+}

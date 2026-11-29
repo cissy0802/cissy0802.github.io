@@ -1,0 +1,69 @@
+{
+ "page": "/mathematics/functional-analysis-day44.html",
+ "title": "泛函分析 · Day 44 — Mathematics",
+ "page_en": "/mathematics/functional-analysis-day44.en.html",
+ "title_en": "Functional Analysis · Day 44 — Mathematics",
+ "src_hash": "a37fdf14861f",
+ "questions": [
+  {
+   "id": "1e8d42ef0a",
+   "question": "统计学里最小二乘长期占主导。从泛函分析的角度看，主要原因是什么？",
+   "options": [
+    "平方误差是统计上唯一「正确」的误差度量，其他损失函数都会引入系统偏差",
+    "平方误差对离群点最稳健，所以最适合充满噪声的真实数据",
+    "平方误差最容易得到稀疏解，便于解释模型里哪些变量重要",
+    "只有 L² 范数由内积诱导，平方误差让估计变成投影，有闭式解"
+   ],
+   "answer": 3,
+   "explanation": "所有 Lᵖ 里只有 p=2 是 Hilbert 空间，有角度、正交和投影定理，最小二乘的残差与列空间正交，正规方程直接给出闭式解。它主导不是因为平方误差更「正确」；改用 L¹ 换来的是稀疏和稳健，代价是失去投影结构、只能迭代求解。",
+   "question_en": "Least squares has long dominated statistics. From the viewpoint of functional analysis, what is the main reason?",
+   "options_en": [
+    "Squared error is the only statistically 'correct' error measure; every other loss introduces bias",
+    "Squared error is the most robust to outliers, making it best suited to noisy real-world data",
+    "Squared error most readily yields sparse solutions, showing which variables in a model matter",
+    "Only the L² norm comes from an inner product, so squared error turns estimation into a projection with a closed form"
+   ],
+   "explanation_en": "Among the Lᵖ spaces only p = 2 is a Hilbert space, with angles, orthogonality and the projection theorem; the least-squares residual is orthogonal to the column space and the normal equations give a closed form. It dominates not because squared error is more 'correct'. Switching to L¹ buys sparsity and robustness at the cost of losing projection structure and needing iterative solvers."
+  },
+  {
+   "id": "1791545dd3",
+   "question": "万能逼近定理说单隐层神经网络在连续函数空间中稠密。它实际保证了什么？",
+   "options": [
+    "网络宽度与逼近误差之间有明确的界，可以据此事先设计网络规模",
+    "在训练数据上逼近得好的网络，在新数据上也会同样接近目标函数",
+    "只要网络够宽，用梯度下降训练就一定能找到逼近目标函数的那组权重",
+    "存在某个网络任意逼近目标，但不给宽度的界、找权重的法子和泛化保证"
+   ],
+   "answer": 3,
+   "explanation": "稠密性只是存在性：存在一个网络任意接近目标函数。它对宽度不给有用的界，对如何找到权重完全沉默，也不涉及泛化。深度学习真正的难题在优化与泛化，把存在性误当成可达性是最常见的误读。",
+   "question_en": "The universal approximation theorem says single-hidden-layer networks are dense in the space of continuous functions. What does it actually guarantee?",
+   "options_en": [
+    "There is an explicit bound linking width to approximation error, so network size can be designed in advance",
+    "A network that fits the training data well will be equally close to the target function on new data",
+    "Given enough width, training by gradient descent is certain to find weights that approximate the target function",
+    "Some network can get arbitrarily close to the target, with no width bound, no way to find the weights and no generalisation guarantee"
+   ],
+   "explanation_en": "Density is pure existence: some network comes arbitrarily close to the target. It gives no useful bound on width, says nothing about how to find the weights, and does not touch generalisation. The real difficulties of deep learning are optimisation and generalisation; mistaking existence for reachability is the commonest misreading."
+  },
+  {
+   "id": "5281d49598",
+   "question": "一般形式的不确定性原理 σ_A σ_B ≥ ½|⟨ψ,[A,B]ψ⟩| 被称为「一条数学定理伪装成的物理定律」。为什么？",
+   "options": [
+    "只靠 Cauchy–Schwarz 推出，不对易的自伴算子都自动满足",
+    "它依赖薛定谔方程的具体形式，换一套动力学方程就不再成立",
+    "它源于实验观察：测量仪器总会扰动粒子，数学公式只是对这一事实的事后描述",
+    "它只对位置和动量这一对成立，其他物理量之间没有这样的下界"
+   ],
+   "answer": 0,
+   "explanation": "推导没有任何物理假设，只用了 Cauchy–Schwarz：两个操作越不能换序（对易子越大），测量值就越不能同时确定。所以它不是「测量必然打扰粒子」的实验事实；代入 [X,P]=iħ 得到的位置-动量关系只是其中一个特例。",
+   "question_en": "The general uncertainty principle σ_A σ_B ≥ ½|⟨ψ,[A,B]ψ⟩| has been called 'a mathematical theorem disguised as a physical law'. Why?",
+   "options_en": [
+    "It follows from the Cauchy–Schwarz inequality alone, so any two non-commuting self-adjoint operators satisfy it",
+    "It relies on the specific form of the Schrödinger equation and would fail under different dynamics",
+    "It comes from experiment: measuring devices always disturb particles, and the maths merely describes this",
+    "It holds only for the position–momentum pair; other observables have no comparable lower bound"
+   ],
+   "explanation_en": "The derivation uses no physical assumption beyond Cauchy–Schwarz: the less two operations commute, the less their outcomes can be sharp together. So it is not the empirical claim that measurement disturbs a particle; the position–momentum relation from [X,P] = iħ is just one instance."
+  }
+ ]
+}

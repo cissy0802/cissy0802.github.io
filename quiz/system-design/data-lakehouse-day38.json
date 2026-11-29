@@ -1,0 +1,69 @@
+{
+ "page": "/system-design/data-lakehouse-day38.html",
+ "title": "Day 38 · 数据湖与湖仓 (Data Lake & Lakehouse) — System Design",
+ "page_en": "/system-design/data-lakehouse-day38.en.html",
+ "title_en": "Day 38 · Data Lake & Lakehouse — System Design",
+ "src_hash": "71a8614d34fb",
+ "questions": [
+  {
+   "id": "c15dc4b5a3",
+   "question": "对象存储（如 S3）只保证单个对象写入是原子的，没有跨文件事务和原子 rename。Iceberg 这类表格式怎么在上面做出多文件 ACID？",
+   "options": [
+    "数据文件只增不改，每次提交出新快照，用一次 CAS 原子切换指针",
+    "借助对象存储的原子 rename，把写好的临时目录整体改名成正式的表目录",
+    "写入前先给整张表加一把分布式锁，写完后再逐个更新相关的数据文件",
+    "更新时原地改写 Parquet 文件，再靠每个文件的校验和发现半截写入"
+   ],
+   "answer": 0,
+   "explanation": "所有数据文件不可变，一次写的可见性全压在一个原子操作上：catalog 做 compare-and-swap 切换「当前快照」指针。读者要么看到旧快照全集，要么看到新快照全集，这就是快照隔离。S3 的 rename 是复制加删除，并不原子。",
+   "question_en": "Object stores such as S3 guarantee atomic writes only for single objects, with no cross-file transactions or atomic rename. How do table formats like Iceberg provide multi-file ACID on top?",
+   "options_en": [
+    "Data files are never modified; each commit makes a new snapshot and a single CAS atomically swaps the current-snapshot pointer",
+    "They rely on the object store's atomic rename to switch a finished temporary directory into the live table directory",
+    "They take a distributed lock on the whole table before writing, then update the affected data files one by one",
+    "They rewrite Parquet files in place during updates and use per-file checksums to detect half-finished writes"
+   ],
+   "explanation_en": "Data files are immutable and a write's visibility rests on one atomic step: the catalog compare-and-swaps the current-snapshot pointer. Readers see either the whole old snapshot or the whole new one — snapshot isolation. On S3, rename is copy plus delete, so it is not atomic."
+  },
+  {
+   "id": "663fb34794",
+   "question": "一张 Merge-on-Read 表承接每秒上万次 CDC upsert，后台 compaction 停了一周。最先恶化的是什么？",
+   "options": [
+    "正确性：没合并的 delta 会被读者直接忽略，于是读到的是旧值",
+    "写延迟：每次 upsert 都要重写一整个数据文件",
+    "时间旅行：没做 compaction 的快照无法再回放",
+    "读延迟：每次查询都要合并 base 和越积越厚的 delta"
+   ],
+   "answer": 3,
+   "explanation": "MoR 写时只追加 delta、不动 base，读时再合并，把成本从写挪到了读。compaction 停摆，delta 越堆越厚，读延迟随之线性恶化，直到超时。每次更新重写整个文件是 Copy-on-Write 的写法，不是 MoR。",
+   "question_en": "A Merge-on-Read table absorbs tens of thousands of CDC upserts per second, and background compaction has been paused for a week. What degrades first?",
+   "options_en": [
+    "Correctness: unmerged deltas are ignored by readers, who see stale values",
+    "Write latency: every upsert now has to rewrite an entire data file",
+    "Time travel: snapshots that were never compacted can no longer be replayed",
+    "Read latency: every query must merge the base with an ever-thicker pile of deltas"
+   ],
+   "explanation_en": "MoR only appends deltas on write and merges on read, shifting cost from writes to reads. With compaction stalled, deltas pile up and read latency worsens roughly linearly until queries time out. Rewriting a whole file per update is how Copy-on-Write works, not MoR."
+  },
+  {
+   "id": "0830eaf968",
+   "question": "Hive 表同样是对象存储上的 Parquet 文件，到 PB 级却慢到不可用。Iceberg 消掉的根因是什么？",
+   "options": [
+    "表由哪些文件组成要靠 LIST 目录推断；Iceberg 改为读显式列出文件和列统计的清单",
+    "Parquet 列存不适合超大表；Iceberg 把数据改成了行存格式以加快扫描",
+    "对象存储的读取带宽不足；Iceberg 把热数据缓存到计算节点本地 SSD",
+    "Hive 不支持按分区组织数据；Iceberg 首次引入了按目录划分的分区"
+   ],
+   "answer": 0,
+   "explanation": "Hive 里表就是目录，在 S3 上 LIST 又慢又按请求收费，几十万分区时光列目录就要几分钟，剪枝也只到目录粒度。Iceberg 把「这张表有哪些文件」变成读 manifest，里面有每个文件的路径和列级 min/max，于是不再 LIST，剪枝下沉到文件级。",
+   "question_en": "Hive tables are also Parquet files on object storage, yet at petabyte scale they become unusably slow. Which root cause does Iceberg remove?",
+   "options_en": [
+    "Which files make up the table is inferred by LISTing directories; Iceberg reads manifests that name each file with column stats",
+    "Columnar Parquet is unsuited to huge tables; Iceberg switches the data to a row-oriented format for faster scans",
+    "Object-store read bandwidth is too low; Iceberg caches hot data on compute nodes' local SSDs",
+    "Hive cannot organise data by partition; Iceberg was the first to introduce directory-based partitioning"
+   ],
+   "explanation_en": "In Hive a table is a directory, and LIST on S3 is slow and billed per request; with hundreds of thousands of partitions just listing takes minutes, and pruning stops at directory level. Iceberg turns 'which files belong to this table' into reading manifests holding each file's path and column min/max, so there is no LIST and pruning goes down to file level."
+  }
+ ]
+}

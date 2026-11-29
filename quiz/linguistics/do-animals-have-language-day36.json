@@ -1,0 +1,69 @@
+{
+ "page": "/linguistics/do-animals-have-language-day36.html",
+ "title": "动物有语言吗 — 语言学 Day 36",
+ "page_en": "/linguistics/do-animals-have-language-day36.en.html",
+ "title_en": "Do Animals Have Language — Linguistics Day 36",
+ "src_hash": "caac30571dba",
+ "questions": [
+  {
+   "id": "afd9bd2dad",
+   "question": "蜜蜂摇摆舞能把同伴从没去过的花的方位传出去，却说不出「那个方向有危险」。卡住它的是什么？",
+   "options": [
+    "跟舞的蜂其实靠舞者身上的花香认路，舞本身并不携带任何信息",
+    "它缺少位移性，只能谈论此刻在眼前、看得见的东西",
+    "编码是连续的，偏几度意思就偏几度，没有可拆可拼的零件",
+    "舞只能编码距离，方向信息要靠跟舞者到了附近自己搜"
+   ],
+   "answer": 2,
+   "explanation": "雷达追踪显示跟舞蜂按舞指示的方向和距离直飞从没去过的地方，位移性恰恰是它最强的一条。卡住它的是编码方式：角度换角度、时长换距离，一个量连续地对应另一个量，没有像音位那样的离散零件，于是无法把「方向」和「危险」拼在一起。",
+   "question_en": "A honeybee's waggle dance can tell nestmates the location of flowers they have never visited, yet it cannot say 'there is danger in that direction'. What is the limiting factor?",
+   "options_en": [
+    "Recruits actually follow flower scent on the dancer; the dance itself carries no information at all",
+    "It lacks displacement, so it can only refer to things present and visible right now",
+    "The code is continuous: a few degrees off means a few degrees off, with no discrete parts to recombine",
+    "The dance encodes only distance; recruits must find the direction by searching once nearby"
+   ],
+   "explanation_en": "Radar tracking showed recruits flying straight to unvisited sites on the indicated bearing and distance, so displacement is the bee's strongest suit. The limit is the code itself: angle maps to angle and duration to distance, one quantity varying continuously with another. With no discrete units like phonemes, there is nothing to combine 'that direction' with 'danger'."
+  },
+  {
+   "id": "0a6d87c702",
+   "question": "黑猩猩打出过一串十六个手势：「给 橘子 我 给 吃 橘子 我 吃 橘子 给 我 吃 橘子 给 我 你」。为什么它不能当作猩猩会造复杂句子的证据？",
+   "options": [
+    "它的长度靠往后重复堆接，人的句子变长靠把成分往里嵌套",
+    "这串手势用的是图符键盘，不是手势，所以不算语言产出",
+    "它只说明猩猩懂词序，还缺少指称不在眼前事物的能力",
+    "十六个手势超出了猩猩的工作记忆，只能是随机碰巧凑出来的"
+   ],
+   "answer": 0,
+   "explanation": "复查录像发现这串「句子」只是同几个词往后接，长度是堆出来的，不是嵌出来的；人的句子变长靠往里套结构。说它是随机碰出来的不对：问题不在偶然，而在结构只有线性追加。",
+   "question_en": "A chimpanzee once produced a sixteen-sign string: 'give orange me give eat orange me eat orange give me eat orange give me you'. Why doesn't it show that apes build complex sentences?",
+   "options_en": [
+    "It grows by repeating and appending; human sentences grow by embedding parts inside one another",
+    "It was produced on a symbol keyboard rather than in signs, so it does not count as language",
+    "It shows only that the chimp grasps word order; it still lacks reference to absent things",
+    "Sixteen signs exceed a chimp's working memory, so the string must be a random accident"
+   ],
+   "explanation_en": "Re-examining the tapes showed the string just tacks the same few words on at the end; its length is stacked, not nested, whereas human sentences lengthen by embedding structure. Calling it random misses the point: the problem is not chance but that the only structure is linear appending."
+  },
+  {
+   "id": "31a99071c3",
+   "question": "一项新研究发现某种鸟对叫声前后顺序敏感：AB 和 BA 引起不同反应。把「语言」的判据看成一张清单时，最恰当的结论是？",
+   "options": [
+    "再证明它的叫声有指称性，它就过齐了全部判据",
+    "顺序敏感只是条件反射，和语言的判据没有任何关系",
+    "顺序敏感就是组合语法，这说明这种鸟已经可以算作拥有了语言",
+    "过了顺序敏感这一条，但算不算组合出意思、有没有开放性仍待证"
+   ],
+   "answer": 3,
+   "explanation": "位移性、指称性、顺序敏感各有动物过关，但「把 AB 整体记成第三个信号」和「用规则自由组合」是两回事，自由组合没被证明；而靠双重分节实现的开放性至今只有人过。所以补上指称性也过不齐，顺序敏感也不等于组合语法。",
+   "question_en": "A new study finds a bird species is sensitive to call order: AB and BA trigger different responses. Treating the criteria for 'language' as a checklist, what is the most appropriate conclusion?",
+   "options_en": [
+    "Once its calls are also shown to be referential, it will have passed every criterion",
+    "Order-sensitivity is a mere conditioned reflex and has nothing to do with the criteria for language",
+    "Order-sensitivity is compositional grammar, so this bird can now be said to have language",
+    "It passes order-sensitivity, but whether it composes meaning, or has openness, remains unproven"
+   ],
+   "explanation_en": "Displacement, reference and order-sensitivity have each been passed by some animal, but memorising AB whole as a third signal is not the same as freely composing by rule, and the latter has not been shown. Openness, built on duality of patterning, is still passed only by humans, so adding reference would not complete the list, and order-sensitivity is not compositional grammar."
+  }
+ ]
+}

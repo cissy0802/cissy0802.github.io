@@ -1,0 +1,69 @@
+{
+ "page": "/health-longevity/menstrual-cycle-day7.html",
+ "title": "健康长寿 Day 7 — 女性生理周期",
+ "page_en": "/health-longevity/menstrual-cycle-day7.en.html",
+ "title_en": "Health & Longevity Day 7 — The Menstrual Cycle",
+ "src_hash": "a6190607dd66",
+ "questions": [
+  {
+   "id": "4384346c09",
+   "question": "一位运动员想严格按网上的「月经周期日历」增减训练强度。按现有证据，更合理的建议是？",
+   "options": [
+    "周期确实调节生理，但个体差异远大于阶段差，先追踪自己几个周期",
+    "周期对运动表现完全没有影响，激素起伏可以在训练安排中彻底忽略",
+    "严格按周期增减强度已有多项高质量随机对照试验支持，照通用日历执行即可",
+    "月经期应完全停止训练，其余阶段再按照日历逐步把训练量加上去"
+   ],
+   "answer": 0,
+   "explanation": "meta 分析只发现月经期表现可能有微小下降，效应极小、确定性低、个体差异巨大；「严格同步」多来自机制推断与专家意见，缺乏高质量 RCT。但周期确实调节激素、体温和底物利用，并非毫无影响。「经期不能运动」也没有医学依据。",
+   "question_en": "An athlete wants to raise and lower training intensity strictly according to a generic 'menstrual cycle calendar' found online. What is the more sensible advice given current evidence?",
+   "options_en": [
+    "The cycle does modulate physiology, but individual variation dwarfs phase averages; track your own two or three cycles first",
+    "The cycle has no effect on performance at all, so hormonal fluctuations can be ignored entirely in planning",
+    "Strict cycle-based intensity changes are backed by several high-quality RCTs, so following a generic calendar is fine",
+    "Training should stop completely during menstruation, then volume can be added back by the calendar"
+   ],
+   "explanation_en": "A meta-analysis found at most a trivial dip during menstruation, with tiny effects, low certainty and huge individual variation; strict cycle-syncing rests mostly on mechanistic inference and expert opinion, not high-quality RCTs. Still, the cycle does shift hormones, temperature and fuel use, so it isn't irrelevant, and 'no exercise during a period' has no medical basis."
+  },
+  {
+   "id": "58fa21c4cf",
+   "question": "经前焦虑障碍（PMDD）患者的激素水平通常怎样？问题主要出在哪里？",
+   "options": [
+    "激素值往往正常，问题在大脑对别孕烷醇酮的敏感性",
+    "雌激素水平异常偏低，适当补充雌激素即可缓解症状",
+    "孕酮水平异常偏高，治疗的关键是想办法把孕酮降下来",
+    "激素值正常，所以症状主要是心理作用，靠意志调整"
+   ],
+   "answer": 0,
+   "explanation": "PMDD 的核心是对别孕烷醇酮（作用于 GABA-A 受体的神经类固醇）敏感性的个体差异，而非激素水平异常，所以患者激素值往往正常。这是真实的神经生物学，不是意志力问题；重度者一线是 SSRI。",
+   "question_en": "What are hormone levels typically like in premenstrual dysphoric disorder (PMDD), and where does the problem mainly lie?",
+   "options_en": [
+    "Levels are usually normal; the problem is the brain's sensitivity to the progesterone metabolite allopregnanolone",
+    "Oestrogen is abnormally low, so moderate oestrogen supplements relieve the symptoms",
+    "Progesterone is abnormally high, so the key to treatment is finding a way to bring it down",
+    "Levels are normal, so the symptoms are mainly psychological and can be fixed by willpower"
+   ],
+   "explanation_en": "PMDD centres on individual differences in sensitivity to allopregnanolone, a neurosteroid acting on GABA-A receptors, not on abnormal hormone levels, so patients' levels are often normal. It is real neurobiology, not a failure of willpower; for severe cases SSRIs are first-line."
+  },
+  {
+   "id": "7ddedfafde",
+   "question": "很多人在经前一周睡得更浅、更容易夜醒。最直接的生理机制和相应的做法是？",
+   "options": [
+    "黄体期基础代谢下降、白天精力不足；白天多补觉就能把睡眠还上",
+    "排卵前后雌激素冲顶让大脑兴奋；睡前补充一点雌激素会有帮助",
+    "主要是经前焦虑造成的失眠；应当优先考虑服用安眠药来改善",
+    "孕酮抬高核心体温，压缩了入睡需要的降温；调低室温有帮助"
+   ],
+   "answer": 3,
+   "explanation": "入睡需要核心体温下行约 0.3°C，黄体期孕酮把体温基线抬高 0.3–0.5°C，下行幅度被压缩，于是入睡变慢、夜醒增多。所以调低卧室温度、睡前温水澡常比安眠药先见效。黄体期基础代谢其实是升高的，白天补觉还会进一步打乱节律。",
+   "question_en": "Many people sleep more lightly and wake more often in the week before their period. What is the most direct physiological mechanism, and the matching remedy?",
+   "options_en": [
+    "Metabolism falls in the luteal phase and daytime energy drops; daytime naps repay the sleep debt",
+    "Peak oestrogen around ovulation excites the brain; taking a little oestrogen before bed helps",
+    "It is mainly insomnia caused by premenstrual anxiety, so sleeping pills should be the first choice",
+    "Progesterone raises the core-temperature baseline, shrinking the drop needed for sleep; a cooler bedroom helps"
+   ],
+   "explanation_en": "Falling asleep needs core temperature to drop about 0.3°C; in the luteal phase progesterone lifts the baseline by 0.3–0.5°C, compressing that drop, so sleep onset slows and night waking rises. A cooler bedroom or a warm bath before bed often works before sleeping pills do. Metabolic rate actually rises in the luteal phase, and daytime naps further disrupt the rhythm."
+  }
+ ]
+}

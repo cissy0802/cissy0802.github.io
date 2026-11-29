@@ -1,0 +1,69 @@
+{
+ "page": "/cs-papers-deepread/adam-optimizer-paper49.html",
+ "title": "Adam 优化器 — IT 论文精读 Paper 49",
+ "page_en": "/cs-papers-deepread/adam-optimizer-paper49.en.html",
+ "title_en": "Adam Optimizer — CS Papers Deep-Read Paper 49",
+ "src_hash": "c1d3c004cec1",
+ "questions": [
+  {
+   "id": "1df68bdfb7",
+   "question": "Adam 为什么要对一阶矩 m 和二阶矩 v 做偏差校正，即除以 1−βᵗ？",
+   "options": [
+    "为了把权重衰减从梯度更新里解耦出来，避免被自适应缩放扭曲",
+    "为了修补原收敛证明里分母 v 可能下降、导致不收敛的那个漏洞",
+    "两者从 0 起步，开局被拉向 0，不校正前几步步长会算错",
+    "为了防止训练后期分母只增不减，导致学习率衰减到零而「熄火」"
+   ],
+   "answer": 2,
+   "explanation": "滑动平均从 0 开始，β 接近 1 时新梯度每步只掺进很少一点，头几十步的估计严重偏小。除以 1−βᵗ 精确抵消这个偏差，随 t 增大自动淡出，只在开局起作用，这是 Adam 相对 RMSProp 的关键补丁。另外三项分别是 AdaGrad、AdamW、AMSGrad 针对的问题。",
+   "question_en": "Why does Adam apply bias correction to its first moment m and second moment v, dividing by 1 − βᵗ?",
+   "options_en": [
+    "To decouple weight decay from the gradient update so that adaptive scaling does not distort it",
+    "To patch the gap in the original convergence proof where v can decrease and cause non-convergence",
+    "Both start at 0 and are dragged towards 0 early on, so the first steps would be wrongly sized",
+    "To stop the denominator from only ever growing late in training, which would decay the learning rate to zero"
+   ],
+   "explanation_en": "The moving averages start at 0, and with β near 1 each new gradient contributes only a sliver, so for dozens of steps the estimates are far too small. Dividing by 1 − βᵗ cancels this exactly and fades out as t grows, acting only at the start — Adam's key patch over RMSProp. The other options are the problems addressed by AdaGrad's successors, AdamW and AMSGrad."
+  },
+  {
+   "id": "b1b1aeebfa",
+   "question": "把损失函数整体乘以 100，所有梯度随之放大 100 倍。用 Adam 训练时，每步参数更新的幅度大致会怎样？",
+   "options": [
+    "基本不变，m 和 √v 同比放大 100 倍，比值把尺度约掉了",
+    "放大约 100 倍，所以学习率也得相应调小 100 倍",
+    "放大约 10 倍，因为分母只是开了一次平方根",
+    "缩小约 100 倍，因为分母 v 按梯度的平方增长"
+   ],
+   "answer": 0,
+   "explanation": "m 随梯度放大 100 倍，v 放大 10⁴ 倍，√v 也放大 100 倍，m̂/√v̂ 不变（ε 忽略不计）。这就是 Adam 对梯度整体乘以常数不敏感、步长大致被 α 封顶的原因，也是它几乎不用手调学习率的来源。",
+   "question_en": "You multiply the loss by 100, so every gradient becomes 100 times larger. When training with Adam, what happens to the size of each parameter update?",
+   "options_en": [
+    "Roughly unchanged: m and √v both grow 100-fold, so the ratio cancels the scale",
+    "About 100 times larger, so the learning rate must be cut by a factor of 100",
+    "About 10 times larger, because the denominator takes only a single square root",
+    "About 100 times smaller, because the denominator v grows with the square of the gradient"
+   ],
+   "explanation_en": "m grows 100-fold, v grows 10⁴-fold, so √v also grows 100-fold and m̂/√v̂ is unchanged (ignoring ε). That is why Adam is insensitive to rescaling the whole gradient, why its step is roughly capped by α, and why it needs so little learning-rate tuning."
+  },
+  {
+   "id": "763f97bb87",
+   "question": "Reddi 等人 2018 年指出 Adam 原论文的收敛证明有误，在简单凸问题上也可能不收敛。根源在哪？",
+   "options": [
+    "一阶矩缺少偏差校正，开局步长过大，导致训练一开始就发散",
+    "自适应缩放扭曲了 L2 正则项，使得正则化在训练中完全失去了作用",
+    "分母累加全部历史、只增不减，学习率最终衰减到零而停滞",
+    "二阶矩用滑动平均，分母 v 可能下降，破坏了证明的关键假设"
+   ],
+   "answer": 3,
+   "explanation": "AdaGrad 的分母单调不减，而 Adam 的 v 是滑动平均，可能变小，原证明依赖的假设因此不成立；AMSGrad 改用历史 v 的最大值来修补。「分母只增不减、学习率衰减到零」恰恰是 AdaGrad 的毛病，与此相反。",
+   "question_en": "In 2018 Reddi and colleagues showed the convergence proof in the original Adam paper was flawed, and that Adam can fail to converge even on simple convex problems. What is the root cause?",
+   "options_en": [
+    "The first moment lacks bias correction, so early steps are too large and training diverges from the start",
+    "Adaptive scaling distorts the L2 regularisation term, so regularisation loses its effect entirely",
+    "The denominator accumulates all history and only grows, so the learning rate decays to zero and stalls",
+    "The second moment is a moving average, so the denominator v can decrease, breaking a key assumption of the proof"
+   ],
+   "explanation_en": "AdaGrad's denominator never decreases, but Adam's v is a moving average and can shrink, so an assumption the proof relied on fails; AMSGrad patches it by using the running maximum of v. A denominator that only grows until the learning rate dies is AdaGrad's problem — the opposite case."
+  }
+ ]
+}

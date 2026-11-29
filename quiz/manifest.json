@@ -3021,6 +3021,141 @@
     "d3d8f364de",
     "42eb03f5cd"
    ]
+  },
+  "/linguistics/do-animals-have-language-day36.html": {
+   "t": "动物有语言吗 — 语言学 Day 36",
+   "f": "linguistics/do-animals-have-language-day36.json",
+   "q": [
+    "afd9bd2dad",
+    "0a6d87c702",
+    "31a99071c3"
+   ]
+  },
+  "/philosophy/real-virtual-day31.html": {
+   "t": "哲学经典详解：虚实之间 · Day 31 — Philosophy",
+   "f": "philosophy/real-virtual-day31.json",
+   "q": [
+    "00d7ebb475",
+    "90f5585add",
+    "13fe427de0"
+   ]
+  },
+  "/mathematics/functional-analysis-day44.html": {
+   "t": "泛函分析 · Day 44 — Mathematics",
+   "f": "mathematics/functional-analysis-day44.json",
+   "q": [
+    "1e8d42ef0a",
+    "1791545dd3",
+    "5281d49598"
+   ]
+  },
+  "/ai-ml/ai-for-science-day46.html": {
+   "t": "AI/ML 详解：AI for Science — Day 46",
+   "f": "ai-ml/ai-for-science-day46.json",
+   "q": [
+    "72757ec55b",
+    "61af1d4c1d",
+    "edec27e2aa"
+   ]
+  },
+  "/buddhism/karma-day10.html": {
+   "t": "佛经精讲：因果与业力 · Day 10 · BigCat",
+   "f": "buddhism/karma-day10.json",
+   "q": [
+    "c3a136a143",
+    "3d0d927232",
+    "a22ae7b601"
+   ]
+  },
+  "/talk-deepread/gilbert-science-of-happiness-talk52.html": {
+   "t": "Dan Gilbert ·《The surprising science of happiness》— 合成的幸福也是真的",
+   "f": "talk-deepread/gilbert-science-of-happiness-talk52.json",
+   "q": [
+    "a8eabbb23b",
+    "cbf7840ff0",
+    "05f28bfea2"
+   ]
+  },
+  "/cs-papers-deepread/harvest-yield-paper56.html": {
+   "t": "Harvest、Yield 与可扩展容错系统 — IT 论文精读 Paper 56",
+   "f": "cs-papers-deepread/harvest-yield-paper56.json",
+   "q": [
+    "299a0ecc8d",
+    "267d26bb2e",
+    "ffb33bb8a6"
+   ]
+  },
+  "/cs-papers-deepread/adam-optimizer-paper49.html": {
+   "t": "Adam 优化器 — IT 论文精读 Paper 49",
+   "f": "cs-papers-deepread/adam-optimizer-paper49.json",
+   "q": [
+    "1df68bdfb7",
+    "b1b1aeebfa",
+    "763f97bb87"
+   ]
+  },
+  "/sociology-anthropology/original-affluent-society-day25.html": {
+   "t": "社会学与人类学 Day 25：原初丰裕社会",
+   "f": "sociology-anthropology/original-affluent-society-day25.json",
+   "q": [
+    "a6ae801092",
+    "f4efc6424c",
+    "2ecadd5e7b"
+   ]
+  },
+  "/system-design/data-lakehouse-day38.html": {
+   "t": "Day 38 · 数据湖与湖仓 (Data Lake & Lakehouse) — System Design",
+   "f": "system-design/data-lakehouse-day38.json",
+   "q": [
+    "c15dc4b5a3",
+    "663fb34794",
+    "0830eaf968"
+   ]
+  },
+  "/thinker-arena/debate.html?d=discipline-or-tamed": {
+   "t": "辩论：自己管住自己，是成熟还是驯服？",
+   "f": "thinker-arena/debate-discipline-or-tamed.json",
+   "q": [
+    "7b28d86499",
+    "74ec392b6d",
+    "eb2879038c"
+   ]
+  },
+  "/complexity-science/ref-convexity.html": {
+   "t": "凸性与 Jensen 不等式 · 参考库 · 复杂性科学",
+   "f": "complexity-science/ref-convexity.json",
+   "q": [
+    "b793457425",
+    "a358959e6f",
+    "716aa25451"
+   ]
+  },
+  "/world-religions/relations.html": {
+   "t": "世界宗教 · 宗教关系网",
+   "f": "world-religions/relations.json",
+   "q": [
+    "6456805de3",
+    "e72fdba5d9",
+    "b289a14f1a"
+   ]
+  },
+  "/podcast-deepread/designing-data-intensive-applications-martin-kleppmann-pod17.html": {
+   "t": "The Pragmatic Engineer × Martin Kleppmann — 把权衡讲给别人听，把难题留给自己",
+   "f": "podcast-deepread/designing-data-intensive-applications-martin-kleppmann-pod17.json",
+   "q": [
+    "68e677d8e5",
+    "5486a6cf37",
+    "2f40d12024"
+   ]
+  },
+  "/health-longevity/menstrual-cycle-day7.html": {
+   "t": "健康长寿 Day 7 — 女性生理周期",
+   "f": "health-longevity/menstrual-cycle-day7.json",
+   "q": [
+    "4384346c09",
+    "58fa21c4cf",
+    "7ddedfafde"
+   ]
   }
  },
  "aliases": {

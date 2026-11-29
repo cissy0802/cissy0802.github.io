@@ -1,0 +1,69 @@
+{
+ "page": "/cs-papers-deepread/harvest-yield-paper56.html",
+ "title": "Harvest、Yield 与可扩展容错系统 — IT 论文精读 Paper 56",
+ "page_en": "/cs-papers-deepread/harvest-yield-paper56.en.html",
+ "title_en": "Harvest, Yield, and Scalable Tolerant Systems — CS Papers Deep-Read Paper 56",
+ "src_hash": "d2cc6a4e4555",
+ "questions": [
+  {
+   "id": "299a0ecc8d",
+   "question": "一个满载的搜索集群坏了一台节点。数据采用复制（每台存全量）和采用划分（分片存放）时，损失有什么不同？",
+   "options": [
+    "复制保收获度、丢产出率；划分保产出率、丢收获度",
+    "复制保住产出率、损失收获度；划分保住收获度、损失产出率",
+    "复制两者都不会降，所以满载时复制总是优于划分",
+    "两种方式都只降收获度，区别只在于恢复时间长短"
+   ],
+   "answer": 0,
+   "explanation": "复制时剩下的机器仍有完整数据，答案不缺块，但少了一台的处理能力；划分时那一片数据没了，答案缺块，但每秒能答的请求几乎不变。满载时两者总 DQ 相同，复制买到的不是更大容量，而是故障时保住收获度。",
+   "question_en": "A search cluster running at full load loses one node. How does the loss differ if the data is replicated (every node holds everything) versus partitioned (sharded)?",
+   "options_en": [
+    "Replication keeps harvest but loses capacity, i.e. yield; partitioning keeps yield but loses harvest",
+    "Replication keeps yield but loses harvest; partitioning keeps harvest but loses yield",
+    "With replication neither drops, so at full load replication always beats partitioning",
+    "Both lose only harvest; they differ only in how long recovery takes"
+   ],
+   "explanation_en": "With replication the remaining nodes still hold complete data, so answers are whole but one node's throughput is gone; with partitioning that shard's data is missing, so answers have a gap but requests per second barely change. At full load both have the same total DQ: replication buys not more capacity but preserved harvest during failure."
+  },
+  {
+   "id": "267d26bb2e",
+   "question": "服务 A 在深夜宕机 10 分钟，服务 B 在大促高峰宕机 10 分钟，按 uptime 两者一样。为什么用产出率（yield）衡量更能反映差别？",
+   "options": [
+    "产出率只统计高峰时段的请求，深夜发生的故障完全不计入",
+    "产出率衡量单个答案的完整程度，高峰时答案更容易残缺",
+    "产出率按请求加权，高峰时请求多，同样时长的故障让它掉得更狠",
+    "uptime 会把深夜故障算得更重，产出率恰好纠正了这个偏差"
+   ],
+   "answer": 2,
+   "explanation": "yield 是成功完成的请求数除以收到的请求数，故障在高峰时分母里请求多，掉得狠，正好反映「高峰故障更贵」；uptime 对所有时刻一视同仁，会低估它。衡量单个答案完整度的是收获度（harvest），不是产出率。",
+   "question_en": "Service A is down for 10 minutes at night; service B is down for 10 minutes at a sales peak. Their uptime is identical. Why does yield capture the difference better?",
+   "options_en": [
+    "Yield counts only requests at peak times, so outages at night are left out entirely",
+    "Yield measures how complete each answer is, and answers are more often partial at peak",
+    "Yield is weighted by requests, so with more requests at peak the same outage cuts it much harder",
+    "Uptime penalises night-time outages more heavily, and yield corrects exactly that bias"
+   ],
+   "explanation_en": "Yield is completed requests over requests received; an outage at peak has many requests in that window, so yield drops sharply, reflecting that peak failures cost more. Uptime treats every moment alike and so understates it. Completeness of an individual answer is harvest, not yield."
+  },
+  {
+   "id": "ffb33bb8a6",
+   "question": "一场故障削掉了账户余额查询服务 25% 的容量。按 DQ 原则（满载时 D×Q 近似常数），该怎么降级？",
+   "options": [
+    "多加副本把容量补回来，满载时复制能让 D×Q 变大",
+    "砍 Q：少接或拒绝一部分请求，保证接下的每个都答得完整准确",
+    "砍 D：请求照接，每个回答只用部分数据给出一个近似余额",
+    "D 和 Q 各砍一半，让两项指标都只降到八成多一点"
+   ],
+   "answer": 1,
+   "explanation": "故障拿走的容量只能从 D 或 Q 里扣，设计自由只剩往哪降。降收获度适合搜索这类软场景，账户余额给出不完整或过时的答案就是错，宁可不答，所以该砍 Q、保收获度。满载时复制并不能凭空变出 DQ。",
+   "question_en": "A failure removes 25% of the capacity of an account-balance lookup service. By the DQ principle (at full load D × Q is roughly constant), how should it degrade?",
+   "options_en": [
+    "Add replicas to restore capacity, since at full load replication makes D × Q larger",
+    "Cut Q: accept fewer requests or reject some, so every request taken is answered completely and correctly",
+    "Cut D: keep accepting requests but compute each balance from part of the data as an approximation",
+    "Cut D and Q by half each, so both measures fall only to a little over eighty percent"
+   ],
+   "explanation_en": "Capacity lost to a failure must come out of either D or Q; the only design freedom is where to degrade. Lowering harvest suits soft cases like search, but an incomplete or stale balance is simply wrong, better left unanswered, so cut Q and protect harvest. At full load replication cannot conjure extra DQ."
+  }
+ ]
+}
