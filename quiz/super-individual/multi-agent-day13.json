@@ -1,0 +1,49 @@
+{
+ "page": "/super-individual/multi-agent-day13.html",
+ "title": "Day 13 · Multi-agent Systems — Super Individual",
+ "page_en": "/super-individual/multi-agent-day13.en.html",
+ "title_en": "Day 13 · Multi-agent Systems — Super Individual",
+ "src_hash": "9c4bb1258102",
+ "questions": [
+  {
+   "id": "3c6b8dd9b0",
+   "question": "决定一个任务要不要上多 agent 架构时，文章说第一个该问的问题是什么？",
+   "options": [
+    "能否按产品经理、工程师、审查者等角色把流程拆开",
+    "这个任务是否足够复杂，单个 agent 的 prompt 是否已经写不下",
+    "手头有没有足够多的模型可以分配给不同的 agent",
+    "子任务之间有没有隐式共享的中间状态，即后一步是否依赖前一步的决策"
+   ],
+   "answer": 3,
+   "explanation": "文章说第一个问题不是「任务复杂吗」，而是子任务之间有没有隐式共享状态：并行检索互相独立，适合 orchestrator-worker；编码这类每一步依赖前一步的任务，并发 agent 会各自做隐式决策而冲突，单 agent 加长 context 更可靠。按角色拆 pipeline 被文章列为通常的反模式。",
+   "question_en": "When deciding whether a task should use a multi-agent architecture, what does the article say is the first question to ask?",
+   "options_en": [
+    "Whether the workflow can be split into roles like product manager, engineer and reviewer",
+    "Whether the task is complex enough that a single agent's prompt can no longer hold it",
+    "Whether there are enough models available to assign to different agents",
+    "Whether subtasks share hidden intermediate state — whether each step depends on decisions made in the previous one"
+   ],
+   "explanation_en": "The article says the first question isn't \"is this complex?\" but whether subtasks share implicit state. Parallel research is independent and suits orchestrator-worker; in coding, where each step depends on the last, concurrent agents make conflicting implicit decisions, and a single agent with long context is more reliable. Role-based pipelines are listed as a usual anti-pattern."
+  },
+  {
+   "id": "5cef79c8b4",
+   "question": "为什么文章认为，让另一个 agent 来审查主 agent 的答案，通常比让模型「辩论自己之前的答案」更可靠？",
+   "options": [
+    "自我反思需要多轮调用，成本总是高于交叉验证",
+    "模型一旦给出答案就倾向于为它辩护、找支持证据，自我辩论常变成自我确认",
+    "另一个 agent 的上下文更短，推理速度更快、出错更少",
+    "审查 agent 能看到主 agent 的完整权重，因而能直接定位错误"
+   ],
+   "answer": 1,
+   "explanation": "文章称之为 backward rationalization：模型给出答案 A 后会倾向为 A 辩护，而不是真正质疑，所以 self-debate 经常变成 self-confirmation。用不同模型或对立 prompt 的 verifier 做不对称交叉验证，责任清晰、成本约 2 倍、失败可单独归因。",
+   "question_en": "Why does the article consider having a separate agent review the main agent's answer usually more reliable than having the model debate its own previous answer?",
+   "options_en": [
+    "Self-reflection takes multiple calls and always costs more than cross-checking",
+    "Once a model commits to an answer it tends to defend it and look for supporting evidence, so self-debate often becomes self-confirmation",
+    "The reviewing agent has a shorter context, so it reasons faster and makes fewer mistakes",
+    "The reviewing agent can inspect the main agent's full weights and pinpoint the error directly"
+   ],
+   "explanation_en": "The article calls this backward rationalization: having given answer A, a model tends to justify A rather than genuinely question it, so self-debate often turns into self-confirmation. An asymmetric cross-check by a verifier using a different model or an adversarial prompt gives clear responsibility, roughly 2× cost, and failures that can be attributed separately."
+  }
+ ]
+}

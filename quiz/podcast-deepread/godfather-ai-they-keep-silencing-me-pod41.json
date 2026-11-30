@@ -1,0 +1,69 @@
+{
+ "page": "/podcast-deepread/godfather-ai-they-keep-silencing-me-pod41.html",
+ "title": "The Diary of a CEO × Geoffrey Hinton — 数字智能能把一身本事原样拷贝给另一份自己",
+ "page_en": "/podcast-deepread/godfather-ai-they-keep-silencing-me-pod41.en.html",
+ "title_en": "The Diary of a CEO × Geoffrey Hinton — a digital mind can copy everything it knows",
+ "src_hash": "f1a121f245fd",
+ "questions": [
+  {
+   "id": "3acc6bf932",
+   "question": "Geoffrey Hinton 说数字智能比生物智能更强，他的核心论证是什么？",
+   "options": [
+    "模拟硬件比数字硬件省电得多，能让模型规模无限扩大",
+    "数字芯片的运算速度比神经元快几百万倍，而且可以日夜不停地运行、从不疲劳",
+    "权重可复制成许多克隆体，各学各的再平均，就共享了全部经验",
+    "数字系统读过整个互联网，人一辈子读不了那么多书"
+   ],
+   "answer": 2,
+   "explanation": "Hinton 是在研究模拟计算时反过来看清数字的好处：权重可原样拷贝，克隆体各读互联网的不同部分再平均权重变化，每秒能分享万亿比特；而我的连接强度对你的大脑毫无用处，人与人只能靠一句约 100 比特的话传递知识。模拟计算省电，但正是它做不到这种拷贝。",
+   "question_en": "Geoffrey Hinton says digital intelligence is superior to biological intelligence. What is his core argument?",
+   "options_en": [
+    "Analog hardware uses much less power than digital, letting models scale without limit",
+    "Digital chips compute millions of times faster than neurons and can run day and night without ever tiring",
+    "Weights can be copied into many clones that learn separately and average, sharing all their experience",
+    "Digital systems have read the entire internet, more than a person could read in a lifetime"
+   ],
+   "explanation_en": "Hinton saw the advantage of digital while working on analog computation: weights can be copied exactly, clones read different parts of the internet and average their weight changes, sharing trillions of bits a second. My connection strengths are useless to your brain, so people can only transfer knowledge via sentences of about 100 bits. Analog saves power, but it is precisely what cannot be copied this way."
+  },
+  {
+   "id": "ed85365494",
+   "question": "有人说「我有一种看见粉色小象在眼前飘的主观体验」。按 Hinton 的理解，这句话实际在说什么？",
+   "options": [
+    "我的知觉出了错；外面真有粉色小象，我的知觉才算没骗我",
+    "我体验到了一种无法用任何物理过程解释的私有感受",
+    "这句话没有任何内容，只是醉酒后的胡话",
+    "我脑子里有一个只有我自己能看到的内心剧场，粉色小象正在里面飘"
+   ],
+   "answer": 0,
+   "explanation": "Hinton 否认存在内心剧场：报告主观体验，是在描述一个假想的外部世界，即世界得是什么样，我的知觉才算正确。小象不是剧场里的东西，而是假设中的外部世界。他据此认为会说「棱镜让我有了物体在那边的主观体验」的多模态机器人也有主观体验。",
+   "question_en": "Someone says, \"I have the subjective experience of little pink elephants floating in front of me.\" On Hinton's account, what is this statement actually saying?",
+   "options_en": [
+    "My perception is misfiring; only if pink elephants were really out there would it be telling the truth",
+    "I am experiencing a private quality that no physical process could explain",
+    "The statement has no content at all; it's just drunken nonsense",
+    "There's an inner theater in my head that only I can see, and the pink elephants are floating in it"
+   ],
+   "explanation_en": "Hinton denies the inner theater: reporting a subjective experience describes a hypothetical external world — what the world would have to be like for my perception to be correct. The elephants aren't in a theater; they're in a hypothetical world outside. On this basis he holds that a multimodal robot saying the prism gave it \"the subjective experience\" of the object being over there has subjective experience too."
+  },
+  {
+   "id": "d1b9fc6e56",
+   "question": "关于致命自主武器，主持人以为风险在于机器人出故障。Hinton 纠正说，真正的问题是什么？",
+   "options": [
+    "机器人会自己产生目标，决定不再服从人类指挥",
+    "即使机器人完全听话，入侵者国内也没有伤亡，反战压力消失",
+    "机器人可能被黑客入侵，反过来攻击自己的军队",
+    "识别算法有偏差，会把平民误判为战斗人员，造成大量误伤而无人担责"
+   ],
+   "answer": 1,
+   "explanation": "Hinton 的要点是，风险不需要机器出错：武器越听话，发动战争的政治代价越低，因为本国没有伤亡就没有反战压力。被黑、失控和误伤都是机器出问题的版本，正是他要纠正的那种直觉。",
+   "question_en": "On lethal autonomous weapons, the host assumed the risk was robots malfunctioning. What does Hinton say the real problem is?",
+   "options_en": [
+    "Robots might develop their own goals and stop obeying human command",
+    "Even perfectly obedient robots mean no casualties at home for the invader, so anti-war pressure disappears",
+    "Robots could be hacked and turned against their own army",
+    "Biased targeting algorithms would mistake civilians for combatants, causing mass casualties no one answers for"
+   ],
+   "explanation_en": "Hinton's point is that the risk requires no malfunction: the more obedient the weapons, the lower the political cost of war, because no home casualties means no anti-war pressure. Hacking, rogue goals and misidentification are all versions of the machine going wrong — the intuition he is correcting."
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "page": "/investing/indexing-perils-day44.html",
+ "title": "投资经典：指数化的隐患 — Day 44",
+ "page_en": "/investing/indexing-perils-day44.en.html",
+ "title_en": "Investing Classics: The Perils of Indexing — Day 44",
+ "src_hash": "2e7385692369",
+ "questions": [
+  {
+   "id": "1587435869",
+   "question": "有人认为：指数化让价格发现变差了，所以现在正是转做主动投资的好时机。按《指数化的隐患》，这个推理错在哪？",
+   "options": [
+    "主动基金收费太高，但只要挑费率低的主动基金就一定能跑赢",
+    "定价变差会让所有股票同涨同跌，主动选股失去了意义",
+    "被动份额早已超过主动，价格发现已经完全失效，主动投资者也就无从获利了",
+    "夏普算术仍成立，主动整体扣费后仍跑输；机会不等于你的机会"
+   ],
+   "answer": 3,
+   "explanation": "文章说定价弱化在理论上会让主动机会变多，但夏普定律不因指数化膨胀而失效；真能利用的是少数有信息优势、成本可控的专业者，他们彼此竞争又会抹平大部分机会。文章也明确说价格发现尚未失效，边际定价者仍是主动者。",
+   "question_en": "Someone argues: indexing has weakened price discovery, so now is the time to switch to active investing. According to the piece on the perils of indexing, what is wrong with this reasoning?",
+   "options_en": [
+    "Active funds charge too much, but picking a low-fee active fund guarantees beating the index",
+    "Weaker pricing makes all stocks move together, so active stock picking has lost its point",
+    "Passive long ago overtook active, price discovery has completely broken down, and so active investors can no longer profit at all",
+    "Sharpe's arithmetic still holds — active as a whole lags after fees; opportunity isn't your opportunity"
+   ],
+   "explanation_en": "The piece grants that weaker pricing could in theory create more active opportunities, but Sharpe's law doesn't fail as indexing grows; the few who can exploit mispricing are professionals with an information edge and controlled costs, and their competition erases most of it. It also says plainly that price discovery has not failed — the marginal price-setter is still active money."
+  },
+  {
+   "id": "8ae37a0dfd",
+   "question": "为什么说指数化「越成功，越动摇自己成功的基础」？",
+   "options": [
+    "规模越大，指数基金的管理费就越高，成本优势逐渐消失",
+    "它靠主动者花成本定价；被动越多，做这件苦活的人越少",
+    "三巨头握有投票权后会干预经营，拖累成分股的业绩",
+    "被动份额超过一半后，夏普的算术不再成立，被动开始跑输主动"
+   ],
+   "answer": 1,
+   "explanation": "指数基金是价格的接受者而非发现者，它的有效建立在别人认真定价之上；格罗斯曼-斯蒂格利茨悖论说明市场需要一群花钱获取信息的人。文章强调夏普算术是不因规模失效的铁律，所以说「被动份额过半后算术不再成立」恰好搞反了。",
+   "question_en": "Why does the piece say that the more successful indexing becomes, the more it undermines the basis of its own success?",
+   "options_en": [
+    "The larger the funds grow, the higher their management fees, eroding the cost advantage",
+    "It relies on active investors paying to set prices; the more passive grows, the fewer do that work",
+    "After the Big Three gain voting power they meddle in management and drag down the index companies",
+    "Once passive passes half the market, Sharpe's arithmetic stops holding and passive starts to lag active"
+   ],
+   "explanation_en": "Index funds are price takers, not price discoverers; their effectiveness rests on others pricing carefully, and the Grossman–Stiglitz paradox shows markets need people who pay for information. The piece treats Sharpe's arithmetic as an identity that holds at any scale, so claiming it breaks once passive is the majority gets it backward."
+  },
+  {
+   "id": "1cf6df3675",
+   "question": "一只基金收着主动管理的费率，持仓却和指数高度重合。按文章，它的问题是什么？",
+   "options": [
+    "它会加剧共同所有权问题，削弱同行业公司之间的竞争",
+    "它是抽屉指数：既无低成本，也无真差异化",
+    "它贴着指数说明经理判断谨慎，长期看风险更低、值得这份费用",
+    "它主动程度不够，只要换手率更高就能体现主动的价值"
+   ],
+   "answer": 1,
+   "explanation": "Active Share 研究显示，只有主动份额真正高的基金才可能创造超额收益，大量基金不过是昂贵的伪指数。文章的结论是「主动」本身从不是美德，差异化且低成本才是；换手率高并不等于持仓与指数有差异。",
+   "question_en": "A fund charges active-management fees yet holds a portfolio closely overlapping the index. According to the piece, what is wrong with it?",
+   "options_en": [
+    "It worsens common ownership and weakens competition among companies in the same industry",
+    "It's a closet indexer: neither low-cost nor truly differentiated",
+    "Hugging the index shows a prudent manager, lowering long-run risk and justifying the fee",
+    "It isn't active enough; trading more often would show the value of active management"
+   ],
+   "explanation_en": "Active Share research found only funds with genuinely high active share can generate excess returns, while many are expensive pseudo-index funds. The piece concludes that being active is no virtue in itself — differentiation at low cost is; higher turnover doesn't make holdings differ from the index."
+  }
+ ]
+}

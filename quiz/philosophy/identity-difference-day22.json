@@ -1,0 +1,69 @@
+{
+ "page": "/philosophy/identity-difference-day22.html",
+ "title": "哲学经典详解：同一与差异 · Day 22 — Philosophy",
+ "page_en": "/philosophy/identity-difference-day22.en.html",
+ "title_en": "Philosophy Classics: Identity & Difference · Day 22 — Philosophy",
+ "src_hash": "18add08ad3ae",
+ "questions": [
+  {
+   "id": "89893bcb91",
+   "question": "僧肇说「江河竞注而不流」，他凭什么说奔流的江河是静的？",
+   "options": [
+    "运动只是感官的错觉，真实的世界本来是静止的实体",
+    "江河的本性恒常不变，变化的只是表面的水流",
+    "过去之物停在过去，从不迁移到现在",
+    "从足够大的尺度看，水流的往返彼此抵消，总体并无移动"
+   ],
+   "answer": 2,
+   "explanation": "僧肇的妙处在于用常人说「动」的同一个理由说「静」：正因昔物不至今，没有同一物从过去迁移到现在，所以说不迁。他既不说事物恒常不变，也不说有一个静止的实体，而是拆掉「有一自我同一之物在时间中迁移」这个预设。",
+   "question_en": "Sengzhao says \"rivers race onward yet do not flow.\" On what grounds does he call a rushing river still?",
+   "options_en": [
+    "Motion is a sensory illusion, and the real world consists of static substances",
+    "The river's essential nature is permanent and unchanging; only the surface flow changes",
+    "Past things stay in the past and never migrate into the present",
+    "At a large enough scale the water's movements cancel out, so nothing moves overall"
+   ],
+   "explanation_en": "Sengzhao's move is to call things still for the very reason ordinary people call them moving: because the past thing never reaches the present, nothing self-identical travels through time. He neither claims things are permanent nor posits a static substance; he dismantles the assumption that one self-identical thing migrates through time."
+  },
+  {
+   "id": "3aa85fc73b",
+   "question": "公孙龙「离坚白」：石头的坚与白由不同感官分别把握。文中认为这个论证真正翻转的是什么？",
+   "options": [
+    "坚与白只是同一属性在视觉和触觉里的两种叫法，归根到底实为一物",
+    "视觉比触觉可靠，所以白比坚更真实",
+    "既然坚与白都是主观感受，石头本身并不存在",
+    "坚白本自相离，需要解释的是它们怎样被合成一个对象"
+   ],
+   "answer": 3,
+   "explanation": "公孙龙指出浑然一体的「坚白石」是多个独立属性的叠加，统一是知觉的建构，合一反而才需要解释，这与神经科学的绑定问题同构。他是把属性拆开，并没有否认石头存在，也没有在感官之间分高下。",
+   "question_en": "Gongsun Long's \"separating hard and white\": a stone's hardness and whiteness are grasped by different senses. What does the piece say this argument really turns on its head?",
+   "options_en": [
+    "Hardness and whiteness are just two names, one visual and one tactile, for what is ultimately a single property",
+    "Sight is more reliable than touch, so whiteness is more real than hardness",
+    "Since hardness and whiteness are subjective sensations, the stone itself does not exist",
+    "Hard and white are separate to begin with; what needs explaining is how they are bound into one object"
+   ],
+   "explanation_en": "Gongsun Long holds that the seamless \"hard white stone\" is a stack of independent properties and that unity is constructed by perception — so binding, not separation, needs explaining, as in neuroscience's binding problem. He separates properties; he neither denies the stone exists nor ranks one sense above another."
+  },
+  {
+   "id": "cceef98273",
+   "question": "按德勒兹《差异与重复》，差异与同一是什么关系？",
+   "options": [
+    "差异是两个已经同一的事物之间的差别，以同一为前提",
+    "差异在先，同一与相似只是它的次生效果",
+    "差异经由否定被收编进更高的同一，在综合中得到扬弃",
+    "差异与同一互为前提、同时产生，没有先后之分"
+   ],
+   "answer": 1,
+   "explanation": "德勒兹要颠倒柏拉图主义：传统把差异理解为两个同一物之间的差别，即同一在先，黑格尔又用辩证否定把差异收编进更高的同一。德勒兹反过来主张差异本身是本源，同一只是次生的；真正的重复每次都产生不可替代的差异。",
+   "question_en": "In Deleuze's Difference and Repetition, how are difference and identity related?",
+   "options_en": [
+    "Difference is the gap between two already-identical things and presupposes identity",
+    "Difference comes first; identity and resemblance are its secondary effects",
+    "Difference is absorbed through negation into a higher identity and sublated in a synthesis",
+    "Difference and identity presuppose each other and arise together, with neither prior"
+   ],
+   "explanation_en": "Deleuze sets out to overturn Platonism: the tradition treats difference as the gap between identical things, putting identity first, and Hegel folds difference into a higher identity through dialectical negation. Deleuze reverses this — difference itself is originary and identity derivative; genuine repetition produces an irreplaceable difference each time."
+  }
+ ]
+}

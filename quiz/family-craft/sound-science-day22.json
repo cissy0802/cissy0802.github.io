@@ -1,0 +1,49 @@
+{
+ "page": "/family-craft/sound-science-day22.html",
+ "title": "一起做：声音的科学",
+ "page_en": "/family-craft/sound-science-day22.en.html",
+ "title_en": "Making Together: The Science of Sound",
+ "src_hash": "23478e31d0be",
+ "questions": [
+  {
+   "id": "f546450244",
+   "question": "一排装了不同水量的玻璃瓶，先用筷子敲瓶身，再对着瓶口吹气。按「声音的科学」，音高会怎样变化？",
+   "options": [
+    "敲的时候水多音高；吹的时候水多音低，因为水会吸收吹进去的气流",
+    "敲和吹都是水多音高，因为水越多瓶子越绷紧",
+    "敲和吹都是水多音低，因为水越多整体越重、振动越慢",
+    "敲时水多音低；吹时水多音高，因为吹时振动的是瓶里的空气"
+   ],
+   "answer": 3,
+   "explanation": "敲瓶时是瓶壁连着水一起振动，水多更重、抖得慢，所以音低。对瓶口吹气时振动的是瓶里的空气，水越多空气柱越短，音反而越高，结论正好反过来。",
+   "question_en": "A row of glass bottles holds different amounts of water. First you tap them with a chopstick, then you blow across their mouths. According to the sound-science activity, how does pitch change?",
+   "options_en": [
+    "Tapping: more water, higher pitch; blowing: more water, lower pitch, because water absorbs the airflow",
+    "Both tapping and blowing: more water, higher pitch, because water makes the bottle tauter",
+    "Both tapping and blowing: more water, lower pitch, because more water is heavier and vibrates more slowly",
+    "Tapping: more water, lower pitch; blowing: more water, higher pitch, because then the air inside vibrates"
+   ],
+   "explanation_en": "When tapped, the glass and the water vibrate together; more water means more mass and slower vibration, so a lower note. When you blow, the air column inside vibrates; more water leaves a shorter column, so the pitch goes up — the opposite result."
+  },
+  {
+   "id": "614892d969",
+   "question": "纸杯电话里，一个孩子用手捏住中间的线，声音立刻就断了。这说明声音是怎样从一头传到另一头的？",
+   "options": [
+    "声音顺着线外的空气传过去，手挡住了那一段空气",
+    "声音被手的温度吸收，线变热后就不再传声",
+    "线里有微弱的电流在传递信号，手把电流导走了",
+    "振动沿绷紧的线接力传过去，捏住线振动就过不去"
+   ],
+   "answer": 3,
+   "explanation": "纸杯电话是振动的接力：说话让杯底薄膜抖，绷紧的线把这份抖动运到对面，对面杯底再抖起来还原成声音。线一松或被捏住，振动在那里就停了，所以声音立刻断掉。",
+   "question_en": "In a paper-cup telephone, a child pinches the middle of the string and the sound cuts out at once. What does this show about how sound travels from one cup to the other?",
+   "options_en": [
+    "The sound travels through the air alongside the string, and the hand blocks that stretch of air",
+    "The warmth of the hand absorbs the sound, and a warmed string stops carrying it",
+    "A faint electric current in the string carries the signal, and the hand drains it away",
+    "Vibration is relayed along the taut string, and a pinch stops it from getting through"
+   ],
+   "explanation_en": "A cup phone is a relay of vibration: speaking makes the cup's base vibrate, the taut string carries that shaking across, and the far cup turns it back into sound. Slack or a pinch stops the vibration at that point, so the sound cuts out."
+  }
+ ]
+}

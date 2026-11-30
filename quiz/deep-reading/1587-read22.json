@@ -1,0 +1,69 @@
+{
+ "page": "/deep-reading/1587-read22.html",
+ "title": "《万历十五年》— 好书精读 Read 22",
+ "page_en": "/deep-reading/1587-read22.en.html",
+ "title_en": "1587, A Year of No Significance — Deep Reading Read 22",
+ "src_hash": "4ef1a42d0016",
+ "questions": [
+  {
+   "id": "f96a800475",
+   "question": "黄仁宇说明朝「不能在数目字上管理」，这句话的意思最接近哪一项？",
+   "options": [
+    "朝廷决策时不看户部的统计数据，主要凭皇帝和内阁大臣的个人经验与道德判断",
+    "地、人、钱和债无法被精确计量、流通和追责，社会算不成一本账",
+    "中央虽有统一国库，但会计方法落后，账目常常出错",
+    "朝廷没有用量化指标去考核各级官员的政绩"
+   ],
+   "answer": 1,
+   "explanation": "书里强调这不是「用数字做决策」这么浅，而是社会的地、人、钱能否像账簿一样被计量、流通、靠法律追责。用量化指标考核官员恰恰是张居正的考成法做过的事，但那只是拧紧官僚螺丝，并没给社会装上这套可计量的骨架；而明代中央根本没有统一国库。",
+   "question_en": "Ray Huang says the Ming state could not be \"managed mathematically.\" What does that mean?",
+   "options_en": [
+    "The court ignored the Ministry of Revenue's statistics and decided mainly by the personal experience and moral judgment of the emperor and grand secretaries",
+    "Land, people, money and debts couldn't be measured, circulated and enforced — society couldn't be kept as a ledger",
+    "The central treasury existed but used backward accounting, so its books were often wrong",
+    "The court never evaluated officials against quantified performance targets"
+   ],
+   "explanation_en": "The book stresses that this is not the shallow idea of \"deciding by numbers\" but whether a society's land, people and money can be measured, circulated and legally enforced like entries in a ledger. Quantified evaluation of officials is in fact what Zhang Juzheng's performance-review system did, but that tightened the bureaucracy without giving society this measurable skeleton — and the Ming had no unified central treasury at all."
+  },
+  {
+   "id": "b333ab89ff",
+   "question": "按《万历十五年》的「阴阳」框架，张居正与海瑞的结局是什么关系？",
+   "options": [
+    "两人的失败都源于万历皇帝的个人好恶，与文官制度无关",
+    "同一道阴阳裂缝的两面：张居正的落差被用来清算他，海瑞把阳当了真而被供起来",
+    "张居正因太过理想主义而失败，海瑞因太善于和稀泥而被重用",
+    "两人都因个人品德有缺陷而失败：张居正太贪图享受，海瑞太刻板不近人情，方向相反而已"
+   ],
+   "answer": 1,
+   "explanation": "文官集团靠私下的人情利益（阴）运转、靠公开的道德理想（阳）维持体面。张居正阳说得最高、阴活得最阔，人一死政敌就用这道落差清算他；海瑞反过来把阳当真，靠阴运转的系统消化不了他。书的锋芒正在于病根是制度而非个人品德。",
+   "question_en": "Under the yin–yang framework of 1587, A Year of No Significance, how are the fates of Zhang Juzheng and Hai Rui related?",
+   "options_en": [
+    "Both failures stemmed from the Wanli Emperor's personal likes and dislikes, not from the civil service system",
+    "Two sides of one yin–yang crack: Zhang's gap between word and deed was used to purge him; Hai took yang literally and was enshrined, powerless",
+    "Zhang failed for being too idealistic, while Hai was promoted for his skill at smoothing things over",
+    "Both failed through personal moral flaws — Zhang too fond of luxury, Hai too rigid and inhuman — just in opposite directions"
+   ],
+   "explanation_en": "The bureaucracy ran on private interests and connections (yin) while drawing legitimacy from public moral ideals (yang). Zhang preached the loftiest yang and lived the most lavish yin, so enemies used that gap to purge him once he died; Hai did the reverse, taking yang at face value, and a system that runs on yin could not digest him. The book's point is that the disease is institutional, not personal virtue."
+  },
+  {
+   "id": "8b8229a15a",
+   "question": "对黄仁宇「数目字管理」这把尺子，文中提到的最有力批评是什么？",
+   "options": [
+    "它把明朝的衰落主要归咎于万历皇帝几十年怠政罢朝，忽视了更深层的制度原因",
+    "用「能否变成现代资本主义国家」反推明代成败，是一种目的论",
+    "明代商业其实很不发达，书中关于商业繁荣的论述缺乏依据",
+    "它过分强调个人的能动性，低估了地理和财政等结构因素"
+   ],
+   "answer": 1,
+   "explanation": "批评者指出，黄仁宇用西方现代化标准反推明代成败，预设历史有个注定终点。书本身承认明代商业颇为繁荣，问题在缺少制度骨架；而他的方法恰恰是结构决定论，招来的批评是抹平了个人能动性，而不是高估了它。",
+   "question_en": "What does the piece present as the strongest criticism of Ray Huang's \"mathematical management\" yardstick?",
+   "options_en": [
+    "It blames the Ming decline mainly on the Wanli Emperor's decades of neglecting court, ignoring the deeper institutional causes",
+    "It judges the Ming backward from whether it became a modern capitalist state — a teleological view",
+    "Ming commerce was actually underdeveloped, so the book's claims of commercial prosperity lack support",
+    "It overstresses individual agency and underrates structural factors like geography and finance"
+   ],
+   "explanation_en": "Critics argue that Huang reads Ming success and failure backward from a Western standard of modernization, assuming history has a destined endpoint. The book itself grants that Ming commerce flourished — the problem was the missing institutional skeleton. And his method is structural determinism, criticized for erasing individual agency, not for overstating it."
+  }
+ ]
+}

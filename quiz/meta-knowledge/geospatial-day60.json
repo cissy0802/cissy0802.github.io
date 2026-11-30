@@ -1,0 +1,69 @@
+{
+ "page": "/meta-knowledge/geospatial-day60.html",
+ "title": "元知识详解：测绘与遥感 — Day 60",
+ "page_en": "/meta-knowledge/geospatial-day60.en.html",
+ "title_en": "Meta-Knowledge: Cartography & Remote Sensing — Day 60",
+ "src_hash": "14af3ce1281c",
+ "questions": [
+  {
+   "id": "670df51963",
+   "question": "约翰·斯诺的霍乱地图上，有几户离布罗德街水泵很远却也死了人。按文章，这类空间离群点该怎么看？",
+   "options": [
+    "它们说明样本太小，需要更多病例才能下结论",
+    "它们是登记地址时的记录误差造成的噪声，应先剔除再分析病例的聚集",
+    "它们说明霍乱也经空气传播，水泵只是原因之一",
+    "它们不否证模式，反而指向真正的机制：这几户特意去那口井打水"
+   ],
+   "answer": 3,
+   "explanation": "文章说，这几户一度像是破绽，查明后才知道他们仍去打那口井的水。空间上的离群点常藏着最关键的信息，不是它们推翻了模式，而是它们指向真正的传播机制。把离群点当噪声剔除，恰好会丢掉这条线索。",
+   "question_en": "On John Snow's cholera map, a few households far from the Broad Street pump also had deaths. According to the article, how should such spatial outliers be read?",
+   "options_en": [
+    "They show the sample is too small and more cases are needed before concluding anything",
+    "They are noise from errors in recording addresses and should be removed before analyzing the cluster of cases",
+    "They show cholera also spread through the air, with the pump only one cause among several",
+    "They don't refute the pattern but point to the mechanism: those households went to that pump on purpose"
+   ],
+   "explanation_en": "The article says these households first looked like a flaw, until it emerged they still went to that pump for water. Spatial outliers often carry the most important information: rather than overturning the pattern, they point to the actual mechanism. Discarding them as noise would throw away exactly that clue."
+  },
+  {
+   "id": "bbc229e66b",
+   "question": "「地图不是疆域」人人熟知。文章认为反过来更值得警惕的是哪一点？以 1930 年代美国「红线」地图为例。",
+   "options": [
+    "地图会塑造疆域：被标成高风险的街区从此贷不到款，衰败由此而生",
+    "地图会过时：街区早已变化，而地图没有及时更新",
+    "地图总有误差：评级机构用了错误的数据，导致对街区风险的判断失准",
+    "地图的投影会变形：高纬度地区被放大，几代人对世界各地面积的感觉都被悄悄扭曲"
+   ],
+   "answer": 0,
+   "explanation": "红线图本意是描述放贷风险，却在此后数十年决定了谁能拿到贷款，于是亲手制造出隔离与衰败，这就是表征反过来塑造被表征者的自我实现。投影变形也是文中讲的权力，但它说的是扭曲认知，不是地图把世界拗成自己的形状。",
+   "question_en": "Everyone knows \"the map is not the territory.\" Using 1930s American redlining maps as the example, what does the article say is the more worrying reverse?",
+   "options_en": [
+    "Maps shape the territory: neighborhoods marked high-risk could no longer borrow, and decline followed",
+    "Maps go stale: neighborhoods changed while the maps were never updated",
+    "Maps always contain errors: the rating agencies used bad data and misjudged neighborhood risk",
+    "Map projections distort: high latitudes are inflated, quietly warping generations' sense of how big places are"
+   ],
+   "explanation_en": "Redlining maps were meant to describe lending risk but for decades decided who could borrow, thereby creating the segregation and decay they claimed to document — representation reshaping what it represents, a self-fulfilling prophecy. Projection distortion is also one of the article's forms of map power, but it warps perception rather than bending the world into the map's shape."
+  },
+  {
+   "id": "39d47d6bc2",
+   "question": "阿波罗 13 号靠地面那套镜像飞船的仿真装置生还。文章认为数字孪生最主要的价值在哪里？",
+   "options": [
+    "它对真实系统的复刻精度足够高，几乎可以替代真实测量",
+    "在镜子里失败是免费的，可以先失败无数次",
+    "它能把三维模型做得足够精致，便于工程师直观理解结构",
+    "它能长期保存系统的历史状态，方便事后追查责任"
+   ],
+   "answer": 1,
+   "explanation": "文章说孪生的价值不主要在于它有多准，而在于失败免费：工程师在地面装置上把每一步先失败一千遍，才交给宇航员执行。它还提醒孪生不是精致的三维模型，保真度也受限于你当初让它模拟的那部分。",
+   "question_en": "Apollo 13 survived thanks to ground simulators that mirrored the spacecraft. According to the article, what is a digital twin's main value?",
+   "options_en": [
+    "It replicates the real system so precisely that it can nearly replace real measurements",
+    "Failure in the mirror is free, so you can fail countless times first",
+    "It provides a detailed 3D model that helps engineers grasp the structure intuitively",
+    "It archives the system's historical states, making it easy to assign blame afterward"
+   ],
+   "explanation_en": "The article says a twin's value lies less in its accuracy than in free failure: engineers failed each step a thousand times on the ground rig before handing it to the astronauts. It also stresses that a twin is not a fancy 3D model, and its fidelity is limited to what you told it to simulate."
+  }
+ ]
+}

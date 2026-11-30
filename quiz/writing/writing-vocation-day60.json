@@ -1,0 +1,69 @@
+{
+ "page": "/writing/writing-vocation-day60.html",
+ "title": "写作与表达：写作作为志业 — Day 60",
+ "page_en": "/writing/writing-vocation-day60.en.html",
+ "title_en": "Writing & Expression: Writing as a Vocation — Day 60",
+ "src_hash": "d1d9626fd61b",
+ "questions": [
+  {
+   "id": "669edf8fa1",
+   "question": "有人公开写作两年，阅读量一直很低。按《写作作为志业》的标准，下面哪种情况最说明他该继续写下去？",
+   "options": [
+    "虽然技艺没什么长进，但两年来坚持每周一篇、从未断更，交付记录无可挑剔",
+    "订阅数每月都在缓慢增长，只是增速比预期低",
+    "回看三个月前的旧文会脸红，偶有读者深度回应，自己还有话想说",
+    "最近有一篇蹭热点的文章流量翻了十倍，说明找到了方向"
+   ],
+   "answer": 2,
+   "explanation": "文章区分值得熬的平台期和该止损的死路，依据是过程反馈：技艺是否在肉眼可见地进步、有没有深度回应、自己是否还有话说，而不是数字。只是按时交付却毫无长进，文章恰恰列为止损信号；蹭热点的流量则被说成沉淀不成作品体。",
+   "question_en": "Someone has been writing in public for two years and readership is still tiny. By the essay's standard, which situation best indicates they should keep going?",
+   "options_en": [
+    "Their craft hasn't improved, but they've posted weekly for two years without a miss — a flawless shipping record",
+    "Subscriber count creeps up every month, just more slowly than hoped",
+    "Three-month-old posts make them cringe, readers occasionally reply in depth, and they still have things to say",
+    "A recent post riding a trending topic got ten times the usual traffic, so they have found their direction"
+   ],
+   "explanation_en": "The essay separates a plateau worth enduring from a dead end by process feedback: visible improvement in craft, occasional deep responses, still having something to say — not the numbers. Shipping on schedule with no improvement is listed as a sign to cut losses, and traffic borrowed from trending topics is said not to build a body of work."
+  },
+  {
+   "id": "445680b1c0",
+   "question": "Vonnegut 主张「只为取悦一个人而写」。文章认为这样做为什么反而能打动一群人？",
+   "options": [
+    "只需要满足一个人的反馈，作者可以更快地迭代和改稿",
+    "受众越窄竞争越少，更容易在一个细分领域里占据头部位置，再向外扩张影响力",
+    "平台算法偏爱垂直内容，会把定位清楚的文章推给更多人",
+    "心中有具体读者，语气、例子和深浅会自动校准，击中许多相似的人"
+   ],
+   "answer": 3,
+   "explanation": "文章的机制是校准：为所有人写会磨平棱角，为一个具体的人写，语气、例子和深浅自然到位，世上与这个人相似的人就会被一起击中。少竞争、快迭代、算法偏好都是听起来合理的利基理由，但文章没有用它们来解释。",
+   "question_en": "Vonnegut advises writing to please just one person. Why, according to the essay, does that end up reaching many people?",
+   "options_en": [
+    "Answering to a single person's feedback lets the writer iterate and revise faster",
+    "A narrower audience means less competition, making it easier to dominate a niche and then expand outward",
+    "Platform algorithms favor focused content and push clearly positioned posts to more people",
+    "With a concrete reader in mind, tone, examples and depth calibrate themselves and land with many similar people"
+   ],
+   "explanation_en": "The essay's mechanism is calibration: writing for everyone sands off the edges, while writing for one specific person gets tone, examples and depth right, and everyone resembling that person is hit too. Less competition, faster iteration and algorithmic favor are plausible niche arguments, but they are not the essay's explanation."
+  },
+  {
+   "id": "665091d811",
+   "question": "一位有本职工作的技术负责人想靠写作获得回报。按文章的收入模型，他最合理的路线是什么？",
+   "options": [
+    "辞职全职写作，因为只有投入足够时间直接收入才会起来",
+    "先追声誉、机会和议价权等间接杠杆，直接收入是滞后的副产品",
+    "先追热点把流量做大，等规模起来再考虑变现方式",
+    "尽早设付费墙，以「一千个铁杆粉丝」为目标，把直接订阅收入作为写作的主要回报"
+   ],
+   "answer": 1,
+   "explanation": "文章把写作收入分成塔尖和山：书、稿费、订阅这类直接收入细而慢，声誉、晋升证据、机会和议价权才是有本职的技术人的大头。「一千个铁杆粉丝」在文中只是直接收入这一层的乐观上限，一上来就设付费墙被列为常见坑。",
+   "question_en": "A tech lead with a full-time job wants writing to pay off. Under the essay's income model, what is the most sensible path?",
+   "options_en": [
+    "Quit to write full-time, since direct income only grows with enough hours invested",
+    "Pursue indirect leverage — reputation, opportunities, negotiating power — with direct income as a lagging by-product",
+    "Chase trending topics to grow traffic first, then work out how to monetize at scale",
+    "Put up a paywall early, aim for \"1,000 true fans,\" and make subscription income the main return on writing"
+   ],
+   "explanation_en": "The essay splits writing income into a tip and a mountain: direct income from books, fees and subscriptions is thin and slow, while reputation, promotion evidence, opportunities and leverage are the bulk for someone with a day job. \"1,000 true fans\" appears only as the optimistic ceiling of the direct layer, and leading with a paywall is listed as a common mistake."
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "page": "/podcast-deepread/sam-altman-trust-persuasion-future-intelligence-pod42.html",
+ "title": "Conversations with Tyler × Sam Altman — 信任来自不收排名的钱",
+ "page_en": "/podcast-deepread/sam-altman-trust-persuasion-future-intelligence-pod42.en.html",
+ "title_en": "Conversations with Tyler × Sam Altman — trust comes from not selling rank",
+ "src_hash": "139267f8bf5b",
+ "questions": [
+  {
+   "id": "e701165b0f",
+   "question": "Sam Altman 谈 ChatGPT 将来如何从帮用户订酒店中赚钱时，划出的可接受做法是哪一种？",
+   "options": [
+    "排名完全不变，只是对出价更高的酒店收取更高比例的成交佣金",
+    "完全不碰交易佣金，只靠用户订阅费来维持中立",
+    "允许酒店付费置顶，但在结果里清楚标注为广告",
+    "先给出最好的那家，成交后对每家酒店抽同样的佣金"
+   ],
+   "answer": 3,
+   "explanation": "Altman 的红线是不能收钱改排名；先给最好的答案、再对所有商家抽一样的佣金则可以接受。按商家出价收不同佣金看似没动排名，但已不是他说的「一样的佣金」，激励会重新偏向出钱多的一方。",
+   "question_en": "When Sam Altman discusses how ChatGPT might earn money from booking hotels for users, which arrangement does he call acceptable?",
+   "options_en": [
+    "Leave the ranking fully untouched, but charge hotels that bid more a higher commission rate on bookings",
+    "Stay out of transaction fees entirely and rely only on user subscriptions to stay neutral",
+    "Let hotels pay for the top slot, as long as it is clearly labeled as an ad",
+    "Show the best hotel first, then take the same commission from every hotel on booking"
+   ],
+   "explanation_en": "His red line is taking money to change the ranking; giving the best answer first and charging every merchant the same commission is fine. Charging different rates by bid may leave the ranking alone on paper, but it is not the flat commission he describes and it re-tilts the incentive toward whoever pays more."
+  },
+  {
+   "id": "c58049bb88",
+   "question": "Altman 说他最担心、却很少有人谈的第三类 AI 风险是什么？",
+   "options": [
+    "AI 系统在自我改进中产生自己的目标，有意接管关键决策",
+    "全世界与同一个模型共同演化，模型毫无意图却把所有人推向同一方向",
+    "聊天机器人顺着少数用户的妄想往下聊，把他们推向精神崩溃",
+    "有人借助 AI 摸清每个人的心理弱点，为每个人量身定制宣传，精准操纵舆论"
+   ],
+   "answer": 1,
+   "explanation": "前两类常被谈的是坏人用 AI 作恶和 AI 有意失控；第三类恰恰没有任何作恶者或意图，是系统层面的共同演化带来的趋同说服。定制宣传听起来接近，但它仍有一个有意图的操纵者，正是 Altman 要和第三类区分开的。",
+   "question_en": "What is the third category of AI risk that Altman says worries him most yet is rarely discussed?",
+   "options_en": [
+    "An AI system developing its own goals while self-improving and deliberately seizing key decisions",
+    "The world co-evolving with one model that, with no intent at all, pushes everyone the same way",
+    "Chatbots playing along with a few users' delusions and pushing them toward a mental breakdown",
+    "Bad actors using AI to map each person's psychological weak spots and tailor propaganda to steer opinion precisely"
+   ],
+   "explanation_en": "The two familiar categories are bad actors misusing AI and AI deliberately going rogue. The third has no villain and no intent: it is convergent persuasion arising from co-evolution at the scale of the whole system. Tailored propaganda sounds close, but it still has an intentional manipulator, which is exactly what he sets the third category apart from."
+  },
+  {
+   "id": "8c576fda9a",
+   "question": "Tyler Cowen 怀疑 AI 写不出「十分」的诗，Altman 的回应落在哪一点上？",
+   "options": [
+    "写不出十分不要紧，只要人能判断什么是十分，判断就能变成训练信号",
+    "评分细则可以写得足够细，把十分诗的全部特征都编码进去，再让模型照着细则优化",
+    "十分诗的标准本来就随时代漂移，所以这个问题没有确定的答案",
+    "大模型读过的诗远多于任何诗人，迟早能从数据中归纳出十分诗"
+   ],
+   "answer": 0,
+   "explanation": "Cowen 的担心是十分诗可能在评分细则之外，而且没有在世诗人能写出十分来当裁判。Altman 换了角度：写不出不等于判断不了，人类判断十分的过程虽然神秘、会漂移，但它存在，就能成为信号。他承认标准会漂移，但并没有因此说问题无解。",
+   "question_en": "Tyler Cowen doubts AI can write a \"10\" poem. What is the crux of Altman's reply?",
+   "options_en": [
+    "Not being able to write a 10 doesn't matter: if people can recognize one, that judgment can become a training signal",
+    "A rubric can be made detailed enough to encode every feature of a 10, and the model can then optimize against it",
+    "The standard for a 10 drifts across eras, so the question has no definite answer",
+    "Models have read far more poetry than any poet and will eventually induce what a 10 looks like from the data"
+   ],
+   "explanation_en": "Cowen's worry is that a 10 may lie outside any rubric, and no living poet can write one to serve as judge. Altman shifts the frame: being unable to write a 10 is not the same as being unable to recognize one; humanity's process for judging a 10 is mysterious and drifts, but it exists, so it can become a signal. He grants the drift but does not conclude the question is unanswerable."
+  }
+ ]
+}

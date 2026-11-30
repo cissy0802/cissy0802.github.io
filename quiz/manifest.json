@@ -3156,6 +3156,139 @@
     "58fa21c4cf",
     "7ddedfafde"
    ]
+  },
+  "/podcast-deepread/sam-altman-trust-persuasion-future-intelligence-pod42.html": {
+   "t": "Conversations with Tyler × Sam Altman — 信任来自不收排名的钱",
+   "f": "podcast-deepread/sam-altman-trust-persuasion-future-intelligence-pod42.json",
+   "q": [
+    "e701165b0f",
+    "c58049bb88",
+    "8c576fda9a"
+   ]
+  },
+  "/writing/writing-vocation-day60.html": {
+   "t": "写作与表达：写作作为志业 — Day 60",
+   "f": "writing/writing-vocation-day60.json",
+   "q": [
+    "669edf8fa1",
+    "445680b1c0",
+    "665091d811"
+   ]
+  },
+  "/novel-deepread/njals-saga-novel100.html": {
+   "t": "尼亚尔萨迦 — 小说精读 No.100",
+   "f": "novel-deepread/njals-saga-novel100.json",
+   "q": [
+    "1413e7a1a2",
+    "74afc5c91d",
+    "a10f967206"
+   ]
+  },
+  "/neuroscience/learning-modulation-topic43.html": {
+   "t": "Topic 43 · 学习作为可调制的过程 — 神经科学",
+   "f": "neuroscience/learning-modulation-topic43.json",
+   "q": [
+    "7e5d8f9501",
+    "83a3671946",
+    "fab50cd002"
+   ]
+  },
+  "/thinker-arena/debate.html?d=who-pays-for-discomfort": {
+   "t": "辩论：让人不舒服的好东西，卖得出去吗？",
+   "f": "thinker-arena/debate-who-pays-for-discomfort.json",
+   "q": [
+    "74af241f0c",
+    "29a206d872",
+    "a81311c1ef"
+   ]
+  },
+  "/deep-reading/1587-read22.html": {
+   "t": "《万历十五年》— 好书精读 Read 22",
+   "f": "deep-reading/1587-read22.json",
+   "q": [
+    "f96a800475",
+    "b333ab89ff",
+    "8b8229a15a"
+   ]
+  },
+  "/philosophy/myth-comparison-day28.html": {
+   "t": "哲学经典详解：文明神话的异与同 · Day 28 — Philosophy",
+   "f": "philosophy/myth-comparison-day28.json",
+   "q": [
+    "9d3b973279",
+    "10d5990c19",
+    "3c0fd85e13"
+   ]
+  },
+  "/meta-knowledge/geospatial-day60.html": {
+   "t": "元知识详解：测绘与遥感 — Day 60",
+   "f": "meta-knowledge/geospatial-day60.json",
+   "q": [
+    "670df51963",
+    "bbc229e66b",
+    "39d47d6bc2"
+   ]
+  },
+  "/philosophy/identity-difference-day22.html": {
+   "t": "哲学经典详解：同一与差异 · Day 22 — Philosophy",
+   "f": "philosophy/identity-difference-day22.json",
+   "q": [
+    "89893bcb91",
+    "3aa85fc73b",
+    "cceef98273"
+   ]
+  },
+  "/investing/indexing-perils-day44.html": {
+   "t": "投资经典：指数化的隐患 — Day 44",
+   "f": "investing/indexing-perils-day44.json",
+   "q": [
+    "1587435869",
+    "8ae37a0dfd",
+    "1cf6df3675"
+   ]
+  },
+  "/family-craft/sound-science-day22.html": {
+   "t": "一起做：声音的科学",
+   "f": "family-craft/sound-science-day22.json",
+   "q": [
+    "f546450244",
+    "614892d969"
+   ]
+  },
+  "/super-individual/multi-agent-day13.html": {
+   "t": "Day 13 · Multi-agent Systems — Super Individual",
+   "f": "super-individual/multi-agent-day13.json",
+   "q": [
+    "3c6b8dd9b0",
+    "5cef79c8b4"
+   ]
+  },
+  "/podcast-deepread/godfather-ai-they-keep-silencing-me-pod41.html": {
+   "t": "The Diary of a CEO × Geoffrey Hinton — 数字智能能把一身本事原样拷贝给另一份自己",
+   "f": "podcast-deepread/godfather-ai-they-keep-silencing-me-pod41.json",
+   "q": [
+    "3acc6bf932",
+    "ed85365494",
+    "d1b9fc6e56"
+   ]
+  },
+  "/deep-reading/superintelligence-read80.html": {
+   "t": "《超级智能》— 好书精读 Read 80",
+   "f": "deep-reading/superintelligence-read80.json",
+   "q": [
+    "c85ff70584",
+    "f5279bc3b9",
+    "927189668d"
+   ]
+  },
+  "/buddhism/lankavatara-day17.html": {
+   "t": "佛经详解：楞伽心要 — Day 17",
+   "f": "buddhism/lankavatara-day17.json",
+   "q": [
+    "5b80160552",
+    "9818f39b7f",
+    "bc5295a312"
+   ]
   }
  },
  "aliases": {

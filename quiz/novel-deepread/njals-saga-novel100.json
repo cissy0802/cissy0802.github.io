@@ -1,0 +1,69 @@
+{
+ "page": "/novel-deepread/njals-saga-novel100.html",
+ "title": "尼亚尔萨迦 — 小说精读 No.100",
+ "page_en": "/novel-deepread/njals-saga-novel100.en.html",
+ "title_en": "Njal's Saga — Novels, Deep-Read No.100",
+ "src_hash": "fb89acc14678",
+ "questions": [
+  {
+   "id": "1413e7a1a2",
+   "question": "《尼亚尔萨迦》里多次和解失败，按这篇精读的分析，失败最常卡在哪里？",
+   "options": [
+    "钱是够的，坏在一句羞辱上：赔偿要成立，必须不丢面子",
+    "基督教与旧信仰的两套法律互相冲突，判决失去效力",
+    "赔偿数额总是低于死者应有的身价，受害一方觉得被轻视，因而拒绝接受",
+    "没有国王和警察，判决下来也没人去执行"
+   ],
+   "answer": 0,
+   "explanation": "文章统计六次和解三成三破，破的那三次钱都是够的，坏在「粪胡子」「没胡子」这类话上：赔偿制的关键零件是面子。没人执行判决是这套制度的背景，但萨迦里和解破裂的直接原因并不在此。",
+   "question_en": "In Njáls saga, settlements keep collapsing. According to this close reading, where do they usually break down?",
+   "options_en": [
+    "The money is enough; an insult wrecks it — compensation only works if no one loses face",
+    "The Christian and pagan legal orders clash, and verdicts lose their force",
+    "The compensation always falls short of the dead man's worth, so the injured side feels slighted and refuses",
+    "With no king or police, no one enforces the verdict once it is reached"
+   ],
+   "explanation_en": "The essay counts six settlements, three holding and three failing, and in the three that failed the money was sufficient; what sank them were taunts like \"dung-beards\" and \"beardless.\" The key part of the compensation system is face. Lack of enforcement is the system's backdrop, but it is not what directly breaks these settlements."
+  },
+  {
+   "id": "74afc5c91d",
+   "question": "这篇精读认为，烧死尼亚尔的那条血仇链，真正的引信是什么？",
+   "options": [
+    "尼亚尔把仇家之子霍斯库尔德收为养子",
+    "哈尔格德偷黄油奶酪并烧掉邻居的储藏室，引发贡纳尔与邻村的仇",
+    "斯卡普赫丁在冰河上劈死斯拉因，并捡起一颗臼齿收进钱袋",
+    "弗洛西在阿尔庭上嘲笑尼亚尔没胡子，一脚踢翻了赔偿的银子"
+   ],
+   "answer": 0,
+   "explanation": "文章说引信不是偷窃也不是斧头，而是尼亚尔最聪明的善意：收养霍斯库尔德。挑拨之所以能成，是因为「他早晚要替生父报仇」在那个世界里一点也不荒唐。踢翻银子是和解破裂的时刻，但那已是收养埋下的链条走到后面的结果。",
+   "question_en": "What does this close reading identify as the real fuse of the blood feud that ends in Njáll's burning?",
+   "options_en": [
+    "Njáll fostering Höskuldr, the son of a slain enemy",
+    "Hallgerðr stealing butter and cheese and burning the neighbor's storehouse, starting Gunnar's feud with the next farm",
+    "Skarpheðinn splitting Þráinn's skull on the frozen river and pocketing one of his molars",
+    "Flosi mocking Njáll as beardless at the Althing and kicking over the pile of compensation silver"
+   ],
+   "explanation_en": "The essay says the fuse was neither theft nor an axe but Njáll's cleverest kindness: fostering Höskuldr. Mörðr's slander worked because \"he will avenge his father someday\" was not absurd in that world. Flosi kicking over the silver is when a settlement breaks, but that is already a late link in the chain the fostering set up."
+  },
+  {
+   "id": "a10f967206",
+   "question": "焚屋案的官司最后在第五法庭里怎样收场？文章点出的讽刺是什么？",
+   "options": [
+    "法庭以基督徒焚屋为大罪判凶手终身法外；尼亚尔皈依的信仰替他报了仇",
+    "焚屋者以三倍赔偿了结；尼亚尔当年拒绝的价钱最后被他的家人接受",
+    "原告胜诉，但判决只能靠赢家自己执行，无人出面，尼亚尔一生维护的法律终究只是一张纸",
+    "在尼亚尔为养子争来的第五法庭里，因程序疏漏被判无效，凶手脱身"
+   ],
+   "answer": 3,
+   "explanation": "案子打进第五法庭后因一处程序疏漏整个无效，随后阿尔庭变成战场。第五法庭是尼亚尔为霍斯库尔德谋酋长职位而推动设立的，慈父的礼物成了留给自己的陷阱。「判决只是一张纸」是第一幕赫鲁特赖嫁妆时讲的道理，不是这场官司的结局。",
+   "question_en": "How does the lawsuit over the burning end in the Fifth Court, and what irony does the essay draw out?",
+   "options_en": [
+    "The court brands burning by Christians a grave sin and outlaws the killers for life — Njáll's new faith avenges him",
+    "The burners settle for triple compensation — the price once refused is finally accepted by Njáll's family",
+    "The prosecution wins, but verdicts depend on the winner to enforce them and no one does — the law Njáll served proves mere paper",
+    "Voided on a procedural slip in the very court Njáll won for his foster son — the killers walk free"
+   ],
+   "explanation_en": "In the Fifth Court the whole case collapses on a procedural error, and the Althing turns into a battlefield. Njáll had pushed for that court partly to win a chieftaincy for Höskuldr, so a father's gift became a trap for himself. \"A verdict is just paper\" is the lesson of Hrútr withholding the dowry in Act One, not how this case ends."
+  }
+ ]
+}

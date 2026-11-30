@@ -1,0 +1,69 @@
+{
+ "page": "/thinker-arena/debate.html?d=who-pays-for-discomfort",
+ "title": "辩论：让人不舒服的好东西，卖得出去吗？",
+ "page_en": "/thinker-arena/debate.en.html?d=who-pays-for-discomfort",
+ "title_en": "Can something good that makes people uncomfortable survive a market?",
+ "src_hash": "02af76b92c8a",
+ "questions": [
+  {
+   "id": "74af241f0c",
+   "question": "如实的体检、会挂科的课、直言的朋友常被市场「磨平」。按「让人不舒服的好东西卖得出去吗」这场辩论的共识，病根主要在哪？",
+   "options": [
+    "这类服务定价太低，提供者没有余力坚持严格标准",
+    "评价和付款当场结算，好处却很久以后才兑现",
+    "人天生厌恶痛苦，带来不适的东西本来就不会有人买",
+    "提供者缺乏说真话的勇气，害怕得罪顾客"
+   ],
+   "answer": 1,
+   "explanation": "全场最大的共识是时间差：当天打分、当天结算，好处却多年后才显现，所以出路是让人清醒时先付款、结果出来后再评价。「人天生不买不适」被辩论明确否定：健身房、硬核游戏、马拉松每天都在卖痛苦。",
+   "question_en": "Honest checkups, courses that fail you, and blunt friends tend to get smoothed over by the market. According to the consensus of the debate on whether uncomfortable good things can sell, what is the main root cause?",
+   "options_en": [
+    "Such services are priced too low for providers to afford strict standards",
+    "Ratings and payment settle on the spot, but the benefits arrive much later",
+    "People are wired to avoid pain, so nobody buys anything that causes discomfort",
+    "Providers lack the courage to tell the truth and fear offending customers"
+   ],
+   "explanation_en": "The broadest consensus is the time gap: scoring and payment happen the same day, while the benefits show up years later — so the fix is to pay while clear-headed and evaluate after the results are in. The idea that people simply won't buy discomfort is explicitly rejected: gyms, punishing video games and marathons sell pain every day."
+  },
+  {
+   "id": "29a206d872",
+   "question": "你想判断某家公司的审计报告会不会被「磨平」、只报喜不报忧。按这场辩论提出的检验，首先该问什么？",
+   "options": [
+    "报告读起来是否让被审公司感到不舒服",
+    "被审公司对这次审计当天的满意度评分是多少",
+    "审计师的资历和行业排名如何",
+    "付钱的是谁，他是否本来就不想听坏消息"
+   ],
+   "answer": 3,
+   "explanation": "辩论指出付钱的人、受益的人和难受的人常常是三个不同的人，最致命的磨平往往是付钱的一方本来就不想听坏消息，比如审计由被审公司付费、评级由发债方付费。读起来难受不能证明报告好，辩论明确说难受同样不能证明质量。",
+   "question_en": "You want to know whether a company's audit report is likely to be softened into good news only. By the test this debate proposes, what should you ask first?",
+   "options_en": [
+    "Whether the report makes the audited company uncomfortable to read",
+    "What satisfaction score the audited company gave the audit on the day",
+    "How senior and highly ranked the auditors are",
+    "Who pays, and whether that party never wanted bad news"
+   ],
+   "explanation_en": "The debate notes that the payer, the beneficiary and the person who suffers are often three different people, and the deadliest smoothing happens when the payer never wanted bad news — audits paid for by the audited firm, ratings paid for by the bond issuer. A report being unpleasant proves nothing; the debate says discomfort is no more proof of quality than comfort is."
+  },
+  {
+   "id": "a81311c1ef",
+   "question": "一位教练用当众羞辱的方式训练学员，并说「越难受越有效」。按这场辩论的结论，评估他时该问的核心问题是什么？",
+   "options": [
+    "痛苦靠什么机制带来收益、何时能验证、有无伤害更小的替代",
+    "学员是否已经预先付清全年费用、锁死了退路，从而能逼自己坚持下去",
+    "学员训练当天的满意度评分是否高于其他教练",
+    "他敢让学员难受，说明他足够诚实，问题只在于学员能否坚持"
+   ],
+   "answer": 0,
+   "explanation": "结论提醒，市场也会把痛苦包装成商品，利用「越难受越有效」的错觉：舒服不能证明东西好，难受同样不能。该买的是有证据能改善结果、且不适确有必要的过程；若减少痛苦不影响效果，痛苦只是产品缺陷。预付锁死退路是对付拖延的承诺机制，不能用来证明这份痛苦值得。",
+   "question_en": "A coach trains people by humiliating them in public and says \"the more it hurts, the better it works.\" By the debate's conclusion, what is the key question to ask about this coach?",
+   "options_en": [
+    "How the pain produces gains, when that can be verified, and whether a less harmful alternative works as well",
+    "Whether trainees have prepaid a full year and locked themselves in, so they'll force themselves to stick with it",
+    "Whether trainees' same-day satisfaction scores beat other coaches'",
+    "Whether trainees can endure it, since his willingness to cause pain shows he is honest"
+   ],
+   "explanation_en": "The conclusion warns that markets also package pain as a product, exploiting the illusion that harder means more effective: comfort doesn't prove quality, and neither does discomfort. What's worth buying is a process with evidence of better outcomes where the discomfort is actually necessary; if less pain wouldn't hurt results, the pain is a defect. Prepaying to lock yourself in is a commitment device against procrastination, not evidence that the pain is worthwhile."
+  }
+ ]
+}

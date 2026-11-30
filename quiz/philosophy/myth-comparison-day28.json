@@ -1,0 +1,69 @@
+{
+ "page": "/philosophy/myth-comparison-day28.html",
+ "title": "哲学经典详解：文明神话的异与同 · Day 28 — Philosophy",
+ "page_en": "/philosophy/myth-comparison-day28.en.html",
+ "title_en": "Philosophy Classics: How the World's Myths Differ & Align · Day 28 — Philosophy",
+ "src_hash": "1687456cd827",
+ "questions": [
+  {
+   "id": "9d3b973279",
+   "question": "两个文明的创世神话情节几乎没有共同点。按列维-斯特劳斯的结构主义，最该做的判断是什么？",
+   "options": [
+    "表层差异可能是同一组深层矛盾的变奏，应追问它们在调解什么矛盾",
+    "应先确认两个文明是否属于同一语系，同源才可能有相似",
+    "情节不同说明两者没有共同的心理根源，不应放在一起比较",
+    "应先找出两者共有的启程、考验、归来三幕骨架，再据此判断它们是否同源"
+   ],
+   "answer": 0,
+   "explanation": "列维-斯特劳斯把异同之争翻转：相似的不是内容而是结构，表层差异恰是同一深层逻辑的转调，神话是调解无解二元对立的工具。找三幕骨架是坎贝尔在表层求同的做法；先查语系是杜梅齐尔给求同划边界的思路。",
+   "question_en": "Two civilizations' creation myths share almost no plot elements. Following Lévi-Strauss's structuralism, what is the right move?",
+   "options_en": [
+    "The surface differences may be variations on the same deep contradictions; ask what oppositions each myth mediates",
+    "First check whether the two civilizations belong to the same language family, since only shared ancestry yields resemblance",
+    "Conclude the myths have no common psychological root and shouldn't be compared",
+    "First find the departure–initiation–return skeleton they share, then use it to judge whether they have a common origin"
+   ],
+   "explanation_en": "Lévi-Strauss flips the same-versus-different debate: what myths share is structure, not content, and surface differences are transpositions of one deep logic — myth as a tool for mediating unresolvable oppositions. Hunting for a three-act skeleton is Campbell's surface-level search for sameness; checking the language family is Dumézil's way of putting boundaries on comparison."
+  },
+  {
+   "id": "10d5990c19",
+   "question": "杜梅齐尔的「三功能说」（主权、武力、丰饶）在比较神话学里起了什么作用？",
+   "options": [
+    "证明了各文明神话的相似主要来自沿商路的故事传播",
+    "证明了祭司、武士、生产者的三分是全人类共有的心理结构，各文明都有它的投影",
+    "给「人类一个神话」踩刹车：这套结构只在印欧语族内成立",
+    "说明中国神话缺少武士功能，因而是一套不完整的神话体系"
+   ],
+   "answer": 2,
+   "explanation": "杜梅齐尔论证三功能结构是印欧语族特有的，源于共同的语言与社会史，而非全人类皆然。中国以天命、德性、孝亲、官僚为轴，是检验这一点的反例；文中强调这不是缺失，而是对秩序的不同编码。",
+   "question_en": "What role does Dumézil's trifunctional hypothesis (sovereignty, war, fertility) play in comparative mythology?",
+   "options_en": [
+    "It proves that mythic resemblances mainly come from stories spreading along trade routes",
+    "It proves the priest–warrior–producer division is a psychological structure all humans share, projected in every civilization",
+    "It brakes the \"one human myth\" idea: the structure holds only within the Indo-European family",
+    "It shows Chinese mythology lacks a warrior function and is therefore incomplete"
+   ],
+   "explanation_en": "Dumézil argued the trifunctional structure is specific to Indo-European peoples, rooted in shared linguistic and social history rather than universal. China, ordered around Heaven's Mandate, virtue, filial piety and bureaucracy, is the test case — and the piece stresses this is a different encoding of order, not a deficiency."
+  },
+  {
+   "id": "3c0fd85e13",
+   "question": "文中用大禹治水来挑战坎贝尔的「单一神话」，大禹不合模型之处在哪里？",
+   "options": [
+    "他是神而不是人，不符合英雄从日常世界出发的设定",
+    "他的故事里没有经历什么考验或磨难，三幕骨架中缺了启蒙转化这一幕",
+    "他是集体的、治理型的英雄，重心在公共秩序而非个人转化",
+    "他治水之后没有回到故乡，缺了归来这一幕"
+   ],
+   "answer": 2,
+   "explanation": "坎贝尔的骨架以孤胆英雄的内在成长为核心；大禹三过家门而不入，故事的重心是公共秩序而非个人转化，东方更看重德性与责任。治水本身充满磨难，问题不在缺了哪一幕，而在英雄的类型和故事的重心不同。",
+   "question_en": "The piece uses Yu the Great taming the flood to challenge Campbell's monomyth. Where does Yu fail to fit the model?",
+   "options_en": [
+    "He is a god rather than a human, so he cannot set out from the ordinary world",
+    "His story contains no real trials or ordeals, so the initiation stage of the three-act skeleton is missing",
+    "He is a collective, governing hero; the story centers on public order, not personal transformation",
+    "He never goes back home after taming the flood, so the return stage is missing"
+   ],
+   "explanation_en": "Campbell's skeleton centers on a lone hero's inner growth. Yu passes his own door three times without entering; the story's weight is on public order, not personal transformation, reflecting an emphasis on virtue and duty. Taming the flood is full of ordeals — the mismatch is not a missing stage but a different kind of hero and center of gravity."
+  }
+ ]
+}

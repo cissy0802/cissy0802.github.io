@@ -1,0 +1,69 @@
+{
+ "page": "/buddhism/lankavatara-day17.html",
+ "title": "佛经详解：楞伽心要 — Day 17",
+ "page_en": "/buddhism/lankavatara-day17.en.html",
+ "title_en": "Sutra Study: Essence of the Laṅkāvatāra — Day 17",
+ "src_hash": "c183595c8634",
+ "questions": [
+  {
+   "id": "5b80160552",
+   "question": "大慧菩萨问：如来藏说众生本具清净佛性，这和外道的「常恒神我」有什么区别？按《楞伽经》中佛的回答，如来藏是什么？",
+   "options": [
+    "不是实体的我，以空、无相等义诠说，是接引畏空者与执我外道的方便",
+    "它是阿赖耶识中最清净的那部分种子，实有而不变",
+    "它与外道的神我本质相同，只是换了一个更容易被接受的名字",
+    "它是恒常不变的实体，但属于佛而不属于个人，所以不同于外道所说的个体神我"
+   ],
+   "answer": 0,
+   "explanation": "佛答如来藏不同于外道所说之我：它以空、无相、无愿、实际、法身、涅槃等义诠说，并且是方便施设，为断凡夫畏无我之恐惧、引导计我外道而说。这条路线是「以真常之名、行无我之实」，既避顽空，又堵神我。",
+   "question_en": "Mahāmati asks how the tathāgatagarbha — the teaching that beings inherently possess pure buddha-nature — differs from the non-Buddhists' eternal self. According to the Buddha's answer in the Laṅkāvatāra Sūtra, what is the tathāgatagarbha?",
+   "options_en": [
+    "Not a substantial self: expressed through emptiness and signlessness, a skillful means for those who fear no-self and for self-grasping outsiders",
+    "The purest seeds within the store-consciousness, real and unchanging",
+    "Essentially the same as the outsiders' self, just under a more palatable name",
+    "An eternal, unchanging entity that belongs to the Buddha rather than to individuals, which is why it differs from the outsiders' individual self"
+   ],
+   "explanation_en": "The Buddha says the tathāgatagarbha differs from the outsiders' self: it is explained through emptiness, signlessness, wishlessness, the real limit, dharmakāya and nirvāṇa, and it is a skillful means — to dispel ordinary people's fear of no-self and to draw in self-grasping outsiders. The approach is \"the name of the eternal, the substance of no-self,\" avoiding both nihilism and a reified soul."
+  },
+  {
+   "id": "9818f39b7f",
+   "question": "《楞伽经》既用庵罗果渐熟说「渐」，又用明镜顿现说「顿」。按文中的解读，两者是什么关系？",
+   "options": [
+    "顿悟之后便不必再修，渐修只用于尚未开悟之前",
+    "同一净化历程的两面：渐除习气，顿现本明",
+    "顿高于渐：顿悟是上根人的正道，渐修只是钝根的权宜",
+    "两条不同的修行路线，各自通向不同的证悟境界"
+   ],
+   "answer": 1,
+   "explanation": "经以四组譬喻说渐、四组说顿，要点是二者不对立：渐次净除习气，一时朗现本明。文中还提醒顿渐各应根器、互为表里，不应抑此扬彼，顿悟者仍需渐修保任，所以「悟后不必再修」与原意相违。",
+   "question_en": "The Laṅkāvatāra uses the slowly ripening mango for the gradual and the mirror that reflects all at once for the sudden. According to the commentary, how are the two related?",
+   "options_en": [
+    "After sudden awakening no further practice is needed; gradual practice applies only before awakening",
+    "Two faces of one purification: habits worn away gradually, clarity revealed all at once",
+    "Sudden is higher: sudden awakening is the true path for the sharp, gradual practice a stopgap for the dull",
+    "Two separate paths of practice leading to different states of realization"
+   ],
+   "explanation_en": "The sutra gives four similes for gradual and four for sudden, and the point is they aren't opposed: habits are cleansed step by step, and original clarity shows all at once. The commentary adds that each suits different capacities and they complement each other — even the suddenly awakened must keep cultivating, so \"no practice after awakening\" contradicts it."
+  },
+  {
+   "id": "bc5295a312",
+   "question": "《楞伽经》说一切唯「自心现量」。按文中的辨析，这个说法应如何理解？",
+   "options": [
+    "它主张心与外境都是独立的实体，二者相互作用产生经验",
+    "否定的是把外境执为独立实体，不否认现象缘起显现，属认识论",
+    "它主张存在即被感知，只有我的心是真实的，心外的整个世界根本就不存在",
+    "它主张外部世界真实存在，心只是如实反映外境的镜子"
+   ],
+   "answer": 1,
+   "explanation": "文中强调佛教的「唯心」不是贝克莱式的存在即被感知：它破的是「心外实有」的执取，而不是宣称只有我的心存在。我们经验到的从来是经心识加工的境，这与康德的现象与物自身之分、与知觉的建构性相通。",
+   "question_en": "The Laṅkāvatāra says everything is \"mind-only\" (cittadṛśyamātra). According to the commentary, how should this be understood?",
+   "options_en": [
+    "It holds that mind and external objects are both independent entities whose interaction produces experience",
+    "It rejects clinging to outer objects as independent entities, not the arising of appearances — an epistemological claim",
+    "It holds that to be is to be perceived: only my mind is real, and the whole world outside it does not exist at all",
+    "It holds that the external world truly exists and the mind merely mirrors it as it is"
+   ],
+   "explanation_en": "The commentary stresses that Buddhist \"mind-only\" is not Berkeley's \"to be is to be perceived\": it targets clinging to things as really existing outside the mind, not a claim that only my mind exists. What we experience is always the world as processed by consciousness, akin to Kant's split between phenomena and things-in-themselves and to the constructive nature of perception."
+  }
+ ]
+}

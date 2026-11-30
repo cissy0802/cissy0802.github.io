@@ -1,0 +1,69 @@
+{
+ "page": "/neuroscience/learning-modulation-topic43.html",
+ "title": "Topic 43 · 学习作为可调制的过程 — 神经科学",
+ "page_en": "/neuroscience/learning-modulation-topic43.en.html",
+ "title_en": "Topic 43 · Learning as a Modulable Process — Neuroscience",
+ "src_hash": "417b0186245d",
+ "questions": [
+  {
+   "id": "7e5d8f9501",
+   "question": "按《学习作为可调制的过程》，想知道自己是否真的学会了一段材料，哪种检验最可靠？",
+   "options": [
+    "把材料摊在面前，看能否一眼认出其中的关键要点",
+    "隔一天，合上材料，看能在白纸上讲出多少",
+    "再读一遍时检查是否每句都觉得顺、没有卡顿",
+    "读完立刻自测一次，看能否全部答对"
+   ],
+   "answer": 1,
+   "explanation": "大脑拿「顺不顺」顶替「记住没有」，而眼熟不等于捞得出来。唯一可靠的是合上材料后的产出；刚看完立刻测，测到的是工作记忆里的残影，隔一天再测才是长期记忆的读数。",
+   "question_en": "According to the piece on learning as a tunable process, what is the most reliable way to check whether you have really learned some material?",
+   "options_en": [
+    "With the material open, see whether you can instantly spot the key points",
+    "A day later, with the material closed, see how much you can reconstruct on a blank page",
+    "Reread it and check that every sentence now feels smooth with no snags",
+    "Quiz yourself immediately after reading and see if you get everything right"
+   ],
+   "explanation_en": "The brain substitutes fluency for memory, and familiarity is not retrievability. Only output with the material closed is trustworthy; testing right away measures the afterimage still in working memory, while testing a day later reads long-term memory."
+  },
+  {
+   "id": "83a3671946",
+   "question": "按 Bjork 的「存储强度 / 提取强度」框架，为什么集中重复让人感觉很好却收效甚微？",
+   "options": [
+    "它把工作记忆塞满，挤占了新信息编码所需的容量",
+    "它让练习难度太低，任何低难度的练习都完全不会留下痕迹",
+    "提取强度已经很高时再练，几乎不增加存储强度",
+    "它会让存储强度在短时间里快速上升，随后又很快衰减回去"
+   ],
+   "answer": 2,
+   "explanation": "在 Bjork 的框架里存储强度只增不减，涨它需要在「捞起来有点费劲」时练习；集中重复让提取强度一直很高，所以感觉顺，却几乎不涨存储。说存储强度会快速衰减，恰好把他定义里只增不减的那个量搞反了。",
+   "question_en": "In Bjork's storage-strength / retrieval-strength framework, why does massed repetition feel good yet achieve little?",
+   "options_en": [
+    "It fills working memory and crowds out the capacity needed to encode new information",
+    "It keeps difficulty too low, and any low-difficulty practice leaves no trace whatsoever",
+    "Practicing when retrieval strength is already high adds almost nothing to storage strength",
+    "It makes storage strength rise quickly in the short term, after which it decays just as quickly"
+   ],
+   "explanation_en": "In Bjork's framework storage strength only grows and never declines, and it grows when you practice while retrieval is somewhat effortful. Massed repetition keeps retrieval strength high, so it feels fluent, but barely adds storage. Saying storage strength decays quickly gets backwards the one quantity he defines as never decreasing."
+  },
+  {
+   "id": "fab50cd002",
+   "question": "有人想练好篮球罚球（技能），另一人想记住一批解剖学名词（事实）。按文章，两人的练法应当怎样区分？",
+   "options": [
+    "两者都以提取加间隔为主，只是罚球的间隔要更短",
+    "罚球靠带变化的重复和适度反馈；名词靠合上书提取加间隔",
+    "罚球要在同一位置反复投同一个球以固定动作；名词靠反复通读加深印象",
+    "罚球每投一次都应立刻得到详细反馈；名词靠成块地按系统集中背诵"
+   ],
+   "answer": 1,
+   "explanation": "文章说大脑有陈述性和程序性两套系统，练法跟着分岔：事实和概念用提取加间隔最省时，技能要靠量，但重复要带变化，反馈要及时却别太密，否则练出的是对反馈的依赖。每投都给详细反馈看似认真，正是文章警告的过密反馈。",
+   "question_en": "One person wants to get good at basketball free throws (a skill); another wants to memorize a set of anatomical terms (facts). How should their practice differ, per the article?",
+   "options_en": [
+    "Both should rely mainly on retrieval and spacing, just with shorter gaps for the free throws",
+    "Free throws: varied repetition with timely but sparing feedback; terms: closed-book retrieval, spaced out",
+    "Free throws should be drilled from the exact same spot to lock in the motion; the terms should be read through repeatedly",
+    "Every free throw should get immediate detailed feedback; the terms should be crammed in blocks system by system"
+   ],
+   "explanation_en": "The article describes two systems, declarative and procedural, and practice forks accordingly: facts and concepts respond best to retrieval plus spacing; skills need volume, but with variation and with feedback that is timely yet not constant — otherwise you train dependence on the feedback. Detailed feedback after every shot sounds diligent but is exactly the over-dense feedback it warns against."
+  }
+ ]
+}
