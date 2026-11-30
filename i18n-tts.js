@@ -205,8 +205,12 @@
         // painted BY its background, so our highlight background would erase
         // the glyphs. Those get a ring-only variant.
         seg.classList.add(usesTextClip(seg) ? 'tts-active-ring' : 'tts-active');
-        seg.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        // After an in-page jump the browser has already put the reader at the
+        // link target, which may be deep inside this section: don't pull the
+        // page back up to the section heading.
+        if (!this._keepScroll) seg.scrollIntoView({ behavior: 'smooth', block: 'start' });
       }
+      this._keepScroll = false;
       updateProgress();
       updateMediaSession();
       updateNowPlaying();
@@ -527,6 +531,33 @@
       updatePlayButton();
     },
 
+    // The reader followed an in-page link (a novel's seed ① → payoff ①, the
+    // ↑ back to it, a table of contents, or Back after one of those): the
+    // cursor follows the page. Playing → play from there; paused or stopped →
+    // only move the cursor, so ▶ starts where the reader now is.
+    jumpTo(i) {
+      if (this.remote || i < 0 || i >= this.segments.length || i === this.idx) return;
+      this.idx = i;
+      if (this.playing && !this.paused) {
+        this._keepScroll = true;
+        this.speakCurrent();
+        return;
+      }
+      if (this.paused) {
+        this._cancelPlayback();
+        this.paused = false;
+        this.playing = false;
+        updatePlayButton();
+      }
+      const seg = this.segments[i];
+      document.querySelectorAll('.tts-active, .tts-active-ring').forEach((el) => {
+        el.classList.remove('tts-active', 'tts-active-ring');
+      });
+      if (isEl(seg)) seg.classList.add(usesTextClip(seg) ? 'tts-active-ring' : 'tts-active');
+      updateProgress();
+      loader.want(this.segments.slice(i, i + 2).map(segHash).filter(Boolean)
+        .map((h) => audioUrl(currentLang, h)));
+    },
     prev() {
       if (!this.segments.length) return;
       this.idx = Math.max(0, this.idx - 1);
@@ -1018,6 +1049,47 @@
     updateProgress();
   }
 
+  // Which segment an in-page link target belongs to. Baked pages put one clip
+  // on each heading and it narrates the whole section under it, so a target
+  // in the body belongs to the LAST segment at or before it — not the next
+  // one. A target that wraps segments (<section id=…>) starts at the first.
+  function segIndexFor(target) {
+    const segs = tts.segments;
+    let at = -1;
+    for (let i = 0; i < segs.length; i++) {
+      const s = segs[i];
+      if (!isEl(s)) return -1;
+      if (target.contains(s) && s !== target) return i;
+      if (s === target || s.contains(target) ||
+          (s.compareDocumentPosition(target) & Node.DOCUMENT_POSITION_FOLLOWING)) at = i;
+      else break;
+    }
+    return at < 0 && segs.length ? 0 : at;
+  }
+
+  function followInPageJump(hash) {
+    if (!hash || hash === '#' || /tts-seg=/.test(hash)) return;
+    let id;
+    try { id = decodeURIComponent(hash.slice(1)); } catch (e) { return; }
+    const target = document.getElementById(id) || document.getElementsByName(id)[0];
+    if (!target || target.closest('.mmd-controls')) return;
+    tts.jumpTo(segIndexFor(target));
+  }
+
+  function wireInPageJumps() {
+    // A new hash (link click, or Back/Forward between two of them).
+    window.addEventListener('hashchange', () => followInPageJump(location.hash));
+    // The same hash clicked again fires no hashchange, but the browser still
+    // scrolls there: e.g. ① → payoff, read on, then ① again.
+    document.addEventListener('click', (e) => {
+      if (e.defaultPrevented || !e.target.closest) return;
+      const a = e.target.closest('a[href*="#"]');
+      if (!a || a.closest('.mmd-controls')) return;
+      if (a.pathname !== location.pathname || a.search !== location.search) return;
+      if (a.hash === location.hash) followInPageJump(a.hash);
+    });
+  }
+
   // ---------- UI ----------
   function injectStyles() {
     const css = `
@@ -1351,6 +1423,7 @@ body.mmd-tts-on #search-fab{bottom:78px!important}
     }
     updateRateLabel();
     rebuildSegments();
+    wireInPageJumps();
 
     // Opened from the "now playing" link of an auto-continued article: put the
     // cursor on the segment that was playing, so ▶ carries on from there.
