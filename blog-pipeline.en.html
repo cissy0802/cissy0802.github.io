@@ -45,11 +45,11 @@ footer a{color:#7b61ff}
 <header>
   <div class="kicker">// Engineering Notes</div>
   <h1>One Human + a Fleet of Agents:<br>How This Hub Is Built</h1>
-  <div class="meta">BigCat · 2026-07 · Tech Blog</div>
+  <div class="meta">BigCat · first draft 2026-07 · updated 2026-11 · Tech Blog</div>
 </header>
 
 <div class="lede">
-BigCat's Learning Hub is a family of static sites I built for my own learning: mental models, AI/ML, system design, CS papers, philosophy, Buddhism, parenting, investing — thirty-odd subjects, each living in its own GitHub Pages repository. They update themselves daily, ship in both Chinese and English, and come with site-wide search, login-free comments, email subscribe/polls, and text-to-speech — and they install as a phone app that reads and plays offline and lets you highlight and take notes — while day-to-day operation requires almost none of my time. This post walks through how the whole pipeline is put together.
+BigCat's Learning Hub is a family of static sites I built for my own learning: mental models, AI/ML, system design, CS papers, philosophy, Buddhism, parenting, investing — thirty-odd subjects, each living in its own GitHub Pages repository. They update themselves daily, ship in both Chinese and English, and come with site-wide search, login-free comments, email subscribe/polls, and text-to-speech — and they install as a phone app that reads and plays offline, keeps playing with the screen locked, lets you highlight and take notes, and quizzes you on what you've read — while day-to-day operation requires almost none of my time. This post walks through how the whole pipeline is put together.
 </div>
 
 <h2>0. What it looks like</h2>
@@ -58,7 +58,7 @@ BigCat's Learning Hub is a family of static sites I built for my own learning: m
 <li><strong>Each subject site</strong> is an independent repo — <code>ai-ml</code>, <code>mental-models</code>, <code>system-design</code>, <code>cs-papers-deepread</code> — adding one page of in-depth content per day (or every other day / weekly), as a standalone Chinese HTML file plus a standalone English one.</li>
 <li><strong>Site-wide infrastructure</strong>: Pagefind static search (press <code>/</code>), login-free comments, email subscribe &amp; polls, an image lightbox, language toggle + TTS narration — all provided by shared JavaScript; content pages don't carry a single line of it themselves.</li>
 <li><strong>It installs as an app</strong>: the whole hub is a PWA — "Add to Home Screen" runs it full-screen; tap "⤓ Offline" on an article and it, narration included, is saved locally so you can read and listen on a plane; select any text to highlight and annotate it, with notes grouped by subject site and synced across devices, and anyone can register their own account.</li>
-<li><strong>Hosting cost is zero</strong>: everything runs on GitHub Pages and the free GitHub Actions tier; the only external service is Azure Speech's free tier for TTS.</li>
+<li><strong>Hosting cost is close to zero</strong>: GitHub Pages / Actions, Cloudflare (Worker, D1, R2), Azure Speech and Resend all run within their free tiers; the one exception is audio storage in R2, about $0.17 a month (see §11).</li>
 </ul>
 <p>The core idea in one sentence: <strong>I only maintain each site's roadmap (TOPICS.md); production, publishing, post-processing, aggregation, and inspection are all automated — with the "write the content" step delegated to Claude agents running on a schedule in the cloud.</strong></p>
 
@@ -77,7 +77,7 @@ BigCat's Learning Hub is a family of static sites I built for my own learning: m
 <line x1="204" y1="68" x2="204" y2="94" stroke="#6a7080" stroke-width="1.4" marker-end="url(#ah)"/>
 
 <rect x="36" y="94" width="336" height="76" rx="10" fill="rgba(255,255,255,0.04)" stroke="#7b61ff" stroke-width="1.6"/>
-<text x="204" y="118" text-anchor="middle" fill="#fff" font-size="14.5" font-weight="700">Generation · cloud Claude routines ×20</text>
+<text x="204" y="118" text-anchor="middle" fill="#fff" font-size="14.5" font-weight="700">Generation · cloud Claude routines ×30+</text>
 <text x="204" y="139" text-anchor="middle" fill="#9aa2b8" font-size="11">staggered cron → mount repo → write per CLAUDE.md</text>
 <text x="204" y="157" text-anchor="middle" fill="#9aa2b8" font-size="11">pick topic (fs-idempotent) → zh+en → publish.sh</text>
 
@@ -85,7 +85,7 @@ BigCat's Learning Hub is a family of static sites I built for my own learning: m
 <text x="212" y="187" fill="#7b61ff" font-size="10.5" font-style="italic">git push</text>
 
 <rect x="36" y="196" width="336" height="76" rx="10" fill="rgba(255,255,255,0.04)" stroke="#00d4ff" stroke-width="1.6"/>
-<text x="204" y="220" text-anchor="middle" fill="#fff" font-size="14.5" font-weight="700">Repos · 20+ content repos (GitHub Pages)</text>
+<text x="204" y="220" text-anchor="middle" fill="#fff" font-size="14.5" font-weight="700">Repos · 30+ content repos (GitHub Pages)</text>
 <text x="204" y="241" text-anchor="middle" fill="#9aa2b8" font-size="11">TOPICS.md · CLAUDE.md · .maxchars</text>
 <text x="204" y="259" text-anchor="middle" fill="#9aa2b8" font-size="11">publish.sh gate (8 checks)</text>
 
@@ -163,14 +163,14 @@ BigCat's Learning Hub is a family of static sites I built for my own learning: m
 <li>TOPICS.md untouched</li>
 <li>All green → automatic <code>git add/commit/push</code>, with the commit message normalized to <code>Add #N: title</code></li>
 </ul>
-<p>That last convention is no small thing — <strong>the commit message itself becomes a machine-readable publishing record</strong>; downstream completion detection and hub badges all work by parsing it.</p>
+<p>That last convention is no small thing — <strong>the commit message itself becomes a machine-readable publishing record</strong>; the hub's "last updated" dates take a fast path by parsing it. For a while it also drove completion detection, until that use proved too brittle and was replaced (see §5).</p>
 
 <h2>3. The generation engine: cloud Claude routines</h2>
-<p>Content is produced by scheduled agents ("routines") running on claude.ai — currently 24 content triggers. Each trigger's job consists of:</p>
+<p>Content is produced by scheduled agents ("routines") running on claude.ai — the cap guard's roster currently lists 37 content triggers. Each trigger's job consists of:</p>
 <ul>
 <li><strong>A cron expression</strong>: all routines are staggered across 10:00–16:00 UTC at roughly 15-minute intervals so they never run at once</li>
 <li><strong>A mounted repository</strong>: the working directory is the corresponding GitHub repo — the agent can ls, read old pages, and git push</li>
-<li><strong>The model</strong>: Opus tier — depth of content is this system's whole reason to exist, so this is not where you economize</li>
+<li><strong>The model</strong>: Opus tier — depth of content is this system's whole reason to exist, so this is not where you economize. Note that the model is <strong>copied into job_config and frozen when the routine is created</strong>; it follows no global setting and never upgrades itself when a new model ships. Changing it means editing each routine, and the edit has a trap (see §9)</li>
 <li><strong>A tool allowlist</strong>: <code>Bash / Read / Write / Edit / Glob / Grep / WebSearch / WebFetch / PushNotification</code> — enough and no more</li>
 <li><strong>One prompt</strong>: a complete description of the loop from topic selection to publication</li>
 </ul>
@@ -183,7 +183,7 @@ BigCat's Learning Hub is a family of static sites I built for my own learning: m
 <li><strong>Notify</strong>: a PushNotification lands on my phone — "updated + one-line essence + link."</li>
 </ol>
 <p>The prompt's last sentence is "complete autonomously, wait for no confirmation" — nobody is present when a cloud routine runs, so any step that waits for approval is a deadlock.</p>
-<p>Beyond the 20 content routines there are two <strong>meta-routines</strong>:</p>
+<p>Beyond the content routines there are two <strong>meta-routines</strong>:</p>
 <ul>
 <li><strong>Monthly frontier refresh</strong>: on the 1st of each month, check whether the roadmaps of fast-moving fields (AI/ML, agent engineering) have fallen behind, verify candidates via web search, and write suggestions into the hub repo's <code>ROADMAP-SUGGESTIONS.md</code> — <strong>suggestions only; it never edits any TOPICS.md directly</strong>. Classical fields (philosophy, Buddhism, mathematics) default to "nothing new this month." Every suggestion must cite a source verified to exist; when in doubt, leave it out.</li>
 <li><strong>Cross-reference sync</strong>: periodically cross-links ai-ml (academic concepts) and super-individual (engineering practice) and keeps the two from covering the same ground twice.</li>
@@ -194,7 +194,7 @@ BigCat's Learning Hub is a family of static sites I built for my own learning: m
 
 <h3>Shared-script injection (all repos)</h3>
 <p>Comments, search, bilingual TTS, navigation buttons, and the lightbox are all provided by shared scripts hosted in the hub repo (<code>comments.js</code>, <code>search.js</code>, <code>i18n-tts.js</code>, <code>index-button.js</code>, <code>lightbox.js</code>). Content pages are <strong>forbidden</strong> from hard-coding these script tags (publish.sh blocks it); instead, an injection Action scans the HTML after each push, adds whatever is missing, and auto-commits as <code>Auto-inject shared scripts</code>.</p>
-<p>Why injection instead of baking the tags into the generation template? Because <strong>infrastructure must be able to evolve independently of content</strong>. With 20+ repos and hundreds of pages, script tags hard-wired into templates would mean retraining 20 prompts and re-touching hundreds of pages just to upgrade the search script. Under injection, you change the shared script once and the whole fleet picks it up on the next pass — and old pages get retrofitted for free.</p>
+<p>Why injection instead of baking the tags into the generation template? Because <strong>infrastructure must be able to evolve independently of content</strong>. With 30-plus repos and thousands of pages, script tags hard-wired into templates would mean editing 30-plus prompts and re-touching thousands of pages just to upgrade the search script. Under injection, you change the shared script once and the whole fleet picks it up on the next pass — and old pages get retrofitted for free.</p>
 
 <h3>Azure TTS bake (pre-baked audio)</h3>
 <p>Every section of the Chinese pages is click-to-listen, with pre-baked audio:</p>
@@ -208,16 +208,17 @@ BigCat's Learning Hub is a family of static sites I built for my own learning: m
 <p>The audio does not live in git. It sits in <strong>Cloudflare R2</strong> (keyed as <code>&lt;repo&gt;/&lt;lang&gt;/&lt;hash&gt;.mp3</code>) and is served by a Worker. It used to be committed into the repos and served straight from Pages; the price was several GB of binaries in git history, with the largest sites closing in on the 1 GB Pages limit. Since the move, <code>audio/</code> is gitignored everywhere.</p>
 <p>Only Chinese is baked. English pages fall back to the browser's built-in Web Speech API — noticeably more robotic than Azure, but the quality gap is far smaller for English than for Chinese, and not worth the quota and storage.</p>
 
-<h2>5. Aggregation: how the hub tracks 20 repos beneath it</h2>
+<h2>5. Aggregation: how the hub tracks the 30-plus repos beneath it</h2>
 <p>The hub repo is fully automated too, via two daily Actions.</p>
 
 <h3>refresh-hub.yml — re-rendering the landing page</h3>
 <p>Runs <code>generate_hub.py</code>, a textbook case of "one source of truth, two language renders": card metadata (titles, bilingual blurbs, palettes, sections) lives in a single CARDS array, and both the Chinese and English pages render from it — there are never two HTML files to keep in sync.</p>
 <p>The dynamic parts come from the GitHub REST API:</p>
 <ul>
-<li>For each repo, fetch the last 50 commits and find the most recent one that <strong>actually added a content page</strong> (filename regex matching <code>-dayN/-weekN/-readN.html</code>), and render that date on the card — so the badge reflects "content last updated," not a "last commit" date polluted by the bot's injection commits.</li>
-<li><strong>Completion detection</strong>: there is no static cap table — the script reads each repo's <code>TOPICS.md</code> for its highest number (<code>roadmap_max</code>), parses the maximum published <code>Add #N</code> from commit messages, and swaps the date for a "✓ Completed" badge once the two meet. <strong>The cap therefore floats</strong>: append a few new topics to TOPICS and the badge disappears by itself. This is the downstream payoff of the commit-message convention — no one has to mark a site finished; each site announces its own graduation.</li>
+<li>For each repo, fetch the last 50 commits and find the most recent one that <strong>actually added a content page</strong> (filename regex matching <code>-dayN/-weekN/-readN.html</code>), and render that date on the card — so the badge reflects "content last updated," not a "last commit" date polluted by the bot's injection commits. Early on every commit needed a second request for its details to see which files it touched, and with this many repos the script took 15 minutes; now it first recognises <code>Add #N</code> commit messages with zero detail requests, falls back (with a cap) only when it can't, and fetches 8 repos concurrently, which brought it down to 20 seconds.</li>
+<li><strong>Completion detection</strong>: there is no static cap table — the script reads each repo's <code>TOPICS.md</code> for its highest number, looks at <strong>which pages the repo has actually published</strong>, and swaps the date for a "✓ Completed" badge once the two meet. <strong>The cap therefore floats</strong>: append a few new topics to TOPICS and the badge disappears by itself, and no one has to mark a site finished.</li>
 </ul>
+<p>Completion detection didn't start out this way. At first it compared against the highest <code>Add #N</code> in the last 50 commit messages, which looked elegant until two kinds of site broke it. Leadership's Day 73 was committed by hand in the wrong format, so it never counted; sites like cs-papers, ordered by paper slug rather than number, could finish 74 of 74 and never be marked complete. Now it reads the repo's file listing: a numbered roadmap needs the highest published N to reach the highest planned N, a slug list needs a page for every slug, and a failed listing prints a WARN instead of silently dropping the badge. <strong>A commit message records the process; the file is the product itself</strong>, which is the §1 rule again: trust the next layer's output, not its process.</p>
 <p>Timing-wise, this Action runs about 45 minutes after all content routines, so the day's new pages always make it to the landing page.</p>
 
 <h3>build-search.yml — site-wide search</h3>
@@ -242,6 +243,10 @@ BigCat's Learning Hub is a family of static sites I built for my own learning: m
 <p>I measured the cost, since this is the one metered thing in the system: <strong>a full re-index is ~13,000 neurons (~$0.14), a question ~28 (~$0.0003)</strong>. The free allowance is 10,000 a day, so roughly <strong>350 questions daily</strong>. Both layers are incremental — the corpus sync uploads only files whose MD5 changed, and AI Search only embeds changed files (one sync processed 22, another 64, against a corpus of 2,690) — so steady state is the day's new articles, not a full rebuild every six hours.</p>
 <p>Questions and their answers are kept in the browser, so revisiting one is a click. <strong>Replay makes no network call at all</strong> — it spends no allowance, and it sidesteps a privacy decision nobody asked for, namely a public site centrally logging what its visitors ask.</p>
 <div class="note">This layer's tuition was mostly "the docs and the API disagree": in a search result <code>filename</code> is a top-level field rather than the documented <code>metadata.filename</code>, and <code>content</code> is an array of parts rather than a string — written to the docs, every source link would have been built from undefined. I also gave the Worker the same name as the AI Search instance, and requests 404'd (Cloudflare 1042) before reaching any of my code. And the model will happily print internal paths at the reader — <code>(corpus/mental-models/energy-attention-day27.md)</code> — which the prompt forbids and the Worker strips anyway, because a prompt is a request rather than a guarantee.</div>
+
+<h3>Opening a new site: capabilities live in one place, registration in seven</h3>
+<p>From August to November I opened eight new sites (linguistics, evolutionary biology, sociology and anthropology, blog deep-reads, talk deep-reads, Nobel prizes, podcast deep-reads, and AI-native transformation notes). Each one showed that a "new site" is not one registration in the hub but seven: the landing card, the search clone list, the sitemap, two R2 audio allowlists (one for playback, one for offline download), the site label on the notes page, and the roster of repos that get Actions secrets. Missing any of them <strong>raises no error</strong>: miss the search list and the site can't be searched; miss an allowlist and playback quietly falls back to the robot voice (that is exactly how blog deep-reads launched: card, search and notes all registered, both audio allowlists forgotten, so the player and the offline downloader got a 404 for every mp3); miss the secrets and the bake produces no audio at all while CI stays green (see §9).</p>
+<p>This is the mirror image of the §10 principle "capabilities grow in the injection layer": a <strong>capability</strong> can live in one place, but <strong>registration</strong> naturally sits next to each consumer. I handle it in two ways. Onboarding is now a fixed checklist, worked through item by item. And wherever a build can fail, it does: a card with no accent colour fails the hub build instead of rendering a colourless card. Filling in secrets is one script too, which sets every missing secret for a repo in one go.</p>
 
 <h2>6. Interaction layer: subscribe, comment, vote — the one backend</h2>
 <p>The five layers above contain not a single line of server code. But three things — email subscription, comments, voting — inherently write state, which pure static can't do. This is the <strong>one place in the whole system with a backend</strong>, kept as small as I could make it: one Cloudflare Worker (<code>worker.js</code>) plus one D1 (SQLite) database, entirely within the free tier (100k Worker requests/day, 5M D1 row-reads/day).</p>
@@ -287,10 +292,20 @@ BigCat's Learning Hub is a family of static sites I built for my own learning: m
 
 <h3>Read markers and an offline library</h3>
 <p>With this many sites the problem isn't running out of things to read — it's <strong>losing track of where you got to</strong>. So every article carries a read marker: a "mark as read" button at the end, plus <strong>two ways it marks itself</strong> — scrolling to the bottom, or <strong>listening to the last TTS segment</strong> (finishing it by ear counts too). A site's index ticks the ones you've finished and shows "12 / 68 read"; each card on the hub landing carries a count as well.</p>
-<p>"Listening counts" came with a constraint: <code>i18n-tts.js</code> is a <strong>per-repo copy, and the versions have drifted</strong> — the injection layer spreads a script, not one shared instance — so changing it would mean touching thirty-odd repos. Instead of patching it, the read marker <strong>observes the progress readout it already maintains</strong> ("current segment / total") and calls it finished on the last one. Same craft as the iOS gotcha at the top of this section: <strong>when you can't change a thing, read its state from outside.</strong></p>
+<p>"Listening counts" came with a constraint: when I built it, <code>i18n-tts.js</code> was still a <strong>per-repo copy, and the versions had drifted</strong>, so changing it would have meant touching thirty-odd repos. Instead of patching it, the read marker <strong>observes the progress readout it already maintains</strong> ("current segment / total") and calls it finished on the last one. Same craft as the iOS gotcha at the top of this section: <strong>when you can't change a thing, read its state from outside.</strong> (Every repo has since switched to the one copy the hub hosts, so the player overhaul below changed a single file.)</p>
 <p>Last came the offline entry point. The service worker used to fall back to the hub landing for any uncached page — but the landing lists 30 sites as <strong>cards</strong>, and those sites' index pages had never been cached, so every link bounced back to the same landing and <strong>none of the downloaded articles could be reached at all</strong>. It now falls back to <code>/offline.html</code>, an "offline library" that <strong>reads the Cache API directly</strong> and lists what this device actually holds, with titles parsed out of the cached HTML on the spot (offline, you can't go ask for them again) and a flag for which pieces carry audio. Downloading a whole site now also caches that site's index, so a downloaded site keeps its own navigation.</p>
 <p>Downloading itself got sanded down over three rounds of real use, each a different face of the same lesson: <strong>state has to live somewhere that outlives the page</strong>. Round one — a finished site showed ✓, then came back as ⤓ after a reload, because the button started from nothing every time and <strong>never asked what the cache already held</strong>; completing a site now writes a marker, and a later load restores from one scan. Round two — a download interrupted by navigating away didn't continue, because the loop runs in the page's JS and <strong>dies with the page</strong>; a run now also writes a "downloading" marker, and returning to the landing picks it up, skipping whatever is already stored. Round three wasn't a bug but a design mistake: one button meant both download and delete, so the same spot did opposite things depending on state. It's now <strong>two buttons, ⤓ and 🗑, each doing exactly one thing</strong>, with the bin appearing only when there's something to remove.</p>
 <p>Deleting is easier to get half-right than it looks: drop only the HTML and the bulk of the space — the audio — stays. So a delete <strong>reads the cached HTML back to find which segments that piece referenced</strong> and clears them too, matched by filename so it covers both the old same-origin layout and the post-R2 URLs. (I paid tuition here as well: while splitting the buttons I deleted the two removal functions along with the old code, so the bin just sat at "…" forever — <strong>another silent failure</strong>.)</p>
+
+<h3>From read-aloud to a real player: locked-screen listening</h3>
+<p>Once it was in daily use, the most common way to "read" was not sitting and looking but <strong>listening with the phone locked in a pocket</strong>. The first implementation fell apart almost completely there, and fixing it took more work than building it:</p>
+<ul>
+<li><strong>Playback died at section boundaries once the screen locked.</strong> Each segment used to get a fresh <code>new Audio()</code>, but iOS only lets the element a tap started keep making sound; with the screen locked the next segment's new element was refused, and the Web Speech fallback is silent when locked too. Now the whole session uses <strong>one Audio element</strong> and swaps its <code>src</code> per segment. Media Session puts the title and section on the lock screen, with play/pause, previous/next segment and seek.</li>
+<li><strong>Downloaded articles were silent on iPhone.</strong> Safari reads media only in byte ranges and rejected the whole-file 200 the service worker served from cache. A downloaded mp3 now answers Range requests with a 206 slice.</li>
+<li><strong>Every segment boundary waited on the network.</strong> Warming the HTTP cache with <code>fetch()</code> did nothing on iPhone: Safari's media loader takes its own path and does not reliably reuse it. Segments are now downloaded whole into memory in priority order and played from <code>blob:</code> URLs: the first two on page open, three ahead while playing, and the opening of the next article near the end. A failed blob segment is retried from the network instead of dropping to the robot voice.</li>
+<li><strong>It stopped after one article.</strong> Now it continues with the next one in the repo index, <strong>inside the same page</strong>, with no navigation, which is the only way it keeps going while locked. A later fix made the text on screen follow too, so unlocking doesn't show you the previous article.</li>
+</ul>
+<p>Auto-continue spun off a small script, <code>next-article.js</code>: a "Next" link at the bottom of every article, in the same index order the player uses. It is spread by the injection layer too, and skips hub and repo indexes, one-file-many-pieces pages like <code>debate.html?d=</code>, and the last piece in each series.</p>
 
 <h3>Multi-user accounts: cashing in the foundation §6 buried</h3>
 <p>Once notes need to cross devices — and let different people keep their own — you need real accounts. And this is exactly the prophecy buried at the end of §6: "<strong>'email → verify' is the foundation of passwordless login; issue a session token later and there's no schema redo</strong>." Now it's cashed in: still the <strong>same Worker, same D1</strong>, just two more tables (<code>users</code> / <code>sessions</code>) and a set of <code>POST /auth-*</code> endpoints.</p>
@@ -312,6 +327,17 @@ BigCat's Learning Hub is a family of static sites I built for my own learning: m
 <li>Both tightened <strong>writes only, never reads</strong>: comment threads and tallies stay public to everyone — the barrier is on participating, not on reading.</li>
 </ul>
 <p>The cost, honestly recorded: <strong>the participation bar did go up</strong> — a passing reader now has to sign up to leave a line. For a site built for my own learning and published as a side effect, I'd rather have a few traceable real comments than many anonymous ones of unknown provenance. And the reason this step was so cheap — <strong>one column, two endpoints, not a single existing table touched</strong> — is entirely that early double opt-in decision. <strong>The value of a seam you left open is only settled the day you use it.</strong></p>
+
+<h3>Random 10: from "read it" to "remember it"</h3>
+<p>Read markers answer "where was I", but not "how much of what I read is still there". With the sites past a thousand articles, the bottleneck is no longer output but how fast I absorb it. So signed-in readers now get <code>/quiz.html</code>: <strong>ten random multiple-choice questions, and another round if you want one</strong>, drawn only from <strong>articles you marked as read</strong>.</p>
+<p>The shape is deliberately restrained: <strong>no notifications, no quiz at the end of articles, no spaced-repetition schedule</strong>. Come when you want to test yourself, leave when you're done. The draw rules are few: a question you last answered correctly doesn't come back; each round mixes in at most three old misses, then favours questions you haven't seen; if your read articles can't fill ten, you get fewer and are told why. Answers live in a new table in the same D1, behind two more endpoints on the same Worker.</p>
+<p>The hard part is <strong>whether the questions can be trusted</strong>. A question with an ambiguous answer is worse than no question: it makes you doubt what you actually understood. So there is exactly one way into the bank, and it is a hard gate:</p>
+<ul>
+<li><strong>Blind check</strong>: after one agent writes the questions, a second agent answers them <strong>without seeing the key</strong>, from the article text alone. If it isn't sure, or the text supports more than one option, it must answer "can't tell" rather than guess. Only questions where the two agree go into the bank; the rest are dropped.</li>
+<li><strong>Build gate</strong>: rejects the question writer's tell where the correct answer is always the longest or shortest option, and requires an English version of every question.</li>
+<li><strong>Debate questions ask about the conclusion</strong>: the first roundtable questions were mostly "what did X say", which tests names, not understanding. Now the writer sees the three closing summaries first, with the posts as background, and the build rejects any debate question whose stem or options name a participant.</li>
+</ul>
+<p>A cloud routine fills the bank daily: articles I've read first, then articles other readers have read, then the rest. By the end of November it covers 352 articles with 1,045 questions. It is another case of a soft constraint with a hard guard: the prompt gives the writer a framework for judgement, and a script decides what gets in.</p>
 
 <h2>8. Two sites that break the standard template: Thinking Hub and Deep Research</h2>
 <p>Everything above describes the standard content site — "a human sets the topic, the routine writes a page." Two sites don't follow that template; they're more complex, and they best show how far this architecture can stretch.</p>
@@ -335,7 +361,7 @@ BigCat's Learning Hub is a family of static sites I built for my own learning: m
 <p>The pause operation has two safety interlocks, both paid for with real mistakes:</p>
 <ol>
 <li>Before pausing, <code>get</code> the trigger and confirm that the repo it mounts really is the one being retired — protection against a trigger ID mapped to the wrong site;</li>
-<li>The update body sends <strong>only <code>{"enabled": false}</code></strong>, because this API's update replaces job_config wholesale rather than merging — sending a partial job_config would wipe out the prompt, the mounted repo, and the model configuration.</li>
+<li>The update body sends <strong>only <code>{"enabled": false}</code></strong>, because this API's update replaces job_config wholesale rather than merging — sending a partial job_config would wipe out the prompt, the mounted repo, and the model configuration. A controlled experiment later pinned down the exact semantics: the replacement happens at the <code>job_config</code> level, with no deep merge. So even "just change the model" means reading the whole job_config, changing one field and writing all of it back; send only the model field and the prompt, tool allowlist and mounted repo are wiped with it.</li>
 </ol>
 
 <h3>The deploy watchdog</h3>
@@ -359,15 +385,34 @@ BigCat's Learning Hub is a family of static sites I built for my own learning: m
 <li>New routines run a small validated batch before scaling up (especially TTS baking — one structural mistake burns a whole month of Azure quota)</li>
 </ul>
 
+<h3>Failures under a green light: three silent ones</h3>
+<p>The most expensive lessons of these months all looked the same: <strong>every layer reported success, and nothing reached the reader</strong>.</p>
+<ol>
+<li><strong>A missing secret is an empty string, not "absent".</strong> For a while thinker-arena had no Azure key or region configured. GitHub injects a missing secret as an empty string, so the endpoint became <code>https://.tts.speech.microsoft.com/…</code> and the error surfaced ten stack frames from its cause. The workflow printed <code>FAILED</code> and exited 0, CI stayed green, and new debates were published for days without a second of audio. The fix: exit 1 and name the variable when one is missing, and turn the whole job red if any debate fails to bake.</li>
+<li><strong>A gate aimed at the wrong kind of file.</strong> The "no hard-coded shared scripts" rule in <code>publish.sh</code> checked every file being published. But those script tags are exactly what the injection Action commits back, so <strong>any routine that edits an already-published page hits the gate 100% of the time</strong>. Daily routines only write new pages and never tripped it; the monthly "revisit" routine, whose whole job is updating old pages, could structurally never publish: in September and October it finished its updates, which then sat stranded on a branch. The fix was one line: check only the pages written in this run, the same way other gates in the same script already did. The lesson: <strong>a gate should first ask which kind of file its rule holds for</strong>. In the same repo, a routine that only writes new pages and one that only edits old ones need opposite things from it.</li>
+<li><strong>fetch failed, and ff-only succeeded anyway.</strong> The cap guard runs <code>git fetch</code> and then <code>merge --ff-only</code> every day to keep the local mirrors current. When the GitHub credential expired, every fetch failed, and ff-only against a <strong>long-stale origin/main</strong> still returned success. The guard reported all clear while the data had frozen. Freshness can't be judged from ff's return code, or from the mtime of <code>FETCH_HEAD</code> (a failed fetch touches it too): check fetch's own exit code, or read the timestamps in <code>git reflog show origin/main</code>.</li>
+</ol>
+<p>What the three share: <strong>a fallback made a failure look like normal</strong>. So verification can't stop at "the command succeeded". It has to reach what the reader actually sees: is the live page updated, does the audio actually play, is the data from today.</p>
+
+<h3>From controlling output to controlling quality</h3>
+<p>In November some scheduled-task capacity freed up. I didn't spend it on more output; I added audits that <strong>only report and never edit</strong>. The paused daily sites were waiting on how fast I review roadmaps, not on capacity; output was already more than enough, and the spare capacity was better spent on whether what's published can be trusted.</p>
+<ul>
+<li><strong>Citation audit</strong> (monthly): every outbound link is first checked with deterministic APIs (Crossref, arXiv, Wikipedia, YouTube oEmbed, HTTP status), and only the suspicious ones go to a model to judge whether they're fabricated, misattributed or just dead. The first run covered 40 sites and 6,698 links and flagged 83; confirmed real problems included a wrong DOI, a citation linking to a different paper, and 35 Wikipedia articles that don't exist.</li>
+<li><strong>Freshness revisit</strong> (monthly): rotates through the fast-moving sites (AI/ML, Super Individual, System Design), at most 12 pages a round, looking for claims that industry changes have made stale.</li>
+<li><strong>Orphan audio cleanup</strong> (weekly): the bake only creates and never cleans up; change a heading and its hash changes, leaving the old mp3 in the bucket forever. The cleanup deletes only objects that already have a copy in the local backup, so every deletion can be undone by re-uploading.</li>
+</ul>
+<p>Around the same time the weekly automatic deep-research run was paused; it now only takes topics I name. The random quiz in §7 is a step in the same direction: the system's centre of gravity moved from "write more" to "write it right, and make sure what's written is actually absorbed".</p>
+
 <h2>10. Design principles that emerged</h2>
 <div class="principle"><b>Static first, with one small backend.</b> On the content side: no database, no server, no build framework — HTML is the artifact, git is the CMS, GitHub Pages is the CDN, and search (Pagefind) and TTS (pre-baked mp3s) solve traditionally "needs a backend" problems with static answers. The only genuinely stateful piece — subscribe / comment / vote — is confined to one Cloudflare Worker + D1, entirely on the free tier. Static-first isn't dogma; it's keeping the backend's footprint as small as possible.</div>
-<div class="principle"><b>The filesystem is the state.</b> Topic progress = the output of <code>ls</code>; the publishing record = commit messages; completion status = parsed from commits. There is no independently maintained state store anywhere — so nothing can drift out of sync with reality.</div>
+<div class="principle"><b>The filesystem is the state.</b> Topic progress = the output of <code>ls</code>; the publishing record = commit messages; completion status = whether the page is in the file listing. There is no independently maintained state store anywhere — so nothing can drift out of sync with reality.</div>
 <div class="principle"><b>Every step is idempotent.</b> A re-fired routine won't rewrite existing pages (the file already exists); a re-run TTS bake won't double-bill (hash hit); a re-run injection won't stack tags (only adds what's missing). For unattended systems, retries are the norm — idempotency is a precondition, not an optimization.</div>
 <div class="principle"><b>Separate generation from validation.</b> Never assume LLM output is correct; publish.sh backstops it with the dumbest possible bash checks. The smarter the generator, the dumber and more deterministic the validator should be.</div>
 <div class="principle"><b>The human guards exactly one entrance.</b> All my recurring effort converges on TOPICS.md and cap decisions; everything else derives from them. The AI expanding its own mandate (extending the roadmap) is mechanically forbidden — it can only file a request.</div>
-<div class="principle"><b>Convention over protocol.</b> The <code>Add #N</code> commit format, the <code>{slug}-day{N}.html</code> naming, the one-line <code>.maxchars</code> file — components talk through these humble conventions. There isn't a JSON schema anywhere, yet every convention has at least two consumers.</div>
+<div class="principle"><b>Convention over protocol.</b> The <code>Add #N</code> commit format, the <code>{slug}-day{N}.html</code> naming, the one-line <code>.maxchars</code> file — components talk through these humble conventions. There isn't a JSON schema anywhere, yet every convention has at least two consumers. But a convention makes a good fast path and a poor source of truth: completion detection once trusted only <code>Add #N</code>, and a single hand-made commit blinded it (§5).</div>
 <div class="principle"><b>Capabilities grow in the injection layer, not the content repos.</b> Offline, highlight notes, accounts — all these "app-ification" capabilities hang off the single script spread over the whole site; not one line changed in any of the 30-plus content repos. To add a new capability to every site you change one shared JS file, not 30 repos.</div>
 <div class="principle"><b>Lay foundations for the future without over-building for it.</b> Subscription was deliberately made "email → verify" — not because login was needed then, but to lay the foundation; when the account system was actually needed, the same Worker + D1 extended straight onto it with no rewrite. Reserve the seams, but don't build the floors early.</div>
+<div class="principle"><b>A green light proves nothing; verify at the end of the line.</b> Exit 0, a green CI run, a successful ff-only: each says only that the process raised no error, not that the result arrived. In an unattended system the dangerous failures are not the ones that raise errors but the ones a fallback dresses up as normal (§9). Every fallback needs a matching check at the point where the reader is.</div>
 <div class="principle"><b>Graduate when it's time.</b> Every site has a cap; when it's reached, the routine auto-pauses and the badge flips to Completed. This system serves my own learning — a finished field deserves closure, not hostage-taking by "consistent output."</div>
 
 <h2>11. Cost</h2>
@@ -375,12 +420,12 @@ BigCat's Learning Hub is a family of static sites I built for my own learning: m
 <li>GitHub Pages / Actions: within the free tier</li>
 <li>Content generation: cloud routines included in a claude.ai subscription, no extra API bills</li>
 <li>Azure Speech: free tier (F0)</li>
-<li>Audio storage: Cloudflare R2, 10 GB free tier — about 8.4 GB used, the one resource in this system visibly approaching its ceiling</li>
+<li>Audio storage: Cloudflare R2. When this post was first written it used 8.4 GB, inside the 10 GB free tier; four months later the bucket holds about 39,000 segments and 21 GB, and the overage at $0.015 per GB-month comes to <strong>about $0.17 a month</strong>. It is the only resource in the system that actually costs money, and the weekly orphan cleanup (§9) slows its growth</li>
 <li>Interaction backend: Cloudflare Worker + D1, within the free tier</li>
 <li>Search index storage and serving: Cloudflare R2 + Worker, within the free tier (and the hub repo stops growing by 46 MB a night)</li>
 <li>Ask: AI Search is free during beta; inference runs on the Workers AI free tier (10,000 neurons/day ≈ 350 questions)</li>
 <li>Email sending: Resend free tier (3,000/month)</li>
-<li>My time: curating 20+ TOPICS.md files, plus the occasional glance at monthly suggestions and inspection reports</li>
+<li>My time: curating 30-plus TOPICS.md files, plus the occasional glance at monthly suggestions and inspection reports</li>
 </ul>
 <p>One person's attention is the most expensive resource in this system. The design goal of the pipeline was never "full automation" for its own sake — it was to free my attention from production and operations and spend all of it on the only thing worth spending it on: <strong>deciding what to learn next.</strong></p>
 

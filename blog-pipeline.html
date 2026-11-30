@@ -45,11 +45,11 @@ footer a{color:#7b61ff}
 <header>
   <div class="kicker">// Engineering Notes</div>
   <h1>一个人 + 一支 Agent 车队：<br>这个 Hub 是怎么搭起来的</h1>
-  <div class="meta">BigCat · 2026-07 · 技术博客</div>
+  <div class="meta">BigCat · 2026-07 初稿 · 2026-11 更新 · 技术博客</div>
 </header>
 
 <div class="lede">
-BigCat's Learning Hub 是我为自己学习而建的一组静态站：思维模型、AI/ML、System Design、论文精读、哲学、佛学、育儿、投资……三十来个主题，每个是一个独立的 GitHub Pages 仓库。它们每天自动更新、中英双语、带全站搜索、登录-free 评论、邮件订阅/投票和语音朗读，还能装成手机 App、离线看能离线听、划线做笔记——而日常运营几乎不需要我动手。这篇文章讲整条 pipeline 是怎么搭起来的。
+BigCat's Learning Hub 是我为自己学习而建的一组静态站：思维模型、AI/ML、System Design、论文精读、哲学、佛学、育儿、投资……三十来个主题，每个是一个独立的 GitHub Pages 仓库。它们每天自动更新、中英双语、带全站搜索、登录-free 评论、邮件订阅/投票和语音朗读，还能装成手机 App、离线看能离线听、锁屏连播、划线做笔记、读完随机抽题自测——而日常运营几乎不需要我动手。这篇文章讲整条 pipeline 是怎么搭起来的。
 </div>
 
 <h2>0. 先看它长什么样</h2>
@@ -58,7 +58,7 @@ BigCat's Learning Hub 是我为自己学习而建的一组静态站：思维模�
 <li><strong>每个主题站</strong>是一个独立 repo：<code>ai-ml</code>、<code>mental-models</code>、<code>system-design</code>、<code>cs-papers-deepread</code>……每天（或隔天/每周）新增一页深度内容，中文页 + 英文页各一个独立 HTML。</li>
 <li><strong>全站基础设施</strong>：Pagefind 静态搜索（按 <code>/</code> 呼出）、登录-free 评论、邮件订阅与投票、图片 lightbox、双语切换 + TTS 朗读——全部由共享 JS 提供，内容页自己一行都不用写。</li>
 <li><strong>可以装成 App</strong>：整个 Hub 是个 PWA，「添加到主屏幕」后全屏运行；点篇文章「⤓ 离线」，它连同语音就存到本地，飞机上也能看能听；选中任意文字能划线做笔记、写批注，笔记按主题站归类、跨设备同步，人人可注册自己的账号。</li>
-<li><strong>托管成本为零</strong>：全部 GitHub Pages + GitHub Actions 免费额度，唯一的外部服务是 Azure Speech 免费层（TTS）。</li>
+<li><strong>托管成本接近零</strong>：GitHub Pages / Actions、Cloudflare（Worker、D1、R2）、Azure Speech、Resend 都在免费额度内，唯一超出的是 R2 里的音频存储，每月约 0.17 美元（见 §11）。</li>
 </ul>
 <p>核心思路一句话：<strong>我只维护每个站的路线图（TOPICS.md），内容生产、发布、加工、聚合、巡检全部交给自动化——其中「写内容」这一步交给云端定时运行的 Claude agent。</strong></p>
 
@@ -78,7 +78,7 @@ BigCat's Learning Hub 是我为自己学习而建的一组静态站：思维模�
 <line x1="204" y1="68" x2="204" y2="94" stroke="#6a7080" stroke-width="1.4" marker-end="url(#ah)"/>
 
 <rect x="36" y="94" width="336" height="76" rx="10" fill="rgba(255,255,255,0.04)" stroke="#7b61ff" stroke-width="1.6"/>
-<text x="204" y="118" text-anchor="middle" fill="#fff" font-size="14.5" font-weight="700">生成层 · 云端 Claude routine ×20</text>
+<text x="204" y="118" text-anchor="middle" fill="#fff" font-size="14.5" font-weight="700">生成层 · 云端 Claude routine ×30+</text>
 <text x="204" y="139" text-anchor="middle" fill="#9aa2b8" font-size="11">cron 错峰 → 挂载 repo → 按 CLAUDE.md 写作</text>
 <text x="204" y="157" text-anchor="middle" fill="#9aa2b8" font-size="11">选题(文件系统幂等) → zh+en 页 → publish.sh</text>
 
@@ -86,7 +86,7 @@ BigCat's Learning Hub 是我为自己学习而建的一组静态站：思维模�
 <text x="212" y="187" fill="#7b61ff" font-size="10.5" font-style="italic">git push</text>
 
 <rect x="36" y="196" width="336" height="76" rx="10" fill="rgba(255,255,255,0.04)" stroke="#00d4ff" stroke-width="1.6"/>
-<text x="204" y="220" text-anchor="middle" fill="#fff" font-size="14.5" font-weight="700">仓库层 · 20+ 内容 repo（GitHub Pages）</text>
+<text x="204" y="220" text-anchor="middle" fill="#fff" font-size="14.5" font-weight="700">仓库层 · 30+ 内容 repo（GitHub Pages）</text>
 <text x="204" y="241" text-anchor="middle" fill="#9aa2b8" font-size="11">TOPICS.md · CLAUDE.md · .maxchars</text>
 <text x="204" y="259" text-anchor="middle" fill="#9aa2b8" font-size="11">publish.sh 发布闸门（8 项校验）</text>
 
@@ -167,14 +167,14 @@ BigCat's Learning Hub 是我为自己学习而建的一组静态站：思维模�
 <li>TOPICS.md 未被修改</li>
 <li>全过 → 自动 <code>git add/commit/push</code>，commit message 统一为 <code>Add #N: 标题</code></li>
 </ul>
-<p>最后这个格式约定不是小事——<strong>commit message 本身成了机器可读的发布记录</strong>，下游的完结检测、hub 徽章都靠解析它工作。</p>
+<p>最后这个格式约定不是小事——<strong>commit message 本身成了机器可读的发布记录</strong>，hub 首页的「最近更新」日期就靠解析它走快速路径。它一度还承担过完结检测，后来证明这个用法太脆，被换掉了（见 §5）。</p>
 
 <h2>3. 生成引擎：云端 Claude routine</h2>
-<p>内容生产由 claude.ai 的云端定时任务（scheduled agent / routine）完成，目前有 24 个内容 trigger。每个 trigger 的 job 结构：</p>
+<p>内容生产由 claude.ai 的云端定时任务（scheduled agent / routine）完成，封顶守卫的名单里目前有 37 个内容 trigger。每个 trigger 的 job 结构：</p>
 <ul>
 <li><strong>cron 表达式</strong>：所有 routine 在每天 10:00–16:00 UTC 之间以约 15 分钟为间隔错峰排开，避免同时跑</li>
 <li><strong>挂载仓库</strong>：工作目录直接挂载对应的 GitHub repo，agent 可以 ls、读旧页面、git push</li>
-<li><strong>模型</strong>：Opus 档——内容深度是这个系统的立身之本，不在这里省</li>
+<li><strong>模型</strong>：Opus 档——内容深度是这个系统的立身之本，不在这里省。注意模型是<strong>创建 routine 时抄进 job_config 冻结的</strong>，不跟随任何全局设置，新模型出来不会自动升级；想换只能逐个改（改法有坑，见 §9）</li>
 <li><strong>工具白名单</strong>：<code>Bash / Read / Write / Edit / Glob / Grep / WebSearch / WebFetch / PushNotification</code>，够用即止</li>
 <li><strong>一段 prompt</strong>：完整描述从选题到发布的闭环</li>
 </ul>
@@ -187,7 +187,7 @@ BigCat's Learning Hub 是我为自己学习而建的一组静态站：思维模�
 <li><strong>通知</strong>：PushNotification 推一句「已更新 + 一句核心 + 链接」到我手机。</li>
 </ol>
 <p>Prompt 最后一句是「务必自主完成、不等任何确认」——云端 routine 没有人在场，任何一步等确认就是死锁。</p>
-<p>除了 20 个内容 routine，还有两个<strong>元 routine</strong>：</p>
+<p>除了内容 routine，还有两个<strong>元 routine</strong>：</p>
 <ul>
 <li><strong>月度前沿刷新</strong>：每月 1 号检查快速演进领域（AI/ML、agent 工程）的 roadmap 是否落后于最新进展，WebSearch 核实后把建议写进 hub 仓的 <code>ROADMAP-SUGGESTIONS.md</code>——<strong>只建议，绝不直接改任何 TOPICS.md</strong>。经典领域（哲学、佛学、数学）默认「本月无新增」。建议也必须先搜索验证来源真实存在，宁缺勿滥。</li>
 <li><strong>Cross-reference 同步</strong>：定期在 ai-ml（学术概念）和 super-individual（工程实战）两个站之间交叉引用、防止重复覆盖。</li>
@@ -198,7 +198,7 @@ BigCat's Learning Hub 是我为自己学习而建的一组静态站：思维模�
 
 <h3>共享 JS 注入（所有仓）</h3>
 <p>评论区、搜索、双语 TTS、导航按钮、lightbox 这五个能力由 hub 仓托管的共享脚本提供（<code>comments.js</code>、<code>search.js</code>、<code>i18n-tts.js</code>、<code>index-button.js</code>、<code>lightbox.js</code>）。内容页<strong>不允许</strong>硬编码这些 script 标签（publish.sh 会拦），而是 push 后由注入 Action 扫描 HTML、缺哪个补哪个，再以 <code>Auto-inject shared scripts</code> 自动提交。</p>
-<p>为什么注入而不是让 routine 直接写进模板？因为<strong>基础设施要能独立于内容演进</strong>。20 多个仓、几百个页面，如果 script 标签写死在生成模板里，升级一个搜索脚本就要重训 20 个 prompt、重刷几百页。注入制下，共享脚本改一处，全站下一次注入即生效；旧页面也能追溯补齐。</p>
+<p>为什么注入而不是让 routine 直接写进模板？因为<strong>基础设施要能独立于内容演进</strong>。30 多个仓、几千个页面，如果 script 标签写死在生成模板里，升级一个搜索脚本就要改 30 多个 prompt、重刷几千页。注入制下，共享脚本改一处，全站下一次注入即生效；旧页面也能追溯补齐。</p>
 
 <h3>Azure TTS bake（预烘焙音频）</h3>
 <p>中文页的每一节都能点击朗读，音频是预先「烘焙」好的：</p>
@@ -212,16 +212,17 @@ BigCat's Learning Hub 是我为自己学习而建的一组静态站：思维模�
 <p>音频不进 git，而是存在 <strong>Cloudflare R2</strong>（bucket 内按 <code>&lt;仓名&gt;/&lt;语言&gt;/&lt;hash&gt;.mp3</code> 组织），由一个 Worker 伺服。早先音频是提交进仓库、由 Pages 直接伺服的，代价是几 GB 二进制进了 git history，最大的几个站开始逼近 Pages 的 1 GB 限制。迁走之后 <code>audio/</code> 在所有仓里都被 gitignore。</p>
 <p>只有中文烘焙。英文页的朗读走浏览器自带的 Web Speech API——机器音质地不如 Azure，但英文的合成质量差距远比中文小，不值得为它花掉配额和存储。</p>
 
-<h2>5. 聚合层：Hub 怎么知道下面 20 个仓的动静</h2>
+<h2>5. 聚合层：Hub 怎么知道下面 30 多个仓的动静</h2>
 <p>Hub 仓自己也是全自动的，两个每日 Action。</p>
 
 <h3>refresh-hub.yml —— 首页重渲染</h3>
 <p>跑 <code>generate_hub.py</code>。这个脚本是典型的「单一数据源渲染双语」：卡片元数据（标题、双语简介、配色、分区）是脚本里一个 CARDS 数组，中文页和英文页从同一数组渲染，不存在两份要同步的 HTML。</p>
 <p>动态部分靠 GitHub REST API：</p>
 <ul>
-<li>对每个 repo 拉最近 50 条 commit，找到<strong>最近一次真正新增内容页</strong>的提交（按文件名正则匹配 <code>-dayN/-weekN/-readN.html</code>），把日期渲染到卡片上——所以徽章日期反映的是「最近更新了内容」，而不是被 bot 的注入提交污染的「最近有 commit」。</li>
-<li><strong>完结检测</strong>：不设静态封顶表——脚本直接读每个仓的 <code>TOPICS.md</code> 取最大编号（<code>roadmap_max</code>），再从 commit message 解析已发布 <code>Add #N</code> 的最大值，两者追平就把日期换成「✓ 已完结」徽章。<strong>所以封顶是浮动的</strong>：往 TOPICS 补几行新主题，徽章自动消失。这就是前面说的 commit message 格式约定的下游收益——完结状态不需要任何人标记，每个站自己「宣布」毕业。</li>
+<li>对每个 repo 拉最近 50 条 commit，找到<strong>最近一次真正新增内容页</strong>的提交（按文件名正则匹配 <code>-dayN/-weekN/-readN.html</code>），把日期渲染到卡片上——所以徽章日期反映的是「最近更新了内容」，而不是被 bot 的注入提交污染的「最近有 commit」。早期每条 commit 都要再请求一次详情、看它改了哪些文件，仓一多整个脚本要跑 15 分钟；后来先认 <code>Add #N</code> 格式的 commit message、零次详情请求，认不出来才有上限地回退，再加上 8 路并发拉仓，降到 20 秒。</li>
+<li><strong>完结检测</strong>：不设静态封顶表——脚本直接读每个仓的 <code>TOPICS.md</code> 取最大编号，再看仓里<strong>实际发布了哪些页面</strong>，追平就把日期换成「✓ 已完结」徽章。<strong>所以封顶是浮动的</strong>：往 TOPICS 补几行新主题，徽章自动消失，完结状态不需要任何人标记。</li>
 </ul>
+<p>完结检测最早不是这么做的。一开始比的是「最近 50 条 commit message 里最大的 <code>Add #N</code>」，看起来很优雅，直到两种站暴露出问题：leadership 的 Day 73 是手动提交的，commit 格式不对，于是永远不算数；cs-papers 这类按论文 slug 而不是编号排的站，74/74 篇全写完了也永远标不上完结。现在改成读仓的文件列表：编号站要求已发布的最大 N 追上计划的最大 N，slug 站要求每个 slug 都有页面；文件列表拉取失败就打 WARN，不再静默地不显示徽章。<strong>commit message 记录的是过程，文件才是产物本身</strong>——这又回到 §1 那条：只信任下一层的产物，不信任它的过程。</p>
 <p>时间上，这个 Action 排在所有内容 routine 之后约 45 分钟跑，保证当天新页面能反映到首页。</p>
 
 <h3>build-search.yml —— 全站搜索</h3>
@@ -246,6 +247,10 @@ BigCat's Learning Hub 是我为自己学习而建的一组静态站：思维模�
 <p>成本我实测了一遍，因为这是唯一一处按用量计费的东西：<strong>全量重建索引约 13,000 neurons（约 $0.14），一次提问约 28（约 $0.0003）</strong>。免费额度每天 10,000，所以大约是<strong>每天 350 次提问</strong>。两层都是增量的——语料同步只上传 MD5 变了的文件，AI Search 也只嵌入变更文件（实测某次同步只处理了 22 个、另一次 64 个，而不是全量 2690），所以稳态开销是每天新增的那几十篇，不是每 6 小时重来一遍。</p>
 <p>问过的问题连同答案存在浏览器本地，点一下就能回看。<strong>回放完全不走网络</strong>——不消耗额度、不占那 350 次，也顺带避开了「一个公开站点把访客问了什么集中记下来」这个没人要求过的隐私决定。</p>
 <div class="note">这一层的学费集中在「文档说的和实际返回的不一样」：检索结果里 <code>filename</code> 是顶层字段而不是文档写的 <code>metadata.filename</code>，<code>content</code> 是分片数组而不是字符串——照文档写，每条出处链接都会是 undefined 拼出来的。另外，我把 Worker 起了跟 AI Search 实例一样的名字，请求还没进到我的代码就 404（Cloudflare 1042）。以及模型会把内部路径写进答案里给读者看（<code>（corpus/mental-models/energy-attention-day27.md）</code>）——提示词里禁止了，但提示词是请求不是保证，所以服务端还会再剥一遍。</div>
+
+<h3>开一个新站：能力集中在一处，登记却散在七处</h3>
+<p>8 月到 11 月新开了 8 个站（语言学、演化生物学、社会学与人类学、博客精读、演讲精读、诺奖精读、播客精读、AI-native 转型笔记）。每开一个，才发现「新站」在 hub 里不是一处登记，而是七处：首页卡片、搜索的 clone 列表、sitemap、两处 R2 音频白名单（朗读一处、离线下载一处）、笔记列表的站名标签、各仓 Actions secrets 的名册。漏掉任何一处都<strong>不会报错</strong>：漏了搜索列表，那个站就搜不到；漏了白名单，朗读静默退回机器音（博客精读上线时就是这样：卡片、搜索、笔记都登记了，唯独两处音频白名单没加，播放器和离线下载对每段 mp3 都 404）；漏了 secrets，bake 一条音频都不产出，而 CI 照样是绿的（见 §9）。</p>
+<p>这和 §10 那条「能力长在注入层」恰好相反：<strong>能力</strong>可以集中在一处，<strong>登记</strong>却天然分散在每个消费者身边。我的应对分两步。一是新站接入固定成一份清单，按清单逐项登记；二是能让构建失败的地方就让它失败，比如卡片缺配色，hub 构建直接报错，而不是渲染出一张没有颜色的卡。secrets 的补齐也收进了一个脚本，一次把一个仓缺的几个 secret 全部补上。</p>
 
 <h2>6. 互动层：订阅、评论、投票——唯一的一块后端</h2>
 <p>前面五层没有一行服务器代码。但「订阅邮件、留言、投票」这三件事天然要写状态，纯静态做不到。这是整个系统里<strong>唯一一处后端</strong>，我把它压到最小：一个 Cloudflare Worker（<code>worker.js</code>）+ 一个 D1（SQLite）库，全在免费额度内（Worker 每天 10 万请求、D1 每天 500 万行读）。</p>
@@ -291,10 +296,20 @@ BigCat's Learning Hub 是我为自己学习而建的一组静态站：思维模�
 
 <h3>已读标记与离线书架</h3>
 <p>站点多了以后，最烦的不是没内容，而是<strong>忘了自己读到哪</strong>。所以每篇加了一个已读标记：文章末尾一个「标记已读」按钮，同时<strong>两种情况自动标记</strong>——滚到文章底部，或者<strong>把 TTS 听到最后一段</strong>（听完当然也算读完）。仓的文章列表里读过的打 ✓、顶部显示「已读 12 / 68」，Hub 首页每张卡片也带一个已读计数。</p>
-<p>「听完算读完」这条有个约束：<code>i18n-tts.js</code> 是<strong>各仓各自一份、版本还不完全一致</strong>的（注入层铺的是脚本，不是同一个文件实例），改它就得改三十多个仓。所以没有去动它，而是<strong>从外部观测它本来就在维护的那个进度读数</strong>「当前段/总段数」，读到最后一段就算听完。跟第 7 节开头那个 iOS 坑是同一种手艺：<strong>不能改的东西就绕着它读状态。</strong></p>
+<p>「听完算读完」这条有个约束：做它的时候，<code>i18n-tts.js</code> 还是<strong>各仓各自一份、版本也不完全一致</strong>，改它就得改三十多个仓。所以没有去动它，而是<strong>从外部观测它本来就在维护的那个进度读数</strong>「当前段/总段数」，读到最后一段就算听完。跟第 7 节开头那个 iOS 坑是同一种手艺：<strong>不能改的东西就绕着它读状态。</strong>（后来各仓都改成引用 hub 托管的同一份脚本，下面那一轮播放器大改就只改了一处。）</p>
 <p>最后是断网时的入口问题。原本 service worker 找不到页面就回退到 Hub 首页——可首页列的是 30 个站的<strong>卡片</strong>，而那些站的 index 页从没被缓存过，于是每个链接都弹回同一个首页，<strong>下载好的文章反而一个都进不去</strong>。现在回退到一个 <code>/offline.html</code>「离线书架」：它<strong>直接读 Cache API</strong>，列出这台设备真正下载过的东西，标题是从缓存的 HTML 里就地解析出来的（离线当然不能再去请求一次），并标出哪些带语音。整仓下载也顺手把该仓的 index 一起缓存，让下载过的站离线时保有自己的导航。</p>
 <p>下载这件事本身也被真实使用磨过三轮，每一轮都是同一个教训的不同面：<strong>状态要存在能活过页面的地方</strong>。第一轮，整仓下载完成后按钮显示 ✓，重开一次却变回 ⤓——因为按钮每次加载都从零开始，<strong>从不问缓存里已经有什么</strong>；改成完成时往缓存写一个标记，加载时扫一遍还原。第二轮，下载到一半切走再回来不会继续——下载循环跑在页面的 JS 里，<strong>页面一卸载它就死了</strong>；于是开始下载时也写一个「正在下载」标记，回到首页看见它就接着下，已下好的直接跳过。第三轮不是 bug 而是设计错误：那一个按钮既是下载又是删除，同一个位置在不同状态下点下去会发生相反的事——现在拆成<strong>⤓ 和 🗑 两个各自只做一件事的按钮</strong>，后者只在有东西可删时才出现。</p>
 <p>删除也比想象中容易做漏：只删 HTML 的话，占空间的大头（语音）会全留下来。所以删除时会<strong>从缓存的 HTML 里反查这一篇引用了哪些语音段落</strong>再一并清掉——按文件名匹配，于是同时覆盖旧的同源路径和迁到 R2 之后的地址。（这一段我自己也交了学费：改按钮时顺手删掉了两个删除函数，点下去就永远停在「…」——<strong>又是一次静默失败</strong>。）</p>
+
+<h3>朗读变成播放器：锁屏连播</h3>
+<p>真用起来以后，朗读最常见的场景不是坐着看，而是<strong>锁着屏、揣在兜里听</strong>。最初的实现在这个场景下几乎全挂，修它花的力气比做它还多：</p>
+<ul>
+<li><strong>锁屏后在段落交界处断掉</strong>。最初每段新建一个 <code>new Audio()</code>，而 iOS 只允许由一次点击开始出声的那个元素继续播；屏幕一锁，下一段的新元素被拒，Web Speech 兜底在锁屏时也不出声。现在整个会话<strong>只用一个 Audio 元素</strong>，逐段换 <code>src</code>。再接上 Media Session，锁屏界面能看到标题和小节，也能暂停、切段、拖进度。</li>
+<li><strong>下载过的文章在 iPhone 上没有声音</strong>。Safari 读媒体只按 Range 分段读，而 service worker 从缓存里整份回了一个 200，于是被拒。改成对已下载的 mp3 按 Range 回 206 切片。</li>
+<li><strong>段与段之间要等网络</strong>。用 <code>fetch()</code> 预热 HTTP 缓存在 iPhone 上没用：Safari 的媒体加载器走自己的路径、不可靠地复用缓存。现在按优先级把整段下载进内存、从 <code>blob:</code> URL 播放：打开页面先取前两段，播放中保持领先三段，快到结尾时预取下一篇的开头。blob 段播放失败就从网络重试那一段，而不是掉回机器音。</li>
+<li><strong>一篇听完就停</strong>。现在播完自动接仓 index 里的下一篇，<strong>在同一个页面里接</strong>——不跳页，锁屏时才接得上。后来又补了一步：不只是耳朵里换了一篇，屏幕上的正文也换过去，否则解锁后看到的还是上一篇。</li>
+</ul>
+<p>连播顺带催生了一个小脚本 <code>next-article.js</code>：每篇文末一个「下一篇」链接，顺序和连播一样取自仓 index。它也由注入层铺开，跳过 hub 和仓的索引页、<code>debate.html?d=</code> 这种一个文件装多篇的页、以及每个系列的最后一篇。</p>
 
 <h3>多用户账号：把 §6 埋的地基兑现了</h3>
 <p>笔记一旦要跨设备、还要多人各用各的，就必须有真正的账号。而这正是 §6 结尾埋下的那句预言——「<strong>『邮箱 → 验证』正是免密登录的地基，以后签发一个会话 token 即可，数据库不用重构</strong>」——现在把它兑现了：还是<strong>同一个 Worker、同一个 D1</strong>，只多了 <code>users</code> / <code>sessions</code> 两张表和一组 <code>POST /auth-*</code> 端点。</p>
@@ -316,6 +331,17 @@ BigCat's Learning Hub 是我为自己学习而建的一组静态站：思维模�
 <li>两处都只<strong>收紧写入、不动读取</strong>：评论列表和票数对所有人照常公开——门槛加在参与上，不加在阅读上。</li>
 </ul>
 <p>代价也如实记一笔：<strong>参与门槛确实抬高了</strong>，路过的读者想留一句话得先注册。对一个「给自己学习、顺便公开」的站，我认为可追溯的少量真实留言，胜过匿名但真假难辨的多。而这一步之所以能这么轻——<strong>加一个字段、两个端点，没碰任何一张已有表</strong>——完全是因为当初那个 double opt-in 决定。<strong>预留接口的价值，要到用上的那天才结算。</strong></p>
+
+<h3>随机 10 题：从「读过」到「记住」</h3>
+<p>已读标记解决了「读到哪」，但解决不了「读过的还剩多少」。站点写到上千篇以后，真正的瓶颈已经不是产能，而是我吸收的速度。所以登录后多了一个 <code>/quiz.html</code>：<strong>随机 10 道选择题，做完可以再来一轮</strong>，题目只从<strong>你自己标记读过的文章</strong>里出。</p>
+<p>形态上我刻意做得很克制：<strong>不推送、不在文末出题、不做间隔重复排期</strong>——想测的时候来，测完就走。抽题规则也只有几条：最近一次答对的题不再出现；每轮最多夹 3 道以前的错题，其余优先没做过的；读过的文章不够 10 题就少出几道并说明原因。答题记录存在同一个 D1 的一张新表里（又是在既有的 Worker 上加了两个端点）。</p>
+<p>难的是<strong>题本身靠不靠得住</strong>。一道答案有歧义的题，比没有题更糟：它会让你怀疑自己读懂的东西。所以题库的写入只有一条路，而且是一道硬闸门：</p>
+<ul>
+<li><strong>盲答核对</strong>：出题的 agent 写完题，另一个 agent 在<strong>看不到答案</strong>的情况下只读原文作答；不确定、或者原文支持不止一个选项，就必须答「无法判断」而不许猜。两边答案一致的题才收进题库，其余直接丢掉。</li>
+<li><strong>构建闸门</strong>：拦「正确答案总是最长或最短的那个选项」这种出题人的习惯性破绽，也强制每题都有英文版。</li>
+<li><strong>辩论题只问结论</strong>：圆桌辩论最初出的题大多是「某某说了什么」，考的是记人名，不是理解。现在出题时先给 agent 看三段收尾总结、发言只作背景；题干和选项里出现参与者名字的，构建直接拒绝。</li>
+</ul>
+<p>补题由一个云端 routine 每天跑，优先补我读过的文章，再补其他读者读过的，最后补其余。到 11 月底，题库覆盖 352 篇、1045 道题。这又是一次「软约束 + 硬兜底」：出题的提示词只给判断框架，题能不能进库由脚本说了算。</p>
 
 <h2>8. 两个偏离标准模板的站：Thinking Hub 与 Deep Research</h2>
 <p>前面讲的是「人定题、routine 写一页」的标准内容站。有两个站不走这个模板——它们更复杂，也最能说明这套架构能往哪儿伸。</p>
@@ -339,7 +365,7 @@ BigCat's Learning Hub 是我为自己学习而建的一组静态站：思维模�
 <p>停机操作有两道防呆，都是踩坑换来的：</p>
 <ol>
 <li>停之前先 <code>get</code> 该 trigger，确认它挂载的仓确实是要停的那个仓——防止 trigger ID 对错位置，把别的站停了；</li>
-<li>update 请求体<strong>只发 <code>{"enabled": false}</code></strong>。因为这个 API 的 update 对 job_config 是整体替换而非合并——带上不完整的 job_config 会把 prompt、挂载仓、模型配置整个洗掉。</li>
+<li>update 请求体<strong>只发 <code>{"enabled": false}</code></strong>。因为这个 API 的 update 对 job_config 是整体替换而非合并——带上不完整的 job_config 会把 prompt、挂载仓、模型配置整个洗掉。后来做受控实验确认了确切语义：替换发生在 <code>job_config</code> 这一层，不是深合并。所以连「只换一个模型」都得先把整份 job_config 读出来、改一个字段、再整份写回；只发模型字段，prompt、工具白名单、挂载仓会一起被清空。</li>
 </ol>
 
 <h3>部署看门狗</h3>
@@ -363,15 +389,34 @@ BigCat's Learning Hub 是我为自己学习而建的一组静态站：思维模�
 <li>新 routine 上线前先小批量试跑人工验收，再放开批量（TTS bake 尤其如此——结构错一次浪费的是整月 Azure 配额）</li>
 </ul>
 
+<h3>绿灯下的故障：三次静默失败</h3>
+<p>这几个月最贵的教训都长一个样：<strong>每一层都报告成功，东西却没有到用户手里</strong>。</p>
+<ol>
+<li><strong>缺失的 secret 是空字符串，不是「没有」</strong>。thinker-arena 有一阵子没配 Azure 的 key 和 region。GitHub 对缺失的 secret 注入的是空字符串，于是端点拼成了 <code>https://.tts.speech.microsoft.com/…</code>，报错出现在离原因十层栈帧远的地方。workflow 打印一行 <code>FAILED</code> 然后 exit 0，CI 一直是绿的，新辩论连着几天发布时一段音频都没有。修法是缺变量就以 exit 1 失败、并点名是哪个变量，任何一场辩论烘焙失败整个 job 就变红。</li>
+<li><strong>闸门对错了文件类型</strong>。<code>publish.sh</code> 里「不许硬编码共享脚本」那一条，检查的是所有待发布文件。可那些 script 标签正是注入 Action 自己提交回去的，所以<strong>任何修改已发布页的 routine 都会 100% 被拦</strong>。日更只写新页，从来没踩到；每月一次、专门更新旧页的「回访」routine 却在结构上永远发不出去：9 月、10 月两轮都真写完了，更新却滞留在分支上。修法只有一行：这条只检查本轮新写的页，跟同一个脚本里别的闸门已有的写法一致。教训是<strong>闸门要先问「这条规则对哪类文件成立」</strong>：同一个仓里只写新页和只改旧页的两种 routine，对闸门的要求正好相反。</li>
+<li><strong>fetch 失败了，ff-only 照样成功</strong>。封顶守卫每天先 <code>git fetch</code>、再 <code>merge --ff-only</code>，把本地镜像同步到最新。GitHub 凭据过期以后，fetch 全部失败；而 ff-only 对着<strong>早已陈旧的 origin/main</strong> 照样返回成功，于是守卫报告一切正常，数据其实已经冻住了。判断新鲜度不能看 ff 的返回码，也不能看 <code>FETCH_HEAD</code> 的修改时间（失败的 fetch 也会更新它），要么检查 fetch 自己的退出码，要么读 <code>git reflog show origin/main</code> 的时间戳。</li>
+</ol>
+<p>三次的共同点是：<strong>兜底把故障化妆成了正常</strong>。所以验证不能停在「命令成功了」，要走到用户真正看到的终点：线上页面有没有更新，音频是不是真的能播，数据是不是今天的。</p>
+
+<h3>从控产量到控质量</h3>
+<p>11 月定时任务的额度空出来一些。我没有拿它去加产量，而是加了几个<strong>只出报告、不改内容</strong>的审计任务：停着的日更站卡在我审路线图的速度上，不是卡在额度上；产量早就过剩，空出来的额度更该花在已发内容的可信度上。</p>
+<ul>
+<li><strong>引用体检</strong>（每月一次）：先用确定性的 API 核验每一条外链（Crossref、arXiv、Wikipedia、YouTube oEmbed、HTTP 状态码），可疑的再交给模型判它是编造、张冠李戴、还是单纯失效。第一次跑覆盖 40 个站、6698 条外链，可疑 83 条；确认过的真问题有指错的 DOI、链到别的论文的引用、以及 35 个根本不存在的维基条目。</li>
+<li><strong>时效回访</strong>（每月一次）：在 AI/ML、超级个体、System Design 这几个变化快的站之间轮转，每轮最多看 12 页，找因为行业变化而过时的断言。</li>
+<li><strong>孤儿音频清理</strong>（每周一次）：bake 只生成、不清理，改一次标题 hash 就变，旧 mp3 永远留在桶里。清理任务只删本地备份里已经有副本的对象，所以每一次删除都能重新上传恢复。</li>
+</ul>
+<p>同一时期，deep-research 的每周自动调研停了，只做我点名的题。§7 的随机抽题也是这个方向上的一步：系统的重心从「多写」转向「写对、写过的真被吸收」。</p>
+
 <h2>10. 沉淀下来的设计原则</h2>
 <div class="principle"><b>静态优先，后端只留一小块。</b>内容侧没有数据库、没有服务器、没有构建框架：HTML 就是产物，git 就是 CMS，GitHub Pages 就是 CDN，搜索（Pagefind）、TTS（预烘焙 mp3）都用静态方案解决了传统上「需要后端」的功能。唯一非有状态不可的订阅 / 评论 / 投票，收敛到一个 Cloudflare Worker + D1、全在免费额度内——静态优先不是教条，是把后端的面积压到最小。</div>
-<div class="principle"><b>文件系统就是状态。</b>选题进度 = <code>ls</code> 的结果；发布记录 = commit message；完结状态 = 从 commit 解析。没有任何一处需要独立维护的状态存储，所以没有任何一处会和现实脱节。</div>
+<div class="principle"><b>文件系统就是状态。</b>选题进度 = <code>ls</code> 的结果；发布记录 = commit message；完结状态 = 文件列表里那一页在不在。没有任何一处需要独立维护的状态存储，所以没有任何一处会和现实脱节。</div>
 <div class="principle"><b>每一步都幂等。</b>routine 重复触发不会重写已有页面（文件已存在）；TTS 重跑不会重复计费（hash 命中）；注入重跑不会叠加标签（缺才补）。无人值守系统的重试是常态，幂等不是优化而是前提。</div>
 <div class="principle"><b>生成和校验分离。</b>永远不假设 LLM 输出正确，publish.sh 用最笨的 bash 检查兜底。生成端越智能，校验端越要笨而确定。</div>
 <div class="principle"><b>人类只把守一个入口。</b>我的全部日常投入收敛到 TOPICS.md 和封顶决策上，其余一切推导自它。AI 想扩大自己的工作范围（续写路线图）在机制上被禁止，只能申请。</div>
-<div class="principle"><b>约定优于协议。</b><code>Add #N</code> 的 commit 格式、<code>{slug}-day{N}.html</code> 的命名、<code>.maxchars</code> 单行文件——组件之间靠这些朴素约定通信，没有一处 JSON schema，但每处约定都有至少两个消费者。</div>
+<div class="principle"><b>约定优于协议。</b><code>Add #N</code> 的 commit 格式、<code>{slug}-day{N}.html</code> 的命名、<code>.maxchars</code> 单行文件——组件之间靠这些朴素约定通信，没有一处 JSON schema，但每处约定都有至少两个消费者。不过约定只适合做快速路径，不适合做真相源：完结检测曾经只认 <code>Add #N</code>，一次手动提交就让它失明（§5）。</div>
 <div class="principle"><b>能力长在注入层，不改内容仓。</b>离线、划线笔记、账号——这些「App 化」的能力全部挂在那一个铺满全站的注入脚本上，30 多个内容仓一行都没改。想给所有站加一个新能力，改的是一处共享 JS，不是 30 个仓。</div>
 <div class="principle"><b>给未来留地基，而不是为未来过度设计。</b>订阅当初刻意做成「邮箱 → 验证」，不是当时就要登录，而是把地基埋好；等真要账号系统时，同一个 Worker + D1 直接往上接，没有重构。预留接口，但不提前盖楼。</div>
+<div class="principle"><b>绿灯不算数，要验证到终点。</b>exit 0、CI 变绿、ff-only 成功，都只说明过程没报错，不说明结果到了。无人值守系统里最危险的不是会报错的故障，而是被兜底化妆成正常的故障（§9）。每一处兜底都要配一个「在用户终点检查」的手段。</div>
 <div class="principle"><b>该毕业就毕业。</b>每个站有封顶，写完自动停机、打完结徽章。这个系统是为我自己学习服务的，学完一个领域就该收口，而不是被「持续产出」绑架。</div>
 
 <h2>11. 成本</h2>
@@ -379,12 +424,12 @@ BigCat's Learning Hub 是我为自己学习而建的一组静态站：思维模�
 <li>GitHub Pages / Actions：免费额度内</li>
 <li>内容生成：claude.ai 订阅内的云端 routine，无额外 API 费</li>
 <li>Azure Speech：免费层（F0）</li>
-<li>音频存储：Cloudflare R2，免费额度 10 GB——目前用掉约 8.4 GB，是整个系统里唯一一项肉眼可见在逼近上限的资源</li>
+<li>音频存储：Cloudflare R2。7 月写这篇时用了 8.4 GB，还在 10 GB 免费额度内；四个月后桶里约 3.9 万段音频、21 GB，超出部分按每 GB 每月 0.015 美元计，<strong>每月约 0.17 美元</strong>。这是整个系统里唯一一项真正在花钱的资源，每周的孤儿音频清理（§9）让它长得慢一点</li>
 <li>互动后端：Cloudflare Worker + D1，免费额度内</li>
 <li>搜索索引存储与伺服：Cloudflare R2 + Worker，免费额度内（也让 hub 仓不再每晚长 46 MB）</li>
 <li>站内问答：AI Search 公测期免费，推理走 Workers AI 免费额度（每天 10,000 neurons ≈ 350 次提问）</li>
 <li>邮件发送：Resend 免费层（每月 3000 封）</li>
-<li>我的时间：维护 20 多份 TOPICS.md，加上偶尔审一眼月度建议和巡检报告</li>
+<li>我的时间：维护 30 多份 TOPICS.md，加上偶尔审一眼月度建议和巡检报告</li>
 </ul>
 <p>一个人的注意力是这个系统里最贵的资源。整条 pipeline 的设计目标从来不是「全自动」本身，而是把我的注意力从生产和运维里解放出来，全部花在唯一值得花的地方：<strong>决定接下来学什么。</strong></p>
 
