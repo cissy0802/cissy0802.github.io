@@ -1,0 +1,69 @@
+{
+ "page": "/book-recommendations/travel-otherness-book50.html",
+ "title": "Issue 50：旅行与他者 — 我们去看世界，还是只看见了自己的投影 | 好书推荐",
+ "page_en": "/book-recommendations/travel-otherness-book50.en.html",
+ "title_en": "Issue 50: Travel & the Other — do we go to see the world, or only to see our own projection? | Book Picks",
+ "src_hash": "dbccbe701a18",
+ "questions": [
+  {
+   "id": "39db959310",
+   "question": "旅行回来后，想检验自己是真的遇见了「他者」，还是只看见了出发前的投影。按书单导读给出的标准，最有说服力的检验是什么？",
+   "options": [
+    "看自己写下的游记能否让没去过的读者也觉得身临其境",
+    "看自己走过的国家和地区够不够多、停留时间够不够长",
+    "数一数有多少件与预期相反、逼你修正认知的具体事实",
+    "看自己是否像当地人一样住进他们的街区、吃住都和他们相同，而不是住酒店"
+   ],
+   "answer": 2,
+   "explanation": "导读说旅行的深浅不看去了多远，而看预设被现实修正了多少：一件反预期的事实都说不出，多半只看见了自己。住进当地街区是 Kapuściński 的手段，但手段本身不等于预设真的被修正。",
+   "question_en": "Back from a trip, you want to test whether you actually encountered the Other or only saw a projection you brought with you. By the reading list's own criterion, what is the most telling test?",
+   "options_en": [
+    "Check whether your travel writing makes readers who've never been there feel present",
+    "Check whether you covered enough countries and stayed long enough in each",
+    "Count how many concrete facts you can name that contradicted your expectations and forced you to revise them",
+    "Check whether you lived like locals—in their neighborhoods, eating and sleeping as they do rather than in hotels"
+   ],
+   "explanation_en": "The guide says a trip's depth is measured not by distance but by how much reality corrected your assumptions; if you can't name a single fact that ran against expectation, you mostly saw yourself. Living among locals is Kapuściński's method, but the method alone doesn't prove your assumptions were actually revised."
+  },
+  {
+   "id": "7696322245",
+   "question": "Kapuściński 和 Chatwin 都被指出书中有夸张或虚构。书单认为两人对待「真实」的姿态有什么根本不同？",
+   "options": [
+    "Kapuściński 的虚构是被批评者夸大了，Chatwin 的虚构则是当地人亲口证实的",
+    "两人都主张为了让他者变得真实，文学加工是必要且无可争议的",
+    "Kapuściński 坚持新闻的事实准确，Chatwin 只追求文学性，两人的虚构程度相差悬殊",
+    "Kapuściński 用身体逼近真实，Chatwin 坦然承认游记本是再创作"
+   ],
+   "answer": 3,
+   "explanation": "书单把 Kapuściński 定位为用身体逼近真实、一生游走在文学与新闻之间的线上；Chatwin 则模糊游记与小说的界限，坦然承认他者永远经过讲述者重塑。说 Kapuściński 坚持事实准确不对，后世传记正揭出他的夸张与虚构。",
+   "question_en": "Both Kapuściński and Chatwin have been accused of embellishing or inventing scenes. According to the reading list, what fundamentally separates their attitudes toward truth?",
+   "options_en": [
+    "Kapuściński's inventions were exaggerated by critics, whereas Chatwin's were confirmed by the locals themselves",
+    "Both held that literary embellishment is necessary and uncontroversial if the Other is to feel real",
+    "Kapuściński held to journalistic factual accuracy while Chatwin pursued only literary effect, so their degree of invention differs enormously",
+    "Kapuściński sought the Other's reality through his own body; Chatwin openly accepted travel writing as re-creation"
+   ],
+   "explanation_en": "The list casts Kapuściński as approaching truth through bodily immersion while walking a lifelong line between literature and reportage; Chatwin blurred travelogue and fiction and frankly admitted the Other is always reshaped by the teller. Saying Kapuściński held to factual accuracy is wrong—later biography exposed his exaggerations and inventions."
+  },
+  {
+   "id": "74364600b1",
+   "question": "《大唐西域记》对佛教圣迹、佛塔、僧团数目记得极详，对与信仰无关的世俗生活相对简略。书单从中引出的教训是什么？",
+   "options": [
+    "玄奘区分亲历与传闻的纪律并不可靠，书中多为二手材料",
+    "再严谨的记录，也经过记录者目的与信仰的筛选",
+    "七世纪的印度本身缺乏世俗记录，玄奘只能写宗教部分",
+    "作为外来者，玄奘刻意回避当地政治以免冒犯东道主"
+   ],
+   "answer": 1,
+   "explanation": "书单称这是最该记住的一层：任何「客观」都带着取景框，连严格区分亲践与传闻的玄奘也不例外。这并不否定他的来源纪律，后世考古正是靠他的精确记录找到那烂陀寺遗址。",
+   "question_en": "The Great Tang Records on the Western Regions is meticulous about Buddhist sites, stupas and monastic numbers but comparatively thin on secular life. What lesson does the reading list draw from this?",
+   "options_en": [
+    "Xuanzang's distinction between first-hand and hearsay was unreliable; most of the book is second-hand",
+    "Even the most rigorous record is filtered by the recorder's purpose and faith",
+    "Seventh-century India had no secular records of its own, so Xuanzang could only write about religion",
+    "As an outsider, Xuanzang deliberately avoided local politics so as not to offend his hosts"
+   ],
+   "explanation_en": "The list calls this the layer most worth remembering: every 'objective' account has a frame, and even Xuanzang, who strictly separated what he saw from what he heard, is no exception. That doesn't undercut his source discipline—19th-century archaeologists used his precise records to locate Nalanda."
+  }
+ ]
+}

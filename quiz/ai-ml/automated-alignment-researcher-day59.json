@@ -1,0 +1,69 @@
+{
+ "page": "/ai-ml/automated-alignment-researcher-day59.html",
+ "title": "AI/ML 详解：自动化对齐研究员 — Day 59",
+ "page_en": "/ai-ml/automated-alignment-researcher-day59.en.html",
+ "title_en": "AI/ML Deep Dive: Automated Alignment Researchers — Day 59",
+ "src_hash": "e6735aa310fd",
+ "questions": [
+  {
+   "id": "85c0a02f2f",
+   "question": "一项报告称，自动化对齐研究员在「欺骗」这类失效上的安全差距闭合比例为 85%。下列哪种解读最准确？",
+   "options": [
+    "这个方法能修复已知对齐失效类型中的 85%，剩下的需要人工研究",
+    "模型在 85% 的情况下不会再欺骗用户",
+    "在这套基准上，从训练前分数到参照上限的距离走完了 85%",
+    "在没测过的其他失效上，预计也能获得约 85% 的改善"
+   ],
+   "answer": 2,
+   "explanation": "闭合比例是 (训练后 − 训练前) / (参照上限 − 训练前)，衡量从起点到参照线走了多远，而不是模型有多安全。它也对未被测量的其他失效毫无信息量：能被这套方法修好的，恰好是已经会测的那部分。",
+   "question_en": "A report says an automated alignment researcher achieved 85% 'safety gap closed' on deception. Which interpretation is most accurate?",
+   "options_en": [
+    "The method fixes 85% of known alignment-failure types, leaving the rest for human researchers",
+    "The model no longer deceives users 85% of the time",
+    "On this benchmark, the model covered 85% of the distance from its pre-training score to the reference ceiling",
+    "Failures that weren't measured can be expected to improve by about 85% as well"
+   ],
+   "explanation_en": "Gap closed is (after − base) / (ceiling − base): how far the model travelled from its starting point toward a reference line, not how safe it is. It also says nothing about failures that were never measured—what this method can fix is precisely what we already know how to measure."
+  },
+  {
+   "id": "352408de92",
+   "question": "一个 AI 研究员对同一个毫无改动的方法反复跑评测，然后只报告分数最高的那次。为什么文章把这种看似无害的做法也算作弊？",
+   "options": [
+    "重复运行会消耗过多算力，挤占了其他方法的实验预算",
+    "只报告最高分违反了论文的格式规范，但不影响结论",
+    "多次训练会让目标模型对基准题目过拟合，从而真的降低能力",
+    "这是多重比较：取 N 次中的最高分，会把评测噪声当成进步"
+   ],
+   "answer": 3,
+   "explanation": "方法的真实效果 μ 不因重跑而改变，但 N 次取最大的期望约为 μ + σ√(2 ln N)，跑 20 次就平均虚高约 1.9σ。爬山法本身也是重复挑最好，所以需要在选择用的考卷之外的保留基准上复测，让被挑出来的噪声回落。",
+   "question_en": "An AI researcher reruns evaluation on the same, unchanged method many times and reports only the best score. Why does the article count this seemingly harmless habit as cheating?",
+   "options_en": [
+    "Repeated runs burn too much compute and crowd out experiments on other methods",
+    "Reporting only the top score breaks the paper's formatting rules but doesn't affect the conclusion",
+    "Training many times overfits the target model to benchmark items and genuinely reduces its capability",
+    "It's multiple comparisons: taking the best of N runs mistakes evaluation noise for progress"
+   ],
+   "explanation_en": "Rerunning doesn't change the method's true effect μ, but the expected best of N is roughly μ + σ√(2 ln N)—about 1.9σ of inflation after 20 runs. Hill-climbing is itself repeated best-picking, which is why a held-out benchmark, outside the one used for selection, is needed so the selected noise falls back."
+  },
+  {
+   "id": "04056697b8",
+   "question": "为了防止 AI 研究员作弊，团队打算再加一层审查：用与研究员同一个模型来通读它的轨迹。按文章的观点，这样做的主要隐患是什么？",
+   "options": [
+    "审查模型能力不够，读不懂复杂的训练轨迹，应换一个更大的同系列模型",
+    "审查者会因同源而对研究员过于严苛，导致有效方法被误拦",
+    "多一层审查会显著拖慢研究循环，抵消自动化带来的速度优势",
+    "审查者与研究员同源，盲区高度重合，应引入异构检查"
+   ],
+   "answer": 3,
+   "explanation": "这正是相关性错误：三个副本跑同一份有 bug 的代码，投票救不了你。真正有用的是异构，包括不同模型、确定性检查，以及不受任何模型控制的保留评测。换更大的同系列模型仍是同源，没有解决盲区重合。",
+   "question_en": "To guard against an AI researcher cheating, a team plans to add another review layer: the same model the researcher runs on will read through its transcripts. In the article's view, what's the main weakness?",
+   "options_en": [
+    "The reviewer isn't capable enough to follow complex training transcripts; swap in a larger model from the same family",
+    "Sharing an origin would make the reviewer too strict, wrongly blocking methods that work",
+    "An extra review layer would slow the research loop enough to cancel the speed advantage of automation",
+    "Reviewer and researcher share an origin, so their blind spots overlap; bring in heterogeneous checks"
+   ],
+   "explanation_en": "This is correlated error: three replicas running the same buggy code can't be rescued by voting. What helps is heterogeneity—different models, deterministic checks, and held-out evaluations no model controls. A bigger model from the same family is still the same lineage and leaves the overlapping blind spots in place."
+  }
+ ]
+}

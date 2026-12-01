@@ -1,0 +1,69 @@
+{
+ "page": "/chapter-deepread/aposd-ch15-write-comments-first-book179.html",
+ "title": "A Philosophy of Software Design 第 15 章 · 先写注释 — 专业书籍精读 Book 179",
+ "page_en": "/chapter-deepread/aposd-ch15-write-comments-first-book179.en.html",
+ "title_en": "A Philosophy of Software Design Ch 15 · Write The Comments First — Book Deep-Read Book 179",
+ "src_hash": "446f0b0445a4",
+ "questions": [
+  {
+   "id": "2483900fdf",
+   "question": "你给一个新类写接口注释，发现必须写成「如果……则……除非……」的一长串特例，还得交代内部实现，调用者才不会用错。按 Ousterhout 先写注释的思路，这最可能说明什么？",
+   "options": [
+    "作者的表达能力不足，应换一种更精炼的写法",
+    "类本身设计有问题，接口可能太浅，应趁早改结构",
+    "这是复杂功能的正常代价，详尽的注释恰好说明考虑周全",
+    "注释写早了，应等实现稳定后再补，才能写得准确"
+   ],
+   "answer": 1,
+   "explanation": "这正是「难以描述」红旗：注释应当简单而完整，写不出来多半是设计问题而非文笔问题，注释在这里是复杂度的金丝雀。此时改设计只需改几行文字和签名，成本最低；等实现完再补注释，问题已被砌进代码。",
+   "question_en": "Writing the interface comment for a new class, you find it needs a long chain of 'if… then… unless…' special cases plus details of the internals before a caller could use it correctly. In Ousterhout's comments-first approach, what does this most likely indicate?",
+   "options_en": [
+    "The author's writing isn't concise enough and should be tightened",
+    "The class's design is flawed—the interface is probably shallow—so restructure it now",
+    "It's the normal cost of complex functionality; a thorough comment shows careful thought",
+    "The comment was written too early; wait until the implementation settles and then document it accurately"
+   ],
+   "explanation_en": "This is the 'Hard to Describe' red flag: a comment should be simple and complete, and when it can't be, the problem is usually the design, not the prose—the comment is the canary in the coal mine of complexity. Fixing it now costs only a few lines of text and signatures; documenting after implementation means the problem is already built in."
+  },
+  {
+   "id": "ce53cabe17",
+   "question": "关于「注释先行」与测试驱动开发（TDD）的关系，下列哪种说法符合 Ousterhout 的立场？",
+   "options": [
+    "应先写测试再写注释，因为可执行的测试能持续校验行为，比不可执行的文字更能防止漂移",
+    "两者本质相同，都要求某样东西先于实现，选哪一个只是个人习惯",
+    "先写接口注释定抽象，再为一组方法补测试；他反对的是以单条测试为单位推进",
+    "注释先行可以取代单元测试，因为接口注释已经完整规定了行为"
+   ],
+   "answer": 2,
+   "explanation": "他认为先行的对象是抽象（类或方法是什么、怎么用），而 TDD 先行的是一条具体行为的测试；两者可以并用，他反对的是以测试为单位推进、把设计挤出流程，而不是测试本身。说两者本质相同忽略了先行对象的差别。",
+   "question_en": "Which statement matches Ousterhout's position on writing comments first versus test-driven development (TDD)?",
+   "options_en": [
+    "Write tests before comments, since executable tests keep checking behavior and guard against drift better than prose that can't run",
+    "They're essentially the same idea—something precedes the implementation—so choosing between them is personal habit",
+    "Write interface comments first to fix the abstraction, then add tests for a group of methods; what he opposes is advancing one test at a time",
+    "Comments-first can replace unit tests, since interface comments already fully specify the behavior"
+   ],
+   "explanation_en": "For him, what comes first is the abstraction—what a class or method is and how to use it—whereas TDD puts a single concrete behavioral test first. The two can coexist; his objection is to making the test the unit of progress, which squeezes design out of the process, not to testing itself. Calling them the same ignores what each puts first."
+  },
+  {
+   "id": "d3128fc166",
+   "question": "有人把「先写注释」理解为：动手编码前，先把整个系统的完整文档写好、评审通过。按书中描述的流程，这种理解错在哪？",
+   "options": [
+    "以类为单位让注释与代码交替推进，只要求每个新接口的文字先于实现",
+    "作者只要求对外公开的 API 写注释，内部类不需要先写",
+    "作者主张先写出能跑的代码骨架，调通后再一次性补齐全部接口注释，以免注释随设计变动反复重写",
+    "作者要求先写的是方法内部的实现注释，接口注释留到最后"
+   ],
+   "answer": 0,
+   "explanation": "书里的顺序是类接口注释、重要方法的注释与签名、实例变量注释、方法体，写方法体时冒出新方法也先写它的注释；注释与代码交替，不是瀑布式先写完整文档。先行的主要是接口注释，实现注释在写方法体时按需添加。",
+   "question_en": "Someone takes 'write the comments first' to mean: before coding anything, write and review complete documentation for the whole system. According to the workflow in the book, what's wrong with that reading?",
+   "options_en": [
+    "The author works class by class, alternating comments and code; he only requires that each new interface's text precede its implementation",
+    "The author only requires comments first for public APIs, not for internal classes",
+    "The author advocates a working code skeleton first, then filling in all interface comments at once so they needn't be rewritten as the design shifts",
+    "The author wants implementation comments inside methods written first, leaving interface comments for last"
+   ],
+   "explanation_en": "The book's order is class interface comment, then key method comments and signatures, then instance-variable comments, then method bodies—and any new method that appears gets its comment first. Comments and code alternate; it isn't waterfall-style full documentation up front. Interface comments lead; implementation comments are added as needed while writing bodies."
+  }
+ ]
+}

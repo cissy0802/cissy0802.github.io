@@ -1,0 +1,69 @@
+{
+ "page": "/novel-deepread/name-rose-novel23.html",
+ "title": "玫瑰的名字 — 小说精读 No.23",
+ "page_en": "/novel-deepread/name-rose-novel23.en.html",
+ "title_en": "The Name of the Rose — Novel Deep-Read No.23",
+ "src_hash": "85a4fe695a48",
+ "questions": [
+  {
+   "id": "430b6b13ff",
+   "question": "《玫瑰的名字》里，瞎眼老修士约尔格不惜杀人也要藏住亚里士多德《诗学》第二卷。按精读的分析，他真正害怕的是什么？",
+   "options": [
+    "书里有否定基督神性的异端教义，一旦流传会引发大规模叛教",
+    "书里记录了修道院多年的秘密丑闻，一旦公开他就会失去对图书馆的控制",
+    "笑借「哲学家」的权威合法化，笑掉恐惧，信仰与教会随之瓦解",
+    "普通修士大笑有失体统，会破坏修道院日常的清规戒律"
+   ],
+   "answer": 2,
+   "explanation": "约尔格说农夫酒后大笑不要紧，可若亚里士多德把笑论证成通向真理的技艺，笑就有了合法性；被笑过的东西不再可怕，不可怕就不再神圣。问题恰恰在说这话的是最高权威，而不是书的内容有多出格；他并不在乎粗鄙的大笑本身。",
+   "question_en": "In The Name of the Rose, the blind monk Jorge will kill to keep the second book of Aristotle's Poetics hidden. According to the close reading, what does he actually fear?",
+   "options_en": [
+    "That the book contains heresy denying Christ's divinity, which would trigger mass apostasy if it spread",
+    "That the book records years of the monastery's secret scandals and would cost him control of the library once exposed",
+    "Laughter, legitimized by 'the Philosopher's' authority, kills fear—and with it faith and the Church",
+    "That monks laughing aloud is unseemly and would erode the monastery's daily discipline"
+   ],
+   "explanation_en": "Jorge says a peasant's drunken laughter doesn't matter, but if Aristotle argues laughter into an art that leads to truth, it gains legitimacy; what's been laughed at stops being frightening, and what isn't frightening stops being sacred. The danger lies in who said it—the supreme authority—not in how outrageous the content is; crude laughter as such doesn't trouble him."
+  },
+  {
+   "id": "f5d72209c8",
+   "question": "威廉按《启示录》七声号角的图案去推断下一个死者，最终在图书馆深处抓到了约尔格。按精读的解读，这条线索和结果之间是什么关系？",
+   "options": [
+    "图案本是假的，约尔格听说后顺势配合，错的方法碰巧给出了对的答案",
+    "七声号角的图案是真的，但威廉推错了顺序，所以一度怀疑错了人",
+    "图案是约尔格从一开始精心设计的连环杀人计划，威廉识破计划才找到了他",
+    "图案与命案无关，威廉其实是靠宗教裁判官居伊的审讯结果锁定了凶手"
+   ],
+   "answer": 0,
+   "explanation": "第一桩是自杀，几桩是书上的毒，塞韦里诺之死是马拉希亚为私事所为；约尔格听说有人按《启示录》读命案，反而当作天意顺着往下做。精读认为最让人不安的是：错的方法这次给出了对的答案，于是没有任何东西能提醒他方法是错的。",
+   "question_en": "William predicts the next death using the pattern of the seven trumpets of Revelation, and ends up catching Jorge in the depths of the library. According to the close reading, how does that clue relate to the outcome?",
+   "options_en": [
+    "The pattern was false; Jorge played along once he heard of it, so a wrong method happened to give the right answer",
+    "The trumpet pattern was real, but William got the order wrong and briefly suspected the wrong person",
+    "The pattern was Jorge's carefully designed killing plan from the start, and seeing through it led William to him",
+    "The pattern had nothing to do with it; William actually identified the killer through the inquisitor Gui's interrogations"
+   ],
+   "explanation_en": "The first death was suicide, several were the book's poison, and Severinus was killed by Malachi over a private matter; when Jorge heard someone was reading the deaths through Revelation, he took it as providence and played along. What the reading finds most unsettling is that a wrong method gave the right answer this time, so nothing would ever tell William the method was wrong."
+  },
+  {
+   "id": "9800acd4ca",
+   "question": "约尔格是一个连异端书都舍不得毁的人，却必须阻止别人读那本《诗学》第二卷。他在纸角上涂毒，而不是把书烧掉。精读如何解释这个选择？",
+   "options": [
+    "他想用毒书引诱并逐一除掉知道秘密的修士，书只是诱饵",
+    "他打算日后自己再读这本书，涂毒只是暂时阻止他人的权宜之计",
+    "让「书应被保存」与「书不应被读」同时成立：谁翻读谁死",
+    "他双目失明无法找到火源，涂毒是他唯一能亲手完成的办法"
+   ],
+   "answer": 2,
+   "explanation": "精读说约尔格不是书的敌人，而是最极端的爱书人：书应当被保存，只是不应当被读。毒涂在需要舔手指才能捻开的纸角上，读得越入迷死得越确定；死者都是自己走过去的，他并没有挑选目标。",
+   "question_en": "Jorge is someone who can't bear to destroy even heretical books, yet he must stop anyone from reading the second book of the Poetics. He poisons the page corners rather than burning it. How does the close reading explain this choice?",
+   "options_en": [
+    "He wanted to use the poisoned book as bait to eliminate, one by one, the monks who knew the secret",
+    "He meant to read it himself someday, so the poison was only a stopgap against others",
+    "It lets 'books must be preserved' and 'this book must not be read' hold at once: whoever reads it dies",
+    "Being blind, he couldn't find a flame, so poison was the only method he could carry out himself"
+   ],
+   "explanation_en": "The reading calls Jorge not the book's enemy but its most extreme lover: books must be kept, just not read. The poison sits on page corners you have to lick a finger to separate, so the more absorbed the reader, the surer the death; the victims walked in themselves—he didn't pick targets."
+  }
+ ]
+}

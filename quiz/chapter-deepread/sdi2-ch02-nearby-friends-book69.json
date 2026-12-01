@@ -1,0 +1,69 @@
+{
+ "page": "/chapter-deepread/sdi2-ch02-nearby-friends-book69.html",
+ "title": "System Design Interview 卷二 第 2 章 · 设计附近的好友 — 专业书籍精读 Book 69",
+ "page_en": "/chapter-deepread/sdi2-ch02-nearby-friends-book69.en.html",
+ "title_en": "System Design Interview Vol 2 · Ch 2 · Nearby Friends — Book Deep Read 69",
+ "src_hash": "89ee82362110",
+ "questions": [
+  {
+   "id": "04102e0ec1",
+   "question": "设计「附近的好友」时，书中没有沿用上一章「附近的餐厅」那种 geohash 网格索引，而是改成沿好友关系的发布订阅。这个转变成立的关键前提是什么？",
+   "options": [
+    "发布订阅比索引更可靠，能保证每一条位置更新都送达、不会丢失",
+    "人的位置比餐厅更精确，网格索引的分辨率不够用",
+    "候选集事先已知且只有几百人，搜索可降级为投递",
+    "好友数据量比餐厅少得多，单机就能存下全部坐标"
+   ],
+   "answer": 2,
+   "explanation": "「我周围有哪些好友」其实等价于「在我这几百个好友里谁离我近」，候选集已知，就不需要地理索引，只需好友关系表和把位置送过去的路。正因如此，它对陌生人完全失效，找附近陌生人还得回到网格索引。这条链路也恰恰不追求可靠投递。",
+   "question_en": "For 'nearby friends,' the book drops the previous chapter's geohash grid index for nearby businesses and switches to publish/subscribe along friend relationships. What key premise makes this switch work?",
+   "options_en": [
+    "Pub/sub is more reliable than an index and guarantees every location update arrives and none is lost",
+    "People's locations are more precise than restaurants', so grid indexes lack resolution",
+    "The candidate set is known in advance and only a few hundred strong, so search can become delivery",
+    "Friend data is far smaller than restaurant data, so one machine can hold every coordinate"
+   ],
+   "explanation_en": "'Which friends are near me' really means 'among my few hundred friends, who's close right now'; with a known candidate set you need no geo index—just the friend graph and a path to push locations along. That's also why it fails entirely for strangers, who still require the grid index. And this pipeline deliberately does not aim for reliable delivery."
+  },
+  {
+   "id": "9de2185e52",
+   "question": "在「附近的好友」系统里，位置更新的主链路用发完即忘的 Redis Pub/Sub，而不是能持久化、可重放的 Kafka。书中为什么认为这样是对的？",
+   "options": [
+    "位置是幂等快照，丢一条下个周期就自愈，持久化只添延迟和成本",
+    "Redis Pub/Sub 同样会把消息落盘，可靠性与 Kafka 相当但更快",
+    "这套架构对任何实时消息都适用，聊天消息也应该这样传",
+    "Kafka 的吞吐量不足以支撑每秒数百万次写入，只能退而求其次"
+   ],
+   "answer": 0,
+   "explanation": "丢一条位置的后果只是某个小圆点晚半分钟挪一次，持久化队列在主链路上反而是负资产，只该用在历史旁路上。这个判断只对幂等的状态广播成立：同一套架构用来送聊天消息就完全错了，那里丢一条就是永久丢一条。",
+   "question_en": "In the nearby-friends system, the main location path uses fire-and-forget Redis Pub/Sub rather than durable, replayable Kafka. Why does the book consider this correct?",
+   "options_en": [
+    "Locations are idempotent snapshots; a lost one self-heals next cycle, so durability only adds latency and cost",
+    "Redis Pub/Sub also persists messages to disk, matching Kafka's reliability but faster",
+    "This architecture suits any real-time message, so chat messages should travel the same way",
+    "Kafka lacks the throughput for millions of writes per second, so this is a fallback"
+   ],
+   "explanation_en": "Losing a location update just means a dot moves half a minute late; a durable queue on the main path is a liability and belongs only on the history side path. The judgment holds only for idempotent state broadcasts—the same architecture would be flat wrong for chat, where a lost message is lost forever."
+  },
+  {
+   "id": "47faa8e612",
+   "question": "位置每 30 秒上报一次，缓存里的位置条目带 TTL。一位工程师为了「让数据更新鲜」，把 TTL 从 40 秒改成 20 秒。按书中的分析，会出现什么问题？",
+   "options": [
+    "陈旧位置更容易被当作当前位置展示给好友",
+    "在线好友会在两次上报之间过期而闪烁，因为过期即离线",
+    "掉线的用户会在地图上停留更久，迟迟不消失",
+    "缓存清理变得更频繁，Redis 的 CPU 开销上升，但用户看不出区别"
+   ],
+   "answer": 1,
+   "explanation": "书里强调 TTL 不是纯粹的清理手段，而是语义：过期即离线，它同时解决陈旧位置作废和掉线检测。TTL 比刷新间隔短，在线好友会闪烁；设得太长，掉线的人才会赖在地图上不走。",
+   "question_en": "Locations are reported every 30 seconds, and cached location entries carry a TTL. To 'keep data fresher,' an engineer cuts the TTL from 40 seconds to 20. According to the book's analysis, what goes wrong?",
+   "options_en": [
+    "Stale locations are more likely to be shown to friends as current",
+    "Online friends expire between reports and flicker, because here expiry means offline",
+    "Disconnected users linger on the map longer before disappearing",
+    "Cache eviction runs more often and Redis CPU rises, but users notice no difference"
+   ],
+   "explanation_en": "The book stresses that TTL isn't mere cleanup but semantics: expiry means offline, and it handles both stale-location expiry and disconnect detection. A TTL shorter than the refresh interval makes online friends flicker; it's an overly long TTL that leaves disconnected users lingering."
+  }
+ ]
+}

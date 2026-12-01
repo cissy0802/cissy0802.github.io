@@ -1,0 +1,69 @@
+{
+ "page": "/physics/beyond-standard-model-day27.html",
+ "title": "物理：超越标准模型 · Day 27",
+ "page_en": "/physics/beyond-standard-model-day27.en.html",
+ "title_en": "Physics: Beyond the Standard Model · Day 27",
+ "src_hash": "fec8576fcb01",
+ "questions": [
+  {
+   "id": "588e062121",
+   "question": "实验看到中微子在飞行中周期性地「换味」。仅凭这种振荡现象，能得出什么结论？",
+   "options": [
+    "中微子以光速飞行，所以振荡周期只取决于飞行距离",
+    "中微子的质量已被精确测出，约为电子的六十万分之一",
+    "标准模型只是漏算了中微子质量，在方程里补上一个参数就能把它写进去",
+    "中微子有质量且各质量态不同，但测不出质量本身多大"
+   ],
+   "answer": 3,
+   "explanation": "周期性换身份需要一只走动的钟，以光速飞行的东西钟是停的，所以会振荡就意味着有质量；但振荡公式里只出现质量平方之差，绝对质量要靠氚衰变能谱或宇宙学去称。标准模型也不是「漏算」，它缺右手中微子，结构上给不了质量。",
+   "question_en": "Experiments see neutrinos periodically change flavor in flight. From oscillation alone, what can be concluded?",
+   "options_en": [
+    "Neutrinos travel at light speed, so the oscillation period depends only on distance travelled",
+    "The neutrino mass has been measured precisely at about one six-hundred-thousandth of the electron's",
+    "The Standard Model simply omitted neutrino mass; adding one parameter to its equations would fix it",
+    "Neutrinos have mass and their mass states differ, but the absolute mass scale can't be read off"
+   ],
+   "explanation_en": "Periodic identity change requires a ticking internal clock, and anything moving at light speed has a stopped clock—so oscillation implies mass. But the oscillation formula contains only differences of squared masses; the absolute scale must come from tritium-decay spectra or cosmology. Nor did the Standard Model just 'forget': lacking right-handed neutrinos, it structurally cannot give them mass."
+  },
+  {
+   "id": "91f739b08b",
+   "question": "宇宙里物质比反物质多出约十亿分之一。有人提议：干脆假设宇宙一开始物质就多一点，不就不用解释了？按文中的说法，这为什么行不通？",
+   "options": [
+    "暴胀会把初始的净重子数稀释掉，之后仍得靠萨哈罗夫三条件造出差额",
+    "微波背景和轻元素丰度两条测量互相矛盾，初始条件无法同时满足两者",
+    "初始不对称会在热平衡中被精确保留下来，结果会比观测值大好几个数量级",
+    "标准模型已经足以从对称初态产生这个差额，额外假设属于多余"
+   ],
+   "answer": 0,
+   "explanation": "把不对称写进初始条件，暴胀会把它稀释掉，等于放弃解释；要在暴胀后重新造出，就得同时满足重子数可变、C 与 CP 破缺、偏离热平衡。热平衡恰恰会抹平净差，而标准模型三条都沾边却都不够，十个数量级的缺口需要新的 CP 破坏源。",
+   "question_en": "Matter outnumbers antimatter by about one part in a billion. Someone proposes simply assuming the universe started with slightly more matter—problem solved. According to the article, why doesn't that work?",
+   "options_en": [
+    "Inflation would dilute any initial net baryon number, so the excess must still be generated afterward via Sakharov's three conditions",
+    "The CMB and light-element abundance measurements contradict each other, so no initial condition can satisfy both",
+    "An initial asymmetry would be preserved exactly in thermal equilibrium, yielding a value orders of magnitude too large",
+    "The Standard Model already produces this excess from a symmetric start, so the extra assumption is redundant"
+   ],
+   "explanation_en": "Putting the asymmetry in by hand gets diluted away by inflation and amounts to giving up on explanation; regenerating it afterward requires baryon-number violation, C and CP violation, and departure from thermal equilibrium all at once. Equilibrium would erase a net excess, and the Standard Model touches all three conditions but falls short on each—a ten-orders-of-magnitude gap that demands a new source of CP violation."
+  },
+  {
+   "id": "d6fbb53990",
+   "question": "几十年来，对撞机、精密测量和暗物质探测都没带回一个新粒子。文章怎样评价这段「空手而归」？",
+   "options": [
+    "被排除的参数空间是实打实的知识，动摇的是自然性审美带来的预期",
+    "这说明超越标准模型的新物理基本不存在，标准模型就是最终理论",
+    "这只是统计量不够，按现有路线再积累十倍数据就一定能看到新粒子",
+    "这暴露了粒子物理实验流程的缺陷，许多三个标准差的信号被错误地丢弃了"
+   ],
+   "answer": 0,
+   "explanation": "文章说把这叫失败是记错了账：许多暗示最终消失，恰说明流程（如盲分析）在正常工作；被动摇的是自然性这条审美原则带来的信心，而不是新物理本身，新物理可能在够不着的能标上。精度按 1/√N 缩小，数据多十倍误差只减约三成，并无「一定看到」的保证。",
+   "question_en": "For decades, colliders, precision measurements and dark-matter searches have failed to turn up a single new particle. How does the article assess this 'coming back empty-handed'?",
+   "options_en": [
+    "The excluded parameter space is real knowledge; what's shaken is the expectation born of the naturalness aesthetic",
+    "It shows physics beyond the Standard Model essentially doesn't exist, making the Standard Model the final theory",
+    "It's just insufficient statistics; ten times more data along current lines will certainly reveal new particles",
+    "It exposes flaws in particle-physics methodology, with many three-sigma signals wrongly thrown away"
+   ],
+   "explanation_en": "The article says calling this failure is bad bookkeeping: hints that faded show the process (blind analysis included) working as intended, and what's shaken is confidence drawn from the aesthetic principle of naturalness, not new physics itself, which may lie at unreachable scales. Precision improves as 1/√N, so ten times the data shrinks errors only by about a factor of three—no guarantee of discovery."
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "page": "/novel-deepread/tech-wonders-novel83.html",
+ "title": "技术奇观 — 小说精读 No.83",
+ "page_en": "/novel-deepread/tech-wonders-novel83.en.html",
+ "title_en": "Engineering Spectacle — Novels, Deep-Read No.83",
+ "src_hash": "d667a57e007b",
+ "questions": [
+  {
+   "id": "869353ece1",
+   "question": "刘慈欣《混沌蝴蝶》里，气象学家想在「大气敏感点」精确点一把火，让祖国上空起云挡住空袭。按精读的分析，这个设想在现实中最根本的问题是什么？",
+   "options": [
+    "混沌理论本身是错误的，微小扰动在真实大气里会被湍流迅速抹平",
+    "正因系统对微扰极端敏感，你也算不准自己的扰动会带来什么",
+    "人工点火释放的热量太少，无论放在哪里都不足以影响天气",
+    "只要有足够强的超级计算机，精确遥控天气在现实中完全可行"
+   ],
+   "answer": 1,
+   "explanation": "混沌是真实的数学性质，但它是双刃剑：敏感性让「拍一下翅膀」可能改变天气，也让你无法预知改成什么样。小说把混沌反向使用成遥控器，结局却站在科学一边——亚历山大什么也没控制住，连自己的扰动有没有害死家人都无从知道。计算机再强也挡不住需求的爆炸式增长。",
+   "question_en": "In Liu Cixin's 'The Butterfly,' a meteorologist plans to light precisely timed fires at atmospheric 'sensitive points' to raise clouds over his homeland and thwart air strikes. According to the close reading, what is the most fundamental real-world problem with this idea?",
+   "options_en": [
+    "Chaos theory is simply wrong; small perturbations are quickly smoothed out by turbulence in the real atmosphere",
+    "Precisely because the system is so sensitive, you can't compute what your own perturbation will do",
+    "A man-made fire releases too little heat to affect weather no matter where it's lit",
+    "With a powerful enough supercomputer, precise remote control of weather is entirely feasible"
+   ],
+   "explanation_en": "Chaos is a real mathematical property, but it cuts both ways: the sensitivity that lets a 'flap of wings' change the weather also makes the outcome unknowable. The story turns chaos into a remote control, yet its ending sides with science—Alexander controls nothing and can't even know whether his perturbations killed his family. No computer outruns that explosive growth in requirements."
+  },
+  {
+   "id": "284e81f748",
+   "question": "《镜子》结尾，落败的首长说：一个任何人一举一动都能被查到的社会，将是「一个死了的社会」。精读为什么认为这番话难以驳倒？",
+   "options": [
+    "因为小说用美国教授的尾声证明镜子最终被成功销毁，透明不会到来",
+    "因为说话人是一位刚刚认罪的首长，他的忏悔使这番话格外可信",
+    "因为透明只会伤害有权有势的人，普通人反而毫无损失",
+    "论证不靠说话人是谁：透明也会取消尚未被允许的越界与试错"
+   ],
+   "answer": 3,
+   "explanation": "精读说这番话出自贪官、读者可以当狡辩打发，但论证本身并不依赖他是谁：每种新思想诞生时都不合规矩，透明会一并取消这些「还没被允许的好事」。尾声的美国教授恰恰说明镜子砸了还会有第二面，而不是透明不会到来。",
+   "question_en": "At the end of 'Mirror,' the defeated official says a society where anyone's every act can be looked up would be 'a dead society.' Why does the close reading find this hard to refute?",
+   "options_en": [
+    "Because the epilogue with the American professor shows the mirror is successfully destroyed, so transparency never arrives",
+    "Because the speaker has just admitted defeat, his confession makes the words especially credible",
+    "Because transparency only harms the powerful, while ordinary people lose nothing",
+    "The argument doesn't depend on the speaker: transparency also abolishes not-yet-permitted transgressions and experiments"
+   ],
+   "explanation_en": "The reading notes that from a corrupt official the words could be dismissed as special pleading, but the argument stands on its own: every new idea is irregular at birth, and transparency would erase these 'good things not yet allowed.' The epilogue's American professor shows a second mirror is coming even if this one is smashed—not that transparency won't arrive."
+  },
+  {
+   "id": "c4dbe35437",
+   "question": "精读把《混沌蝴蝶》《中国太阳》《地球大炮》《镜子》四个短篇归到同一根「引信」上。这根引信是什么？",
+   "options": [
+    "国家机器挪用了科学家的发明去服务宏大工程，个人在其中毫无选择的余地",
+    "每个技术被某人推到底，点子走得比造它的人远，账单寄给最近的人",
+    "科学幻想都有现实依据，四篇证明了这些技术终将实现",
+    "技术本身是邪恶的，科学家的傲慢最终都会受到惩罚"
+   ],
+   "answer": 1,
+   "explanation": "精读说闯祸的不是技术本身：蝴蝶效应被拿去指挥天空，反射镜被开向群星，封存核爆的新固态打穿了地球，模拟宇宙让人类没了秘密；付账的是一个妻子、一个儿子、一个父亲、一个首长。精读也明确说镜子是思想实验而非技术预言，不是在证明技术都会实现。",
+   "question_en": "The close reading ties the four stories—'The Butterfly,' 'Sun of China,' 'Cannonball' and 'Mirror'—to a single 'fuse.' What is it?",
+   "options_en": [
+    "The state co-opts scientists' inventions for grand projects, leaving individuals no room to choose",
+    "Each technology is pushed to the limit by someone; the idea outruns its maker, and the bill goes to whoever is closest",
+    "All science fiction has a real basis, and the four stories prove these technologies will come true",
+    "Technology itself is evil, and scientists' hubris is always punished in the end"
+   ],
+   "explanation_en": "The reading says it isn't the technology itself that does the damage: the butterfly effect is used to steer the sky, the orbital mirror is sailed to the stars, a material meant to entomb nuclear blasts bores through the Earth, and a simulated universe ends all secrets—with a wife, a son, a father and an official paying the bill. It explicitly calls the mirror a thought experiment rather than a prediction, so it isn't claiming these technologies will come true."
+  }
+ ]
+}

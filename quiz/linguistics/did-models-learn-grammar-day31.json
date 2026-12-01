@@ -1,0 +1,69 @@
+{
+ "page": "/linguistics/did-models-learn-grammar-day31.html",
+ "title": "大模型学到语法了吗 — 语言学 Day 31",
+ "page_en": "/linguistics/did-models-learn-grammar-day31.en.html",
+ "title_en": "Did Large Models Learn Grammar — Linguistics Day 31",
+ "src_hash": "a8025b10b1ba",
+ "questions": [
+  {
+   "id": "c9d6ca01af",
+   "question": "测试语言模型能否让动词的单复数跟主语对齐时，研究者把句子里的实词全换成胡编的同类词，只留句子骨架和词尾。这样做主要是为了排除什么？",
+   "options": [
+    "模型靠常见搭配的共现统计蒙对，而非看懂句子结构",
+    "模型因为生僻词太多而无法理解句意，导致测试分数偏低",
+    "离动词最近的那个名词干扰模型判断，制造吸引项错误",
+    "人类被试比模型更熟悉真实词汇，造成人机对比不公平"
+   ],
+   "answer": 0,
+   "explanation": "不换词的话，模型不懂结构也能答对，因为这类搭配在语料里本来就常一起出现。换上生造词，共现统计就断了，还能挑对动词的数才说明它用的是骨架。吸引项是测试本来就要放进去的难点，换词并不是为了排除它。",
+   "question_en": "When testing whether a language model makes verbs agree in number with their subjects, researchers replace every content word with an invented word of the same class, keeping only the sentence skeleton and inflections. What is this mainly meant to rule out?",
+   "options_en": [
+    "The model succeeding via co-occurrence statistics of common pairings rather than sentence structure",
+    "The model failing to understand rare words, which would drag its scores down",
+    "The noun nearest the verb distracting the model and producing attraction errors",
+    "Human subjects knowing real words better than the model, making the comparison unfair"
+   ],
+   "explanation_en": "With real words a model can answer correctly without grasping structure, since such pairings co-occur frequently in the corpus. Invented words cut off those statistics, so getting the number right anyway shows it's using the skeleton. Attractors are a difficulty the test deliberately includes, not something the substitution removes."
+  },
+  {
+   "id": "89fe350faf",
+   "question": "研究者在模型内部状态上训一个小探针，结果能以很高准确率读出词性。按文中介绍的方法论，要判断这个结果是否说明模型表示里真有这种信息，还缺什么？",
+   "options": [
+    "换一个更大、更深的探针，看准确率能否进一步提高",
+    "比较不同层的探针准确率，找出最高的那一层",
+    "同一探针在随机标签对照任务上的成绩，用来算差值",
+    "在更多语言和更多模型上重复同一实验，看准确率是否保持稳定"
+   ],
+   "answer": 2,
+   "explanation": "Hewitt 和 Liang 发现当时流行的探针在毫无语言信息的随机标签上也能拿高分，说明可能是探针自己硬背下来的；所以准确率本身不说明什么，要看选择性。换更大的探针反而更容易背下随机标签，问题更严重。",
+   "question_en": "Researchers train a small probe on a model's internal states and can read off part of speech with high accuracy. By the methodology described, what's still missing before this shows the representation really holds that information?",
+   "options_en": [
+    "A bigger, deeper probe, to see whether accuracy climbs further",
+    "A comparison of probe accuracy across layers, to find the highest-scoring one",
+    "The same probe's score on a random-label control task, so the difference can be computed",
+    "Replications across more languages and more models, to see whether accuracy holds steady"
+   ],
+   "explanation_en": "Hewitt and Liang found that popular probes also scored highly on random labels carrying no linguistic information—so the probe itself may be memorizing. Accuracy alone says nothing; selectivity does. A bigger probe would memorize random labels even more easily, making the problem worse."
+  },
+  {
+   "id": "71c773f405",
+   "question": "运维团队发现某个指标每次故障前都会先上涨，于是花一个季度把它压了下去，故障率却没动。文章用语言模型研究里的哪条区分来解释这种情况？",
+   "options": [
+    "行为测试只看输入输出，所以必须改用探针去读系统内部状态",
+    "读得出某信息不等于决策路径在用它，要靠干预看结果",
+    "共现统计会让表层线索冒充规则，所以应把指标换成生造的替代量",
+    "模型越大测试越稳，所以应先扩大系统规模再重新观察指标"
+   ],
+   "answer": 1,
+   "explanation": "文章对应的是「读得出来不等于在用」：Lakretz 等人关掉少数单复数单元后长距离一致性崩掉，这种干预证据比能读出来硬一个档次。对应的动作是在预发环境把这个量拉高或钉死，看故障率动不动；改用探针读内部状态恰恰只能得到相关，不是因果。",
+   "question_en": "An ops team notices a metric that always rises before outages, spends a quarter suppressing it, and the outage rate doesn't budge. Which distinction from language-model research does the article use to explain this?",
+   "options_en": [
+    "Behavioral tests only see inputs and outputs, so you must switch to probes that read the system's internal state",
+    "Decodable doesn't mean the decision pathway uses it; you find out by intervening and watching the result",
+    "Co-occurrence statistics let surface cues pass for rules, so replace the metric with an invented substitute",
+    "Larger models test more reliably, so scale up the system first and then re-observe the metric"
+   ],
+   "explanation_en": "It maps to 'decodable is not used': when Lakretz and colleagues switched off a few number units, long-distance agreement collapsed—interventional evidence a notch stronger than decodability. The corresponding move is to raise or pin the metric in staging and watch the outage rate; probing internal state yields only correlation, not causation."
+  }
+ ]
+}

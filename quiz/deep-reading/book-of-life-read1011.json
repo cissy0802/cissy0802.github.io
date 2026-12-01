@@ -1,0 +1,69 @@
+{
+ "page": "/deep-reading/book-of-life-read1011.html",
+ "title": "《生命之书》",
+ "page_en": "/deep-reading/book-of-life-read1011.en.html",
+ "title_en": "The Book of Life",
+ "src_hash": "80988b3b3d50",
+ "questions": [
+  {
+   "id": "fb6dbb3584",
+   "question": "一个人每次嫉妒升起，就在心里狠狠批评自己「好人不该嫉妒」，努力压住它，却始终压不下去。按克里希那穆提「观察者就是被观察者」的说法，问题出在哪？",
+   "options": [
+    "嫉妒源于对方的行为，只要离开引发嫉妒的关系，冲突就会自然结束",
+    "批评者同样由过去的标准构成，是同一个东西自己跟自己打架",
+    "批评嫉妒的观察者是更高的理性部分，问题在于它缺少一套具体的管理方法",
+    "批评得还不够坚决，只要意志更强、持续更久，嫉妒终会被压服"
+   ],
+   "answer": 1,
+   "explanation": "他说观察者本身就是由同一套过去构成的：用学来的标准评判嫉妒，想消灭它也是因为它损害了「我」的形象，所以这场内战永远打不赢。出路是在嫉妒升起时看到「我就是嫉妒」，不是靠意志、方法，也不是躲开关系，关系恰恰是照见自己的镜子。",
+   "question_en": "Whenever jealousy arises, a person sternly tells themself 'good people aren't jealous' and tries to suppress it, but never succeeds. In Krishnamurti's terms—'the observer is the observed'—what's the problem?",
+   "options_en": [
+    "The jealousy comes from the other person's behavior; leaving the relationship that triggers it will end the conflict",
+    "The critic is made of the same past standards, so it's one thing fighting itself",
+    "The observer criticizing jealousy is the higher rational part; it just lacks a concrete method for managing emotions",
+    "The criticism isn't firm enough; with stronger, more sustained willpower the jealousy will eventually yield"
+   ],
+   "explanation_en": "He says the observer is built from the same past: it judges jealousy by learned standards and wants it gone because it damages the self-image, so this inner war can never be won. The way out is to see, as jealousy arises, 'I am the jealousy'—not more willpower or method, and not fleeing relationships, which are precisely the mirror in which you see yourself."
+  },
+  {
+   "id": "0849b63928",
+   "question": "有人立下计划：「我现在脾气暴躁，接下来一年我要一点点修炼得平和。」按克里希那穆提对心理时间的看法，这个计划有什么问题？",
+   "options": [
+    "计划的期限太长，应该缩短到一个月内完成，才能保持动力",
+    "他反对一切时间安排，包括学手艺、约会议这类钟表时间上的计划",
+    "「慢慢变好」本身在给暴躁续命，渐进说明还没真正看清",
+    "计划缺少一位导师的指导，没有人检验进度就容易半途而废"
+   ],
+   "answer": 2,
+   "explanation": "他区分钟表时间与心理时间：学手艺、开会需要时间是正当的；「我现在这样、将来要变成那样」的变成结构才是冲突的发动机。就像房子着火不会计划三年内逐步扑灭，真看清了暴力的危险就会立刻停止。他也反对追随导师，所以缺导师不是他的诊断。",
+   "question_en": "Someone makes a plan: 'I'm short-tempered now; over the next year I'll gradually cultivate calm.' By Krishnamurti's view of psychological time, what's wrong with this plan?",
+   "options_en": [
+    "The timeframe is too long; it should be compressed to a month to keep motivation up",
+    "He rejects all scheduling, including clock-time plans like learning a skill or setting a meeting",
+    "'Gradually getting better' itself keeps the anger alive; gradualism shows you haven't truly seen it",
+    "It lacks a teacher's guidance; without someone checking progress, it'll be abandoned halfway"
+   ],
+   "explanation_en": "He distinguishes chronological from psychological time: needing time to learn a craft or attend a meeting is legitimate; the 'I am this, I will become that' structure is the engine of conflict. You wouldn't plan to put out a house fire gradually over three years—truly seeing the danger of violence means stopping at once. He also rejected following teachers, so a missing mentor is not his diagnosis."
+  },
+  {
+   "id": "cbcd04810e",
+   "question": "对于克里希那穆提「真正看清就会改变」的主张，书中提到的一个重要批评是什么？",
+   "options": [
+    "它把思想贬为一无是处，否认了思想在技术和日常事务中的价值",
+    "它无法被证伪：没变就说「还没真正看清」，又拒绝可检验的方法",
+    "它要求长年按固定步骤练习，普通人难以坚持",
+    "它过于依赖科学实验与测量，忽视了个人内省在心理改变中的作用"
+   ],
+   "answer": 1,
+   "explanation": "批评者指出这是一个无法反驳的循环结构，加上「无方法」，正念减压这类有方法、可操作的做法反而能被研究、被证明有效。说他否认思想的一切价值是常见误读：他明确承认思想在技术领域不可或缺，只反对它越界到心理领域。",
+   "question_en": "Regarding Krishnamurti's claim that 'truly seeing is itself change,' what is one major criticism the book raises?",
+   "options_en": [
+    "It dismisses thought as worthless, denying its value in technical and everyday affairs",
+    "It can't be falsified: no change means 'you haven't truly seen,' and it refuses any testable method",
+    "It requires years of practice following fixed steps, which ordinary people can't sustain",
+    "It leans too heavily on experiment and measurement and neglects introspection's role in psychological change"
+   ],
+   "explanation_en": "Critics call it an irrefutable loop, and combined with his 'no method' stance it escapes testing—whereas method-based practices like MBSR can be studied and shown to work. Saying he denied all value to thought is a common misreading: he explicitly held thought indispensable in technical matters and objected only to its overreach into the psychological."
+  }
+ ]
+}

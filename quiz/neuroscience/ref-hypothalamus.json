@@ -1,0 +1,49 @@
+{
+ "page": "/neuroscience/ref-hypothalamus.html",
+ "title": "参考 · 下丘脑 — 神经科学",
+ "page_en": "/neuroscience/ref-hypothalamus.en.html",
+ "title_en": "Reference · Hypothalamus — Neuroscience",
+ "src_hash": "5d2e08f3b13a",
+ "questions": [
+  {
+   "id": "09a368a9d2",
+   "question": "一个人减重成功后，身体似乎拼命把体重往回拽。按把下丘脑看作「恒温器」的框架，这最好的解释和对策是什么？",
+   "options": [
+    "反弹说明这次减重的方法不对，换一种更快的方案就不会出现",
+    "减重削弱了意志力，只要每天更严格地控制饮食就能压住反弹",
+    "设定点没跟着体重降，调节器在拉你回去；能改的是长期条件",
+    "下丘脑作为控制中心下令储存脂肪，应设法直接抑制它发出的饥饿指令"
+   ],
+   "answer": 2,
+   "explanation": "下丘脑不是发号施令的司令部，而是把变量拉回设定点的恒温器；长期的体重、压力、睡眠不足都能挪动设定点。所以你不是在跟意志力较劲，而是在跟一个已被重设的调节器较劲，能改的是长期条件而非某一天的输入。",
+   "question_en": "After someone loses weight, their body seems to fight hard to pull it back. Treating the hypothalamus as a thermostat, what's the best explanation and response?",
+   "options_en": [
+    "The rebound shows the method was wrong; a faster plan would avoid it",
+    "Losing weight drained willpower; stricter daily dieting will hold off the rebound",
+    "The set point didn't drop with the weight, so the regulator pulls you back; what you can change is the long-term conditions",
+    "The hypothalamus, as command center, has ordered fat storage, so its hunger commands should be suppressed directly"
+   ],
+   "explanation_en": "The hypothalamus isn't a headquarters issuing orders but a thermostat pulling variables back to a set point, and long-term weight, stress and sleep loss can all move that set point. So you aren't fighting your willpower but a regulator that's already been reset; what you can change is the long-term conditions, not a single day's input."
+  },
+  {
+   "id": "c166128337",
+   "question": "身体能量不足时，下丘脑是怎样让人去找东西吃的？",
+   "options": [
+    "它直接向运动皮层发出觅食指令，绕过意识驱动行为",
+    "把代谢缺口翻译成「饿」的感受，怎么找吃的交给大脑其他部分",
+    "它关闭视交叉上核的节律信号，让人提前进入进食时段",
+    "它只通过激素让肝脏释放储存的糖来补缺口，本身并不参与觅食行为"
+   ],
+   "answer": 1,
+   "explanation": "下丘脑除了神经和激素两条出口，还有第三条出口——动机：它不直接命令你去找吃的，而是让你感到饿，把规划留给大脑其余部分。饿、渴、困、冷这类从身体里冒出来的命令，多半都是这样发出的。",
+   "question_en": "When the body is short on energy, how does the hypothalamus get a person to go find food?",
+   "options_en": [
+    "It sends foraging commands straight to the motor cortex, driving behavior while bypassing awareness",
+    "It turns the metabolic shortfall into the feeling of hunger and leaves how to get food to the rest of the brain",
+    "It switches off the suprachiasmatic nucleus's rhythm signal so you enter an eating window early",
+    "It only uses hormones to make the liver release stored sugar to cover the shortfall, playing no part in seeking food"
+   ],
+   "explanation_en": "Besides its neural and hormonal outputs, the hypothalamus has a third: motivation. It doesn't order you to find food; it makes you feel hungry and leaves the planning to the rest of the brain. Hunger, thirst, sleepiness and cold—commands that seem to well up from the body—mostly originate this way."
+  }
+ ]
+}

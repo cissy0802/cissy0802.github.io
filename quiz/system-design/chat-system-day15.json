@@ -1,0 +1,69 @@
+{
+ "page": "/system-design/chat-system-day15.html",
+ "title": "Day 15 · 聊天系统 (Chat System) — System Design",
+ "page_en": "/system-design/chat-system-day15.en.html",
+ "title_en": "Day 15 · Chat System — System Design",
+ "src_hash": "cbba6f70947f",
+ "questions": [
+  {
+   "id": "07aba3a86e",
+   "question": "在一个聊天系统里，服务端收到发送方的消息后，什么时候给发送方回「已送达服务器」的 ACK 才是正确的？",
+   "options": [
+    "消息被写进收件人那条 WebSocket 连接之后，因为那时对方已经收到",
+    "收件人客户端回了已读回执之后，才能证明这条消息真正到达",
+    "消息进入内存队列之后立即回，因为持久化太慢会拖垮延迟目标",
+    "消息写入持久化存储之后，因为连接随时可能断，存储才是「不丢」的权威"
+   ],
+   "answer": 3,
+   "explanation": "消息不丢的权威是持久化存储，不是某条连接：先落库再回 ACK，宕机后客户端重连也能重新拉到。把「写进对端 socket」当作投递成功是经典错误，连接随时会断。已读回执属于后续的 ACK 链，不是确认服务端已记住消息的时机。",
+   "question_en": "In a chat system, when is it correct for the server to send the sender an ACK meaning 'received by server'?",
+   "options_en": [
+    "After the message is written to the recipient's WebSocket connection, because the recipient has it by then",
+    "Only after the recipient's client sends a read receipt, proving the message truly arrived",
+    "Immediately after the message enters an in-memory queue, since waiting for persistence would blow the latency target",
+    "After the message is written to durable storage—connections can drop at any moment, so storage is the authority on 'not lost'"
+   ],
+   "explanation_en": "The authority on not losing a message is durable storage, not any particular connection: persist first, then ACK, so that after a crash a reconnecting client can fetch it again. Treating 'written to the peer's socket' as successful delivery is the classic mistake—connections break all the time. Read receipts are a later hop in the ACK chain, not the point at which the server has safely recorded the message."
+  },
+  {
+   "id": "57c367a4fc",
+   "question": "发送端没等到 ACK 就断线了，重连后把同一条消息又发了一遍。按文中的通行做法，怎样保证收件人不会看到两条？",
+   "options": [
+    "让服务端维护全局唯一的消息全序，重复的消息自然会排到同一位置",
+    "禁止客户端自动重发，没收到 ACK 时提示用户手动确认是否再发",
+    "客户端给每条消息生成幂等 ID，服务端据此去重，投递采用至少一次",
+    "在服务端实现严格的 exactly-once 投递，从源头杜绝任何重发"
+   ],
+   "answer": 2,
+   "explanation": "分布式下真正的 exactly-once 代价极高；通行解是 at-least-once 投递加客户端生成的幂等 ID，服务端「不存在才插入」，重试不会产生两条。全局全序同样昂贵，文中只用每会话递增的 seq 做会话内排序和空洞检测。",
+   "question_en": "A sender disconnects before receiving an ACK and, after reconnecting, sends the same message again. Using the standard approach described, how do you ensure the recipient doesn't see it twice?",
+   "options_en": [
+    "Have the server maintain a single global order of all messages so duplicates land in the same slot",
+    "Disable automatic resends and ask the user to confirm manually when no ACK arrives",
+    "The client assigns each message an idempotency ID and the server deduplicates on it, while delivery itself is at-least-once",
+    "Implement strict exactly-once delivery on the server so no resend can ever happen"
+   ],
+   "explanation_en": "True exactly-once is very expensive in a distributed system; the standard answer is at-least-once delivery plus a client-generated idempotency ID that the server inserts only if absent, so retries never create a second copy. A global total order is similarly costly; the design only uses a per-conversation increasing seq for ordering and gap detection."
+  },
+  {
+   "id": "a6d9902b75",
+   "question": "一个百万成员的大群里，一条新消息怎样送达所有成员才不会把系统打爆？",
+   "options": [
+    "给每个成员的收件箱各写一份，让每人拉自己的收件箱时最快",
+    "消息只在共享会话日志里存一份，在线成员收到通知后各自拉增量",
+    "在服务端两两配对加密后逐个推送，保证每个成员都拿到完整副本",
+    "把整个群放在单一 channel_id 分区里，让同一群的消息物理相邻便于批量读"
+   ],
+   "answer": 1,
+   "explanation": "给百万人各写一份收件箱是写扩散爆炸，只适合小群；大群用共享会话日志、读时拉，未读单独计算，这是 Discord 的选择。只用 channel_id 做分区键恰恰会让大频道成为热点分区，要按 (channel_id, bucket) 分桶。",
+   "question_en": "In a group with a million members, how should a new message reach everyone without overwhelming the system?",
+   "options_en": [
+    "Write a copy into every member's inbox so each person's inbox read is as fast as possible",
+    "Store the message once in a shared conversation log; online members are notified and each pulls what's new",
+    "Pairwise-encrypt and push to each member individually so every member gets a full copy",
+    "Keep the whole group in a single channel_id partition so its messages sit physically together for batch reads"
+   ],
+   "explanation_en": "Writing a copy to a million inboxes is a write-amplification explosion that only suits small groups; large groups use a shared log with pull-on-read and track unread counts separately—Discord's choice. Using channel_id alone as the partition key is exactly what turns a busy channel into a hot partition; it has to be bucketed as (channel_id, bucket)."
+  }
+ ]
+}

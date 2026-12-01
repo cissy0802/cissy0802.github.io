@@ -3289,6 +3289,139 @@
     "9818f39b7f",
     "bc5295a312"
    ]
+  },
+  "/book-recommendations/travel-otherness-book50.html": {
+   "t": "Issue 50：旅行与他者 — 我们去看世界，还是只看见了自己的投影 | 好书推荐",
+   "f": "book-recommendations/travel-otherness-book50.json",
+   "q": [
+    "39db959310",
+    "7696322245",
+    "74364600b1"
+   ]
+  },
+  "/chapter-deepread/aposd-ch15-write-comments-first-book179.html": {
+   "t": "A Philosophy of Software Design 第 15 章 · 先写注释 — 专业书籍精读 Book 179",
+   "f": "chapter-deepread/aposd-ch15-write-comments-first-book179.json",
+   "q": [
+    "2483900fdf",
+    "ce53cabe17",
+    "d3128fc166"
+   ]
+  },
+  "/deep-reading/principia-read93.html": {
+   "t": "《自然哲学的数学原理》— 好书精读",
+   "f": "deep-reading/principia-read93.json",
+   "q": [
+    "04f675b1cb",
+    "7a7ed5001f",
+    "e6e230337f"
+   ]
+  },
+  "/system-design/chat-system-day15.html": {
+   "t": "Day 15 · 聊天系统 (Chat System) — System Design",
+   "f": "system-design/chat-system-day15.json",
+   "q": [
+    "07aba3a86e",
+    "57c367a4fc",
+    "a6d9902b75"
+   ]
+  },
+  "/physics/beyond-standard-model-day27.html": {
+   "t": "物理：超越标准模型 · Day 27",
+   "f": "physics/beyond-standard-model-day27.json",
+   "q": [
+    "588e062121",
+    "91f739b08b",
+    "d6fbb53990"
+   ]
+  },
+  "/ai-ml/automated-alignment-researcher-day59.html": {
+   "t": "AI/ML 详解：自动化对齐研究员 — Day 59",
+   "f": "ai-ml/automated-alignment-researcher-day59.json",
+   "q": [
+    "85c0a02f2f",
+    "352408de92",
+    "04056697b8"
+   ]
+  },
+  "/novel-deepread/name-rose-novel23.html": {
+   "t": "玫瑰的名字 — 小说精读 No.23",
+   "f": "novel-deepread/name-rose-novel23.json",
+   "q": [
+    "430b6b13ff",
+    "f5d72209c8",
+    "9800acd4ca"
+   ]
+  },
+  "/neuroscience/ref-hypothalamus.html": {
+   "t": "参考 · 下丘脑 — 神经科学",
+   "f": "neuroscience/ref-hypothalamus.json",
+   "q": [
+    "09a368a9d2",
+    "c166128337"
+   ]
+  },
+  "/psychology/bias-stereotype-day23.html": {
+   "t": "心理学 Day 23：偏见与刻板印象 — 头脑里的捷径，制度里的回声",
+   "f": "psychology/bias-stereotype-day23.json",
+   "q": [
+    "ae15d615c0",
+    "bd9c484215",
+    "352eaa342d"
+   ]
+  },
+  "/deep-reading/book-of-life-read1011.html": {
+   "t": "《生命之书》",
+   "f": "deep-reading/book-of-life-read1011.json",
+   "q": [
+    "fb6dbb3584",
+    "0849b63928",
+    "cbcd04810e"
+   ]
+  },
+  "/novel-deepread/tech-wonders-novel83.html": {
+   "t": "技术奇观 — 小说精读 No.83",
+   "f": "novel-deepread/tech-wonders-novel83.json",
+   "q": [
+    "869353ece1",
+    "284e81f748",
+    "c4dbe35437"
+   ]
+  },
+  "/linguistics/did-models-learn-grammar-day31.html": {
+   "t": "大模型学到语法了吗 — 语言学 Day 31",
+   "f": "linguistics/did-models-learn-grammar-day31.json",
+   "q": [
+    "c9d6ca01af",
+    "89fe350faf",
+    "71c773f405"
+   ]
+  },
+  "/deep-reading/hero-thousand-faces-read131.html": {
+   "t": "《千面英雄》",
+   "f": "deep-reading/hero-thousand-faces-read131.json",
+   "q": [
+    "e5efe03b1c",
+    "cbabd21cff",
+    "e7aa936eff"
+   ]
+  },
+  "/chapter-deepread/sdi2-ch02-nearby-friends-book69.html": {
+   "t": "System Design Interview 卷二 第 2 章 · 设计附近的好友 — 专业书籍精读 Book 69",
+   "f": "chapter-deepread/sdi2-ch02-nearby-friends-book69.json",
+   "q": [
+    "04102e0ec1",
+    "9de2185e52",
+    "47faa8e612"
+   ]
+  },
+  "/meta-knowledge/social-neuroscience-day25.html": {
+   "t": "元知识详解：社会神经科学 — Day 25",
+   "f": "meta-knowledge/social-neuroscience-day25.json",
+   "q": [
+    "f9cd536b4d",
+    "3fd11de5b3"
+   ]
   }
  },
  "aliases": {

@@ -1,0 +1,49 @@
+{
+ "page": "/meta-knowledge/social-neuroscience-day25.html",
+ "title": "元知识详解：社会神经科学 — Day 25",
+ "page_en": "/meta-knowledge/social-neuroscience-day25.en.html",
+ "title_en": "Meta Knowledge: Social Neuroscience — Day 25",
+ "src_hash": "76fe847fa8a2",
+ "questions": [
+  {
+   "id": "f9cd536b4d",
+   "question": "一位技术管理者希望团队成员敢于对明显错误的上级决定说「不」。按文中从服从权威实验得出的教训，最有效的杠杆是什么？",
+   "options": [
+    "让管理者更多地亲自到场监督，以便及时发现错误",
+    "设计让说「不」变容易的结构，如匿名上报、轮值反对者",
+    "明确告诉团队所有责任都由下令者承担，减轻执行者的心理负担",
+    "反复强调道德勇气，并在招聘时筛选品格更正直的人"
+   ],
+   "answer": 1,
+   "explanation": "服从率随情境变量剧烈波动——受害者的距离、权威的在场感一变，同一批人的行为就天差地别，说明问题在结构而不在性格，所以靠强调勇气或挑人不如改结构。「责任由我承担」恰恰是让人进入代理状态、继续服从的那句话；权威在场感更强反而会提高服从。",
+   "question_en": "A tech manager wants team members to feel able to say 'no' to clearly wrong decisions from above. By the lesson the article draws from obedience experiments, what's the most effective lever?",
+   "options_en": [
+    "Have managers supervise in person more often so mistakes get caught",
+    "Design structures that make saying no easy, such as anonymous reporting and a rotating dissenter",
+    "Tell the team plainly that all responsibility rests with whoever gives the order, easing the burden on those who carry it out",
+    "Keep stressing moral courage and screen hires for stronger character"
+   ],
+   "explanation_en": "Obedience swung sharply with situational variables—change the victim's proximity or the authority's presence and the same people behaved very differently—so the problem is structure, not character, and redesigning structure beats exhorting courage or selecting people. 'I take responsibility' is exactly the line that moves people into the agentic state and keeps them obeying, and a stronger authority presence raises obedience."
+  },
+  {
+   "id": "3fd11de5b3",
+   "question": "你要说服一位价值观与你迥异的合作方支持一项方案。按道德基础理论的建议，哪种做法更可能奏效？",
+   "options": [
+    "先在逻辑上驳倒对方的理由，因为理性推理决定了道德判断",
+    "加大自己最看重那一味的论证力度，把道理讲得更透彻",
+    "先识别对方真正敏感的道德基础，再用那一味来论证",
+    "避开一切价值话题，只讨论数据和成本"
+   ],
+   "answer": 2,
+   "explanation": "道德判断主要靠直觉，理性多是事后为直觉辩护的「新闻发言人」，所以驳倒对方的理由很难改变判断；不同人用不同的道德味蕾在尝，反复加大自己那一味的剂量说服不了别人。文中建议先假设对方是口味不同而非不讲道理，再用对方在乎的那一味对话。",
+   "question_en": "You need to persuade a partner whose values differ sharply from yours to back a proposal. Following moral foundations theory, which approach is more likely to work?",
+   "options_en": [
+    "Refute their reasons logically first, since reasoning is what determines moral judgment",
+    "Argue harder from the foundation you care about most, making the case more thoroughly",
+    "First identify the moral foundations they're actually sensitive to, then argue in those terms",
+    "Avoid values entirely and discuss only data and costs"
+   ],
+   "explanation_en": "Moral judgment runs mainly on intuition, with reasoning acting as an after-the-fact press secretary, so demolishing someone's stated reasons rarely changes their verdict; people taste with different moral receptors, so upping the dose of your own flavor won't persuade. The article advises assuming a difference in taste rather than unreasonableness, then speaking to the foundation they care about."
+  }
+ ]
+}

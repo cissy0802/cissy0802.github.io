@@ -1,0 +1,69 @@
+{
+ "page": "/deep-reading/principia-read93.html",
+ "title": "《自然哲学的数学原理》— 好书精读",
+ "page_en": "/deep-reading/principia-read93.en.html",
+ "title_en": "The Principia — Deep Reading",
+ "src_hash": "9cbf5a7a2483",
+ "questions": [
+  {
+   "id": "04f675b1cb",
+   "question": "牛顿同时代的反对者说：如果地球真在高速自转，从塔顶扔下的石头就该落到塔脚很远之外，可它没有。按《原理》的框架，这个反驳为什么失效？",
+   "options": [
+    "大气层随地球一起旋转，空气推着石头跟上地面",
+    "石头下落时间很短，地球在这段时间里转过的距离小到可以忽略，所以看不出偏差",
+    "石头和人本就随地球一起运动，没有外力改变这个共同速度",
+    "地球的引力足够强，会把偏离的石头拉回到正下方"
+   ],
+   "answer": 2,
+   "explanation": "第一定律把匀速运动和静止放进同一个筐：不需要解释的是持续运动，需要解释的只是运动的改变。石头离手前已带着地球的速度，没有力去改变它。「引力把石头拉回」仍是亚里士多德式思路——默认运动需要某种力来维持或纠正。",
+   "question_en": "Newton's contemporaries objected: if the Earth really spins at high speed, a stone dropped from a tower should land far from its base—yet it doesn't. Within the Principia's framework, why does this objection fail?",
+   "options_en": [
+    "The atmosphere rotates with the Earth and the air pushes the stone along with the ground",
+    "The fall is so brief that the distance the Earth turns meanwhile is negligible, so no deviation shows",
+    "The stone and the observer already share the Earth's motion, and no force alters that common velocity",
+    "Earth's gravity is strong enough to pull the drifting stone back directly below"
+   ],
+   "explanation_en": "The first law puts uniform motion and rest in the same category: continued motion needs no explanation, only changes in motion do. The stone carries the Earth's velocity before it's released, and nothing acts to change it. 'Gravity pulls it back' is still Aristotelian thinking—assuming motion must be sustained or corrected by some force."
+  },
+  {
+   "id": "7a7ed5001f",
+   "question": "牛顿在《总释》中写下「我不杜撰假说」（Hypotheses non fingo）。按书中的解读，这句话真正改变的是什么？",
+   "options": [
+    "牛顿承认引力定律只是方便计算的假说，并不对应真实存在的力，所以不必追问成因",
+    "科学从此只承认实验观测，不再允许任何猜想存在",
+    "牛顿宣布引力就是物质固有的隔空作用，不需要任何中介",
+    "「解释」的门槛：从给出机械图像，变成给出能精确预言的数学规律"
+   ],
+   "answer": 3,
+   "explanation": "他说引力的成因不知道，但规律可以从现象精确推出并足以解释天体与潮汐；科学用说清为什么的雄心换来算得准的确定性，后来的场论和量子力学才走得进来。他并不认为隔空作用合理，私信里称之为荒谬；《光学》末尾的「疑问」也表明猜想可以有，只是必须标明为猜想。",
+   "question_en": "In the General Scholium Newton wrote 'Hypotheses non fingo'—I frame no hypotheses. On the book's reading, what did this line really change?",
+   "options_en": [
+    "Newton conceded the law of gravitation was merely a convenient hypothesis, not a real force, so its cause needn't be pursued",
+    "Science would henceforth admit only experimental observation and allow no conjecture at all",
+    "Newton declared that gravity is an innate action at a distance in matter, needing no medium",
+    "The bar for 'explanation': from supplying a mechanical picture to supplying a mathematical law precise enough to predict, with the cause left open for now"
+   ],
+   "explanation_en": "He said he didn't know gravity's cause, but its law could be precisely derived from phenomena and sufficed to explain the heavens and the tides; science traded the ambition of saying why for the certainty of calculating accurately, which later let fields and quantum theory in. He did not find action at a distance acceptable—privately he called it absurd—and the Queries in Opticks show conjecture was allowed, so long as it was labeled as such."
+  },
+  {
+   "id": "e6e230337f",
+   "question": "牛顿从开普勒定律推出了平方反比，又证明平方反比必然给出椭圆轨道。书中认为，让这套东西从「换个说法」变成真正「一个理论」的关键是什么？",
+   "options": [
+    "它预言出了喂进去之外的现象，如潮汐与彗星回归",
+    "它用严格的欧几里得几何证明，让当时的数学家无法反驳",
+    "它给出了引力的物理成因，回答了笛卡尔学派的质疑",
+    "它把开普勒的三条经验规律压缩成了一条更简洁的公式"
+   ],
+   "answer": 0,
+   "explanation": "书中说理论靠「盈余」：只是重新描述已知事实的框架，不会预言自己没见过的东西。把三条定律压成一条确实漂亮，但单凭压缩仍可能只是换个说法；牛顿也恰恰没有给出引力的成因。",
+   "question_en": "Newton derived the inverse-square law from Kepler's laws and then proved that an inverse-square force must yield elliptical orbits. According to the book, what turned this from a mere restatement into a genuine theory?",
+   "options_en": [
+    "It predicted phenomena beyond what went into it, such as the tides and a comet's return",
+    "Its rigorous Euclidean proofs left the mathematicians of the day no room to object",
+    "It supplied the physical cause of gravity, answering the Cartesians' challenge",
+    "It compressed Kepler's three empirical rules into one more compact formula"
+   ],
+   "explanation_en": "The book says a theory earns its name through surplus: a framework that merely redescribes known facts predicts nothing it hasn't seen. Compressing three laws into one is elegant, but compression alone could still be a restatement—and Newton pointedly did not supply gravity's cause."
+  }
+ ]
+}

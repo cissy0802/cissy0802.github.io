@@ -1,0 +1,69 @@
+{
+ "page": "/deep-reading/hero-thousand-faces-read131.html",
+ "title": "《千面英雄》",
+ "page_en": "/deep-reading/hero-thousand-faces-read131.en.html",
+ "title_en": "The Hero with a Thousand Faces",
+ "src_hash": "5cce19b94bce",
+ "questions": [
+  {
+   "id": "e5efe03b1c",
+   "question": "一位一向靠个人能力解决问题的工程师升任管理者，第一年觉得自己「废了」：旧的成就感没了，新的还没建立。按坎贝尔的英雄之旅地图，这段时期该怎样理解？",
+   "options": [
+    "这是「鲸腹」：旧的自己正被拆解，别急着逃回原来的形状",
+    "这是「试炼之路」：只要多学几门管理技能，就能很快升级通关",
+    "这是「拒绝召唤」：说明他并不适合这条路，应尽快回到技术岗位",
+    "这是「拒绝归来」：他已经得到恩赐，却不愿与团队分享"
+   ],
+   "answer": 0,
+   "explanation": "坎贝尔说跨过门槛不是征服未知，而是被它吞下：鲸腹既是坟墓也是子宫。有些转变要求的不是多学一点，而是旧的你先失效，所以把它当作「技能+1」的试炼会看错这段时期。拒绝召唤指的是一开始不肯上路，而他已经跨过了门槛。",
+   "question_en": "An engineer who has always solved problems through personal skill is promoted to manager and spends the first year feeling 'useless': the old sense of achievement is gone and a new one hasn't formed. On Campbell's map of the hero's journey, how should this period be understood?",
+   "options_en": [
+    "It's the 'belly of the whale': the old self is being dismantled—don't rush back into your old shape",
+    "It's the 'road of trials': picking up a few more management skills will level them up quickly",
+    "It's the 'refusal of the call': it shows they aren't suited to this path and should return to an engineering role soon",
+    "It's the 'refusal of the return': they've received the boon but won't share it with the team"
+   ],
+   "explanation_en": "Campbell says crossing the threshold isn't conquering the unknown but being swallowed by it: the whale's belly is both tomb and womb. Some transitions demand not learning a bit more but letting the old self stop working, so treating this as a skill-up trial misreads it. Refusal of the call means declining to set out, and this person has already crossed the threshold."
+  },
+  {
+   "id": "cbabd21cff",
+   "question": "有人参加了一次长期闭关，回来后觉得自己大彻大悟，从此对身边的人和日常琐事都有些瞧不上。按坎贝尔对「归来」的看法，该怎样评价这段旅程？",
+   "options": [
+    "旅程已经圆满：英雄的最高成就就是超越世俗，不再被凡人的琐事束缚",
+    "旅程是否完成取决于他在闭关中得到了多深的体验，与回来后的表现无关",
+    "还没走完：恩赐要带回来让他人受益，只让自己超然说明还停在彼岸",
+    "旅程失败了：真正的觉悟只能在闭关中保持，一回到人间就会失去"
+   ],
+   "answer": 2,
+   "explanation": "坎贝尔认为归来是旅程最难、最常被讲漏的一段，冒险是否完成看的是能不能把恩赐带回来交给世界；完成者成为能在两个世界间自由来回的主人。菩萨不入涅槃的意象也说明，最高成就不是逃离世界，而是看穿此岸与彼岸并非两地。",
+   "question_en": "Someone returns from a long retreat feeling fully awakened, and from then on looks down a little on the people and chores around them. By Campbell's view of 'the return,' how should this journey be judged?",
+   "options_en": [
+    "It's complete: the hero's highest achievement is transcending the mundane and no longer being bound by ordinary trivia",
+    "Whether it's complete depends on how deep the retreat experience was, not on how they act after returning",
+    "Not finished: the boon must be brought back to benefit others; insight that only makes you aloof means you're still on the far shore",
+    "It failed: true awakening can only be sustained in retreat and is lost on returning to the world"
+   ],
+   "explanation_en": "For Campbell the return is the hardest and most neglected stage; an adventure is complete only if the boon is brought back and given to the world, making the hero master of two worlds. The image of the bodhisattva who forgoes nirvana makes the same point: the highest attainment isn't escaping the world but seeing that this shore and the far shore aren't two places."
+  },
+  {
+   "id": "e7aa936eff",
+   "question": "一个人面对一次重大的人生转变，迟迟下不了决心，不断找理由拖延，于是怀疑自己「根本不是那块料」。按坎贝尔对「拒绝召唤」的分析，更恰当的看法是什么？",
+   "options": [
+    "真正的英雄从不犹豫，拖延说明这并不是属于他的召唤",
+    "抗拒本是故事的一部分，说明召唤是真的；但拒绝到底会成荒原",
+    "拒绝召唤只是神话故事里的过渡情节，对现实中面临选择的人没有参考意义",
+    "拒绝召唤能保住安全也保住生命力，是一种同样值得尊重的选择"
+   ],
+   "answer": 1,
+   "explanation": "坎贝尔说大多数人对召唤的第一反应都是「不是我、不是现在」，抗拒不是英雄的反面；如果轻轻松松，就不会是一道门槛。但拒绝者会被困在自己的城墙里，保住了安全却失去生命力，达芙妮化成月桂树就是拒绝到底的典型。",
+   "question_en": "Facing a major life change, someone can't make up their mind, keeps finding reasons to delay, and starts to suspect they're 'just not cut out for it.' By Campbell's analysis of 'refusal of the call,' what's the better view?",
+   "options_en": [
+    "True heroes never hesitate; delay shows the call wasn't meant for them",
+    "Resistance is part of the story and shows the call is real—but refusing to the end makes life a wasteland",
+    "Refusal of the call is just a transitional beat in myths, with no bearing on real people facing a choice",
+    "Refusing the call preserves both safety and vitality, making it an equally respectable choice"
+   ],
+   "explanation_en": "Campbell notes that most people's first response to a call is 'not me, not now'; resistance isn't the opposite of heroism—if it were easy, it wouldn't be a threshold. But the one who refuses is walled in, keeping safety while losing vitality; Daphne turning into a laurel tree is his example of refusal carried to the end."
+  }
+ ]
+}

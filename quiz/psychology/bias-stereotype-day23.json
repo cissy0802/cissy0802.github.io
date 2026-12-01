@@ -1,0 +1,69 @@
+{
+ "page": "/psychology/bias-stereotype-day23.html",
+ "title": "心理学 Day 23：偏见与刻板印象 — 头脑里的捷径，制度里的回声",
+ "page_en": "/psychology/bias-stereotype-day23.en.html",
+ "title_en": "Psychology Day 23: Bias & Stereotypes — Shortcuts in the Mind, Echoes in the System",
+ "src_hash": "2111f799983c",
+ "questions": [
+  {
+   "id": "ae15d615c0",
+   "question": "有研究发现，能改变内隐联想测验（IAT）分数的干预几乎不改变实际行为，IAT 对个体行为的预测力也很弱。按文中的立场，由此应得出什么结论？",
+   "options": [
+    "歧视本身仍有稳健的田野证据，动摇的是部分测量和培训手段",
+    "内隐偏见培训应加大频次，因为效果短暂说明只是剂量不够",
+    "IAT 证明人人都有伤害性的偏见，只是培训方法还需要改进",
+    "这说明偏见和歧视多半是被研究者夸大出来的，并不真实存在"
+   ],
+   "answer": 0,
+   "explanation": "文章提醒两个对称的错误：用工具问题否定现象，以及过度解读弱工具。简历审计这类田野证据相当稳健，动摇的是 IAT 的个体预测力和内隐偏见培训；更有效的是盲选、结构化面试、明确问责等结构性改变。",
+   "question_en": "Studies find that interventions which shift Implicit Association Test (IAT) scores barely change actual behavior, and that the IAT predicts individual behavior poorly. By the article's stance, what follows?",
+   "options_en": [
+    "Discrimination itself still has robust field evidence; what's shaken is certain measures and trainings",
+    "Implicit-bias training should be run more often, since short-lived effects just mean the dose was too low",
+    "The IAT proves everyone harbors harmful bias; the training methods just need refining",
+    "It suggests bias and discrimination are largely inflated by researchers and aren't really there"
+   ],
+   "explanation_en": "The article warns of two symmetric errors: using a tool's weakness to deny the phenomenon, and over-reading a weak tool. Field evidence like résumé audits is robust; what's shaken is the IAT's individual-level prediction and implicit-bias training. Structural changes—blind screening, structured interviews, clear accountability—work better."
+  },
+  {
+   "id": "bd9c484215",
+   "question": "一家公司把两个长期互有成见的部门安排进同一个开放办公区，同时让它们按业绩排名争夺同一笔预算。按接触假说的研究，最可能的结果是什么？",
+   "options": [
+    "偏见会减少但速度较慢，竞争只会让融合过程延后一些",
+    "偏见不会变化，因为接触只有在四个条件全部满足时才起作用",
+    "偏见可能加剧，竞争和地位不平等的接触会强化敌意",
+    "偏见会自然减少，因为接触是社会心理学里最稳健的减偏手段，只要多见面就行"
+   ],
+   "answer": 2,
+   "explanation": "接触平均确实能减偏，但质量比数量重要：伴随竞争、抢资源或地位悬殊的接触可能加剧敌意。Allport 的四条件是平等地位、共同目标、群体间合作、制度支持；元分析显示四条件不全时效果仍在只是更弱，所以说「必须全满足才起作用」也不对。",
+   "question_en": "A company seats two departments with long-standing mutual prejudice in the same open-plan office while ranking them against each other for a single budget pool. According to contact-hypothesis research, what's the most likely outcome?",
+   "options_en": [
+    "Prejudice will decline but more slowly; competition merely delays integration",
+    "Prejudice won't change, because contact only works when all four conditions are met",
+    "Prejudice may worsen, since contact laced with competition and unequal status hardens hostility",
+    "Prejudice will fade naturally, since contact is among social psychology's most robust remedies—more face time is all it takes"
+   ],
+   "explanation_en": "Contact does reduce prejudice on average, but quality beats quantity: contact amid competition, resource scrambles or status gaps can intensify hostility. Allport's four conditions are equal status, common goals, intergroup cooperation and institutional support; the meta-analysis found effects persist, only weaker, when not all four are met—so 'only works with all four' is also wrong."
+  },
+  {
+   "id": "352eaa342d",
+   "question": "某团队招人一直靠「现有员工内推」，团队里没有人怀有偏见，可新人背景越来越同质。按文中制度性偏见的视角，该怎样理解和处理？",
+   "options": [
+    "只要没有人怀有恶意，结果的同质化就不构成偏见问题",
+    "看似中立的规则在复制同质性，应审计并修改流程本身",
+    "同质化是团队文化契合的体现，有利于协作效率，无须干预",
+    "这说明团队成员有未被察觉的内隐偏见，应组织内隐偏见培训"
+   ],
+   "answer": 1,
+   "explanation": "制度性偏见不依赖个人恶意：历史差距、看似中立的规则、继承数据偏见的算法都能稳定产出不平等，按现有人脉推荐就是典型。改结构比改人心更可复制；而文章同时指出内隐偏见培训几乎不改变行为，用它来应对并不对症。",
+   "question_en": "A team has always hired through employee referrals. No one on the team is prejudiced, yet new hires keep coming from ever more similar backgrounds. From the article's institutional-bias perspective, how should this be understood and handled?",
+   "options_en": [
+    "As long as no one bears ill will, a homogeneous outcome isn't a bias problem",
+    "A seemingly neutral rule is reproducing homogeneity; audit and change the process itself",
+    "Homogeneity reflects cultural fit and helps collaboration, so no intervention is needed",
+    "It reveals undetected implicit bias among team members, so they should take implicit-bias training"
+   ],
+   "explanation_en": "Institutional bias doesn't need individual malice: historical gaps, neutral-looking rules and algorithms trained on biased data can all steadily produce inequality, and referral hiring is a textbook case. Changing structures is more reproducible than changing hearts—and the article notes implicit-bias training barely changes behavior, so it misses the target here."
+  }
+ ]
+}
