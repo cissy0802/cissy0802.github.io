@@ -1,0 +1,69 @@
+{
+ "page": "/psychology/positive-psychology-day33.html",
+ "title": "心理学 Day 33：积极心理学 — 幸福的科学与它诚实的边界",
+ "page_en": "/psychology/positive-psychology-day33.en.html",
+ "title_en": "Psychology Day 33: Positive Psychology — The Science of Happiness and Its Honest Limits",
+ "src_hash": "41ae32027426",
+ "questions": [
+  {
+   "id": "7a163e5216",
+   "question": "实验发现，越把「追求快乐」当成明确目标的人，反而越不快乐、越孤独。按文中解释，主要原因是？",
+   "options": [
+    "目标定得太高，现实总是达不到期望，由此产生的失望感抵消了获得的那份快乐",
+    "享乐适应使任何快乐都会很快褪色，追求得越用力回落得越明显",
+    "人会不停跳出体验去评判「我够不够快乐」，这种自我监控本身杀死了快乐",
+    "幸福约有一半由遗传决定，刻意追求超出设定点只会徒劳无功"
+   ],
+   "answer": 2,
+   "explanation": "Mauss 等人的快乐悖论指向元监控：持续评判自己快不快乐，切断了对当下的投入。期望落差、享乐适应、遗传设定点都是真实存在的现象，但不是这个悖论的机制。",
+   "question_en": "Studies find that people who make 'being happy' an explicit goal end up less happy and lonelier. According to the explanation given, what is the main reason?",
+   "options_en": [
+    "They set the bar too high, so reality keeps falling short and the resulting disappointment cancels whatever happiness they gain",
+    "Hedonic adaptation fades every pleasure, so the harder you chase it the more noticeable the drop",
+    "They keep stepping out of experience to judge whether they are happy enough, and that monitoring kills happiness",
+    "Roughly half of happiness is genetic, so striving beyond your set point is simply futile"
+   ],
+   "explanation_en": "The happiness paradox of Mauss and colleagues points to meta-monitoring: constantly rating your own happiness cuts you off from engagement. Unmet expectations, adaptation and genetic set points are real, but they are not the mechanism of this paradox."
+  },
+  {
+   "id": "9ffd68c3c8",
+   "question": "有人安慰说：「享乐适应保证了无论遇到什么，几个月后你都会回到原来的幸福水平。」按文中引用的证据，这句话的问题在哪？",
+   "options": [
+    "彩票与截瘫者的研究已被证伪，享乐适应本身缺乏可靠证据",
+    "它低估了适应的速度：无论好事坏事，影响通常在几周之内就会完全消失不见",
+    "长期失业、丧偶、重大残疾会持久压低幸福基线，并非万事都回到原点",
+    "适应只对好事起作用，坏事带来的痛苦不会随时间钝化"
+   ],
+   "answer": 2,
+   "explanation": "人对稳定状态确实适应得很快，这让创伤也会钝化；但 Lucas 和 Diener 的纵向研究显示，有些重大事件会持久压低基线。认为坏事不会钝化则走向了另一个极端，与截瘫者幸福感回升的发现相悖。",
+   "question_en": "Someone offers comfort: 'Hedonic adaptation guarantees that whatever happens, within months you'll be back to your old level of happiness.' According to the evidence cited, what is wrong with this?",
+   "options_en": [
+    "The lottery-winner and paraplegic studies were debunked, so adaptation lacks solid evidence",
+    "It underestimates adaptation: the effects of good and bad events alike usually vanish entirely within a few weeks",
+    "Long-term unemployment, widowhood and major disability can lower the baseline for good",
+    "Adaptation only works on good events; the pain of bad ones never blunts over time"
+   ],
+   "explanation_en": "People do adapt quickly to stable states, which is also why trauma blunts; but longitudinal work by Lucas and Diener shows some major events lower the baseline durably. Claiming bad events never blunt overshoots the other way and contradicts the rebound seen in people with paraplegia."
+  },
+  {
+   "id": "41ef15d4b0",
+   "question": "一位团队主管说：「研究证明积极互动与消极互动的比例要超过 3:1，团队才会繁荣，我们要盯住这个比例。」按文中的证据地图，该怎么看？",
+   "options": [
+    "比例本身成立，只是团队情境下阈值应提高到 5:1 才足够",
+    "它与拓展-建构理论矛盾，因为后者认为负情绪比正情绪更有价值",
+    "这条临界线背后的数学模型 2013 年被证伪、论文撤稿；正情绪重要，但没有魔法阈值",
+    "这是积极心理学里证据最强的发现之一，可以直接作为团队管理的量化指标"
+   ],
+   "answer": 2,
+   "explanation": "Fredrickson–Losada 的 3:1 积极比被 Brown、Sokal 和 Friedman 证伪，是证据地图上「已被证伪」的那一格。拓展-建构理论认为两类情绪各有用处，并不认为负情绪更有价值。",
+   "question_en": "A team lead says: 'Research proves teams flourish only when positive interactions outnumber negative ones by more than 3 to 1, so we'll track that ratio.' How should this be judged?",
+   "options_en": [
+    "The ratio holds, but for teams the threshold should be raised to 5 to 1 to be sufficient",
+    "It contradicts broaden-and-build theory, which holds that negative emotions are worth more than positive ones",
+    "The math behind that tipping point was debunked in 2013 and the paper retracted; positivity matters, but there's no magic threshold",
+    "It is among positive psychology's best-supported findings and can serve directly as a management metric"
+   ],
+   "explanation_en": "The Fredrickson–Losada 3:1 positivity ratio was debunked by Brown, Sokal and Friedman, putting it in the 'refuted' cell of the evidence map. Broaden-and-build says both kinds of emotion are useful; it does not rank negative ones higher."
+  }
+ ]
+}

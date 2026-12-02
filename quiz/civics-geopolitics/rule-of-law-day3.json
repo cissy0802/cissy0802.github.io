@@ -1,0 +1,69 @@
+{
+ "page": "/civics-geopolitics/rule-of-law-day3.html",
+ "title": "政治·法律·地缘：法治的基石",
+ "page_en": "/civics-geopolitics/rule-of-law-day3.en.html",
+ "title_en": "Civics · Law · Geopolitics: The Foundations of the Rule of Law",
+ "src_hash": "c9f1a86dd5cf",
+ "questions": [
+  {
+   "id": "295e2bff00",
+   "question": "某国法律繁多、刑罚严厉，对普通百姓执行得一丝不苟，但高级官员违法时通常被网开一面。按法治的标准，这更接近什么？",
+   "options": [
+    "以法治民的人治：法律只向下约束，管不住掌权者本人",
+    "厚法治不足但薄法治达标：程序清晰、执行严格就已经够格",
+    "高度法治：法律数量和执法力度本身就是法治水平的标志",
+    "厚法治：只要法律内容保护多数人利益，对官员的豁免可以接受"
+   ],
+   "answer": 0,
+   "explanation": "试金石不是法律多少或多严，而是当权者违法时会不会被同样追究。连只问形式的薄法治也要求平等适用，对官员网开一面在形式上就已不合格。",
+   "question_en": "A country has many harsh laws enforced meticulously on ordinary people, while senior officials who break the law are usually let off. By the standard of the rule of law, what is this closest to?",
+   "options_en": [
+    "Rule of man using law on the people: the law binds downward but not those in power",
+    "Thin rule of law satisfied, thick not: clear procedure and strict enforcement are enough",
+    "Strong rule of law: the volume and severity of laws are themselves the measure",
+    "Thick rule of law: exempting officials is fine as long as the laws serve the majority"
+   ],
+   "explanation_en": "The test is not how many laws there are or how harsh, but whether power-holders who break them are pursued the same way. Even the formal, thin conception requires equal application, so exempting officials fails on form alone."
+  },
+  {
+   "id": "ef8dfca375",
+   "question": "有人主张：「三权分立就是立法、行政、司法各管各的，互不干涉。」最准确的回应是？",
+   "options": [
+    "说得对，三者边界越清晰、越互不过问，越能防止权力集中和滥用",
+    "精髓是制衡：故意让三权交叠，否决、弹劾、违宪审查都是越界去牵制对方",
+    "基本对，但司法应当例外地监督另外两支，立法和行政之间则应互不过问",
+    "这只是总统制的特点，议会制下立法与行政本就合流，不存在分立的问题"
+   ],
+   "answer": 1,
+   "explanation": "三权分立的灵魂不是分工而是制衡：每支权力都握有牵制另一支的手段。互不干涉反而失去了制衡的意义。议会制确实融合了立法与行政，但那是制衡形式不同，不说明分立就是互不干涉。",
+   "question_en": "Someone claims: 'Separation of powers means the legislature, executive and judiciary each mind their own business and never interfere with one another.' What is the most accurate response?",
+   "options_en": [
+    "Correct: the clearer the boundaries and the less each branch intervenes, the better power is kept from concentrating",
+    "The point is checks and balances: powers deliberately overlap, and vetoes, impeachment and judicial review all reach across",
+    "Mostly right, except the judiciary should oversee the other two, while legislature and executive stay out of each other's way",
+    "That describes only presidential systems; in parliamentary systems the branches merge, so separation is not an issue"
+   ],
+   "explanation_en": "The heart of separation of powers is not division of labor but mutual checks: each branch holds tools to restrain the others. Non-interference would defeat the purpose. Parliamentary systems do fuse legislature and executive, but that changes the form of the checks, not the principle."
+  },
+  {
+   "id": "d91b7a09e6",
+   "question": "英国没有一部单一的成文宪法，却常被视为宪政的典范；有些国家宪法辞藻华丽却形同虚设。这说明宪政的关键在于？",
+   "options": [
+    "根本规则是否由判例和惯例而非成文文本构成",
+    "宪法中列举的公民权利条目是否足够全面具体",
+    "宪法是否足够难修改，修改门槛越高、刚性越强，宪政就越稳固",
+    "对权力的限制是否真的咬得住、越界时能否被执行"
+   ],
+   "answer": 3,
+   "explanation": "有宪法不等于有宪政：宪政是「权力真的被管住」的事实状态。成文与否、修改门槛高低都是取舍，不是判据；纸面权利若无独立法院执行，只停留在宣示层面。",
+   "question_en": "Britain has no single written constitution yet is often held up as a model of constitutionalism, while some countries have eloquent constitutions that mean nothing. What does this show is the key to constitutionalism?",
+   "options_en": [
+    "Whether fundamental rules rest on precedent and convention rather than written text",
+    "Whether the list of citizens' rights in the constitution is comprehensive and specific",
+    "Whether the constitution is hard to amend; the higher the bar and the more rigid, the sturdier",
+    "Whether limits on power actually bind and are enforced when power oversteps"
+   ],
+   "explanation_en": "Having a constitution is not the same as constitutionalism, which is the factual condition of power being genuinely constrained. Written versus unwritten and amendment thresholds are trade-offs, not the test; paper rights without independent courts to enforce them stay declarations."
+  }
+ ]
+}

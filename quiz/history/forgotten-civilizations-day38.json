@@ -1,0 +1,69 @@
+{
+ "page": "/history/forgotten-civilizations-day38.html",
+ "title": "历史：被遗忘的文明 — Day 38",
+ "page_en": "/history/forgotten-civilizations-day38.en.html",
+ "title_en": "History: Forgotten Civilizations — Day 38",
+ "src_hash": "adacf68b5e06",
+ "questions": [
+  {
+   "id": "b06bfe40a4",
+   "question": "大津巴布韦的本土起源在 1905 年就已有充分证据。文中认为，这段历史里真正无法挽回的损失是什么？",
+   "options": [
+    "Mauch 1871 年断言它是示巴女王宫殿，从此误导了此后一百多年的学术研究",
+    "1902–04 年 Hall 把围墙内数英尺的堆积整片铲走，地层一毁，年代序列再也无法精细重建",
+    "罗德西亚政府长期坚持「外来建造者」说，使本土起源的结论被推迟接受了几十年",
+    "遗址中的中国青瓷和波斯陶器被殖民者带走，切断了它与季风贸易网的联系"
+   ],
+   "answer": 1,
+   "explanation": "错误结论可以被纠正，问题从来不是证据不足而是证据不被需要；但原始记录被删就连反驳都失去立足点。今天只能靠碳十四和零星残留反推它在贸易网中的位置。",
+   "question_en": "Evidence for Great Zimbabwe's local origin was already sufficient by 1905. According to the piece, what was the truly irreversible loss in this story?",
+   "options_en": [
+    "Mauch's 1871 claim that it was the Queen of Sheba's palace misled scholarship for over a century",
+    "Hall's 1902–04 removal of feet of deposits inside the walls destroyed the stratigraphy, so the chronology can never be finely rebuilt",
+    "The Rhodesian government's long insistence on foreign builders delayed acceptance of local origin by decades",
+    "Colonists carried off the Chinese celadon and Persian pottery, severing its link to the monsoon trade network"
+   ],
+   "explanation_en": "A wrong conclusion can be corrected, and the problem was never lack of evidence but lack of demand for it; deleting the primary record, though, leaves even refutation nowhere to stand. Today its place in the trade network has to be inferred from radiocarbon and scattered remains."
+  },
+  {
+   "id": "88f53dbda4",
+   "question": "存世的印加结绳 quipu 有一千多件，阿兹特克的图画手稿却今天读得懂。文中认为造成这一差别的关键是什么？",
+   "options": [
+    "quipu 只记录数值，本来就没有可读的叙事内容，阿兹特克手稿则有",
+    "殖民者在秘鲁比在墨西哥更残暴，系统性地销毁了几乎所有的 quipu",
+    "quipu 是绳结做的介质，不如纸本手稿耐久，大量信息已经物理损坏",
+    "读法挂在谁身上：quipu 的读法与世袭结绳官绑定，组织一拆读法就作废"
+   ],
+   "answer": 3,
+   "explanation": "阿兹特克手稿被系统转写并附西语注释，抄工可以雇佣监督；quipu 的读法与结绳官家族的世袭权威绑定，并镇政策切断了训练链。差别不在殖民者是否残暴，也不在介质耐久，原件留下了，读者没了。叙事型 quipu 是否承载非数值信息本身仍有争议。",
+   "question_en": "Over a thousand Inca khipus survive, yet Aztec pictorial manuscripts can be read today while khipus cannot. What does the piece identify as the key difference?",
+   "options_en": [
+    "Khipus recorded only numbers and never held readable narrative, unlike the Aztec manuscripts",
+    "The colonizers were more brutal in Peru than in Mexico and systematically destroyed nearly every khipu",
+    "Knotted cord is less durable than paper, and much of the information has physically decayed",
+    "Who carried the reading: khipu literacy was tied to hereditary specialists, and it died when their institution was dismantled"
+   ],
+   "explanation_en": "Aztec manuscripts were systematically transcribed with Spanish glosses by scribes who could be hired and supervised; khipu reading was bound to the hereditary authority of khipukamayuq families, and forced resettlement cut their training chain. The difference wasn't brutality or durability: the originals survived, the readers did not. Whether narrative khipus carried non-numeric information remains disputed."
+  },
+  {
+   "id": "c5037f6139",
+   "question": "早期波利尼西亚人为什么偏偏逆着信风向东探索？按 Irwin 的模拟分析，这其实是什么样的选择？",
+   "options": [
+    "冒险精神的体现：逆风航行最危险，只有最勇敢的那批航海者才会去尝试",
+    "意外漂流的结果：向东的洋流把失去方向的船只带到了新岛屿",
+    "理性策略：顶风出发意味着随时可以顺风返航，关键变量是可返回性",
+    "被迫之举：东面是唯一没有被占据的方向，向西已无岛可去"
+   ],
+   "answer": 2,
+   "explanation": "Irwin 指出探索的核心变量是可返回性而非勇气：找不到陆地就能顺风回家。这与 Sharp 当年「只可能是意外漂流」的断言正相反，1976 年 Hōkūleʻa 不靠仪器抵达塔希提也反驳了漂流说。",
+   "question_en": "Why did early Polynesians explore eastward, against the trade winds? According to Irwin's simulations, what kind of choice was this?",
+   "options_en": [
+    "An expression of daring: upwind sailing was the most dangerous, so only the very bravest navigators would try it",
+    "The result of accidental drift: eastward currents carried lost canoes to new islands",
+    "A rational strategy: sailing upwind meant you could always run home downwind; the key variable was returnability",
+    "A forced move: east was the only unoccupied direction, with no islands left to the west"
+   ],
+   "explanation_en": "Irwin argued the core variable of exploration was the ability to return, not courage: if no land turned up, you could sail home with the wind. That runs directly against Sharp's claim that settlement could only be accidental drift, which Hōkūleʻa's instrument-free 1976 voyage to Tahiti also undercut."
+  }
+ ]
+}

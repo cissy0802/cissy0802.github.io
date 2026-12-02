@@ -3422,6 +3422,141 @@
     "f9cd536b4d",
     "3fd11de5b3"
    ]
+  },
+  "/neuroscience/ref-default-mode-network.html": {
+   "t": "参考 · 默认模式网络 — 神经科学",
+   "f": "neuroscience/ref-default-mode-network.json",
+   "q": [
+    "d06fd7eb6f",
+    "d4cf5f3dc3",
+    "54d34f1644"
+   ]
+  },
+  "/civics-geopolitics/rule-of-law-day3.html": {
+   "t": "政治·法律·地缘：法治的基石",
+   "f": "civics-geopolitics/rule-of-law-day3.json",
+   "q": [
+    "295e2bff00",
+    "ef8dfca375",
+    "d91b7a09e6"
+   ]
+  },
+  "/psychology/positive-psychology-day33.html": {
+   "t": "心理学 Day 33：积极心理学 — 幸福的科学与它诚实的边界",
+   "f": "psychology/positive-psychology-day33.json",
+   "q": [
+    "7a163e5216",
+    "9ffd68c3c8",
+    "41ef15d4b0"
+   ]
+  },
+  "/linguistics/children-can-invent-grammar-day16.html": {
+   "t": "孩子能凭空造出语法 — 语言学 Day 16",
+   "f": "linguistics/children-can-invent-grammar-day16.json",
+   "q": [
+    "1b86255b08",
+    "2f966a8fa5",
+    "788f73e06b"
+   ]
+  },
+  "/neuroscience/spiking-neuromorphic-topic40.html": {
+   "t": "Topic 40 · 脉冲网络与神经形态 — 神经科学",
+   "f": "neuroscience/spiking-neuromorphic-topic40.json",
+   "q": [
+    "8400572393",
+    "439228ef8e",
+    "6849f4d94b"
+   ]
+  },
+  "/linguistics/colder-in-a-foreign-language-day20.html": {
+   "t": "用外语想事情会更冷静 — 语言学 Day 20",
+   "f": "linguistics/colder-in-a-foreign-language-day20.json",
+   "q": [
+    "5e6cda6470",
+    "0a234052cb",
+    "3b48bb806d"
+   ]
+  },
+  "/complexity-science/ref-boids.html": {
+   "t": "Boids 鸟群模型 · 参考库 · 复杂性科学",
+   "f": "complexity-science/ref-boids.json",
+   "q": [
+    "b34776d202",
+    "1b191fd999",
+    "c1247d8ffb"
+   ]
+  },
+  "/deep-reading/skin-in-the-game-read994.html": {
+   "t": "《非对称风险》",
+   "f": "deep-reading/skin-in-the-game-read994.json",
+   "q": [
+    "76fba516f7",
+    "c6d170eeaa",
+    "5c85cdd78e"
+   ]
+  },
+  "/super-individual/skill-library-hygiene-skill34.html": {
+   "t": "Skill 34 · 个人 Skill 库的卫生 — Super Individual",
+   "f": "super-individual/skill-library-hygiene-skill34.json",
+   "q": [
+    "24df1b241e",
+    "5c45520664",
+    "6d5bbccd97"
+   ]
+  },
+  "/parenting/family-communication-day59.html": {
+   "t": "育儿与教育：家庭沟通系统 — Day 59",
+   "f": "parenting/family-communication-day59.json",
+   "q": [
+    "55eaa1725f",
+    "ebbea7ef3c",
+    "d41f0ec521"
+   ]
+  },
+  "/physics/information-physics-day9.html": {
+   "t": "物理：信息的物理 · Day 9",
+   "f": "physics/information-physics-day9.json",
+   "q": [
+    "db61f86ea6",
+    "5660bce7d9",
+    "ac06631aad"
+   ]
+  },
+  "/personal-finance/good-vs-bad-debt-day5.html": {
+   "t": "个人理财 · Day 5 · 好债务 vs 坏债务",
+   "f": "personal-finance/good-vs-bad-debt-day5.json",
+   "q": [
+    "e4e0a7d7cb",
+    "3b6a44c8aa",
+    "c395d6517f"
+   ]
+  },
+  "/novel-deepread/man-without-qualities-novel71.html": {
+   "t": "没有个性的人 — 小说精读 No.71",
+   "f": "novel-deepread/man-without-qualities-novel71.json",
+   "q": [
+    "8f2c286707",
+    "b7949325f3",
+    "41d6d4c112"
+   ]
+  },
+  "/history/forgotten-civilizations-day38.html": {
+   "t": "历史：被遗忘的文明 — Day 38",
+   "f": "history/forgotten-civilizations-day38.json",
+   "q": [
+    "b06bfe40a4",
+    "88f53dbda4",
+    "c5037f6139"
+   ]
+  },
+  "/super-individual/hallucination-day11.html": {
+   "t": "Day 11 · Hallucination 的工程治理 — Super Individual",
+   "f": "super-individual/hallucination-day11.json",
+   "q": [
+    "163705895b",
+    "77cc534e9f",
+    "f07bafc1dc"
+   ]
   }
  },
  "aliases": {

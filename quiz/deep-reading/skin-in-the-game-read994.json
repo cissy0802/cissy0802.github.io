@@ -1,0 +1,69 @@
+{
+ "page": "/deep-reading/skin-in-the-game-read994.html",
+ "title": "《非对称风险》",
+ "page_en": "/deep-reading/skin-in-the-game-read994.en.html",
+ "title_en": "Skin in the Game",
+ "src_hash": "7a0e2334587e",
+ "questions": [
+  {
+   "id": "76fba516f7",
+   "question": "一个机会单次期望值为正，但每次有很小的概率让你彻底出局（破产、丧命），而你会反复面对它。按遍历性的论证，应该怎么判断？",
+   "options": [
+    "照期望值算，只要单次期望为正，长期重复下去就一定是赚的",
+    "把同一个赌注分散到很多人身上同时去做，就能把集合概率直接变成你自己的概率",
+    "看一百个人各做一次时的输光比例，只要低于百分之一就可以接受",
+    "先避免出局再谈收益：重复下去几乎必然碰上那次，平均值描述不了你的命运"
+   ],
+   "answer": 3,
+   "explanation": "集合概率（一百人各赌一次）和时间概率（一个人连赌一百次）在有吸收壁时分道扬镳：第 28 天输光就没有第 29 天。期望值只在不会出局的过程里是你的账本。",
+   "question_en": "An opportunity has positive expected value per round, but each time carries a small chance of wiping you out entirely, and you will face it again and again. According to the ergodicity argument, how should you judge it?",
+   "options_en": [
+    "Go by expected value: if each round is positive, repeating it must pay off in the long run",
+    "Spread the same bet across many people at once, which turns the ensemble probability directly into your own",
+    "Look at the ruin rate when a hundred people each play once; under one percent is acceptable",
+    "Avoid ruin first, then think about returns: repeated enough, you almost surely hit it, and the average doesn't describe your fate"
+   ],
+   "explanation_en": "Ensemble probability, a hundred people playing once, and time probability, one person playing a hundred times, part ways when there's an absorbing barrier: if you're ruined on day 28 there is no day 29. Expected value is your ledger only for processes without ruin."
+  },
+  {
+   "id": "c6d170eeaa",
+   "question": "按塔勒布的论证，一个利益攸关的系统主要是靠什么从错误中学习的？",
+   "options": [
+    "专家通过同行评审互相纠错，把错误的观点在发表前过滤掉",
+    "犯错的人付出代价被移出系统，留下的就更可靠，个体未必变聪明",
+    "犯错的人吃过亏后会吸取教训、逐渐修正判断，系统因此整体变得更聪明",
+    "事后严惩犯错者，用威慑让其他人不敢再犯同样的错误"
+   ],
+   "answer": 1,
+   "explanation": "这和演化同一个逻辑：物种不学习，是不适应者被淘汰。代理问题的真正危害不在有人多拿钱，而在犯错者留在系统里，错误被复制。他也明确说利益攸关不是事后报复。",
+   "question_en": "According to Taleb's argument, how does a system with skin in the game mainly learn from errors?",
+   "options_en": [
+    "Experts correct each other through peer review, filtering out wrong views before publication",
+    "Those who err pay and are removed, so those remaining are more reliable; individuals needn't get smarter",
+    "Those who err learn their lesson and gradually correct their judgment, so the system as a whole gets smarter",
+    "Wrongdoers are punished severely after the fact, deterring others from repeating the mistake"
+   ],
+   "explanation_en": "It is the logic of evolution: species don't learn, the unfit are removed. The real harm of the agency problem isn't that someone is overpaid but that those who err stay in the system and their errors get copied. He also stresses skin in the game is not about retribution."
+  },
+  {
+   "id": "5c85cdd78e",
+   "question": "想预测某种饮食规范能否在全社会流行，按少数派规则，最该问的是？",
+   "options": [
+    "政府或权威机构是否已经正式推荐、补贴或者强制推行了这一规范",
+    "多数人是否认同这项规范在健康或道德上的价值",
+    "有没有一小撮人绝不让步，而多数人觉得都行、迁就成本又低",
+    "持这种偏好的人能否在人口中达到过半，形成多数派"
+   ],
+   "answer": 2,
+   "explanation": "少数派规则靠不对称：一方是「绝不」，一方是「都行」，决策又在家庭、超市、供应商一层层被拿下。文中也提醒，这三个条件现实中常不同时成立，「百分之三四」更像示意而非常数。",
+   "question_en": "To predict whether a dietary norm will spread across a whole society, what is the key question under the minority rule?",
+   "options_en": [
+    "Has the government or an authority officially recommended, subsidized or mandated the norm?",
+    "Does the majority agree the norm has health or moral value?",
+    "Is there a small group that will never budge, while the majority doesn't care and accommodating is cheap?",
+    "Can people with this preference reach a majority of the population?"
+   ],
+   "explanation_en": "The minority rule runs on asymmetry: one side says never, the other says whatever, and decisions are captured level by level, household, store, supplier. The piece also cautions that these three conditions often don't hold together, and the three-or-four-percent figure is illustrative, not a tested constant."
+  }
+ ]
+}

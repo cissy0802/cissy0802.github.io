@@ -1,0 +1,69 @@
+{
+ "page": "/parenting/family-communication-day59.html",
+ "title": "育儿与教育：家庭沟通系统 — Day 59",
+ "page_en": "/parenting/family-communication-day59.en.html",
+ "title_en": "Parenting & Education: The Family Communication System — Day 59",
+ "src_hash": "5c93dee6b513",
+ "questions": [
+  {
+   "id": "55eaa1725f",
+   "question": "按情绪安全理论，下面哪种家庭情况对孩子的情绪安全感伤害最大？",
+   "options": [
+    "父母对某件事意见不同，约定「晚点再谈」后各自冷静下来",
+    "父母争执后当着孩子的面互相道歉，说清楚哪里做得不对",
+    "父母很少当面争吵，但一有分歧就长时间冷战、不了了之",
+    "父母会当着孩子争执，情绪激动但就事论事，最后达成妥协"
+   ],
+   "answer": 2,
+   "explanation": "伤害孩子的是破坏性冲突（辱骂、冷战、不了了之），而不是冲突本身。建设性地处理分歧，哪怕当面争执，只要有妥协和修复，孩子的安全感反而更强。",
+   "question_en": "According to emotional security theory, which family situation does the most harm to a child's sense of emotional security?",
+   "options_en": [
+    "Parents disagree about something, agree to 'talk later', and each take time to cool down",
+    "After an argument, parents apologize to each other in front of the child and name what they did wrong",
+    "Parents rarely argue openly, but disagreements turn into long silent treatments that never resolve",
+    "Parents argue in front of the child, heated but on point, and end by reaching a compromise"
+   ],
+   "explanation_en": "What harms children is destructive conflict, insults, silent treatment, no resolution, not conflict itself. Handled constructively, even an open argument that ends in compromise and repair leaves children feeling more secure."
+  },
+  {
+   "id": "ebbea7ef3c",
+   "question": "孩子问「公交车 3 路在哪站换乘」，又在另一天说「我被好朋友孤立了」。按文中对「先倾听」的边界划分，怎么做最合适？",
+   "options": [
+    "换乘问题直接给信息；被孤立的事先复述接住情绪，等他平静或主动问再给建议",
+    "两件事都直接给出最有效的方案，节省时间也避免孩子陷在情绪里",
+    "换乘问题先引导孩子自己想办法；被孤立的事直接告诉他该怎么处理才好",
+    "两件事都先复述孩子的感受，坚持不给建议，让孩子自己找到答案"
+   ],
+   "answer": 0,
+   "explanation": "要区分是什么问题：客观、低情绪的事直接给信息最高效，不必表演倾听；高情绪、关于人和关系的困扰，孩子在情绪被接住前听不进建议。所以不是永远不给建议，而是调整顺序。",
+   "question_en": "A child asks which stop to change buses at, and on another day says their best friend is shutting them out. Given where the piece draws the line on 'listen first', what's the best approach?",
+   "options_en": [
+    "Just answer the bus question; for the friendship one, reflect the feelings first and advise once they've calmed or ask",
+    "For both, give the most effective solution right away to save time and keep the child from dwelling",
+    "Coach the child to work out the bus route; for the friendship one, tell them directly how best to handle it",
+    "For both, reflect the child's feelings and hold back advice so the child finds the answer alone"
+   ],
+   "explanation_en": "It depends on the kind of problem: for factual, low-emotion questions, just give the information; for high-emotion problems about people and relationships, children can't take in advice until their feelings are received. The point is not never advising but changing the order."
+  },
+  {
+   "id": "d41f0ec521",
+   "question": "你因为孩子没收玩具冲他吼了一顿，把他吓到了。等你平静后，哪种修复最符合文中的原则？",
+   "options": [
+    "不再提这件事，用一顿好吃的让气氛自然恢复",
+    "道歉时说清：要不是你一直不收，我也不会这么大声",
+    "为吼道歉，并告诉他这次玩具不用收了作为补偿",
+    "为吼的方式道歉，同时说明玩具玩完还是要收"
+   ],
+   "answer": 3,
+   "explanation": "修复的是关系，不是规则：道歉是因为方式错了，界限照旧。附带「要不是你」是甩锅；装没事只会教孩子大人发火理所当然；用免除规则来补偿则把道歉变成了逃避后果的筹码。",
+   "question_en": "You yelled at your child for not putting toys away and frightened them. Once you've calmed down, which repair best fits the principle?",
+   "options_en": [
+    "Don't bring it up again; let a nice treat smooth the mood over naturally",
+    "Apologize, but explain that if they had tidied up you wouldn't have raised your voice",
+    "Apologize for yelling and, to make up for it, say they needn't tidy up this time",
+    "Apologize for the yelling, and say the toys still need to be put away"
+   ],
+   "explanation_en": "Repair restores the relationship, not the rule: you apologize for the manner, and the boundary stands. Adding 'if you hadn't' shifts blame; pretending nothing happened teaches that adult anger is normal; waiving the rule as compensation turns apology into a way out of consequences."
+  }
+ ]
+}

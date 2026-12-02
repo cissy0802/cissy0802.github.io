@@ -1,0 +1,69 @@
+{
+ "page": "/neuroscience/ref-default-mode-network.html",
+ "title": "参考 · 默认模式网络 — 神经科学",
+ "page_en": "/neuroscience/ref-default-mode-network.en.html",
+ "title_en": "Reference · The Default Mode Network — Neuroscience",
+ "src_hash": "a99562766a32",
+ "questions": [
+  {
+   "id": "d06fd7eb6f",
+   "question": "一个人全神贯注解一道难题时，脑子里那个喋喋不休的「内心独白」会暂时消失。按默认模式网络的研究，最贴切的解释是？",
+   "options": [
+    "专注时默认模式网络更活跃，把内心独白的资源吸收进了解题过程",
+    "前额叶在专注时会主动关闭语言相关脑区，所以内心语言暂时发不出声音来",
+    "背侧注意网络与默认模式网络大体此消彼长，专注时自我叙事被调暗",
+    "解题调动了杏仁核和突显网络，它们负责屏蔽一切与威胁无关的念头"
+   ],
+   "answer": 2,
+   "explanation": "默认模式网络是「任务负相关」的：越专心做外部任务它越安静，和背侧注意网络像跷跷板，心流的一部分就是自我叙事被任务盖过。认为专注时它更活跃，恰好把方向弄反了。",
+   "question_en": "While someone is absorbed in a hard problem, their running inner monologue briefly falls silent. What best explains this, according to research on the default mode network?",
+   "options_en": [
+    "Focus makes the default mode network more active, absorbing the monologue's resources into the task",
+    "The prefrontal cortex actively shuts down language-related areas during focus, so inner speech can't be produced for a while",
+    "The dorsal attention and default mode networks largely trade off, so external focus dims the self-narrative",
+    "Problem-solving recruits the amygdala and salience network, which filter out every non-threat thought"
+   ],
+   "explanation_en": "The default mode network is task-negative: it quiets as you engage an external task and see-saws with the dorsal attention network, so part of flow is the self-narrative being dimmed. Saying focus makes it more active gets the direction backwards."
+  },
+  {
+   "id": "d4cf5f3dc3",
+   "question": "用思维采样（一天里随机问人「此刻在想什么」）研究走神，最稳定的发现是什么？",
+   "options": [
+    "走神内容以当下的身体感受和周围环境为主，因为它们最容易被察觉",
+    "走神时想未来明显多于想过去，尤其是没完成的目标和接下来的计划",
+    "走神主要在回放过去的尴尬和带情绪的事件，未来的计划很少出现",
+    "走神时最常出现的是对潜在安全威胁的扫描，其次才是自己的社会地位排名"
+   ],
+   "answer": 1,
+   "explanation": "最稳定的是前瞻偏向：思绪会被悬而未决的个人目标吸过去。「先查威胁、再算地位」那类清单来自流行心理学和 SCARF 这类管理模型，不是从脑成像排出来的，而且真实的威胁检测多半会打断而非驱动默认模式网络。",
+   "question_en": "Studies that sample thoughts at random moments through the day ask people what they are thinking right now. What is the most robust finding about mind-wandering?",
+   "options_en": [
+    "It mostly concerns bodily sensations and surroundings, since those are easiest to notice",
+    "It turns to the future far more than the past, especially unfinished goals and upcoming plans",
+    "It mostly replays past embarrassments and emotional events, with plans rarely appearing",
+    "It mostly scans for potential threats to safety, with one's ranking in social status coming second"
+   ],
+   "explanation_en": "The robust result is a prospective bias: the mind is pulled toward unresolved personal goals. The 'threats first, then status' list comes from pop psychology and management models like SCARF, not brain imaging, and real threat detection tends to interrupt the default mode network rather than drive it."
+  },
+  {
+   "id": "54d34f1644",
+   "question": "一件没处理完的事总在脑子里反复打转。按默认模式网络「被悬而未决之事吸引」的机制，哪种做法最对症？",
+   "options": [
+    "写下具体的下一步（什么时候、做什么），给它一个「已处理」的信号",
+    "安排更多外部任务填满时间，让默认模式网络没机会再被点亮",
+    "用意志力把念头压下去，每次它冒出来就立刻把注意力转移到别的事情上去",
+    "多花时间把这件事从头到尾在脑中完整推演一遍，直到想透为止"
+   ],
+   "answer": 0,
+   "explanation": "走神会被越重要、越悬而未决的目标反复吸过去；给出具体下一步，就是告诉这台模拟器此事已有着落。硬压或用忙碌填满并没有解决「未完成」这个吸引源，反复推演则更接近反刍。",
+   "question_en": "An unresolved matter keeps looping in someone's head. Given that the default mode network is drawn to unresolved concerns, which response best fits the mechanism?",
+   "options_en": [
+    "Write down a concrete next step, when and what, to signal that it has been handled",
+    "Fill the day with external tasks so the default mode network never gets a chance to light up",
+    "Suppress the thought by willpower and immediately redirect attention elsewhere every time it surfaces",
+    "Spend more time running the whole matter through in your head until it is fully thought out"
+   ],
+   "explanation_en": "Mind-wandering keeps returning to goals that matter and remain open; a concrete next step tells the simulator the matter is settled. Suppression or busyness leaves the open loop in place, and endless mental rehearsal drifts toward rumination."
+  }
+ ]
+}

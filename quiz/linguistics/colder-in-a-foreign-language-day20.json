@@ -1,0 +1,69 @@
+{
+ "page": "/linguistics/colder-in-a-foreign-language-day20.html",
+ "title": "用外语想事情会更冷静 — 语言学 Day 20",
+ "page_en": "/linguistics/colder-in-a-foreign-language-day20.en.html",
+ "title_en": "Thinking in a foreign language makes you colder — Linguistics Day 20",
+ "src_hash": "661acd4195ba",
+ "questions": [
+  {
+   "id": "5e6cda6470",
+   "question": "电车难题的扳道器版和天桥推人版，换成外语作答时，结果有何差别？这说明什么？",
+   "options": [
+    "只有扳道器版有变化，说明外语主要影响抽象的规则判断而非情绪反应",
+    "两版都没有变化，说明外语效应只出现在金钱类风险决策中",
+    "两版里功利选择都上升，说明外语让人更擅长计算一条命换五条命的得失",
+    "只有推人版里选择推的比例上升，说明被挪动的是亲手伤人的抵触，不是一换五的算术"
+   ],
+   "answer": 3,
+   "explanation": "Costa 等发现推人版从母语的 20% 升到外语的 33%，扳道器版则两种语言没有差别。两版算术完全相同，差别只在要不要亲手动手。",
+   "question_en": "In the trolley problem's lever version and footbridge version, what changes when people answer in a foreign language, and what does that show?",
+   "options_en": [
+    "Only the lever version changes, showing a foreign language mainly affects abstract rule judgments rather than emotion",
+    "Neither changes, showing the effect appears only in monetary risk decisions",
+    "Utilitarian choices rise in both, showing a foreign language makes people better at weighing one life against five",
+    "Only pushing rises in the footbridge version, so what moves is the aversion to harming by hand, not the one-for-five math"
+   ],
+   "explanation_en": "Costa and colleagues found endorsement of pushing rose from 20% in the native language to 33% in the foreign one, while the lever version showed no language difference. The arithmetic is identical; the only difference is doing the harm with your own hands."
+  },
+  {
+   "id": "0a234052cb",
+   "question": "外语让人在道德困境里更容易做功利选择，是「想得更多」还是「感觉得更少」？用过程分离法把两股力量分开估算后，结果是？",
+   "options": [
+    "两者同时发生：禁令的分量和功利考量都显著变化，幅度大致相当",
+    "想得更多：读外语更费劲，迫使人放慢下来多想一步，功利计算因此得到明显增强",
+    "两者都没变：差别来自外语读者没读懂题目，属于理解误差",
+    "感觉得更少：外语削弱了「不许把人当工具」那条禁令，功利考量并没有增强"
+   ],
+   "answer": 3,
+   "explanation": "Hayakawa 等人六个实验的结果偏向削弱义务论禁令一侧。另一项研究用没有算术可算、也无人受害的违规场景测，外语下照样判得更轻，能变的只剩反感本身。",
+   "question_en": "Does a foreign language make people more utilitarian in moral dilemmas by making them think more or feel less? When process dissociation estimated the two forces separately, what did it find?",
+   "options_en": [
+    "Both at once: the prohibition and utilitarian concern each shifted significantly by about the same amount",
+    "Think more: reading a foreign language is effortful, slowing people down to think a step further, which markedly boosts utilitarian reasoning",
+    "Neither: the difference came from foreign-language readers misunderstanding the problem",
+    "Feel less: it weakened the prohibition against using a person as a tool, without boosting utilitarian concern"
+   ],
+   "explanation_en": "Across six experiments, Hayakawa and colleagues found the shift on the deontological side. Separately, norm violations with no arithmetic and no victim were also judged more leniently in a foreign language, where the only thing left to change was disgust itself."
+  },
+  {
+   "id": "3b48bb806d",
+   "question": "意大利一项研究发现，用从小在家讲的地区语言（威尼托语、贝尔加莫语）提问，也出现了和外语一样的框架翻转减弱与推人偏移，而这些语言的情绪评分和意大利语差不多。这对「外语离情绪更远」的解释意味着什么？",
+   "options": [
+    "它证实了情绪距离解释：这些地区语言其实比意大利语带有更弱的情绪色彩",
+    "它说明外语效应只是测量误差，并不真实存在于任何语言中",
+    "它说明效应取决于语言熟练度，地区语言使用者的意大利语不够熟练",
+    "情绪距离解释不了这一结果；这门语言平时用在什么场合是更好的候选"
+   ],
+   "answer": 3,
+   "explanation": "这些地区语言是家里的话，情绪上并不更「冷」，却同样产生效应，所以情绪距离解释不了。剩下的候选是使用场合：正式、公共、要交代理由的那门，和厨房牌桌上那门调动不同的习惯；文中强调这是候选不是结论。",
+   "question_en": "An Italian study found that asking in a regional home language, Venetian or Bergamasque, produced the same weakened framing flip and footbridge shift as a foreign language, though these languages rated about the same emotionally as Italian. What does this mean for the 'foreign language is emotionally distant' explanation?",
+   "options_en": [
+    "It confirms emotional distance, since these regional languages actually carry weaker emotional coloring than Italian",
+    "It shows the foreign-language effect is just measurement error and doesn't really exist in any language",
+    "It shows the effect depends on proficiency, because these speakers weren't fluent enough in Italian",
+    "Emotional distance can't explain it; where a language is habitually used is a better candidate"
+   ],
+   "explanation_en": "These regional languages are spoken at home and are not emotionally cooler, yet they produce the effect, so emotional distance can't account for it. The remaining candidate is context of use: a language for formal, public, account-giving settings recruits different habits from one used in the kitchen. The piece flags this as a candidate, not a conclusion."
+  }
+ ]
+}

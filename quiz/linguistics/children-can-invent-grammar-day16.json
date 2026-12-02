@@ -1,0 +1,69 @@
+{
+ "page": "/linguistics/children-can-invent-grammar-day16.html",
+ "title": "孩子能凭空造出语法 — 语言学 Day 16",
+ "page_en": "/linguistics/children-can-invent-grammar-day16.en.html",
+ "title_en": "Children Can Invent Grammar — Linguistics Day 16",
+ "src_hash": "6792babf5296",
+ "questions": [
+  {
+   "id": "1b86255b08",
+   "question": "尼加拉瓜手语里，第二批聋童比第一批更系统地用空间位置稳定指代同一个人。研究者按入学年龄分组跨批比较后，得出了什么结论？",
+   "options": [
+    "驱动它的是小时候接到了什么输入，而不是打手语的年头更长",
+    "第二批所在社群规模更大，这一因素已被方法完全排除",
+    "第二批天生语言能力更强，与他们接触手语的早晚关系不大",
+    "第一批打手语年头更长，所以在相同入学年龄组里用得更多更系统"
+   ],
+   "answer": 0,
+   "explanation": "第一批里很早接触的人手语年头更长，可第二批里同样早接触的人用得更多、更成系统：多练的年头没有把第一批推过去。但社群规模和批次捆在一起，文章明说这一点拆不干净。",
+   "question_en": "In Nicaraguan Sign Language, the second cohort used spatial locations to track the same person far more systematically than the first. After comparing cohorts within groups matched for age at entry, what did researchers conclude?",
+   "options_en": [
+    "What drove it was the input received in childhood, not more years of signing",
+    "Community size, larger for the second cohort, was fully ruled out by the design",
+    "The second cohort simply had stronger innate language ability, regardless of exposure timing",
+    "The first cohort, with more years of signing, used it more within matched entry-age groups"
+   ],
+   "explanation_en": "Early-exposed first-cohort signers had more years of practice, yet early-exposed second-cohort signers used spatial modulation more and more systematically, so practice did not carry the first cohort past them. Community size, however, is tied up with cohort and the piece says it cannot be cleanly separated."
+  },
+  {
+   "id": "2f966a8fa5",
+   "question": "听人家庭里长大的聋童会自创「家庭手语」，有稳定语序，但始终长不成完整的社群语言。按文中的分析，卡住它的是什么？",
+   "options": [
+    "没有学校的正式手语教学，规范无法被系统地传授下去",
+    "它缺乏内在结构，只是照搬母亲说话时松散的伴随手势",
+    "孩子年龄太小，认知能力还不足以发展出社群语言里那种层层叠叠的语法",
+    "只有一个使用者、只在一个家里用，没有第二个人把它当成要学的东西"
+   ],
+   "answer": 3,
+   "explanation": "家庭手语并不缺结构：它有一致的语序，而母亲的手势没有，所以不是抄来的。它缺的是第二个学习者；马那瓜那所学校成功的部分也不是正式教学（教的是读唇和西班牙语），而是孩子们在校车和操场上碰到一起。",
+   "question_en": "Deaf children of hearing families invent home sign with consistent word order, yet it never grows into a full community language. According to the analysis, what holds it back?",
+   "options_en": [
+    "Without formal sign-language teaching at school, its norms cannot be passed on systematically",
+    "It lacks internal structure and merely copies the loose gestures mothers make while talking",
+    "The children are too young to develop the layered grammatical machinery found in community languages",
+    "It has one user in one household, and no second person learning it as something to be learned"
+   ],
+   "explanation_en": "Home sign is not short on structure: it shows consistent ordering that the mothers' gestures lack, so it isn't copied. What it lacks is a second learner. The part of the Managua schools that worked wasn't formal teaching, which focused on lip-reading and Spanish, but children colliding on buses and playgrounds."
+  },
+  {
+   "id": "788f73e06b",
+   "question": "综合尼加拉瓜、内盖夫贝都因村落和克里奥尔语的争论，「一代孩子就能造出语法」这句话哪部分站得住？",
+   "options": [
+    "成立的是第一批创造者，他们一开始就搭好了语法，后来者只是在熟练使用",
+    "完全成立：Bickerton 的夏威夷案例证明孩子一代就能把皮钦语变成克里奥尔语",
+    "站不住：新语序和新语法其实都是从周围已有的语言借来的",
+    "经过学习者的一次传递，系统会变规整；但一代人从无到有搭出语法并不成立"
+   ],
+   "answer": 3,
+   "explanation": "两地的规整化都落在第二批或第二代身上，说明需要有人把上一代的东西当成输入接下来。Siegel 重查夏威夷发现形成跨了不止一代、输入已相当稳定；内盖夫的主宾动语序则和周围所有语言都不同，难以用借用解释。",
+   "question_en": "Taking Nicaragua, the Negev Bedouin village and the creole debate together, which part of 'one generation of children can create grammar' holds up?",
+   "options_en": [
+    "The first creators did it: they built the grammar from the start, and later signers simply became fluent",
+    "All of it: Bickerton's Hawai'i case shows children turn a pidgin into a creole within one generation",
+    "None of it: the new word orders and grammar were in fact borrowed from surrounding languages",
+    "Passing through learners once makes a system more regular, but one generation building grammar from nothing does not hold"
+   ],
+   "explanation_en": "In both places the regularization landed on the second cohort or generation, which means someone had to take the previous generation's system as input. Siegel's re-examination of Hawai'i found formation spanning more than one generation from an already stable input, and the Negev's subject–object–verb order matches no surrounding language, which argues against borrowing."
+  }
+ ]
+}

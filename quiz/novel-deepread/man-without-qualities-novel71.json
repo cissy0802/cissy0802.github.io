@@ -1,0 +1,69 @@
+{
+ "page": "/novel-deepread/man-without-qualities-novel71.html",
+ "title": "没有个性的人 — 小说精读 No.71",
+ "page_en": "/novel-deepread/man-without-qualities-novel71.en.html",
+ "title_en": "The Man Without Qualities — Novels, Deep-Read No.71",
+ "src_hash": "4eca1ce9363e",
+ "questions": [
+  {
+   "id": "8f2c286707",
+   "question": "穆齐尔的书名《没有个性的人》中，主角乌尔里希的「没有个性」最准确的意思是？",
+   "options": [
+    "属性是现成的、公共的、可互换穿戴的，他拒绝假装那些现成的性格属于自己",
+    "他天分平庸，当军官、工程师和数学家都没有做出过人的成绩",
+    "他性格软弱、缺乏主见，无论什么事都随波逐流，总是任由别人替他做决定",
+    "他刻意压抑一切情感，用数学家般的冷静来面对周围的世界"
+   ],
+   "answer": 0,
+   "explanation": "德文 Eigenschaft 本义接近「属性」：勇敢、务实、深刻这些属性在世上流通，并不从哪个人身上长出来。他不是缺少性格，而是不肯把它们当成自己的；他三样职业其实都干得不坏，数学还确有天分。",
+   "question_en": "In Musil's The Man Without Qualities, what does it most accurately mean that Ulrich is 'without qualities'?",
+   "options_en": [
+    "Qualities are ready-made, public and interchangeable, and he refuses to pretend any of them are his own",
+    "He is mediocre, achieving nothing remarkable as an officer, engineer or mathematician",
+    "He is weak-willed and spineless, drifting along and always letting others make his decisions",
+    "He deliberately suppresses all emotion and meets the world with a mathematician's coldness"
+   ],
+   "explanation_en": "The German Eigenschaft is closer to 'property' or 'attribute': courage, practicality, depth circulate in the world without growing out of any one person. He doesn't lack character; he won't claim these as his own. He did fairly well in all three careers and had a real gift for mathematics."
+  },
+  {
+   "id": "b7949325f3",
+   "question": "《没有个性的人》没有写完。除了作者 1942 年去世，文中认为还有什么更根本的原因？",
+   "options": [
+    "随笔主义要求每种说法都配一个同样有力的反面，结局意味着某个假设赢了，方法本身没有终点",
+    "全书情节在第一卷已经完结，后面的部分只是作者添加的哲学附录",
+    "穆齐尔流亡后失去了出版渠道，第二卷之后的手稿无人愿意排印",
+    "作者原计划写到 1918 年皇帝登基七十年大典，但史料不足无法推进"
+   ],
+   "answer": 0,
+   "explanation": "全书由一百多个短章组成，常常一章提出的说法在下一章被同样有理的说法顶回去；结局意味着其中一个假设胜出，而这套方法的要义就是不让任何一个赢。留下的数千页异文就是这个结构的病历。",
+   "question_en": "The Man Without Qualities was never finished. Beyond Musil's death in 1942, what deeper cause does the piece identify?",
+   "options_en": [
+    "Its essayism pairs every claim with an equally strong counter; an ending means one hypothesis wins, so the method has no endpoint",
+    "The plot was already complete in volume one, and the rest was a philosophical appendix the author kept adding",
+    "After going into exile Musil lost his publishers, and no one would print the manuscripts after volume two",
+    "He planned to reach the 1918 jubilee but lacked the historical sources to continue"
+   ],
+   "explanation_en": "The book is built from over a hundred short chapters, where a claim in one is often pushed back by an equally reasonable one in the next. An ending would let one hypothesis win, and the whole point of the method is that none does. The thousands of pages of variants are the case history of that structure."
+  },
+  {
+   "id": "41d6d4c112",
+   "question": "围绕「一个人能不能部分地负责」，文中替「责任能力只分有和无」的二分法给出的最强辩护是？",
+   "options": [
+    "只有二分法能让被告本人认罪，从而避免冗长的审判程序",
+    "二分法对弱势被告最有利，因为它总是倾向于判定他们不必负责",
+    "现代神经科学已经证明，人的责任能力在生理上就是非此即彼的",
+    "一旦承认责任是连续的，裁决权就从公共可问责的法庭转移到互相矛盾的专家鉴定手里"
+   ],
+   "answer": 3,
+   "explanation": "二分法粗暴，但把判断权留在公共、可问责的地方；连续谱允许所有人只负一点点责，最后谁也不负责。另一边的论证则承认责任能力本就有程度，强行二分是行政方便，且这种为可操作而撒的谎往往对不会写申诉书的人不利。",
+   "question_en": "On whether a person can be 'partly responsible', what is the strongest defense the piece offers for a strict yes-or-no view of criminal responsibility?",
+   "options_en": [
+    "Only a binary lets defendants confess, sparing everyone a lengthy trial",
+    "It favors vulnerable defendants most, since it tends to find them not responsible at all",
+    "Modern neuroscience has shown that capacity for responsibility is physiologically all-or-nothing",
+    "Once responsibility is a continuum, judgment shifts from accountable public courts to conflicting expert reports"
+   ],
+   "explanation_en": "The binary is crude, but it keeps judgment in a public, accountable place; a continuum lets everyone bear a little responsibility until no one bears any. The other side concedes capacity comes in degrees and calls the binary administrative convenience, a lie told for workability that tends to cut against those who can't write an appeal."
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "page": "/super-individual/hallucination-day11.html",
+ "title": "Day 11 · Hallucination 的工程治理 — Super Individual",
+ "page_en": "/super-individual/hallucination-day11.en.html",
+ "title_en": "Day 11 · Hallucination Engineering — Super Individual",
+ "src_hash": "d2f2d6d6c3fd",
+ "questions": [
+  {
+   "id": "163705895b",
+   "question": "许多幻觉评测用「答对数 ÷ 总题数」打分，把「我不知道」和答错都算 0 分。这种设计的后果是？",
+   "options": [
+    "模型的最优策略变成永远不弃答、永远自信，评测和训练一起奖励了乱编",
+    "能促使模型尽量查证后再作答，从而在整体上降低幻觉率",
+    "会让模型过度弃答，表现为覆盖率太低、回答变少、实际可用性下降",
+    "对弃答和答错一视同仁，所以是衡量幻觉最公平的中性指标"
+   ],
+   "answer": 0,
+   "explanation": "既然不知道和答错同样得零分，猜一个总不吃亏，于是自信乱编被奖励为高分。文中主张改看覆盖率-准确率曲线、校准误差 ECE 和弃答 F1。",
+   "question_en": "Many hallucination benchmarks score accuracy as correct answers over total questions, giving zero both for 'I don't know' and for wrong answers. What is the consequence?",
+   "options_en": [
+    "The optimal strategy becomes never abstaining and always sounding confident, so evaluation and training both reward fabrication",
+    "It pushes models to verify before answering, lowering overall hallucination rates",
+    "It makes models abstain too much, showing up as low coverage, fewer answers and reduced usefulness",
+    "Treating abstentions and errors alike makes it the fairest, most neutral measure of hallucination"
+   ],
+   "explanation_en": "If 'I don't know' scores the same as a wrong answer, guessing never hurts, so confident fabrication gets rewarded. The piece argues for coverage–accuracy curves, expected calibration error and abstention F1 instead."
+  },
+  {
+   "id": "77cc534e9f",
+   "question": "在幻觉治理流水线里加一个「验证者」模型复查生成结果，哪种设置最符合文中的建议？",
+   "options": [
+    "用同一个模型再跑一遍，让它判断上一次的答案对不对",
+    "换一个更强的模型，请它为原答案的可信度打 1 到 10 分",
+    "用同一个模型并提高温度多跑几次，取多数一致的答案",
+    "换一个不同家族的模型，让它列出答案里所有无法验证的说法"
+   ],
+   "answer": 3,
+   "explanation": "同一模型共享偏差，验证者会给生成者的幻觉背书；问「对不对」会触发迎合，倾向赞同。要跨模型家族，并把任务改成找出不能验证的说法。让模型自评打分则被指为事后合理化，普遍过度自信。",
+   "question_en": "When adding a verifier model to a hallucination-control pipeline, which setup best follows the piece's advice?",
+   "options_en": [
+    "Run the same model again and ask it whether the previous answer is correct",
+    "Use a stronger model and ask it to rate the original answer's reliability from 1 to 10",
+    "Run the same model several times at higher temperature and take the majority answer",
+    "Use a model from a different family and have it list every claim in the answer that cannot be verified"
+   ],
+   "explanation_en": "The same model shares the same biases, so a verifier ends up endorsing the generator's hallucinations; asking 'is this right?' triggers sycophancy. Use a different model family and reframe the task as finding unverifiable claims. Self-rated confidence scores are described as post-hoc rationalization and typically overconfident."
+  },
+  {
+   "id": "f07bafc1dc",
+   "question": "设计结构化输出的 JSON Schema 来抑制幻觉时，「引用来源」这个字段该怎么处理？",
+   "options": [
+    "去掉这个字段，改在提示词里明确要求模型「不要编造任何引用」",
+    "设为必填，强迫模型每个回答都给出来源，方便事后核查",
+    "设为必填，但允许模型在不确定时填一个最接近的猜测",
+    "设为可选，并只允许来自已验证集合的条目；绝不设为必填"
+   ],
+   "answer": 3,
+   "explanation": "如果 schema 把 citations 设为 required，模型就必须编出引用。只在提示词里写「不要编造」几乎无效，需要硬约束或给弃答正向激励。",
+   "question_en": "When designing a structured-output JSON Schema to curb hallucination, how should the citations field be handled?",
+   "options_en": [
+    "Drop the field and instead explicitly tell the model in the prompt not to fabricate any citations",
+    "Make it required, forcing a source for every answer so it can be checked afterward",
+    "Make it required, but let the model fill in its closest guess when it's unsure",
+    "Make it optional and allow only entries from a verified set; never make it required"
+   ],
+   "explanation_en": "If the schema marks citations as required, the model is forced to invent them. Telling the model 'don't fabricate' in the prompt is nearly useless; you need hard constraints or a positive reward for abstaining."
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "page": "/complexity-science/ref-boids.html",
+ "title": "Boids 鸟群模型 · 参考库 · 复杂性科学",
+ "page_en": "/complexity-science/ref-boids.en.html",
+ "title_en": "The Boids Model · Reference · Complexity Science",
+ "src_hash": "4ebd9f5bdf0e",
+ "questions": [
+  {
+   "id": "b34776d202",
+   "question": "Boids 模型用分离、对齐、凝聚三条局部规则跑出了逼真的鸟群。它最重要的结论是什么？",
+   "options": [
+    "鸟群需要一只领头的个体，但它可以从群体的任何一侧临时产生",
+    "真实的鸟就是按这三条规则飞的，高速摄影已经验证了这一点",
+    "整齐的群体运动不需要领头或全局信息，这样的局部规则就足以产生它",
+    "鸟成群主要是为了稀释被捕食的风险，这三条规则正是对这一好处的建模"
+   ],
+   "answer": 2,
+   "explanation": "Boids 是存在性证明：这样的规则足以产生这种行为，于是把「必须有领头和全局感知」从必要条件中划掉。它不说明鸟真的这么飞，也不回答为什么要成群这个演化问题。",
+   "question_en": "The Boids model produces a realistic flock from three local rules: separation, alignment and cohesion. What is its most important conclusion?",
+   "options_en": [
+    "A flock needs a leader, but one can arise temporarily on any side of the group",
+    "Real birds fly by exactly these three rules, as high-speed photography has confirmed",
+    "Coordinated group motion needs no leader or global information; such local rules suffice to produce it",
+    "Birds flock mainly to dilute predation risk, and the three rules are a model of exactly that benefit"
+   ],
+   "explanation_en": "Boids is an existence proof: such rules are sufficient for the behavior, which strikes 'must have a leader and global awareness' from the list of requirements. It does not show birds actually fly that way, nor does it answer the evolutionary question of why they flock."
+  },
+  {
+   "id": "1b191fd999",
+   "question": "要判断真实椋鸟用的是「半径以内的所有邻居」（度量式）还是「最近的几只」（拓扑式），哪种做法能真正区分？",
+   "options": [
+    "分别用两种规则编程，看哪一种跑出来的模拟画面更像真实的鸟群",
+    "观察转向是否从群体的任意一侧发起，而非固定位置",
+    "统计群体平均有多大、多久分裂合并一次，再与模型比对",
+    "把群体拉稀疏，看凝聚力是否下降：度量式会掉，拓扑式不会"
+   ],
+   "answer": 3,
+   "explanation": "同一种宏观形态可以由好几组规则产生，「看起来像」什么也证明不了，必须比对能区分它们的量。Ballerini 等人的三维重建发现椋鸟对齐的是最近的 6–7 只，即拓扑式。",
+   "question_en": "To tell whether real starlings respond to all neighbors within a radius (metric) or to a fixed number of nearest ones (topological), which approach can actually discriminate?",
+   "options_en": [
+    "Program both rules and see which simulation produces footage looking more like a real flock",
+    "Check whether turns start from any side of the flock rather than a fixed position",
+    "Measure typical flock size and how often flocks split and merge, then compare to each model",
+    "Thin out the flock and see if cohesion drops: it does under metric rules, not topological ones"
+   ],
+   "explanation_en": "The same macroscopic pattern can come from several rule sets, so looking alike proves nothing; you must compare a quantity that separates them. Ballerini and colleagues' 3D reconstructions showed starlings align with their nearest six or seven, a topological rule."
+  },
+  {
+   "id": "c1247d8ffb",
+   "question": "大雁飞成 V 字形，能否算作 Boids 规则的成果？",
+   "options": [
+    "不能，因为 V 字阵需要一只固定的领头雁，而 Boids 模型明确排除了领头",
+    "能，调高对齐权重就会自然拉出 V 字形，这正是 Boids 预测出的宏观形态之一",
+    "不能，V 字阵是利用尾涡上洗气流的空气动力学省力结构，与那三条规则是不同机制",
+    "能，V 字阵说明大雁也遵循度量式邻域，只是视野盲区让队形呈现出夹角"
+   ],
+   "answer": 2,
+   "explanation": "Boids 不含物理与代价，真鸟有翼载、尾流和疲劳。把 V 字阵当成 Boids 的成果是混淆了两套机制。调高对齐权重得到的是整齐的迁徙带，不是 V 字。",
+   "question_en": "Can the V formation of flying geese be counted as a product of the Boids rules?",
+   "options_en": [
+    "No, because a V needs a fixed lead goose, and Boids explicitly rules out leaders",
+    "Yes; raising the alignment weight naturally yields a V, one of the macroscopic shapes Boids predicts",
+    "No; it is an aerodynamic energy-saving structure using wingtip-vortex upwash, a different mechanism from the three rules",
+    "Yes; it shows geese also use a metric neighborhood, with the blind spot giving the formation its angle"
+   ],
+   "explanation_en": "Boids contains no physics or cost, while real birds deal with wing loading, wakes and fatigue. Crediting the V to Boids conflates two mechanisms. Turning up alignment gives an orderly migrating band, not a V."
+  }
+ ]
+}

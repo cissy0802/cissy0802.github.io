@@ -1,0 +1,69 @@
+{
+ "page": "/physics/information-physics-day9.html",
+ "title": "物理：信息的物理 · Day 9",
+ "page_en": "/physics/information-physics-day9.en.html",
+ "title_en": "Physics: The Physics of Information · Day 9",
+ "src_hash": "e32ad8715273",
+ "questions": [
+  {
+   "id": "db61f86ea6",
+   "question": "麦克斯韦妖为什么最终没能违反热力学第二定律？",
+   "options": [
+    "测量分子快慢必然耗能，每次测量的代价正好抵消提取到的功",
+    "开关那扇门总要消耗能量，门做得再轻也足以抵消分拣得到的功",
+    "妖只能处理单个分子，统计规律保证了大量分子时它会失效",
+    "妖为循环工作必须擦除记忆，擦除每比特至少放出 kT ln2 的热，恰好抵消所得的功"
+   ],
+   "answer": 3,
+   "explanation": "门可以任意省力，测量原则上也能可逆、不耗能；早年以为代价在测量，其实错了。唯一无法回避的耗散是清空记忆，这一步按兰道尔原理收费，贝内特 1982 年据此了结此案。",
+   "question_en": "Why does Maxwell's demon ultimately fail to violate the second law of thermodynamics?",
+   "options_en": [
+    "Measuring molecular speeds must cost energy, and each measurement exactly offsets the work extracted",
+    "Opening and closing the door always costs energy, and even a feather-light door cancels the sorting gains",
+    "It can only handle single molecules, and the statistics of large numbers guarantee it fails at scale",
+    "To keep cycling it must erase its memory, and each erased bit dumps at least kT ln 2 of heat, cancelling the work gained"
+   ],
+   "explanation_en": "The door can be made arbitrarily cheap, and measurement can in principle be reversible and free; the early belief that measurement carries the cost was wrong. The unavoidable dissipation is clearing memory, which Landauer's principle prices, and Bennett closed the case on that basis in 1982."
+  },
+  {
+   "id": "5660bce7d9",
+   "question": "下列操作中，哪一个按兰道尔原理必然要向环境放出至少 kT ln2 的热？",
+   "options": [
+    "不管一个比特原来是 0 还是 1，都把它置为 0",
+    "把一个比特取反，0 变 1、1 变 0",
+    "用 Toffoli 这类可逆逻辑门完成一次完整的逻辑运算",
+    "让一个比特的状态保持不变，原样存放"
+   ],
+   "answer": 0,
+   "explanation": "收费的不是改变状态，而是不可逆地丢信息：清零把两种输入压成一个输出，事后分不清原来是谁。取反是一一映射，随时能反推，原理上可以零耗散；可逆门同理。",
+   "question_en": "Which of these operations must, by Landauer's principle, release at least kT ln 2 of heat to the environment?",
+   "options_en": [
+    "Setting a bit to 0 regardless of whether it was 0 or 1",
+    "Flipping a bit, turning 0 into 1 and 1 into 0",
+    "Performing a full logic operation with a reversible gate such as Toffoli",
+    "Leaving a bit's state unchanged and simply storing it"
+   ],
+   "explanation_en": "The charge is not for changing a state but for irreversibly losing information: resetting maps two inputs onto one output, so you can no longer tell which it was. A flip is one-to-one and can always be undone, so in principle it costs nothing; the same goes for reversible gates."
+  },
+  {
+   "id": "ac06631aad",
+   "question": "关于 AI 训练与推理的巨大能耗，兰道尔极限给出的判断是？",
+   "options": [
+    "已经撞上物理地板：现代芯片的耗能基本就是兰道尔极限决定的",
+    "目前的瓶颈是工程而非物理：芯片实际耗能比地板高出约四到五个数量级",
+    "兰道尔极限只适用于晶体管电路，对神经元或 DNA 这类生物系统并不成立",
+    "只要全面改用可逆计算，就可以完全不擦除信息、实现零能耗"
+   ],
+   "answer": 1,
+   "explanation": "一次晶体管开关耗能约为兰道尔极限的一万到十万倍，大部分耗在漏电、驱动、散热和搬运上，省电空间巨大。但地板确实存在：可逆计算能逼近不能穿过，最终读出结果、丢掉垃圾比特仍要付账；而且这条价格与材料无关。",
+   "question_en": "Regarding the enormous energy use of AI training and inference, what does the Landauer limit imply?",
+   "options_en": [
+    "We have already hit the physical floor: modern chips' energy use is essentially set by the Landauer limit",
+    "The bottleneck today is engineering, not physics: chips use roughly four to five orders of magnitude more than the floor",
+    "The Landauer limit applies only to transistor circuits, not to biological systems like neurons or DNA",
+    "Switching fully to reversible computing would avoid all erasure and allow truly zero energy"
+   ],
+   "explanation_en": "A transistor switch costs roughly ten to a hundred thousand times the Landauer limit, mostly lost to leakage, drive, cooling and data movement, so there is huge room to save. But the floor is real: reversible computing can approach it, not cross it, since reading out results and discarding junk bits still pays; and the price is independent of the substrate."
+  }
+ ]
+}

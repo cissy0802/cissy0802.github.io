@@ -1,0 +1,69 @@
+{
+ "page": "/personal-finance/good-vs-bad-debt-day5.html",
+ "title": "个人理财 · Day 5 · 好债务 vs 坏债务",
+ "page_en": "/personal-finance/good-vs-bad-debt-day5.en.html",
+ "title_en": "Personal Finance · Day 5 · Good Debt vs Bad Debt",
+ "src_hash": "bc2768efbe5a",
+ "questions": [
+  {
+   "id": "e4e0a7d7cb",
+   "question": "你有一笔 3% 锁定利率的房贷，和一笔 7% 的车贷；车贷让你每月现金紧张，结果信用卡上常有 22% 的循环欠款。按「看利率不看名头」的原则，哪个判断最合理？",
+   "options": [
+    "房贷名义上是好债，所以应当优先把房贷提前还清，以减轻家庭的整体负担",
+    "那笔车贷在你这里实际是坏债，因为它挤得你还不清 22% 的信用卡",
+    "车贷利率只有 7%，属于灰色地带，不影响信用卡的处理顺序",
+    "信用卡按时还了最低还款，信用没问题，可以暂不处理"
+   ],
+   "answer": 1,
+   "explanation": "债务好坏不看名头，看利率和这笔钱替你做了什么：一笔 7% 的车贷若让你无法还清 22% 的信用卡，它就是坏债。只还最低还款保住信用分，却让人在 20%+ 的复利里越陷越深。",
+   "question_en": "You have a mortgage locked at 3% and a car loan at 7%; the car payment squeezes your cash so much that you regularly carry a 22% credit card balance. Under 'look at the rate, not the label', which judgment is most sound?",
+   "options_en": [
+    "The mortgage is nominally good debt, so pay it off early first to lighten the household's overall load",
+    "That car loan is effectively bad debt for you, because it keeps you from clearing the 22% card",
+    "The car loan is only 7%, a gray area that doesn't affect how you handle the card",
+    "You make the card's minimum payment on time and your credit is fine, so it can wait"
+   ],
+   "explanation_en": "A debt's quality depends on its rate and what the money does for you, not its name: a 7% car loan that stops you from clearing a 22% card is bad debt. Paying only the minimum protects your credit score while you sink deeper into 20%-plus compounding."
+  },
+  {
+   "id": "3b6a44c8aa",
+   "question": "下面哪种情况最适合选「雪球法」（先还余额最小的债）而不是「雪崩法」（先还利率最高的债）？",
+   "options": [
+    "债务多而杂、利率相近，你过去几次还债计划都半途而废",
+    "你想把总利息降到最低，并且对正反馈不太敏感",
+    "只有一笔高息债和一笔低息房贷，你执行力一直很强",
+    "一笔 24% 的信用卡和一笔 6% 的学生贷，余额都不大"
+   ],
+   "answer": 0,
+   "explanation": "雪崩数学上付的利息最少；雪球多付一点利息，换来「又灭一个」的正反馈和更高的坚持率。利率差距大时该选雪崩，别为情绪多付利息；债务多而杂、屡战屡败时，先要一个能赢下去的势头。",
+   "question_en": "Which situation best suits the snowball method, smallest balance first, rather than the avalanche method, highest rate first?",
+   "options_en": [
+    "Many scattered debts at similar rates, and your past repayment plans have kept fizzling out",
+    "You want to minimize total interest and aren't much moved by quick wins",
+    "One high-rate debt plus a low-rate mortgage, and you've always followed through well",
+    "A 24% credit card and a 6% student loan, both with modest balances"
+   ],
+   "explanation_en": "The avalanche pays the least interest; the snowball pays a little more in exchange for quick wins and higher follow-through. With a big rate gap, choose the avalanche rather than paying extra for feelings; with many scattered debts and repeated failures, first get momentum you can sustain."
+  },
+  {
+   "id": "c395d6517f",
+   "question": "一位高收入科技从业者，收入以股权为主、年际波动大，按税前收入算的债务收入比刚好在 28/36 法则以内。文中认为这说明什么？",
+   "options": [
+    "不足以说明安全：税前比率会系统性高估这类人的偿债力，应按最坏那年的税后现金流压力测试",
+    "说明偿债能力充足，因为 28/36 是贷款方长期验证过的通用安全线",
+    "说明还可以适度加杠杆，用保证金贷款增持自家公司股票提高回报",
+    "说明应当马上提前还清所有低息房贷，以抵消收入波动带来的风险"
+   ],
+   "answer": 0,
+   "explanation": "按税前收入锚定的比率，对高边际税档、股权薪酬为主、收入波动大的人会高估偿债力，高峰年更会算得过于乐观。用保证金加杠杆持有自家股票，是在双重集中之上再叠杠杆；而低息房贷未必该激进提前还。",
+   "question_en": "A high-earning tech worker, paid mainly in equity with income that swings year to year, has a pre-tax debt-to-income ratio just inside the 28/36 rule. What does the piece say this shows?",
+   "options_en": [
+    "Not enough to call it safe: pre-tax ratios systematically overstate capacity here, so stress-test against the worst year's after-tax cash flow",
+    "Ample capacity, because 28/36 is a lender-tested universal safety line",
+    "Room for a bit more leverage, such as a margin loan to buy more company stock for higher returns",
+    "A need to pay off every low-rate mortgage right away to offset the income volatility"
+   ],
+   "explanation_en": "Ratios anchored to pre-tax income overstate capacity for people in high brackets, paid in equity or with volatile income, and peak vesting years make them look rosier still. Margin borrowing to hold employer stock stacks leverage on a double concentration, and a low-rate mortgage isn't necessarily worth paying down aggressively."
+  }
+ ]
+}

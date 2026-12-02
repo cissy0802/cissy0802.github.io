@@ -1,0 +1,69 @@
+{
+ "page": "/neuroscience/spiking-neuromorphic-topic40.html",
+ "title": "Topic 40 · 脉冲网络与神经形态 — 神经科学",
+ "page_en": "/neuroscience/spiking-neuromorphic-topic40.en.html",
+ "title_en": "Topic 40 · Spiking Networks & Neuromorphic Computing — Neuroscience",
+ "src_hash": "89f44d3b01f5",
+ "questions": [
+  {
+   "id": "8400572393",
+   "question": "把大模型权重从 32 位量化到 8 位甚至 4 位，主要省下的是什么？",
+   "options": [
+    "反向传播时需要回传的梯度计算量和训练步数",
+    "模型推理时需要激活的神经元数量和稀疏程度",
+    "每次把权重从内存搬到计算单元时要运送的字节数",
+    "每次浮点乘加运算本身所消耗的那一份算力和电能开销"
+   ],
+   "answer": 2,
+   "explanation": "今天的芯片电主要花在搬运而不是计算上：从内存取一个数比做一次浮点加法贵约七百倍。量化、KV cache、混合专家本质上都在少搬一点。",
+   "question_en": "Quantizing a large model's weights from 32-bit down to 8- or even 4-bit mainly saves what?",
+   "options_en": [
+    "The gradient computation and number of steps needed in backpropagation",
+    "The number of neurons activated during inference and the degree of sparsity",
+    "The bytes moved each time weights travel from memory to the compute units",
+    "The compute and energy cost of each floating-point multiply-add operation itself"
+   ],
+   "explanation_en": "On today's chips most energy goes into moving data, not computing: fetching one number from memory costs roughly 700 times a floating-point add. Quantization, KV caching and mixture-of-experts all amount to moving less."
+  },
+  {
+   "id": "439228ef8e",
+   "question": "下面哪项任务最可能让脉冲神经网络与神经形态芯片相对 GPU 占优？",
+   "options": [
+    "在大规模数据集上从头训练一个通用的大型语言模型",
+    "对一张已经算好的稠密矩阵做高精度的科学数值计算",
+    "常驻待命的语音唤醒词检测，绝大多数时间什么都没发生",
+    "离线批量处理一大批图片的稠密分类推理任务，追求的是总吞吐量"
+   ],
+   "answer": 2,
+   "explanation": "神经形态的赢面集中在输入稀疏、又要马上出结果的活上，因为事件驱动在没事时不耗电。一旦任务是把大批数据推过稠密网络，本来就没有稀疏可省，GPU 碾压；而且脉冲网络本身难训，仍要靠 GPU 来教。",
+   "question_en": "Which task is most likely to favor spiking neural networks and neuromorphic chips over GPUs?",
+   "options_en": [
+    "Training a general-purpose large language model from scratch on a huge dataset",
+    "High-precision scientific computation on an already dense matrix",
+    "Always-on wake-word detection, where almost nothing happens most of the time",
+    "Offline dense classification of a large batch of images, where the goal is total throughput"
+   ],
+   "explanation_en": "Neuromorphic wins cluster on sparse inputs that need an immediate response, because event-driven hardware spends nothing when nothing happens. Pushing big batches through dense networks leaves no sparsity to exploit, so GPUs dominate, and spiking networks are hard to train and still need GPUs to teach them."
+  },
+  {
+   "id": "6849f4d94b",
+   "question": "真神经元用大小固定、全或无的脉冲传信号。文中认为该怎样看待这一点？",
+   "options": [
+    "脉冲在计算上天然优于连续数值，所以芯片必须用脉冲才能达到大脑的能效",
+    "更像生物学的妥协，为长距离、有噪声的轴突传导而生；真正值钱的是事件驱动",
+    "这是进化为提高精度做的设计，脉冲能比连续值携带更细的数值信息",
+    "它说明发放时刻毫无意义，深度网络把它压成平均数并未丢失任何计算"
+   ],
+   "answer": 1,
+   "explanation": "轴突上信号要走几厘米到一米多，连续电压会衰减变形，全或无的脉冲可以逐段再生而不失真；硅片上导线很短，没这个问题。「事件驱动」和「必须用脉冲」常被混为一谈。至于发放时刻，文中恰恰说有一批计算就住在时间维度里。",
+   "question_en": "Real neurons signal with fixed-size, all-or-none spikes. How does the piece suggest we should view this?",
+   "options_en": [
+    "Spikes are inherently superior to continuous values, so chips must use spikes to match brain efficiency",
+    "More as a biological compromise for long, noisy axons; what's truly valuable is being event-driven",
+    "It is an evolved design for precision, since spikes carry finer numeric detail than continuous values",
+    "It shows spike timing is meaningless, so averaging it away in deep networks loses no computation"
+   ],
+   "explanation_en": "Signals travel centimeters to over a meter along axons, where a continuous voltage would decay and distort; all-or-none spikes can be regenerated segment by segment. On silicon, wires are tiny and that problem disappears. Event-driven and spike-based are often conflated, and the piece stresses that some computation really does live in spike timing."
+  }
+ ]
+}

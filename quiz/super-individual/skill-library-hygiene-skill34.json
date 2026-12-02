@@ -1,0 +1,69 @@
+{
+ "page": "/super-individual/skill-library-hygiene-skill34.html",
+ "title": "Skill 34 · 个人 Skill 库的卫生 — Super Individual",
+ "page_en": "/super-individual/skill-library-hygiene-skill34.en.html",
+ "title_en": "Skill 34 · Skill Library Hygiene — Super Individual",
+ "src_hash": "62d93987ebc8",
+ "questions": [
+  {
+   "id": "24df1b241e",
+   "question": "skill 装多了以后，某个不常用的 skill 名字还在清单里，Claude 却越来越难自动匹配到它。最可能的原因是？",
+   "options": [
+    "清单字符预算约占上下文窗口 1%，溢出时从调用最少的 skill 开始丢描述，关键词没了",
+    "它被调用过一次后正文已常驻对话，后续轮次不再重新读取它的描述",
+    "同名的个人 skill 遮蔽了它，系统会静默改为执行优先级更高的那一份",
+    "自动压缩时每个 skill 只保留前 5,000 token，它的触发词被截掉了"
+   ],
+   "answer": 0,
+   "explanation": "清单预算溢出会让最少用的 skill 先「哑」：名字留着，描述没了，自然难以自动触发。同名遮蔽会让另一份被执行，而不是让这一份匹配不到；压缩截断针对的是已加载的正文，不是清单描述。",
+   "question_en": "After installing many skills, a rarely used skill still appears by name in the listing, yet Claude increasingly fails to pick it automatically. What is the most likely cause?",
+   "options_en": [
+    "The listing budget is about 1% of the context window; on overflow, descriptions drop starting with the least-used skills",
+    "Once invoked, its body stays in the conversation, so later turns stop re-reading its description",
+    "A same-named personal skill shadows it, and the higher-priority copy silently runs instead",
+    "During auto-compaction each skill keeps only its first 5,000 tokens, cutting off its trigger words"
+   ],
+   "explanation_en": "When the listing overflows its budget, the least-used skills go mute first: the name stays, the description goes, so automatic matching fails. Shadowing makes a different copy run rather than making this one unmatchable, and compaction truncates loaded skill bodies, not listing descriptions."
+  },
+  {
+   "id": "5c45520664",
+   "question": "你的 ~/.claude/skills/deploy 和仓库里的 .claude/skills/deploy 同时存在。队友更新了仓库里的那份，你敲 /deploy 会怎样？",
+   "options": [
+    "跑的是你个人那份旧版本，而且不会有任何提示",
+    "两份都会加载，由 Claude 根据描述决定用哪一份",
+    "Claude 会报错提示命名冲突，要求你选择其中一份",
+    "跑的是仓库里的新版本，因为项目级 skill 优先于个人级"
+   ],
+   "answer": 0,
+   "explanation": "同名 skill 的优先级是企业 > 个人 > 项目，低优先级的那份静默失效、没有报错。所以文中把「在个人和项目目录各放一份同名 skill」列为明确别做的事。",
+   "question_en": "You have both ~/.claude/skills/deploy and the repo's .claude/skills/deploy. A teammate updates the repo copy. What happens when you type /deploy?",
+   "options_en": [
+    "Your old personal copy runs, with no warning at all",
+    "Both load, and Claude picks between them based on their descriptions",
+    "Claude reports a naming conflict and asks you to pick one",
+    "The repo's new version runs, because project skills outrank personal ones"
+   ],
+   "explanation_en": "Same-named skills resolve enterprise over personal over project, and the lower-priority copy silently loses with no error. That is why keeping a same-named skill in both personal and project directories is on the explicit don't-do list."
+  },
+  {
+   "id": "6d5bbccd97",
+   "question": "为了省清单空间，有人想把十几个常用 skill 合并成一个「大 skill」。按文中的判断？",
+   "options": [
+    "不该：合并后的 skill 名字会和内置命令同名，导致遮蔽官方命令",
+    "应该：清单预算是最主要的瓶颈，合并后能腾出大量空间，触发准确度也随之提高",
+    "不该：省下几行描述，代价是每次调用都搬进整份正文、触发也变模糊；合并的判据是触发重叠",
+    "应该，但前提是先把 skillListingBudgetFraction 调大，避免合并后的描述被截断"
+   ],
+   "answer": 2,
+   "explanation": "合并省的是清单里几行描述，但调用一次就把整份正文带进上下文，而且触发变模糊。官方建议正文控制在 500 行内、分文件渐进披露。调大预算比例被文中称为把问题往后推。",
+   "question_en": "To save listing space, someone wants to merge a dozen frequently used skills into one big skill. What is the piece's verdict?",
+   "options_en": [
+    "Don't: the merged skill's name would collide with built-in commands and shadow them",
+    "Do it: the listing budget is the main bottleneck, and merging frees lots of room while also sharpening triggering",
+    "Don't: it saves a few description lines but loads the whole body on every call and blurs triggering; merge only when triggers overlap",
+    "Do it, but only after raising skillListingBudgetFraction so the merged description isn't truncated"
+   ],
+   "explanation_en": "Merging saves a few lines in the listing, but every invocation then pulls the entire body into context and triggering gets fuzzier. Official guidance keeps bodies under 500 lines with progressive disclosure across files. Raising the budget fraction is called merely postponing the problem."
+  }
+ ]
+}
