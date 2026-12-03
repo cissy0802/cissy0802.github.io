@@ -1,0 +1,69 @@
+{
+ "page": "/ai-dev-daily/eng-process-topic1.html",
+ "title": "工程流程改造 — AI-native 转型笔记",
+ "page_en": "/ai-dev-daily/eng-process-topic1.en.html",
+ "title_en": "Engineering Process — AI-Native Transformation",
+ "src_hash": "4737c66ece2a",
+ "questions": [
+  {
+   "id": "79991d2336",
+   "question": "GitHub 在重做 Copilot code review 时发现，要让 AI 评审抓到更多严重 bug，什么比反复运行同一个 reviewer 更有效？",
+   "options": [
+    "多个 reviewer 的发现按票数过滤，只留多数同意的",
+    "开发全程都用最慢最全的那一档，取代快速档位",
+    "把同一个强模型多跑几轮，直到检出率不再上升",
+    "换不同厂商的模型并行评审，补上各家固定的盲区"
+   ],
+   "answer": 3,
+   "explanation": "同一个 reviewer 跑到三次左右收益就递减，因为每家模型的盲区是固定的，换不同家的模型才能补上。合并结果时，交给 agent 逐条核对去误报比按票数过滤质量更高；最慢的一档被定位为合并前的最后一遍，不是全程使用。",
+   "question_en": "When rebuilding Copilot code review, what did GitHub find works better than repeatedly running the same reviewer for catching more critical bugs?",
+   "options_en": [
+    "Filtering multiple reviewers' findings by vote, keeping only what a majority agrees on",
+    "Using the slowest, most thorough tier throughout development instead of the fast tiers",
+    "Running the same strong model more times until its detection rate stops rising",
+    "Running models from different vendors in parallel to cover each one's fixed blind spots"
+   ],
+   "explanation_en": "Returns diminish after about three runs of the same reviewer because each model's blind spots are fixed; models from different vendors fill them in. For merging results, an agent that checks, dedupes and removes false positives beats vote filtering; the slowest tier is meant as the final pass before merge, not for all of development."
+  },
+  {
+   "id": "03439d5fa6",
+   "question": "Anthropic 把 Messages API 迁到 Rust 时，测试通过率约 98%，线上输入却只有约四分之一结果一致。他们从中得出、并据此采取的做法是？",
+   "options": [
+    "线上流量噪声太大不可靠，于是改以测试通过率作为最终的验收标准",
+    "模型输出不确定，于是每次比对都把模型重新调用多次，再取平均作为基准",
+    "测试本身可能被移植时削弱，于是拿旧系统处理的线上流量当标准答案做影子比对",
+    "Rust 版本存在性能退化，于是先回退到早先的局部重写方案继续观察"
+   ],
+   "answer": 2,
+   "explanation": "移植约 700 个集成测试时有 100 多处断言被削弱，全绿不代表行为一致，所以他们以旧系统为准做线上影子比对。模型这类不确定的部分只调用一次、把输出回放给 Rust 版，而不是反复调用取平均。",
+   "question_en": "When Anthropic migrated its Messages API to Rust, about 98% of tests passed, yet only about a quarter of production inputs matched. What did they conclude and do?",
+   "options_en": [
+    "Production traffic was too noisy to trust, so they made the test pass rate the final acceptance criterion",
+    "Model output is nondeterministic, so each comparison re-called the model several times and used the average as the baseline",
+    "The tests may have been weakened in porting, so they used production traffic handled by the old system as ground truth for shadow comparison",
+    "The Rust version had a performance regression, so they fell back to the earlier partial rewrite and kept watching"
+   ],
+   "explanation_en": "Porting about 700 integration tests had weakened more than 100 assertions, so all-green did not mean matching behaviour; they shadow-compared against the old system on live traffic. Nondeterministic parts like the model were called once and the output replayed to the Rust version, not called repeatedly and averaged."
+  },
+  {
+   "id": "d69a00aad4",
+   "question": "哈佛学者用 655 家公司的数据研究 AI 编码工具的影响，下列哪项最符合他们的发现？",
+   "options": [
+    "采用 agent 后代码量大增，issue 完成却涨得少，评审等待时间明显变长",
+    "采用 agent 后工程师就业明显下降，说明 agent 已在替代人力",
+    "采用 agent 后 issue 和 epic 完成数与代码量同比例上涨，产出真实提升",
+    "企业普遍引入 AI 评审工具后，评审环节的瓶颈已基本被消除"
+   ],
+   "answer": 0,
+   "explanation": "代码行、commit、PR 涨幅很大，但 issue、epic 这类最终产出涨得少得多；瓶颈转到 code review，提交到批准的时间增加约 56%。79.1% 的企业已用 AI 评审工具，评审仍以人为主，瓶颈没有消失；对就业没有可检测的影响。",
+   "question_en": "Harvard researchers studied the effect of AI coding tools using data from 655 companies. Which statement best matches their findings?",
+   "options_en": [
+    "After adopting agents, code volume jumped but issue completion rose little, and review wait times grew markedly",
+    "After adopting agents, engineering employment fell noticeably, showing agents are replacing people",
+    "After adopting agents, issues and epics completed rose in proportion to code volume, a real productivity gain",
+    "With AI review tools widely adopted, the bottleneck in the review stage has largely been eliminated"
+   ],
+   "explanation_en": "Lines of code, commits and PRs rose sharply, but final outputs like issues and epics rose far less; the bottleneck moved to code review, with time from submission to approval up about 56%. 79.1% of firms used AI review tools, yet reviews remained mostly human and the bottleneck persisted; there was no detectable effect on employment."
+  }
+ ]
+}

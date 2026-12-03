@@ -1,0 +1,69 @@
+{
+ "page": "/chapter-deepread/sdi1-ch10-notification-system-book62.html",
+ "title": "System Design Interview 卷一 第 10 章 · 设计通知系统 — 专业书籍精读 Book 62",
+ "page_en": "/chapter-deepread/sdi1-ch10-notification-system-book62.en.html",
+ "title_en": "System Design Interview Vol 1 Ch 10 · Design a Notification System — Books Deep-Read Book 62",
+ "src_hash": "476a7db865be",
+ "questions": [
+  {
+   "id": "63abf56b2d",
+   "question": "通知系统里，为什么要为推送、短信、邮件各建一条独立队列，而不是共用一条队列再加个类型字段？",
+   "options": [
+    "独立队列能实现恰好一次投递，共用队列只能做到至少一次",
+    "一条通道堵了不牵连其他通道，各通道还能按自身耗时分别扩容",
+    "分开之后能保证同一个用户收到的各类通知，严格按照发送时间先后到达",
+    "第三方服务商要求每个通道使用独立的连接和队列，否则拒绝接入"
+   ],
+   "answer": 1,
+   "explanation": "共用一条队列时，堆在队首的短信会把后面所有类型的消息一起堵死；分开后短信网关挂了只堵短信这一条。四种通道耗时差一个数量级，需要的 worker 数也不同，分开才能各扩各的。恰好一次端到端做不到，与队列怎么分无关。",
+   "question_en": "In a notification system, why give push, SMS and email each their own queue instead of one shared queue with a type field?",
+   "options_en": [
+    "Separate queues achieve exactly-once delivery, whereas a shared queue only gets at-least-once",
+    "One stalled channel doesn't block the others, and each can scale by its own latency",
+    "Separate queues guarantee each user receives notifications in exact send order across types",
+    "Third-party providers require a separate connection and queue per channel or they refuse access"
+   ],
+   "explanation_en": "With one shared queue, SMS piled at the head blocks every other type behind it; separated, a failed SMS gateway only stalls SMS. The channels' latencies differ by an order of magnitude and need different worker counts, so separation lets each scale independently. Exactly-once is unattainable end to end regardless of how queues are split."
+  },
+  {
+   "id": "d83bbd453a",
+   "question": "通知 worker 失败后会在 24 小时内重试，并用 event_id 做去重。去重键的过期时间应怎么设？",
+   "options": [
+    "和消息在队列里的平均停留时间一致，就足以挡住重复",
+    "至少覆盖整个 24 小时重试窗口，否则后期重试仍会重复",
+    "不必设置过期，第三方通道本身会保证每条只送达一次",
+    "尽量设短一些，比如一小时，以节省 Redis 的内存开销"
+   ],
+   "answer": 1,
+   "explanation": "超时时分不清三方是没收到还是回包丢了，重试必然产生重复，只能靠幂等键挡。键在重试窗口结束前过期，后来的重试就认不出来，等于没做。三方通道并不保证只送一次，这正是要自己去重的原因。",
+   "question_en": "A notification worker retries failures for up to 24 hours and dedupes by event_id. How long should the dedup key live?",
+   "options_en": [
+    "The same as a message's average time in the queue, which is enough to block duplicates",
+    "At least the whole 24-hour retry window, or late retries will still duplicate",
+    "No expiry is needed, because the third-party channel guarantees exactly-once delivery",
+    "As short as possible, say one hour, to save Redis memory"
+   ],
+   "explanation_en": "On a timeout you can't tell whether the provider missed the request or its reply was lost, so retries inevitably duplicate and only an idempotency key stops them. If the key expires before the retry window ends, later retries go unrecognized and the dedup is useless. Providers don't promise exactly-once delivery, which is exactly why you dedupe yourself."
+  },
+  {
+   "id": "33bc2efd77",
+   "question": "业务服务同步直连第三方通道发通知，最容易把它压垮的往往是什么？",
+   "options": [
+    "数据库写入太慢：每条通知都要写日志，磁盘先成为瓶颈",
+    "平均请求量太高：每秒几百条通知就已经超出了单台服务器的处理能力上限",
+    "第三方耗时抖动：从 200ms 涨到 5s，线程全堵在等待上，吞吐骤降",
+    "模板渲染太耗 CPU：多语言多通道的变体让计算资源先被吃光"
+   ],
+   "answer": 2,
+   "explanation": "200 个线程在三方耗时 200ms 时能发约 1000 条每秒，耗时抖到 5s 就只剩约 40 条，掉了 25 倍，CPU 却闲着。所以压垮朴素版的往往不是 QPS，而是第三方的延迟方差，这是同步直连的根本病灶。",
+   "question_en": "When business services call third-party channels synchronously to send notifications, what most often brings the system down?",
+   "options_en": [
+    "Slow database writes: logging every notification makes the disk the first bottleneck",
+    "Average request volume: a few hundred notifications per second already exceeds one server's capacity",
+    "Third-party latency swings: from 200ms to 5s, every thread waits and throughput collapses",
+    "Template rendering: multilingual, multi-channel variants exhaust CPU first"
+   ],
+   "explanation_en": "200 threads with 200ms provider latency send about 1,000 per second; if latency jumps to 5s that drops to about 40, a 25x fall while the CPU idles. What kills the naive design is usually not QPS but variance in third-party latency, the core flaw of synchronous direct calls."
+  }
+ ]
+}

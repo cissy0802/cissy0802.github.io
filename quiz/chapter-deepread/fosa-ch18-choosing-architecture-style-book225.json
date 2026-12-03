@@ -1,0 +1,69 @@
+{
+ "page": "/chapter-deepread/fosa-ch18-choosing-architecture-style-book225.html",
+ "title": "FoSA 第 18 章 · 如何选择架构风格：没有最好的风格，只有最不坏的组合 — 专业书籍精读 Book 225",
+ "page_en": "/chapter-deepread/fosa-ch18-choosing-architecture-style-book225.en.html",
+ "title_en": "FoSA Chapter 18 · Choosing the Appropriate Architecture Style: No Best Style, Only the Least-Worst Mix — Book Deep Read 225",
+ "src_hash": "4681f5c3c351",
+ "questions": [
+  {
+   "id": "642b908359",
+   "question": "按《Fundamentals of Software Architecture》第 18 章的决策路径，决定一个新系统做成单体还是分布式，首要依据是什么？",
+   "options": [
+    "系统不同部分是否需要不同的架构特征",
+    "业界当下是否普遍采用微服务",
+    "业务模块是否多到单个代码库难以维护",
+    "预期峰值流量是否超出单台服务器的承载"
+   ],
+   "answer": 0,
+   "explanation": "书用架构量子来判断：一套架构特征能覆盖整个系统就用单体，不同部分要不同特征（如一边要极致弹性、一边要极致可靠）才拆成分布式。流量大本身不是理由，只看流量会忽略分布式要付的网络与运维代价。",
+   "question_en": "Following the decision path in Chapter 18 of Fundamentals of Software Architecture, what primarily decides whether a new system should be a monolith or distributed?",
+   "options_en": [
+    "Whether different parts of the system need different architecture characteristics",
+    "Whether microservices are currently the industry norm",
+    "Whether there are too many business modules for one codebase",
+    "Whether expected peak traffic exceeds what a single server can handle"
+   ],
+   "explanation_en": "The book uses architecture quanta: if one set of characteristics covers the whole system, a monolith fits; only when parts need different characteristics (extreme elasticity here, extreme reliability there) should it be distributed. High traffic alone is not the criterion and ignores the network and operational costs of distribution."
+  },
+  {
+   "id": "3d3063da93",
+   "question": "关于服务之间用同步还是异步通信，《Fundamentals of Software Architecture》第 18 章给出的默认建议是？",
+   "options": [
+    "分布式系统一律异步，单体内部才用同步调用",
+    "默认异步，因为解耦更彻底、伸缩性也更好",
+    "按调用频率决定，高频调用异步、低频调用同步",
+    "默认同步，确有需要（削峰、解耦）时才改用异步"
+   ],
+   "answer": 3,
+   "explanation": "同步更容易设计、实现和调试；异步虽然在性能和伸缩上有优势，却带来数据同步、死锁、竞态和排障难题，所以书的倾向是默认同步、必要时异步。「异步更好」正是本章点名的误区。",
+   "question_en": "What default does Chapter 18 of Fundamentals of Software Architecture recommend for communication between services: synchronous or asynchronous?",
+   "options_en": [
+    "Always asynchronous in distributed systems; synchronous only inside a monolith",
+    "Asynchronous by default, since it decouples more thoroughly and scales better",
+    "Decide by call frequency: asynchronous for frequent calls, synchronous for rare ones",
+    "Synchronous by default; switch to asynchronous only when truly needed (absorbing spikes, decoupling)"
+   ],
+   "explanation_en": "Synchronous calls are easier to design, implement and debug; asynchronous messaging brings performance and scalability benefits but also data-sync, deadlock, race-condition and debugging problems. Hence the book's default: synchronous unless asynchrony is needed. 'Async is better' is one of the misconceptions the chapter calls out."
+  },
+  {
+   "id": "3ea40effdc",
+   "question": "按《Fundamentals of Software Architecture》第 18 章，选完架构风格之后，架构师应交付什么？",
+   "options": [
+    "从八种风格中选定的一个风格名称，以及它的星级评分卡",
+    "一套写明各服务技术栈与数据库选型的部署清单",
+    "带量子划分的拓扑，外加架构决策记录和适应度函数",
+    "一份按架构特征加权打分、得分最高者胜出的风格排名"
+   ],
+   "answer": 2,
+   "explanation": "书的产出是三件套：拓扑（往往是混合风格）、为最难的决定写的 ADR、用来守住关键特征的适应度函数。真实系统多是混合风格，「选风格就是选一个名字」是本章点名的误区。",
+   "question_en": "According to Chapter 18 of Fundamentals of Software Architecture, what should an architect deliver after choosing an architecture style?",
+   "options_en": [
+    "The name of one style chosen from the eight, with its star-rating scorecard",
+    "A deployment checklist listing each service's tech stack and database",
+    "A topology showing the quanta, plus architecture decision records and fitness functions",
+    "A weighted ranking of styles by architecture characteristics, with the top scorer winning"
+   ],
+   "explanation_en": "The output is a trio: a topology (often a hybrid style), ADRs for the hardest decisions, and fitness functions to protect key characteristics. Real systems are usually hybrids; treating 'choosing a style' as 'picking a name' is a misconception the chapter calls out."
+  }
+ ]
+}

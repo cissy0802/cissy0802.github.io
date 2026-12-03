@@ -1,0 +1,69 @@
+{
+ "page": "/mental-models/cognitive-biases-day02.html",
+ "title": "思维模型详解：认知偏差 — 2026-05-13",
+ "page_en": "/mental-models/cognitive-biases-day02.en.html",
+ "title_en": "Mental Models Deep Dive: Cognitive Biases — 2026-05-13",
+ "src_hash": "7cfc40309c31",
+ "questions": [
+  {
+   "id": "8ea5896287",
+   "question": "关于确认偏误，哪种说法最能概括它最隐蔽的运作方式？",
+   "options": [
+    "搜索用词、信息源和注意力早已不知不觉偏向确认",
+    "看到反面证据时，人会有意识地拒绝它或贬低它的分量",
+    "它主要出现在缺乏专业知识、不熟悉的领域",
+    "它源于懒得搜集信息，多读资料就能抵消"
+   ],
+   "answer": 0,
+   "explanation": "确认偏误不是懒惰造成的，即使主动研究也会发生；最隐蔽之处不在拒绝反证，而在搜索策略本身已经偏了，所以对策是刻意用反面关键词搜索、设红队。「多读资料就能抵消」恰恰忽略了读什么本身已被偏误挑过。",
+   "question_en": "Which statement best captures the most insidious way confirmation bias operates?",
+   "options_en": [
+    "Your search terms, sources and attention have already tilted toward confirmation without your noticing",
+    "When you meet contrary evidence, you consciously reject it or downplay its weight",
+    "It mainly shows up in unfamiliar fields where you lack expertise",
+    "It comes from not bothering to gather information, so reading more cancels it out"
+   ],
+   "explanation_en": "Confirmation bias is not laziness; it persists even during active research. Its subtlest form is not rejecting counter-evidence but a search strategy that is already skewed, which is why the remedies are deliberately searching with opposing keywords and appointing a red team. 'Just read more' ignores that what you read has already been filtered by the bias."
+  },
+  {
+   "id": "fd531d2226",
+   "question": "研究者发现成功的创业者普遍风险偏好很高。从幸存者偏差的角度，最需要警惕的是什么？",
+   "options": [
+    "冒险确实带来成功，因此应有意识地提高自己的风险偏好",
+    "成功者样本还不够大，扩大样本后就能确认这条因果关系",
+    "风险偏好与成功其实毫无关联，这一相关只是统计上的巧合",
+    "高风险偏好可能只是被幸存筛选留下的特征"
+   ],
+   "answer": 3,
+   "explanation": "幸存者偏差最危险的地方是颠倒因果：保守的创业者早已退出观测范围，冒险而失败的人也看不见，于是「冒险」看起来像成功的原因。再多收集成功者也没用，被筛掉的那部分始终不在样本里。",
+   "question_en": "A study finds that successful entrepreneurs tend to have a high appetite for risk. From the standpoint of survivorship bias, what should you be most wary of?",
+   "options_en": [
+    "Risk-taking really does cause success, so you should deliberately raise your own risk appetite",
+    "The sample of successful founders is too small; a larger one would confirm the causal link",
+    "Risk appetite and success are entirely unrelated; the correlation is a statistical fluke",
+    "High risk appetite may just be a trait the survival filter left behind"
+   ],
+   "explanation_en": "Survivorship bias is most dangerous when it inverts causation: cautious founders have already dropped out of view and failed risk-takers are invisible, so risk-taking looks like the cause of success. Collecting more successful cases doesn't help, because the filtered-out cases never enter the sample."
+  },
+  {
+   "id": "908bbb1756",
+   "question": "你已在一套工具上投入三个月，现在出现了更合适的新工具。为避开沉没成本谬误，最该问自己哪个问题？",
+   "options": [
+    "现在换掉的话，已投入的配置工作能挽回多少",
+    "假如今天从零开始、手上没有它，我还会选它吗",
+    "继续用下去，能不能把这三个月的投入慢慢赚回来",
+    "当初选这套工具时，掌握的信息是否已经足够"
+   ],
+   "answer": 1,
+   "explanation": "「归零测试」只看从今往后的成本和收益：今天重新选还会选它，就继续；否则继续的唯一理由就是沉没成本。「能不能赚回来」「能挽回多少」听上去务实，其实仍在围着过去的投入打转。",
+   "question_en": "You've spent three months on a tool and now a better-suited one has appeared. To avoid the sunk cost fallacy, which question should you ask yourself?",
+   "options_en": [
+    "If I switch now, how much of the setup work can I salvage?",
+    "If I were starting from scratch today without it, would I still choose it?",
+    "If I keep using it, can I gradually earn back those three months?",
+    "When I first chose this tool, did I have enough information?"
+   ],
+   "explanation_en": "The 'zero-based test' looks only at costs and benefits from today forward: if you'd choose it afresh, keep it; if not, the only reason to continue is the sunk cost. 'Can I earn it back' and 'how much can I salvage' sound practical but still revolve around past investment."
+  }
+ ]
+}

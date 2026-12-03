@@ -1,0 +1,69 @@
+{
+ "page": "/chapter-deepread/dataeng-ch08-queries-modeling-transformation-book161.html",
+ "title": "Fundamentals of Data Engineering 第 8 章 · 查询、建模与转换 — 专业书籍精读 Book 161",
+ "page_en": "/chapter-deepread/dataeng-ch08-queries-modeling-transformation-book161.en.html",
+ "title_en": "Fundamentals of Data Engineering Ch 8 · Queries, Modeling, and Transformation — Book Deep-Read 161",
+ "src_hash": "0f1333637a0f",
+ "questions": [
+  {
+   "id": "3aa7f7c428",
+   "question": "为电商设计订单事实表时，按《Fundamentals of Data Engineering》第 8 章的建议，粒度该怎么定？",
+   "options": [
+    "按分析师最常看的报表来定，比如直接存每日汇总",
+    "粒度无关紧要，列式存储下随时都能从原始数据重建",
+    "尽量细，如一行一个订单商品，细的能汇总成粗的，反之不行",
+    "尽量粗，比如一行一个订单，因为粗粒度能省存储、查询也更快"
+   ],
+   "answer": 2,
+   "explanation": "建模第一步是定粒度，原则是越细越好：细粒度可以向上汇总，粗粒度却无法再拆细，下一个问题就答不了。「粒度粗一点省空间」正是本章列出的易错点。",
+   "question_en": "When designing an e-commerce order fact table, how should you choose the grain according to Chapter 8 of Fundamentals of Data Engineering?",
+   "options_en": [
+    "Match the report analysts look at most, e.g. store daily aggregates directly",
+    "Grain hardly matters, since columnar storage can always rebuild it from raw data",
+    "As fine as possible, e.g. one row per order line item: fine rolls up to coarse, not the reverse",
+    "As coarse as possible, e.g. one row per order, because coarse grain saves storage and queries faster"
+   ],
+   "explanation_en": "The first modelling step is setting the grain, and finer is better: fine-grained data can be aggregated up, but coarse data can't be split back down, so the next question becomes unanswerable. 'Coarser grain saves space' is one of the chapter's listed pitfalls."
+  },
+  {
+   "id": "d432f711a2",
+   "question": "客户可能多次搬家。要让过去的每笔订单始终按下单时的城市统计销售额，客户维表应采用哪种做法？",
+   "options": [
+    "每次变化新增一行，标注生效起止时间",
+    "加一列存「上一个城市」，新旧两个值都能查到",
+    "每次变化后把整个客户维表清空并按最新数据重载",
+    "直接用新城市覆盖原值，维表保持最小也最简单"
+   ],
+   "answer": 0,
+   "explanation": "这是缓慢变化维 Type 2：新增一行并标注生效时间，完整保留历史，按当时状态归因。直接覆盖（Type 1）会悄悄改写去年的报表；加一列只保留一层历史（Type 3），多次搬家就丢了更早的城市。",
+   "question_en": "A customer may move several times. For every past order to keep counting toward the city the customer lived in at the time, how should the customer dimension be handled?",
+   "options_en": [
+    "Add a new row for each change, marked with effective start and end dates",
+    "Add a 'previous city' column so both the old and new values can be queried",
+    "After each change, truncate the whole customer dimension and reload it from current data",
+    "Overwrite the old city with the new one, keeping the dimension small and simple"
+   ],
+   "explanation_en": "This is a Type 2 slowly changing dimension: add a row with effective dates, keeping full history for point-in-time attribution. Overwriting (Type 1) silently rewrites last year's reports; a 'previous value' column (Type 3) keeps only one level of history, so earlier cities are lost after multiple moves."
+  },
+  {
+   "id": "26d6d38f73",
+   "question": "在列式云数仓上，为什么频繁做小批量的 upsert / merge 代价很高？",
+   "options": [
+    "列式存储里一次更新往往要重写整个文件块，所以应攒批处理",
+    "每次 merge 都必须把维表广播到所有计算节点上重新连接",
+    "merge 会给整张表加锁，期间所有读查询都只能排队等待",
+    "列式数据库不支持主键约束，merge 后容易留下大量重复行"
+   ],
+   "answer": 0,
+   "explanation": "列式存储按列成块存放，更新一行往往意味着重写整个文件块，频繁的小 merge 就是反复重写，是性能杀手；书的建议是攒批。「upsert 很便宜」是本章列出的误区。",
+   "question_en": "Why are frequent small upserts/merges expensive on a columnar cloud data warehouse?",
+   "options_en": [
+    "An update in columnar storage often means rewriting a whole file block, so changes should be batched",
+    "Each merge must broadcast the dimension tables to every compute node and redo the join",
+    "A merge locks the whole table, so every read query has to queue until it finishes",
+    "Columnar databases lack primary-key constraints, so merges tend to leave many duplicate rows"
+   ],
+   "explanation_en": "Columnar storage keeps data in column blocks, so updating one row often means rewriting an entire file block; frequent small merges mean repeated rewrites and kill performance, hence the advice to batch. 'Upserts are cheap' is one of the chapter's listed misconceptions."
+  }
+ ]
+}

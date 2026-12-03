@@ -1,0 +1,69 @@
+{
+ "page": "/physics/cosmic-history-fate-day30.html",
+ "title": "物理：宇宙的历史与命运 · Day 30",
+ "page_en": "/physics/cosmic-history-fate-day30.en.html",
+ "title_en": "Physics: The History & Fate of the Universe · Day 30",
+ "src_hash": "8f8727a7458b",
+ "questions": [
+  {
+   "id": "a1eb171b68",
+   "question": "微波背景中相隔极远、从未交换过信号的两片天区，温度却一致到十万分之一。暴胀理论怎样解释这一点？",
+   "options": [
+    "复合之后微波背景光子在宇宙中反复散射、彼此混合，把原有的温差逐渐抹平了",
+    "极早期的光速比今天快得多，使远处天区当时仍能交换热量",
+    "这只是一种巧合，宇宙的初始条件恰好被设定得处处一样",
+    "它们原是一小块已同温的区域，被指数膨胀拉成了整个可观测宇宙"
+   ],
+   "answer": 3,
+   "explanation": "Guth 的答案是：一小块光跑得遍、确实达成同温的区域，经指数膨胀被拉成整个可观测宇宙，「像得过分，是因为本来就是一家」。它把「初始条件恰好如此」换成「无论初值如何都被冲刷成如此」。",
+   "question_en": "Two patches of the cosmic microwave background so far apart they never exchanged a signal still match in temperature to one part in 100,000. How does inflation explain this?",
+   "options_en": [
+    "After recombination, background photons scattered and mixed repeatedly across the universe, gradually smoothing out the differences",
+    "The speed of light was far higher in the very early universe, so distant patches could still exchange heat",
+    "It's simply a coincidence: the universe's initial conditions happened to be uniform everywhere",
+    "They were once one small region at a single temperature, stretched by exponential expansion into the whole observable universe"
+   ],
+   "explanation_en": "Guth's answer: a small region that light could cross, and that really did reach one temperature, was stretched by exponential expansion into the whole observable universe; it's 'too uniform' because it was one place. It replaces 'the initial conditions just happened to be this way' with 'any initial conditions get washed into this'."
+  },
+  {
+   "id": "05f5806f58",
+   "question": "宇宙最终走向「热寂」，这句话最准确的理解是什么？",
+   "options": [
+    "所有物质和能量最终都被黑洞吞噬，只剩下黑洞",
+    "宇宙温度持续升高，最终变得到处都极其炽热",
+    "能量一点没少，耗尽的是能量的落差，处处一样就什么也推不动",
+    "宇宙中的能量逐渐被消耗殆尽，最后什么也不剩下"
+   ],
+   "answer": 2,
+   "explanation": "热寂最常被误解成能量用完了。能量守恒，一焦耳都不会少；用完的是能量的可用性，做功需要落差，熵增就是落差被逐步抹平。黑洞最终也会靠霍金辐射蒸干。",
+   "question_en": "What is the most accurate way to understand the universe ending in 'heat death'?",
+   "options_en": [
+    "All matter and energy are eventually swallowed by black holes, leaving only black holes",
+    "The universe's temperature keeps rising until everything is intensely hot",
+    "No energy is lost; what runs out is energy differences, and when everything is the same nothing can be driven",
+    "The universe gradually uses up all its energy until nothing is left"
+   ],
+   "explanation_en": "Heat death is most often misread as energy running out. Energy is conserved, not a joule lost; what runs out is its usability: work requires a gradient, and entropy increase is gradients being smoothed away. Black holes too eventually evaporate via Hawking radiation."
+  },
+  {
+   "id": "5823c61f10",
+   "question": "从微波背景里十万分之一的起伏长出今天的星系，为什么需要暗物质？",
+   "options": [
+    "普通物质在复合前被光子拽住无法塌缩，只靠它起伏长不到能成星系的程度",
+    "暗物质运动得很快，能抹平小尺度起伏，让大结构先形成再碎裂成星系",
+    "暗物质对普通物质有排斥作用，把气体推挤进纤维状的宇宙网里",
+    "暗能量加速了膨胀，需要暗物质的引力来抵消，才能让结构长出来"
+   ],
+   "answer": 0,
+   "explanation": "物质主导期起伏只随尺度线性增长，普通物质复合前又被光子拽着，从十万分之一算到今天只有百分之一量级。不参与电磁作用的暗物质早早抢跑挖好势阱。若暗物质跑得快（热），会先出大块再碎小，与观测到的自下而上顺序相反。",
+   "question_en": "Why is dark matter needed to grow today's galaxies from the one-in-100,000 ripples in the microwave background?",
+   "options_en": [
+    "Ordinary matter was held by photons until recombination and couldn't collapse; on its own the ripples couldn't grow enough to form galaxies",
+    "Dark matter moves fast, smoothing small-scale ripples so large structures form first and then fragment into galaxies",
+    "Dark matter repels ordinary matter, pushing gas into the filaments of the cosmic web",
+    "Dark energy accelerated expansion, so dark matter's gravity was needed to cancel it out for structure to grow"
+   ],
+   "explanation_en": "In the matter era ripples grow only linearly with scale, and ordinary matter was tied to photons before recombination, so from one part in 100,000 it would reach only about one percent today. Dark matter, which doesn't interact electromagnetically, got a head start and dug the potential wells. Fast ('hot') dark matter would build big structures first and fragment them, the opposite of the bottom-up order observed."
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "page": "/podcast-deepread/google-deepmind-distinguished-eng-land-job-pod54.html",
+ "title": "The Peterman Pod × Vlad Feinberg — 进前沿实验室，先学会在一张会掷骰子的图上走路",
+ "page_en": "/podcast-deepread/google-deepmind-distinguished-eng-land-job-pod54.en.html",
+ "title_en": "The Peterman Pod × Vlad Feinberg — To join a frontier lab, learn to walk a graph that rolls dice",
+ "src_hash": "de793e13f386",
+ "questions": [
+  {
+   "id": "98f61d2390",
+   "question": "Vlad Feinberg 借用 Jacob Steinhardt「把研究当随机决策过程」的框架。按这个框架，研究步骤该怎样排序？",
+   "options": [
+    "先做容易的步骤，积累进展和信心后再去攻难点",
+    "列出依赖图上所有路径，挑最短的那条按顺序走完",
+    "先攻最难、风险最大的步骤，其余部分留到最后做",
+    "优先做单位时间里最能告诉你这条路走不走得通的步骤"
+   ],
+   "answer": 3,
+   "explanation": "Steinhardt 的核心建议是不从易到难、也不从难到易，而是以最快速度消除不确定性。研究的依赖图是随机的，有的节点做不出来，「列出所有路径找最短」那套软件工程的做法在这里不再最优。",
+   "question_en": "Vlad Feinberg borrows Jacob Steinhardt's framing of research as a stochastic decision process. Under that framing, how should research steps be ordered?",
+   "options_en": [
+    "Do the easy steps first, then tackle the hard parts once you've built momentum",
+    "List every path through the dependency graph and follow the shortest in order",
+    "Attack the hardest, riskiest step first and leave everything else for last",
+    "Do first the steps that, per unit of time, best tell you whether a path will work"
+   ],
+   "explanation_en": "Steinhardt's advice is neither easy-to-hard nor hard-to-easy but reducing uncertainty as fast as possible. A research dependency graph is stochastic, with nodes that may fail, so the software-engineering move of listing all paths and taking the shortest is no longer optimal."
+  },
+  {
+   "id": "c75c48222c",
+   "question": "大模型训练和推理的模型算力利用率（MFU）常只有百分之十几。按 Vlad Feinberg 的说法，该怎么看？",
+   "options": [
+    "不算浪费：还要做激活、注意力和显存读写，设计要让算力带宽通信同时吃满",
+    "是硬件厂商的设计缺陷，换用新一代芯片之后这个比例会自然升上去",
+    "说明模型规模太小，只有加大参数量才能把芯片的算力充分用起来",
+    "说明大量 GPU 时间被白白闲置，首要任务是把利用率尽量推到接近百分之百"
+   ],
+   "answer": 0,
+   "explanation": "神经网络不可能一直跑矩阵乘法，还要做激活、注意力、读写显存。推理协同设计要选网络形状，让算力、显存带宽、芯片间通信同时吃满；硬件一换比例全变，所以这是永远做不完的题，不是换代就能解决。",
+   "question_en": "Model FLOPs utilization (MFU) in large-model training and inference is often only in the teens of percent. How does Vlad Feinberg say to read this?",
+   "options_en": [
+    "It isn't waste: there are activations, attention and memory traffic too, and design aims to saturate compute, bandwidth and communication together",
+    "It's a design flaw by hardware vendors that will fix itself with the next chip generation",
+    "It means the model is too small; only adding parameters will put the chip's compute to full use",
+    "It means most GPU time sits idle, so the top priority is pushing utilization as close to 100% as possible"
+   ],
+   "explanation_en": "A network can't do matrix multiplies nonstop; it also runs activations, attention and memory traffic. Inference co-design picks network shapes so compute, memory bandwidth and inter-chip communication are saturated together; new hardware shifts all the ratios, so it's a never-ending problem, not one a new chip generation solves."
+  },
+  {
+   "id": "08e3864aad",
+   "question": "Gemini Flash 要求低延迟，此前因 MoE 专家需跨多块芯片、每层都要通信而一直用稠密模型。Flash 2.0 最终是怎样用上 MoE 的？",
+   "options": [
+    "改为按层切分的流水线 prefill，专家留在本地，通信藏到计算后",
+    "把专家继续切到更多芯片上做专家并行，用更快的互联来压低延迟",
+    "大幅减少专家数量，让全部专家都能装进单块芯片的高带宽显存",
+    "只在解码阶段启用 MoE，prefill 阶段仍然沿用原来的稠密模型"
+   ],
+   "answer": 0,
+   "explanation": "不再按专家切，而是按层切：每块芯片只管几层、专家留本地，第一块芯片处理第二批 token 时第二块在处理第一批，每层一次的大交换变成可以藏在计算后的接力。按专家切到 N 块芯片正是延迟随 N 暴涨的原因。",
+   "question_en": "Gemini Flash needs low latency and had stuck with dense models because MoE experts spread across chips required communication at every layer. How did Flash 2.0 finally use MoE?",
+   "options_en": [
+    "Pipelined prefill split by layer, with experts kept local so communication hides behind compute",
+    "Splitting experts across even more chips with expert parallelism, using faster interconnects to cut latency",
+    "Cutting the number of experts sharply so all of them fit in a single chip's high-bandwidth memory",
+    "Using MoE only during decoding while keeping the original dense model for prefill"
+   ],
+   "explanation_en": "Instead of splitting by expert, they split by layer: each chip holds a few layers with experts kept local, and while chip one processes the second batch of tokens, chip two processes the first, turning a big exchange at every layer into a relay that hides behind compute. Splitting experts across N chips is exactly what made latency explode with N."
+  }
+ ]
+}

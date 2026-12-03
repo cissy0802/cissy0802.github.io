@@ -1,0 +1,69 @@
+{
+ "page": "/book-recommendations/hard-leadership-book5.html",
+ "title": "Issue 5：困难的领导力 — 没有正确答案的时刻，靠什么撑住 | 好书推荐",
+ "page_en": "/book-recommendations/hard-leadership-book5.en.html",
+ "title_en": "Issue 5: Hard Leadership — What Holds You Up When There Is No Right Answer | Book Recommendations",
+ "src_hash": "b925ac322f3b",
+ "questions": [
+  {
+   "id": "bb0ac7709c",
+   "question": "一位经理每天加班到深夜、事必躬亲，但团队整体没有变得更有成效。按 Andrew Grove 的管理者产出公式，怎么评价他？",
+   "options": [
+    "无法评价，因为管理工作本质上是无法测量的艺术",
+    "他的产出很高，因为管理者的产出主要取决于亲手完成的工作量",
+    "他的产出合格，只是缺少一种能够激励团队、凝聚人心的领导魅力",
+    "他的产出可能接近于零，因为衡量经理的是他所辖及所影响组织的产出"
+   ],
+   "answer": 3,
+   "explanation": "Grove 的等式是：管理者产出 = 所辖组织产出 + 所影响的相邻组织产出，里面没有「自己干了多少」。经理的价值在通过他人放大，应把时间投到培训、清晰决策这类高杠杆活动上。",
+   "question_en": "A manager works late every night and handles everything personally, yet the team as a whole is no more productive. By Andrew Grove's formula for managerial output, how should we judge this manager?",
+   "options_en": [
+    "It can't be judged, since management is essentially an unmeasurable art",
+    "Their output is high, since a manager's output mainly depends on the work they complete personally",
+    "Their output is adequate; they just lack the charisma to motivate and unite the team",
+    "Their output may be close to zero, since a manager is measured by the output of the organizations they run and influence"
+   ],
+   "explanation_en": "Grove's equation: a manager's output = the output of their organization + the output of neighboring organizations they influence; 'work I did myself' isn't in it. A manager's value lies in leverage through others, so time should go to high-leverage activities like training and clear decisions."
+  },
+  {
+   "id": "30f3c8065d",
+   "question": "同一名下属在任务 A 上经验丰富，在任务 B 上还是新手。按 Grove 的「任务相关成熟度」，经理该怎么带他？",
+   "options": [
+    "按此人整体资历统一定一种风格，避免让他感到忽冷忽热",
+    "一律紧密跟进，直到他在所有任务上都证明了自己",
+    "一律充分授权，用信任激发他在 B 上也尽快成长起来",
+    "按任务分别定：B 上给结构、手把手指导，A 上充分授权"
+   ],
+   "answer": 3,
+   "explanation": "成熟度是针对具体任务的，不是针对人的：没有唯一正确的管理风格，只有匹配「这个人 × 这件任务」的风格。同一个下属在 A 上需要放手，在 B 上需要结构，越管越糟或过早放手都是错配。",
+   "question_en": "The same report is highly experienced at task A and a novice at task B. Under Grove's 'task-relevant maturity', how should the manager lead them?",
+   "options_en": [
+    "Choose one style from their overall seniority so they don't feel blown hot and cold",
+    "Follow up closely on everything until they've proven themselves on every task",
+    "Delegate fully across the board, trusting them to grow quickly on B too",
+    "Set it per task: give structure and hands-on guidance on B, delegate fully on A"
+   ],
+   "explanation_en": "Maturity is about the specific task, not the person: there's no single right management style, only one that fits 'this person × this task'. The same report needs autonomy on A and structure on B; micromanaging what they've mastered or letting go too early are both mismatches."
+  },
+  {
+   "id": "10baeb463c",
+   "question": "一个团队的会议总是一团和气，从没有人当面提出反对。按 Lencioni 的五大障碍模型，这最可能说明什么、该从哪里入手？",
+   "options": [
+    "这是「人为的和谐」，根在缺乏敢于示弱的信任，应由领导带头先示弱",
+    "这说明团队目标高度一致，是健康的信号，应继续保持现在的会议节奏和氛围",
+    "这说明团队成员彼此还不熟悉，应多组织团建游戏来快速建立信任",
+    "这说明问题在于结果导向不足，应加强对每个人的绩效和结果考核"
+   ],
+   "answer": 0,
+   "explanation": "五层金字塔自下而上：缺乏信任导致惧怕冲突，表面和气其实是分歧不敢冒出来。信任是地基，不能靠团建游戏速成，要由领导第一个承认错误或不懂；跳过底层直接抓顶层结果是本书说的常见错误。",
+   "question_en": "A team's meetings are always pleasant and nobody ever voices disagreement. Under Lencioni's Five Dysfunctions model, what does this most likely indicate, and where should you start?",
+   "options_en": [
+    "It's 'artificial harmony' rooted in a lack of vulnerability-based trust; the leader should be first to show vulnerability",
+    "It shows strong alignment on goals, a healthy sign, so the current meeting rhythm and mood should be kept",
+    "It shows members don't know each other well, so more team-building games should build trust fast",
+    "It shows weak focus on results, so individual performance and outcome reviews should be tightened"
+   ],
+   "explanation_en": "The five-layer pyramid builds from the bottom: absence of trust leads to fear of conflict, and surface pleasantness means disagreements dare not surface. Trust is the foundation and can't be fast-tracked with team-building games; the leader must be first to admit a mistake or a gap. Skipping the base to chase results at the top is the common error the book warns against."
+  }
+ ]
+}

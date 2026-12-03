@@ -1,0 +1,69 @@
+{
+ "page": "/chapter-deepread/sdi1-ch12-chat-system-book64.html",
+ "title": "System Design Interview 卷一 第 12 章 · 设计聊天系统 — 专业书籍精读 Book 64",
+ "page_en": "/chapter-deepread/sdi1-ch12-chat-system-book64.en.html",
+ "title_en": "System Design Interview Vol 1 · Ch 12 · Design a Chat System — Books Deep-Read Book 64",
+ "src_hash": "b7d1107e483a",
+ "questions": [
+  {
+   "id": "37372fc7e1",
+   "question": "设计一个 5000 万日活的聊天系统时，接入层最该按什么来估算容量？",
+   "options": [
+    "每秒消息条数的峰值，按日均的三倍来预留",
+    "聊天记录永久保存需要的存储总量",
+    "同时在线的长连接数及其心跳流量",
+    "群聊写扩散复制到各成员收件箱的写入次数"
+   ],
+   "answer": 2,
+   "explanation": "消息量约每秒一万多条，对现代存储不算吓人；真正的压力在连接：每条约 10 KB 内存，500 万并发就是约 50 GB，心跳还有约每秒 100 万次，比消息量高近两个数量级。按消息 QPS 估算是本章要换掉的直觉。",
+   "question_en": "When designing a chat system with 50 million daily active users, what should you primarily size the connection layer by?",
+   "options_en": [
+    "Peak messages per second, provisioned at three times the daily average",
+    "Total storage needed to keep chat history forever",
+    "The number of concurrent persistent connections and their heartbeat traffic",
+    "Write volume from fanning group messages out to every member's inbox"
+   ],
+   "explanation_en": "Message volume is around ten thousand per second, unremarkable for modern storage; the real load is connections: about 10 KB of memory each, so 5 million concurrent is about 50 GB, plus roughly a million heartbeats per second, nearly two orders of magnitude above message volume. Sizing by message QPS is the intuition the chapter replaces."
+  },
+  {
+   "id": "e4b0d71a8d",
+   "question": "在《System Design Interview》的聊天系统设计里，消息 ID 为什么只需在单个会话内单调递增，而不追求全局有序？",
+   "options": [
+    "聊天只要求每个会话内的消息有序，局部递增就省掉了全局协调",
+    "消息已经可以按 created_at 精确排序，ID 只需保证唯一",
+    "全局 ID 生成器无法保证唯一，同一毫秒内会产生冲突",
+    "全局有序会让多设备同步失效，局部 ID 才能做范围查询"
+   ],
+   "answer": 0,
+   "explanation": "聊天不需要跨会话比较先后，只需会话内有序，把分布式全局定序缩回单分区内的自增，分区键 channel_id 本来就有。created_at 不能当排序依据，两条消息可能落在同一毫秒；Snowflake 也能做到唯一有序，只是这里用不着。",
+   "question_en": "In the chat-system design in System Design Interview, why do message IDs only need to increase monotonically within a conversation rather than be globally ordered?",
+   "options_en": [
+    "Chat only needs messages ordered within each conversation, so local sequencing avoids global coordination",
+    "Messages can already be sorted precisely by created_at, so IDs only need to be unique",
+    "Global ID generators can't guarantee uniqueness and collide within the same millisecond",
+    "Global ordering would break multi-device sync; only local IDs support range queries"
+   ],
+   "explanation_en": "Chat never needs to compare order across conversations, only within one, which shrinks distributed global ordering to an auto-increment within a single partition whose key, channel_id, already exists. created_at can't be used for ordering because two messages can share a millisecond; Snowflake also gives unique ordered IDs, it just isn't needed here."
+  },
+  {
+   "id": "e0f6e62534",
+   "question": "聊天系统要让同一账号的手机、平板、电脑都同步到最新消息，《System Design Interview》给出的做法是？",
+   "options": [
+    "服务端为每个用户的每台设备分别维护一个已读游标",
+    "每台设备按上次登录时间，拉取之后 created_at 的消息",
+    "每台设备记住自己见过的最大消息 ID，拉取比它大的消息",
+    "由推送通知服务记录每台设备已经送达到哪一条"
+   ],
+   "answer": 2,
+   "explanation": "每台设备维护 cur_max_message_id，查询「收件人是我且 ID 更大」的消息，把「送达到哪了」的记账责任搬给设备自己，重连、换机、新设备都是同一条查询。这也是消息 ID 必须单调递增的真实用途。",
+   "question_en": "To keep a user's phone, tablet and laptop all in sync with the latest messages, what approach does System Design Interview use?",
+   "options_en": [
+    "The server keeps a separate read cursor for every device of every user",
+    "Each device fetches messages whose created_at is after its last login time",
+    "Each device remembers the largest message ID it has seen and fetches messages with larger IDs",
+    "The push notification service records how far each device has been delivered"
+   ],
+   "explanation_en": "Each device keeps a cur_max_message_id and queries for messages addressed to it with larger IDs, moving the bookkeeping of 'delivered up to where' onto the device; reconnects, new phones and extra devices all use the same query. That is the real reason message IDs must increase monotonically."
+  }
+ ]
+}

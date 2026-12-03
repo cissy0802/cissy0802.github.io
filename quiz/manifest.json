@@ -3557,6 +3557,141 @@
     "77cc534e9f",
     "f07bafc1dc"
    ]
+  },
+  "/chapter-deepread/fosa-ch18-choosing-architecture-style-book225.html": {
+   "t": "FoSA 第 18 章 · 如何选择架构风格：没有最好的风格，只有最不坏的组合 — 专业书籍精读 Book 225",
+   "f": "chapter-deepread/fosa-ch18-choosing-architecture-style-book225.json",
+   "q": [
+    "642b908359",
+    "3d3063da93",
+    "3ea40effdc"
+   ]
+  },
+  "/mental-models/cognitive-biases-day02.html": {
+   "t": "思维模型详解：认知偏差 — 2026-05-13",
+   "f": "mental-models/cognitive-biases-day02.json",
+   "q": [
+    "8ea5896287",
+    "fd531d2226",
+    "908bbb1756"
+   ]
+  },
+  "/ai-dev-daily/eng-process-topic1.html": {
+   "t": "工程流程改造 — AI-native 转型笔记",
+   "f": "ai-dev-daily/eng-process-topic1.json",
+   "q": [
+    "79991d2336",
+    "03439d5fa6",
+    "d69a00aad4"
+   ]
+  },
+  "/chapter-deepread/dataeng-ch08-queries-modeling-transformation-book161.html": {
+   "t": "Fundamentals of Data Engineering 第 8 章 · 查询、建模与转换 — 专业书籍精读 Book 161",
+   "f": "chapter-deepread/dataeng-ch08-queries-modeling-transformation-book161.json",
+   "q": [
+    "3aa7f7c428",
+    "d432f711a2",
+    "26d6d38f73"
+   ]
+  },
+  "/physics/standard-model-day25.html": {
+   "t": "物理：标准模型 · Day 25",
+   "f": "physics/standard-model-day25.json",
+   "q": [
+    "029dce89b5",
+    "a1b9d57d40",
+    "584c55c7b4"
+   ]
+  },
+  "/chapter-deepread/sdi1-ch12-chat-system-book64.html": {
+   "t": "System Design Interview 卷一 第 12 章 · 设计聊天系统 — 专业书籍精读 Book 64",
+   "f": "chapter-deepread/sdi1-ch12-chat-system-book64.json",
+   "q": [
+    "37372fc7e1",
+    "e4b0d71a8d",
+    "e0f6e62534"
+   ]
+  },
+  "/complexity-science/ref-cellular-automata.html": {
+   "t": "生命游戏与元胞自动机 · 参考库 · 复杂性科学",
+   "f": "complexity-science/ref-cellular-automata.json",
+   "q": [
+    "46e2679fb6",
+    "e27b9b1d96",
+    "b424af5632"
+   ]
+  },
+  "/chapter-deepread/sdi1-ch10-notification-system-book62.html": {
+   "t": "System Design Interview 卷一 第 10 章 · 设计通知系统 — 专业书籍精读 Book 62",
+   "f": "chapter-deepread/sdi1-ch10-notification-system-book62.json",
+   "q": [
+    "63abf56b2d",
+    "d83bbd453a",
+    "33bc2efd77"
+   ]
+  },
+  "/evolutionary-biology/evolutionary-medicine-day32.html": {
+   "t": "进化生物学 Day 32：演化医学",
+   "f": "evolutionary-biology/evolutionary-medicine-day32.json",
+   "q": [
+    "1e3f36d22a",
+    "a893cdc0b7",
+    "a9dde0b38a"
+   ]
+  },
+  "/parenting/picky-eating-day14.html": {
+   "t": "育儿与教育：食欲与挑食 — Day 14",
+   "f": "parenting/picky-eating-day14.json",
+   "q": [
+    "0724226180",
+    "b4b208e347",
+    "0ae70127cf"
+   ]
+  },
+  "/podcast-deepread/google-deepmind-distinguished-eng-land-job-pod54.html": {
+   "t": "The Peterman Pod × Vlad Feinberg — 进前沿实验室，先学会在一张会掷骰子的图上走路",
+   "f": "podcast-deepread/google-deepmind-distinguished-eng-land-job-pod54.json",
+   "q": [
+    "98f61d2390",
+    "c75c48222c",
+    "08e3864aad"
+   ]
+  },
+  "/physics/cosmic-history-fate-day30.html": {
+   "t": "物理：宇宙的历史与命运 · Day 30",
+   "f": "physics/cosmic-history-fate-day30.json",
+   "q": [
+    "a1eb171b68",
+    "05f5806f58",
+    "5823c61f10"
+   ]
+  },
+  "/book-recommendations/hard-leadership-book5.html": {
+   "t": "Issue 5：困难的领导力 — 没有正确答案的时刻，靠什么撑住 | 好书推荐",
+   "f": "book-recommendations/hard-leadership-book5.json",
+   "q": [
+    "bb0ac7709c",
+    "30f3c8065d",
+    "10baeb463c"
+   ]
+  },
+  "/novel-deepread/midnights-children-novel26.html": {
+   "t": "午夜之子 — 小说精读 No.26",
+   "f": "novel-deepread/midnights-children-novel26.json",
+   "q": [
+    "cec992a63c",
+    "510951d7fa",
+    "f2c0434a32"
+   ]
+  },
+  "/history/sport-mass-culture-day50.html": {
+   "t": "历史：体育与大众文化 — Day 50",
+   "f": "history/sport-mass-culture-day50.json",
+   "q": [
+    "3e6fa91a0a",
+    "5c04cd0355",
+    "abfcc5d81b"
+   ]
   }
  },
  "aliases": {

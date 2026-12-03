@@ -1,0 +1,69 @@
+{
+ "page": "/evolutionary-biology/evolutionary-medicine-day32.html",
+ "title": "进化生物学 Day 32：演化医学",
+ "page_en": "/evolutionary-biology/evolutionary-medicine-day32.en.html",
+ "title_en": "Evolutionary Biology Day 32: Evolutionary Medicine",
+ "src_hash": "51565029587e",
+ "questions": [
+  {
+   "id": "1e3f36d22a",
+   "question": "发烧被认为是有用的防御反应，但一项重症监护室随机试验发现退烧药不影响死亡率。按烟雾报警器原理，这两件事为何不矛盾？",
+   "options": [
+    "多数次发烧本就没在救命，压掉通常没代价；关键那次在平均里显不出",
+    "退烧药其实并没有真正降低病人的体温，所以身体的防御反应根本没有被压掉",
+    "发热只对鬣蜥这类冷血动物有用，人类早已失去这种防御功能",
+    "重症病人的发热属于病理性的失控过热，并不是身体主动的防御"
+   ],
+   "answer": 0,
+   "explanation": "防御阈值被筛得偏松，宁可多报，所以大多数次发烧是白受的，压掉那一次通常无害；偶尔有一次真在救命，但事先分不出是哪一次，试验测的群体平均也看不出。「防御有用」不等于「压掉它有害」。",
+   "question_en": "Fever is considered a useful defense, yet an ICU randomized trial found that fever-reducing drugs didn't change mortality. Under the smoke detector principle, why is there no contradiction?",
+   "options_en": [
+    "Most fevers weren't saving your life, so suppressing them usually costs nothing; the critical one vanishes in the average",
+    "The fever-reducing drugs didn't actually lower patients' temperatures, so the defense was never suppressed at all",
+    "Fever only helps cold-blooded animals like iguanas; humans have lost this defense",
+    "Fever in critically ill patients is pathological runaway overheating, not an active defense"
+   ],
+   "explanation_en": "Defense thresholds are selected to be trigger-happy, so most fevers are wasted and suppressing one is usually harmless; occasionally one really is saving you, but you can't tell which in advance, and a trial measuring the population average won't see it. 'The defense is useful' does not mean 'suppressing it is harmful'."
+  },
+  {
+   "id": "a893cdc0b7",
+   "question": "怎样判断某种现代疾病真是演化「错配」，而不是事后编出来的故事？",
+   "options": [
+    "基因研究找不到与这种病明确相关的变异，只能归因于环境",
+    "能讲出一个祖先环境与现代生活不同、听起来合理的演化故事",
+    "这种病的发病率在几十年里大幅上升，快到基因来不及改变",
+    "能具体说出哪个环境参数变了，并且能把它改回去看结果是否变化"
+   ],
+   "answer": 3,
+   "explanation": "错配是很好的假设生成器，也最容易被拿来编故事，任何现代毛病都能编一个「祖先那会儿不是这样」。判据是指名道姓说出变了的参数并改回去验证；近视过关：加户外时间的随机试验让发病率真的降了。",
+   "question_en": "How can you tell whether a modern disease is a genuine evolutionary 'mismatch' rather than an after-the-fact story?",
+   "options_en": [
+    "Genetic studies find no variant clearly linked to it, so it must be environmental",
+    "You can tell a plausible evolutionary story about how ancestral environments differed from modern life",
+    "Its incidence has risen sharply over a few decades, too fast for genes to have changed",
+    "You can name the specific environmental parameter that changed and change it back to see if the outcome shifts"
+   ],
+   "explanation_en": "Mismatch is a great hypothesis generator and also the easiest to turn into a just-so story, since any modern ailment can be given an 'it wasn't like this for our ancestors' tale. The test is naming the changed parameter and reversing it; myopia passes, because a randomized trial adding outdoor time really lowered incidence."
+  },
+  {
+   "id": "a9dde0b38a",
+   "question": "镰刀型细胞贫血是一种严重的血液病，为什么它的致病变异在疟疾高发地区一直保持不低的比例？",
+   "options": [
+    "疾病发作得太晚，已经过了生育年龄，自然选择够不着它",
+    "带两份变异的病人同样能抵抗疟疾，在疟疾区反而比常人活得更久",
+    "这个变异是近代才冒出来的新突变，自然选择还没有来得及把它从人群中清除掉",
+    "带一份者不发病又抗重症疟疾，留下更多后代，每代总有孩子拿到两份"
+   ],
+   "answer": 3,
+   "explanation": "这是「搭售」：携带一份的人对重症疟疾有很强抵抗，在疟疾区留下更多后代，变异变多后每代必然有一部分孩子拿到两份而发病。新突变未清除、发作太晚够不着，是有害变异留存的另外两条路，说的不是镰刀型。",
+   "question_en": "Sickle cell disease is a serious blood disorder. Why does the variant that causes it stay fairly common in regions with high malaria?",
+   "options_en": [
+    "The disease strikes so late, after reproductive age, that selection can't reach it",
+    "People with two copies also resist malaria and actually outlive others in malarial regions",
+    "The variant arose only recently and natural selection hasn't yet had time to purge it from the population",
+    "One-copy carriers stay healthy and resist severe malaria, leave more offspring, so each generation some children get two copies"
+   ],
+   "explanation_en": "This is a bundled cost: carriers of one copy are strongly protected against severe malaria and leave more offspring there, so as the variant spreads, some children each generation inevitably get two copies and the disease. 'Too new to be purged' and 'strikes too late' are the other two routes by which harmful variants persist, not the sickle cell case."
+  }
+ ]
+}

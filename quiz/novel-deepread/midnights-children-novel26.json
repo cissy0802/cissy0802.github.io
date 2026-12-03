@@ -1,0 +1,69 @@
+{
+ "page": "/novel-deepread/midnights-children-novel26.html",
+ "title": "午夜之子 — 小说精读 No.26",
+ "page_en": "/novel-deepread/midnights-children-novel26.en.html",
+ "title_en": "Midnight's Children — Novels, Deep-Read No.26",
+ "src_hash": "8f55d4643d47",
+ "questions": [
+  {
+   "id": "cec992a63c",
+   "question": "《午夜之子》中叙述者萨利姆把甘地遇刺的日期放错了，发现后仍拒绝修改。按文章的解读，这样的错误起什么作用？",
+   "options": [
+    "讽刺印度官方史书错漏百出，暗示所有的正史记载都不可信",
+    "作者早期版本的笔误，后来的再版中已经逐一订正，与小说主题无关",
+    "暗示萨利姆并非印度人亲生，因而对本国的历史并不熟悉",
+    "有意设计，提醒读者这是一个人记忆里的印度，记忆会改日期"
+   ],
+   "answer": 3,
+   "explanation": "拉什迪后来专门承认这类错误是设计好的：这本书不是印度的历史，是一个印度人记忆里的印度。这一手也让萨利姆把暴动、政变算到自己头上的妄想不必被当真，反而成了可以同情的症状。",
+   "question_en": "In Midnight's Children, the narrator Saleem misplaces the date of Gandhi's assassination and refuses to correct it once he notices. According to the article, what does this error do?",
+   "options_en": [
+    "It satirizes the errors in India's official histories, implying no official record can be trusted",
+    "It was a slip in early editions, corrected in later printings and unrelated to the novel's themes",
+    "It hints that Saleem isn't his parents' child and so doesn't know his own country's history well",
+    "It's deliberate, reminding readers this is India as one person remembers it, and memory alters dates"
+   ],
+   "explanation_en": "Rushdie later acknowledged such errors were designed: the book is not India's history but India in one Indian's memory. This also means Saleem's grandiose claims to have caused riots and coups need not be taken literally and become a sympathetic symptom instead."
+  },
+  {
+   "id": "510951d7fa",
+   "question": "《午夜之子》开篇的「穿孔床单」——医生三年里只能通过床单上的洞一块块看见病人——在全书中起什么作用？",
+   "options": [
+    "交代外祖父的职业背景，为后来家族迁居孟买、经商致富埋下伏笔",
+    "立下全书的规矩：只能透过洞看见碎片，却会对拼出的整体产生完整的感情",
+    "象征英国殖民者对印度的遮蔽，暗示独立后真相终将被完整揭开",
+    "只是一段讽刺旧式闺阁礼俗的喜剧插曲，与后文的结构和主题没有关联"
+   ],
+   "answer": 1,
+   "explanation": "阿齐兹爱上的是自己用碎片拼出来的那个人。这就是全书对记忆、祖国、历史的一致态度：都是从一个洞里看来、拼出来的，却照样能让人爱恨分明。这个道具还一路复现，到妹妹坐在剪了洞的床单后唱歌，开篇的笑话变成了全书的认识论。",
+   "question_en": "Early in Midnight's Children, a doctor spends three years seeing his patient only piece by piece through a hole in a sheet. What role does this 'perforated sheet' play in the novel?",
+   "options_en": [
+    "It establishes the grandfather's profession, setting up the family's later move to Bombay and its fortune",
+    "It sets the book's rule: you see only fragments through a hole, yet feel whole emotions for the assembled picture",
+    "It symbolizes British colonial concealment of India, implying the truth will be fully revealed after independence",
+    "It's just a comic episode mocking old customs of seclusion, unconnected to the later structure or themes"
+   ],
+   "explanation_en": "Aziz falls for the person he assembled from fragments. That is the book's consistent stance on memory, homeland and history: all seen through a hole and pieced together, yet capable of inspiring full love and hate. The prop recurs, down to the sister singing behind a sheet with a hole, so the opening joke becomes the novel's epistemology."
+  },
+  {
+   "id": "f2c0434a32",
+   "question": "文章讨论《午夜之子》时提出，判断一段不准确的记忆是否可信，可以看什么？",
+   "options": [
+    "看它的偏离朝向哪边：是否让被抹掉的人重新出现",
+    "看讲述者是否坦白承认自己的记忆可能有误",
+    "看它与档案馆里的官方记录能否逐条对得上",
+    "看它是否被大多数亲历者共同记得和认可"
+   ],
+   "answer": 0,
+   "explanation": "「我的真实」既能保护被删掉的死者，也能被用来否认已证实的屠杀。文章指出这本书对事实的偏离全部朝着让被抹掉的人重新出现，从不虚构没发生过的胜利；所以也许该看记忆偏向谁，而不是准不准。",
+   "question_en": "Discussing Midnight's Children, the article suggests a way to judge whether an inaccurate memory is trustworthy. What is it?",
+   "options_en": [
+    "Which way it deviates: whether it makes erased people visible again",
+    "Whether the teller openly admits their memory might be wrong",
+    "Whether it matches the official archival record item by item",
+    "Whether most eyewitnesses share and endorse the same memory"
+   ],
+   "explanation_en": "'My truth' can protect the deleted dead, but can also be used to deny proven massacres. The article notes that the novel's departures from fact all point toward making erased people reappear and never invent victories that didn't happen; so perhaps judge a memory by whom it favors, not by its accuracy."
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "page": "/history/sport-mass-culture-day50.html",
+ "title": "历史：体育与大众文化 — Day 50",
+ "page_en": "/history/sport-mass-culture-day50.en.html",
+ "title_en": "History: Sport & Mass Culture — Day 50",
+ "src_hash": "b572ce8463e9",
+ "questions": [
+  {
+   "id": "3e6fa91a0a",
+   "question": "公元前 388 年，奥运会把作弊拳击手的罚款铸成宙斯铜像，立在选手入场的通道旁，并刻上作弊者姓名。文章从中得出的教训是什么？",
+   "options": [
+    "规则可信与否取决于惩罚能否被所有后来者看见，不在罚得多重",
+    "罚款越重，后来的选手就越不敢作弊，所以要把罚金定得足够高才行",
+    "铜像能为圣地带来收入，作弊罚款因此成了赛会的财源",
+    "把罚款献给神明比充公更体面，能减少城邦之间的怨恨"
+   ],
+   "answer": 0,
+   "explanation": "罚款没有充公，而是铸成刻名的铜像，每个入场选手都要从它们面前走过。文章的一句话教训正是：规则的可信度不取决于罚得多重，而取决于罚是否被所有后来者看见。",
+   "question_en": "In 388 BCE, fines paid by a cheating boxer at Olympia were cast into bronze statues of Zeus inscribed with the cheaters' names and set along the athletes' entrance. What lesson does the article draw?",
+   "options_en": [
+    "A rule's credibility depends on whether every later participant sees the punishment, not on how heavy it is",
+    "Heavier fines deter later athletes from cheating more, so fines must be set high enough",
+    "The statues brought income to the sanctuary, turning cheating fines into a revenue source for the games",
+    "Dedicating fines to the gods is more dignified than confiscating them and reduces resentment between city-states"
+   ],
+   "explanation_en": "The fines weren't simply confiscated; they became named statues every competitor walked past on the way in. The article's one-line lesson is exactly that a rule's credibility depends not on how heavy the penalty is but on whether all who come later see it."
+  },
+  {
+   "id": "5c04cd0355",
+   "question": "1863 年英格兰足球协会投票删除 hacking（踢对手小腿）规则。文章认为这条规则为何关系到足球能否成为大众运动？",
+   "options": [
+    "被踢伤的工人第二天上不了工，保留它工人就付不起参与的代价",
+    "它让足球与橄榄球分开，形成了两项各有球迷的独立运动",
+    "删掉它让比赛节奏更快、更好看，从而吸引了更多付费观众",
+    "教会认为踢人有违基督教道德，不删就得不到教会的组织支持"
+   ],
+   "answer": 0,
+   "explanation": "若保留 hacking，足球大概率留在公学和军队圈，因为受伤成本工人负担不起。文章的教训是：决定一件事能有多少人参与的，通常是最不起眼的那条细则，而不是它多精彩。",
+   "question_en": "In 1863 England's Football Association voted to remove 'hacking' (kicking opponents' shins). Why does the article think this rule mattered for whether football could become a mass sport?",
+   "options_en": [
+    "An injured worker couldn't work the next day, so keeping it priced workers out of playing",
+    "It split football from rugby, creating two separate sports each with its own fans",
+    "Removing it made matches faster and more exciting, drawing more paying spectators",
+    "The church considered kicking un-Christian and wouldn't back football unless it went"
+   ],
+   "explanation_en": "Had hacking stayed, football would likely have remained a public-school and military pastime, because workers couldn't bear the injury cost. The article's lesson: what decides how many people can take part is usually the most inconspicuous rule, not how exciting the activity is."
+  },
+  {
+   "id": "abfcc5d81b",
+   "question": "1888 年成立的英格兰足球联赛，按文章的说法，真正的发明是什么、为何重要？",
+   "options": [
+    "固定赛程：俱乐部知道主场日期，才敢建看台、有稳定门票收入",
+    "承认职业球员：俱乐部可以合法付薪，从而吸引工人阶级的优秀球员",
+    "统一比赛规则：各校不必在每场比赛前重新谈判该按哪套规则踢",
+    "引入电台转播：远方的球迷也能收听比赛，扩大了足球的观众基数"
+   ],
+   "answer": 0,
+   "explanation": "文章说「联赛的发明不是比赛，是固定赛程」：可预测的主场日期带来可预测的门票现金流，俱乐部才敢投资看台。承认职业球员是 1885 年足协的决定，统一规则是 1863 年的事，体育广播则要到 1920 年代。",
+   "question_en": "According to the article, what was the real invention of England's Football League, founded in 1888, and why did it matter?",
+   "options_en": [
+    "A fixed fixture list: clubs knew their home dates, so they dared build stands and had steady gate income",
+    "Recognizing professionals: clubs could legally pay wages and attract talented working-class players",
+    "Unified rules: schools no longer had to negotiate which rules to use before each match",
+    "Radio broadcasts: distant fans could listen in, widening football's audience"
+   ],
+   "explanation_en": "The article says the league's invention was not matches but a fixed schedule: predictable home dates meant predictable gate receipts, so clubs could invest in stands. Recognizing professionals was the FA's 1885 decision, unified rules date to 1863, and sports broadcasting came in the 1920s."
+  }
+ ]
+}

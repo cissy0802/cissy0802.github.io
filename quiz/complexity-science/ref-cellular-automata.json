@@ -1,0 +1,69 @@
+{
+ "page": "/complexity-science/ref-cellular-automata.html",
+ "title": "生命游戏与元胞自动机 · 参考库 · 复杂性科学",
+ "page_en": "/complexity-science/ref-cellular-automata.en.html",
+ "title_en": "Cellular Automata & the Game of Life · Reference · Complexity Science",
+ "src_hash": "da86d33d075c",
+ "questions": [
+  {
+   "id": "46e2679fb6",
+   "question": "如果找到一条极简的局部规则，能用元胞自动机复现某种贝壳上的花纹，能由此得出什么结论？",
+   "options": [
+    "贝壳的生长过程在执行通用计算，因此是图灵完备的",
+    "贝壳花纹的长期形态可以用公式直接算出，不必逐步模拟",
+    "这种花纹无需中央指挥也能产生，但未必是贝壳实际用的规则",
+    "已经找到了贝壳实际运行的那条规则，剩下的只是测量参数"
+   ],
+   "answer": 2,
+   "explanation": "CA 最大的用处是存在性证明：能用简单局部规则复现，就说明不需要中央控制或复杂设计。但同一图样往往能由多条规则生成，证明「存在一条」不等于找到了真实系统用的那条。",
+   "question_en": "If a very simple local rule in a cellular automaton reproduces the pattern on a seashell, what can you conclude?",
+   "options_en": [
+    "The shell's growth is performing universal computation and is therefore Turing complete",
+    "The pattern's long-run form can be computed by formula, with no step-by-step simulation",
+    "The pattern can arise without central control, though the shell may not use that rule",
+    "You have found the rule the shell actually runs on; only the parameters remain to be measured"
+   ],
+   "explanation_en": "The biggest use of CAs is an existence proof: reproducing a pattern with a simple local rule shows it needs no central control or elaborate design. But the same pattern can usually come from many rules, so showing one exists is not the same as finding the one the real system uses."
+  },
+  {
+   "id": "e27b9b1d96",
+   "question": "为什么无法预测 IV 类元胞自动机（如规则 110）在很多步之后的样子？",
+   "options": [
+    "它计算不可约，只能一步步跑完前面每一步，没有跳着算的捷径",
+    "它的更新规则里含有随机成分，所以每次运行出来的结果都不一样",
+    "它会迅速归于均匀的死寂态，长期行为没有意义可言",
+    "格子状态太多，即使用超级计算机也存不下中间结果"
+   ],
+   "answer": 0,
+   "explanation": "规则完全确定，困难在计算不可约：想知道第 N 步，除了把前 N 步一步步跑完，没有更快的办法或公式。归于死寂是 I 类的特征，不是 IV 类。",
+   "question_en": "Why can't you predict what a Class IV cellular automaton (such as Rule 110) will look like many steps later?",
+   "options_en": [
+    "It is computationally irreducible: you must run every step in turn, with no shortcut that skips ahead",
+    "Its update rule contains a random element, so every run turns out differently",
+    "It quickly settles into a uniform dead state, so its long-run behavior is meaningless",
+    "There are too many cell states to store the intermediate results, even on a supercomputer"
+   ],
+   "explanation_en": "The rule is fully deterministic; the obstacle is computational irreducibility: to know step N there is no faster way or formula than running all N steps. Settling into a dead uniform state is Class I behavior, not Class IV."
+  },
+  {
+   "id": "b424af5632",
+   "question": "说康威生命游戏「图灵完备」，准确的含义是什么？",
+   "options": [
+    "原则上能用滑翔机等拼出通用计算机，但多数格局并没在算有用的东西",
+    "它能比普通的计算机更高效地求解任何一个可计算的问题，速度上没有上限",
+    "任意初始格局演化下去，都在执行某个有意义的计算任务",
+    "它证明了整个物理现实本身就是一台巨大的元胞自动机"
+   ],
+   "answer": 0,
+   "explanation": "用滑翔机当信号、滑翔机枪当信号源能拼出逻辑门和通用计算机，这就是图灵完备。但通用性是潜力不是成就，绝大多数 IV 类格局只是滑翔机在乱撞；「现实是一台大 CA」只是猜想。",
+   "question_en": "What does it accurately mean to say Conway's Game of Life is 'Turing complete'?",
+   "options_en": [
+    "In principle gliders and the like can build a universal computer, though most patterns compute nothing useful",
+    "It can solve any computable problem more efficiently than an ordinary computer, with no speed limit",
+    "Any initial pattern, as it evolves, is carrying out some meaningful computation",
+    "It proves that physical reality itself is one giant cellular automaton"
+   ],
+   "explanation_en": "Using gliders as signals and glider guns as sources, you can build logic gates and a universal computer; that is Turing completeness. But universality is a potential, not an achievement: most Class IV patterns are just gliders colliding, and 'reality is a big CA' remains a conjecture."
+  }
+ ]
+}

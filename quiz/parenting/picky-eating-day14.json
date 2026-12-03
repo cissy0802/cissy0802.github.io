@@ -1,0 +1,69 @@
+{
+ "page": "/parenting/picky-eating-day14.html",
+ "title": "育儿与教育：食欲与挑食 — Day 14",
+ "page_en": "/parenting/picky-eating-day14.en.html",
+ "title_en": "Parenting & Education: Feeding & Picky Eating — Day 14",
+ "src_hash": "ba37e34b9f17",
+ "questions": [
+  {
+   "id": "0724226180",
+   "question": "家长对孩子说「吃完青菜才有冰淇淋」。按喂养责任分工的观点，这种做法的主要问题是什么？",
+   "options": [
+    "孩子会因此把甜点当正餐，不再吃其他主食",
+    "抬高了甜点、贬低了青菜，又替孩子决定了吃多少",
+    "冰淇淋糖分太高，奖励本身会损害孩子的健康",
+    "只要每次都兑现承诺，这种交换并没有什么问题"
+   ],
+   "answer": 1,
+   "explanation": "用甜点当筹码，让甜点显得更珍贵、青菜更像要付的代价；同时它在抢孩子那一侧的「吃多少」。父母负责吃什么、何时吃、在哪吃，吃不吃、吃多少归孩子。",
+   "question_en": "A parent tells a child, 'No ice cream until you finish your vegetables.' From the division-of-responsibility view of feeding, what's the main problem?",
+   "options_en": [
+    "The child will start treating dessert as a meal and stop eating staple foods",
+    "It raises dessert, lowers vegetables, and decides for the child how much to eat",
+    "Ice cream has too much sugar, so the reward itself harms the child's health",
+    "As long as the promise is always kept, the trade is perfectly fine"
+   ],
+   "explanation_en": "Using dessert as a bargaining chip makes dessert seem precious and vegetables seem like a price to pay; it also takes over the child's side of the division, how much to eat. Parents decide what, when and where; whether and how much belong to the child."
+  },
+  {
+   "id": "b4b208e347",
+   "question": "孩子推开晚饭说「我不要这个，我要吃面条！」，按「不做短期厨师」的原则，家长该怎么回应？",
+   "options": [
+    "先坚决拒绝，如果孩子闹得实在厉害，再给他煮面条安抚",
+    "桌上不留任何他爱吃的东西，让他饿一顿，下次自然什么都吃",
+    "平静说今晚就这些，桌上有米饭可吃，明天可以有面条",
+    "立刻给他煮一碗面条，先让孩子吃饱，避免餐桌冲突升级"
+   ],
+   "answer": 2,
+   "explanation": "每次拒绝就换成他爱吃的，等于奖励拒绝，可接受的食物越缩越窄；但也不该走另一个极端撤掉所有安全食物。最糟的是先拒绝后妥协，孩子学会「闹久一点就赢」。",
+   "question_en": "A child pushes dinner away saying, 'I don't want this, I want noodles!' Following the 'don't be a short-order cook' principle, how should the parent respond?",
+   "options_en": [
+    "Refuse firmly at first, then cook noodles if the child really throws a fit",
+    "Leave nothing on the table the child likes, so hunger will make them eat anything next time",
+    "Calmly say this is tonight's dinner, there's rice to eat, and noodles can be tomorrow",
+    "Cook noodles right away so the child eats enough and the conflict doesn't escalate"
+   ],
+   "explanation_en": "Swapping in a favorite after every refusal rewards refusing and shrinks the range of accepted foods; but removing every safe food is the opposite extreme. Worst of all is refusing then caving, which teaches the child that holding out longer wins."
+  },
+  {
+   "id": "0ae70127cf",
+   "question": "想让孩子接受一种他拒绝过的新食物，哪种做法最符合反复暴露的研究？",
+   "options": [
+    "不施压地反复端上桌，让他摸、闻或尝一小口，以探索为目标",
+    "把食物切碎后偷偷混进他爱吃的菜里，让他在不知不觉之中把它吃下去",
+    "每顿都端上桌让他看见，但不必让他碰，熟悉感自然会积累",
+    "连续两三次被拒绝就先放一放，换别的营养相近的食物替代"
+   ],
+   "answer": 0,
+   "explanation": "接受一样新食物常要反复接触 8–15 次，而且真正尝一小口比光看见更有效，每次都要不带压力。偷偷混进食物剥夺了「认识并接受」的学习机会，被发现还伤信任；试两三次就放弃是常见陷阱。",
+   "question_en": "To help a child accept a new food they've rejected, which approach best fits the research on repeated exposure?",
+   "options_en": [
+    "Keep serving it without pressure, letting them touch, smell or taste a bit, with exploration as the goal",
+    "Chop it fine and secretly mix it into dishes they like so they eat it without ever noticing",
+    "Put it on the table every meal so they see it, but don't have them touch it; familiarity will build",
+    "After two or three refusals, set it aside and substitute another food with similar nutrition"
+   ],
+   "explanation_en": "Accepting a new food often takes 8–15 exposures, and actually tasting a little works better than just seeing it, always without pressure. Hiding food in other dishes removes the chance to learn to recognize and accept it and damages trust if discovered; giving up after two or three tries is a common trap."
+  }
+ ]
+}

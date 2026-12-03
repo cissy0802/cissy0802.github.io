@@ -1,0 +1,69 @@
+{
+ "page": "/physics/standard-model-day25.html",
+ "title": "物理：标准模型 · Day 25",
+ "page_en": "/physics/standard-model-day25.en.html",
+ "title_en": "Physics: The Standard Model · Day 25",
+ "src_hash": "09909638c2f9",
+ "questions": [
+  {
+   "id": "029dce89b5",
+   "question": "弱相互作用之所以显得「弱」，最主要的原因是什么？",
+   "options": [
+    "胶子带色荷，把弱力屏蔽在原子核内部，使它无法向外传播",
+    "它的耦合常数在任何能量下都远小于电磁力，这是理论里写死的一个固定比例",
+    "W、Z 玻色子很重，力程极短；到约 100 GeV 以上它与电磁力相当",
+    "只有中微子能感受弱力，参与这种相互作用的粒子种类太少"
+   ],
+   "answer": 2,
+   "explanation": "力程与载体质量成反比，W 重达 80.4 GeV，力程只有约 10^-18 米，所谓「弱」一大半是够不着。在高能下弱力和电磁力本是同一种电弱作用，是希格斯场在冷宇宙里把它们分成两副面孔，所以说「弱」是尺度错觉。",
+   "question_en": "What is the main reason the weak interaction appears 'weak'?",
+   "options_en": [
+    "Gluons carry color charge and shield the weak force inside the nucleus, so it cannot reach outward",
+    "Its coupling constant is far smaller than electromagnetism's at every energy, a fixed ratio hard-wired into the theory",
+    "The W and Z are heavy, so its range is tiny; above about 100 GeV it rivals electromagnetism",
+    "Only neutrinos feel the weak force, so too few kinds of particles take part in it"
+   ],
+   "explanation_en": "Range is inversely proportional to the carrier's mass; at 80.4 GeV the W reaches only about 10^-18 m, so the force is 'weak' largely because it can't reach. At high energy the weak and electromagnetic forces are one electroweak interaction, split into two faces by the Higgs field in our cold universe, so 'weakness' is an artifact of scale."
+  },
+  {
+   "id": "a1b9d57d40",
+   "question": "质子质量约 938 MeV。按标准模型，这些质量主要来自哪里？",
+   "options": [
+    "由希格斯玻色子在质子内部直接贡献出来的质量",
+    "胶子场的能量和被禁闭在质子里的夸克的动能",
+    "质子与周围电子之间电磁作用的结合能",
+    "希格斯机制赋予质子内三个夸克的静止质量"
+   ],
+   "answer": 1,
+   "explanation": "三个夸克的质量加起来只有约 9 MeV，希格斯只解释了不到 1%；其余 99% 是胶子场的能量和夸克在飞米尺度笼子里乱窜的动能，也就是被囚禁起来的能量。",
+   "question_en": "A proton's mass is about 938 MeV. According to the Standard Model, where does most of it come from?",
+   "options_en": [
+    "Mass contributed directly by Higgs bosons inside the proton",
+    "The energy of the gluon field and the kinetic energy of quarks confined inside the proton",
+    "Electromagnetic binding energy between the proton and surrounding electrons",
+    "The rest masses that the Higgs mechanism gives the proton's three quarks"
+   ],
+   "explanation_en": "The three quarks' masses add up to only about 9 MeV, so the Higgs accounts for under 1%; the other 99% is gluon-field energy and the kinetic energy of quarks rattling around in a femtometer-sized cage, i.e. confined energy."
+  },
+  {
+   "id": "584c55c7b4",
+   "question": "物理学家如何确定标准模型里的费米子「只有三代」？",
+   "options": [
+    "精确测量 Z 玻色子共振峰的宽度，反推轻中微子种类",
+    "在对撞机中分别直接观测到每一代的中微子留下的径迹",
+    "理论推出容纳物质与反物质的差别需要恰好三代，并排除了第四代",
+    "从化学元素周期表的周期结构中推算出粒子的代数"
+   ],
+   "answer": 0,
+   "explanation": "Z 能衰变成的东西越多，寿命越短、共振峰越宽；LEP 由峰形数出约 2.984 种轻中微子，锁死在 3。理论对这个 3 并无解释：小林–益川的论证只说明至少需要三代，没说明为什么不能更多。",
+   "question_en": "How did physicists establish that there are 'only three generations' of fermions in the Standard Model?",
+   "options_en": [
+    "By precisely measuring the Z boson's resonance width to infer the number of light neutrino types",
+    "By directly observing tracks left by each generation's neutrino in colliders",
+    "Theory showed exactly three generations are needed for matter–antimatter differences and ruled out a fourth",
+    "By deducing the number of generations from the periodic structure of the chemical elements"
+   ],
+   "explanation_en": "The more things the Z can decay into, the shorter its life and the wider its peak; LEP's line shape counted about 2.984 light neutrino species, pinning it at 3. Theory doesn't explain the 3: the Kobayashi–Maskawa argument shows at least three are needed, not why there aren't more."
+  }
+ ]
+}
