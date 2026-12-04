@@ -1,0 +1,69 @@
+{
+ "page": "/novel-deepread/dangerous-liaisons-novel131.html",
+ "title": "危险关系 — 小说精读 No.131",
+ "page_en": "/novel-deepread/dangerous-liaisons-novel131.en.html",
+ "title_en": "Dangerous Liaisons — Novels, Deep-Read No.131",
+ "src_hash": "107f2566496b",
+ "questions": [
+  {
+   "id": "b8c332677e",
+   "question": "按对《危险关系》的精读，整场毁灭真正的「引信」是什么？",
+   "options": [
+    "瓦尔蒙对都尔维夫人动了真心，彻底打乱了两人原本精密配合、从未失手的诱惑计划",
+    "两人需要观众：把每一步写给唯一看得懂的对方，通信从炫耀变成人质再变成炸药",
+    "沃朗热夫人写信警告都尔维夫人，激起了瓦尔蒙的报复",
+    "塞西尔的天真让她轻信他人，把两条战线连到了一起"
+   ],
+   "answer": 1,
+   "explanation": "文章明说引信不是哪一次诱惑，也不是谁动了真心，而是这两个人需要观众：浪子赢了没人知道就等于没赢，「书面证据」的赌约把这种需要明文化，于是彼此手里都攥着能毁掉对方的纸。动真心只是让通信从炫耀转为人质的那个变量。",
+   "question_en": "According to the close reading of Les Liaisons dangereuses, what is the real fuse behind the whole catastrophe?",
+   "options_en": [
+    "Valmont genuinely falling for Madame de Tourvel, which wrecks the pair's precise, never-failing plan of seduction",
+    "The pair's need for an audience: each move written for the one reader who understands, letters turning from boasts to hostages to explosives",
+    "Madame de Volanges's warning letter to Tourvel, which provokes Valmont's revenge",
+    "Cécile's naivety, which makes her trust others and links the two fronts together"
+   ],
+   "explanation_en": "The essay says outright that the fuse is neither any single seduction nor anyone falling in love: it is that these two need an audience. A libertine's victory nobody knows about is no victory; the \"written proof\" wager just formalizes the need, leaving each holding papers that can ruin the other. Real feeling only turns the correspondence from boast to hostage."
+  },
+  {
+   "id": "6a61ee26c0",
+   "question": "瓦尔蒙把梅黛「讲的故事」里那封分手信一字不改地抄给都尔维夫人寄出。按精读的解读，他这样做的原因是什么？",
+   "options": [
+    "梅黛说中了他爱上了都尔维夫人，他要在她面前证明自己没爱上，于是按别人写好的台词毁掉真心",
+    "他相信这封信能让都尔维夫人更依恋他，是诱惑战术的最后一步",
+    "他对都尔维夫人已经真正厌倦，正如信中所说，厌倦是自然的规律",
+    "他想借此尽快兑现赌约中梅黛许诺的那一夜，别无他意"
+   ],
+   "answer": 0,
+   "explanation": "瓦尔蒙寄信不是因为不爱，恰恰因为被看穿了爱——「浪子爱上虔诚女人」在他的世界里是个笑话。他以为在维护自由，寄信的那一刻却最不自由，连分手信都是别人起草的。信中「厌倦是自然规律」是他照抄的说辞，不是他的真实状态，事后他立刻后悔并想把她找回来。",
+   "question_en": "Valmont copies, word for word, the breakup letter from the \"story\" Merteuil told him and sends it to Madame de Tourvel. According to the close reading, why does he do it?",
+   "options_en": [
+    "Merteuil had seen that he loved Tourvel, so to prove to her he didn't, he destroyed what he cared about using a script someone else wrote",
+    "He believed the letter would make Tourvel cling to him more, as a final seduction tactic",
+    "He had genuinely grown tired of Tourvel — as the letter says, weariness is the law of nature",
+    "He simply wanted to collect the night Merteuil had promised him in their wager, nothing more"
+   ],
+   "explanation_en": "He sends it not because he doesn't love her but because his love has been exposed — \"the libertine smitten with a devout woman\" is a joke in his world. He thinks he is defending his freedom, yet he is least free at that moment, performing lines someone else drafted. The \"weariness is natural\" line is copied rhetoric; he regrets it immediately and tries to win her back."
+  },
+  {
+   "id": "b8c414bfae",
+   "question": "《危险关系》由 175 封信构成、没有叙述者。按精读的分析，读这本书最关键的方法是什么？",
+   "options": [
+    "以书前的出版者说明和编者序作为全书可靠的道德判断",
+    "把每封信当作人物内心最真实的坦白，因为写给亲密对象的书信是私密的",
+    "以都尔维夫人的信作为全书唯一可靠的叙述者",
+    "把每封信当作一次行动：问它写给谁看、想让对方相信什么"
+   ],
+   "answer": 3,
+   "explanation": "书的规则是：每个字都是某个角色为了达成目的写给某个人看的，连瓦尔蒙那句「我没有恋爱」也得放回这个问题里读；每封信都有看得见和看不见的收信人。出版者说明本身就是一记反讽，不能当作可靠判断；都尔维夫人的信同样是在求助和说服自己。",
+   "question_en": "Les Liaisons dangereuses consists of 175 letters with no narrator. According to the close reading, what is the key way to read it?",
+   "options_en": [
+    "Take the publisher's note and editor's preface as the book's reliable moral verdict",
+    "Treat each letter as the character's most honest confession, since letters to intimates are private",
+    "Take Madame de Tourvel's letters as the one reliable narrator in the book",
+    "Treat each letter as an act: ask whom it's for and what it wants them to believe"
+   ],
+   "explanation_en": "The book's rule is that every word is written by a character, for a purpose, to a specific person — even Valmont's \"I'm not in love\" must be read that way; each letter has a visible and an invisible addressee. The publisher's note is itself ironic, and Tourvel's letters are also pleas for help and attempts to persuade herself."
+  }
+ ]
+}

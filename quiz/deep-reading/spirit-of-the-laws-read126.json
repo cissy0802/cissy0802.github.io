@@ -1,0 +1,69 @@
+{
+ "page": "/deep-reading/spirit-of-the-laws-read126.html",
+ "title": "《论法的精神》",
+ "page_en": "/deep-reading/spirit-of-the-laws-read126.en.html",
+ "title_en": "The Spirit of the Laws",
+ "src_hash": "29f644f2b5eb",
+ "questions": [
+  {
+   "id": "0776aa9d7e",
+   "question": "在《论法的精神》中，孟德斯鸠区分君主政体与专制政体，关键的标准是什么？",
+   "options": [
+    "统治者的人数多少：君主一人，专制则是少数人",
+    "是否依照确定的法律统治，并有中间权力挡在统治者与人民之间",
+    "统治者是否世袭：君主依血统继承王位，专制者则靠武力夺取权力",
+    "统治者的个人品德：君主仁慈，专制者残暴"
+   ],
+   "answer": 1,
+   "explanation": "君主政体和专制政体都是一人统治，区别不在人数，而在有没有固定的法律和贵族、高等法院等中间权力，让王权只能沿固定渠道流动。专制则是统治者与孤立的个人之间什么都没有，全凭意志和反复无常。",
+   "question_en": "In The Spirit of the Laws, what is Montesquieu's key criterion for distinguishing monarchy from despotism?",
+   "options_en": [
+    "How many rule: one person in a monarchy, a small group in a despotism",
+    "Whether rule follows fixed, established laws, with intermediate powers standing between ruler and people",
+    "Whether rule is hereditary: monarchs inherit the throne by blood, despots seize power by force",
+    "The ruler's personal character: monarchs are benevolent, despots cruel"
+   ],
+   "explanation_en": "Both are rule by one person; the difference isn't headcount but whether fixed laws and intermediate bodies — nobility, the parlements — channel royal power along set routes. Under despotism nothing stands between the ruler and isolated individuals; everything depends on will and caprice."
+  },
+  {
+   "id": "d2e91fc95d",
+   "question": "有人说：「孟德斯鸠的三权分立，就是立法、行政、司法三个部门各管各的、互不干涉。」按对《论法的精神》的解读，这种说法的问题在哪？",
+   "options": [
+    "问题在于孟德斯鸠主张司法从属于立法，并不要求司法独立",
+    "问题在于孟德斯鸠主张三权最终应统一于人民的公意之下",
+    "误读：他要的是互相牵制、互有否决，而不是彼此隔绝",
+    "说法准确：三种权力必须彻底隔离，任何交叉都会摧毁自由"
+   ],
+   "answer": 2,
+   "explanation": "孟德斯鸠让行政对立法有「阻止的权能」（否决），立法可以审查法律如何被执行，三种权力「被迫协调前进」。麦迪逊在《联邦党人文集》第 47 篇正是借这一点反驳反联邦党人。主张主权统一于公意的是卢梭，恰是孟德斯鸠的反方向。",
+   "question_en": "Someone says: \"Montesquieu's separation of powers means the legislative, executive and judicial branches each keep to their own and never interfere with one another.\" What's wrong with this, on a close reading?",
+   "options_en": [
+    "The problem is that Montesquieu subordinated the judiciary to the legislature and didn't want it independent",
+    "The problem is that Montesquieu wanted all three powers ultimately unified under the people's general will",
+    "It's a misreading: he wanted mutual checks and vetoes, not isolation",
+    "Nothing — the three powers must be completely sealed off, and any overlap destroys liberty"
+   ],
+   "explanation_en": "Montesquieu gives the executive a \"faculty of preventing\" (a veto) and the legislature the right to examine how laws are executed; the powers are \"forced to move in concert.\" Madison used exactly this in Federalist No. 47 against the Anti-Federalists. Unified sovereignty under the general will is Rousseau's view — the opposite of Montesquieu's."
+  },
+  {
+   "id": "0c316d1bab",
+   "question": "一位改革者想让国民改掉一种根深蒂固的穿着习惯，打算直接立法强制，违者处罚。按孟德斯鸠关于「一般精神」的立法原则，他会怎么评价？",
+   "options": [
+    "只要先改变政体，风俗自然会随之改变，单独立法没有必要",
+    "风俗由气候决定，立法者应当完全顺应，不必试图改变",
+    "该用风俗改的就不要用法律改；以法律强改风俗会变成暴政，不如示范并引入别的风俗",
+    "法律越严厉、执行越坚决，风俗就改得越快，这正是好立法者的做法"
+   ],
+   "answer": 2,
+   "explanation": "孟德斯鸠举彼得大帝用法律强令俄国人剪胡子、改穿短衣为例，认为这是用法律去改风俗，结果是暴政，做示范、引进别的风俗效果更好。他也并不主张认命：气候是阻力不是判决，好立法者要与气候的恶对抗。",
+   "question_en": "A reformer wants citizens to drop a deeply rooted way of dressing and plans to legislate it, with penalties for violators. How would Montesquieu's principle of the \"general spirit\" judge this?",
+   "options_en": [
+    "Change the form of government first and customs will follow; separate legislation is unnecessary",
+    "Customs are set by climate, so legislators should simply conform and not attempt change",
+    "What should be changed by manners shouldn't be changed by law; forcing customs by statute becomes tyranny — better to set an example and introduce other customs",
+    "The harsher the law and the firmer its enforcement, the faster customs change; that's what good legislators do"
+   ],
+   "explanation_en": "Montesquieu cites Peter the Great forcing Russians by law to shave their beards and shorten their coats: changing manners by law is tyranny, whereas example and new customs work better. Nor does he counsel fatalism — climate is resistance, not destiny, and good legislators counter its vices."
+  }
+ ]
+}

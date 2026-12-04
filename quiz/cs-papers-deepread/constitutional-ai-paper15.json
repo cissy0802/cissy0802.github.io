@@ -1,0 +1,69 @@
+{
+ "page": "/cs-papers-deepread/constitutional-ai-paper15.html",
+ "title": "Constitutional AI（宪法 AI）— IT 论文精读 Paper 15",
+ "page_en": "/cs-papers-deepread/constitutional-ai-paper15.en.html",
+ "title_en": "Constitutional AI — IT Paper Deep-Read, Paper 15",
+ "src_hash": "3596e0b0d903",
+ "questions": [
+  {
+   "id": "63779b3c57",
+   "question": "在 Constitutional AI 训练出的最终模型里，「有用」与「无害」两半的监督信号分别主要来自哪里？",
+   "options": [
+    "两者都只在监督微调阶段学到，不再做强化学习",
+    "无害由人工逐条标注，有用改由 AI 自我评判",
+    "无害靠模型按宪法原则给出的 AI 反馈，有用仍沿用人类反馈",
+    "两者都改由 AI 按宪法打分，人类只需写好那几十条原则、不再提供任何反馈"
+   ],
+   "answer": 2,
+   "explanation": "CAI 只把「无害」半边的评判换成 AI 反馈（RLAIF），有用度仍依赖人类反馈，最终是「人管有用、AI 管无害」的混合。以为人类彻底退出是最常见的误读，文章在局限里专门指出它并未完全摆脱人类标注。",
+   "question_en": "In the final model trained with Constitutional AI, where does the supervision for helpfulness and for harmlessness mainly come from?",
+   "options_en": [
+    "Both are learned only during supervised fine-tuning, with no reinforcement learning stage",
+    "Harmlessness is labeled by humans item by item; helpfulness is judged by the AI itself",
+    "Harmlessness comes from AI feedback guided by the constitution; helpfulness still comes from human feedback",
+    "Both are scored by the AI against the constitution; humans just write the principles and give no other feedback"
+   ],
+   "explanation_en": "CAI swaps only the harmlessness half of the judging over to AI feedback (RLAIF); helpfulness is still supervised by humans, so the final model is a hybrid. The tempting belief that humans drop out entirely is exactly what the article flags as a limitation."
+  },
+  {
+   "id": "bbd3edca79",
+   "question": "只用「无害」信号硬训出的 RLHF 助手有个典型毛病。与它相比，按 Constitutional AI 训练的模型面对有害请求时，主要变化是什么？",
+   "options": [
+    "为了显得有用，会给出打了折扣的部分有害信息",
+    "拒绝得更频繁、更干脆，把一切略带风险的问题都挡在门外以确保绝对安全",
+    "把可疑请求转交给人工审核员，再决定是否回答",
+    "依然不提供帮助，但会讲清楚为什么不该做，而不是一句拒绝了事"
+   ],
+   "answer": 3,
+   "explanation": "旧的无害模型靠「装死」换安全：对敏感问题一律「不能帮」且不解释。CAI 模型回避率显著下降，会解释反对理由，在更无害的同时有用度不降。「拒绝得更彻底」恰恰是 CAI 要治的毛病。",
+   "question_en": "RLHF assistants trained hard on a harmlessness signal have a characteristic flaw. Compared with them, what mainly changes when a Constitutional AI model faces a harmful request?",
+   "options_en": [
+    "To seem helpful, it hands over a watered-down portion of the harmful information",
+    "It refuses more often and more bluntly, blocking anything with a hint of risk to guarantee absolute safety",
+    "It routes the suspicious request to a human reviewer before deciding whether to answer",
+    "It still declines, but explains why the request is a bad idea instead of giving a bare refusal"
+   ],
+   "explanation_en": "The older harmless models bought safety through evasiveness: a flat \"I can't help with that\" with no reasons. CAI models are markedly less evasive and explain their objections, gaining harmlessness without losing helpfulness. Refusing more bluntly is precisely the problem CAI set out to fix."
+  },
+  {
+   "id": "9b4e2b7418",
+   "question": "有人称赞 Constitutional AI 让模型「自己给自己立法」，实现了康德意义上的道德自律。按对这一方法的批判性分析，最贴切的回应是？",
+   "options": [
+    "宪法并非模型自己所立，而是研究者写好交给它的，更接近他律——这正是「谁的宪法」问题",
+    "说得对：强化学习阶段由模型自己挑选最适合的原则来评判回答",
+    "不成立，因为无害训练仍要人工逐条标注有害样本，模型并未自我约束",
+    "说得对：模型在批评—改写中自己总结出了原则，宪法由此逐步生成"
+   ],
+   "answer": 0,
+   "explanation": "CAI 让模型照原则自我约束，看上去像自律，但原则由少数研究者选定后交给模型，按康德的分法属于他律；这对应「原则该由谁定」这一核心批评。说模型自己生成或挑选原则都不对：每轮使用的原则是从既定宪法中随机抽取的。",
+   "question_en": "Someone praises Constitutional AI for letting the model \"legislate for itself,\" achieving moral autonomy in Kant's sense. What is the most apt reply, based on a critical reading of the method?",
+   "options_en": [
+    "The constitution isn't self-given; researchers write it and hand it over, which is closer to heteronomy — the \"whose constitution?\" problem",
+    "Right: in the RL stage the model picks whichever principle it judges most fitting",
+    "Wrong, because harmlessness training still needs humans to label harmful samples one by one",
+    "Right: through critique and revision the model distills its own principles, so the constitution emerges gradually"
+   ],
+   "explanation_en": "Self-correction against principles looks like autonomy, but the principles are chosen by a small group of researchers, so in Kant's terms it is heteronomy — the philosophical form of the \"whose constitution?\" critique. The model neither writes nor chooses the principles; each round samples one at random from a fixed constitution."
+  }
+ ]
+}

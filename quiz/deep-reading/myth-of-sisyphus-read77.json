@@ -1,0 +1,69 @@
+{
+ "page": "/deep-reading/myth-of-sisyphus-read77.html",
+ "title": "《西西弗神话》— 好书精读 Read 77a",
+ "page_en": "/deep-reading/myth-of-sisyphus-read77.en.html",
+ "title_en": "The Myth of Sisyphus — Deep Reading Read 77a",
+ "src_hash": "b799fae0f30a",
+ "questions": [
+  {
+   "id": "838e37f107",
+   "question": "按加缪在《西西弗神话》中的定义，「荒诞」存在于哪里？",
+   "options": [
+    "在人的认知偏差或精神疾患里，调整心态它就会消失",
+    "在世界本身毫无意义这一客观属性里，不管人怎么想它都存在",
+    "在现代机械化的生活节奏里，换一种生活方式就能摆脱",
+    "在人对意义的索求与世界的沉默之间那道对不上的缝里"
+   ],
+   "answer": 3,
+   "explanation": "荒诞是个关系概念，像钥匙插不进锁：它不在钥匙里也不在锁里，只在「插不进」这个事实里。厌倦等「墙」只是让人撞见荒诞的时刻，不是荒诞本身；把它归给世界或归给人，都漏掉了另一端。",
+   "question_en": "By Camus's definition in The Myth of Sisyphus, where does \"the absurd\" reside?",
+   "options_en": [
+    "In human cognitive bias or mental illness; adjust your mindset and it disappears",
+    "In the objective fact that the world itself is meaningless, which holds whatever people think",
+    "In the rhythm of modern mechanized life; change your lifestyle and you escape it",
+    "In the mismatch between the human demand for meaning and the world's silence"
+   ],
+   "explanation_en": "The absurd is relational, like a key that won't fit a lock: it's in neither the key nor the lock but in the not-fitting. Weariness and the other \"walls\" are only moments when you run into it; assigning it to the world alone or to the person alone misses the other side."
+  },
+  {
+   "id": "7cb82831c8",
+   "question": "一个人认清世界给不出答案后推论：「既然理性在这里撞墙，那么答案一定在理性之外——在上帝那里，或在历史的必然规律里。」按加缪的分类，这属于什么？",
+   "options": [
+    "反抗：明知永远得不到答案仍一天不停地追问，这是唯一诚实的姿态",
+    "荒诞的自由：不再为想象中的未来抵押今天",
+    "数量伦理：不求活得最好，而求活得最多",
+    "哲学自杀，即「跳跃」：用希望给世界的沉默补上答案"
+   ],
+   "answer": 3,
+   "explanation": "加缪对克尔凯郭尔、舍斯托夫等人的指控不是「你们错了」而是「你们作弊了」：从荒诞出发，却在半路把它供成神或取消掉。无论跳向上帝、绝对精神还是历史规律，都是用希望换走清醒。反抗恰恰相反，两端都不动，把裂缝一直撑开。",
+   "question_en": "Someone who has seen that the world gives no answers reasons: \"Since reason hits a wall here, the answer must lie beyond reason — in God, or in the laws of history.\" In Camus's classification, what is this?",
+   "options_en": [
+    "Revolt: questioning every single day despite knowing no answer will ever come, the only honest stance",
+    "Absurd freedom: no longer mortgaging today to an imagined future",
+    "The ethic of quantity: aiming not to live best but to live most",
+    "Philosophical suicide, the \"leap\": using hope to fill the world's silence with an answer"
+   ],
+   "explanation_en": "Camus's charge against Kierkegaard, Shestov and others isn't \"you're wrong\" but \"you cheated\": starting from the absurd, they deified or dissolved it midway. Leaping to God, absolute spirit or historical law is the same move — trading lucidity for hope. Revolt does the opposite, leaving both sides in place and holding the gap open."
+  },
+  {
+   "id": "03e0ba6c58",
+   "question": "一位经理在动员会上引用「应当想象西西弗是幸福的」，劝员工热爱无止境的加班。按对《西西弗神话》的解读，这种用法的问题是什么？",
+   "options": [
+    "没有问题：日复一日的劳作本身就是道，加缪与禅宗的「运水搬柴」完全一致",
+    "读反了：西西弗从未与诸神和解，他的幸福来自看穿并拒绝一切安慰，用它劝人忍受本可改变的处境是把反抗读成顺从",
+    "问题在于加缪主张人应拒绝一切劳动，加班与他的立场根本对立",
+    "没有问题：加缪的主张正是接受现实、在重复劳作中找到意义"
+   ],
+   "answer": 1,
+   "explanation": "「找到你的岩石，热爱你的苦役」是文章点名的最大误读。加缪的西西弗靠蔑视超越命运，幸福来自彻底承认没有意义之后的清醒，而不是来自好好干活。禅宗取消了索要意义的渴求，加缪坚持渴求要留着，两者恰恰不同。",
+   "question_en": "At a staff meeting, a manager quotes \"One must imagine Sisyphus happy\" to urge employees to embrace endless overtime. According to the reading of The Myth of Sisyphus, what's wrong with this?",
+   "options_en": [
+    "Nothing — daily toil is itself the Way, exactly as in the Zen saying about carrying water and chopping wood",
+    "It's backwards: Sisyphus never reconciles with the gods; his happiness comes from seeing through and refusing all consolation, so using it to make people endure changeable conditions turns revolt into submission",
+    "The problem is that Camus urges people to refuse all work, so overtime flatly contradicts him",
+    "Nothing — Camus's point is precisely to accept reality and find meaning in repetitive labor"
+   ],
+   "explanation_en": "\"Find your rock and love your drudgery\" is the misreading the essay calls the biggest. Camus's Sisyphus overcomes fate through scorn; his happiness is the lucidity that follows fully admitting there's no meaning, not diligence. Zen removes the craving for meaning, whereas Camus insists on keeping it — the two differ precisely there."
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "page": "/deep-reading/seeing-like-a-state-read1003.html",
+ "title": "《国家的视角》",
+ "page_en": "/deep-reading/seeing-like-a-state-read1003.en.html",
+ "title_en": "Seeing Like a State",
+ "src_hash": "b96d403e92ce",
+ "questions": [
+  {
+   "id": "8128f39168",
+   "question": "坦桑尼亚的乌贾马村庄化由一位普遍被视为真诚、廉洁的总统发起，却导致生产大幅下降。按斯科特的分析，这说明了什么？",
+   "options": [
+    "只要国家对社会做了行政简化，不论其他条件是否具备，都必然导致这种灾难",
+    "灾难不需要恶意：简化、现代主义蓝图、威权强制、无力的社会四者凑齐即可",
+    "灾难的根源在于规划技术不够先进，专家绘制的村庄蓝图还不够精细周全",
+    "灾难的根源在于领导人表面廉洁、实际怀有恶意"
+   ],
+   "answer": 1,
+   "explanation": "斯科特的公式要求四个条件同时出现，单独的行政简化每个现代国家都在做、未必有害。尼雷尔的案例特别值得注意，正因为它排除了恶意这个解释：一张自信的蓝图加上足够的强制力就够了。",
+   "question_en": "Tanzania's ujamaa villagization was launched by a president widely seen as sincere and incorruptible, yet production collapsed. On James Scott's analysis, what does this show?",
+   "options_en": [
+    "Any administrative simplification by a state, whatever the other conditions, inevitably produces such disasters",
+    "Disaster needs no malice: simplification, a high-modernist blueprint, coercion and a defenseless society suffice together",
+    "The root cause was insufficiently advanced planning; the experts' village blueprints weren't detailed or thorough enough",
+    "The root cause was a leader who seemed honest but secretly harbored ill intent"
+   ],
+   "explanation_en": "Scott's formula needs all four conditions at once; simplification alone is something every modern state does and isn't necessarily harmful. Nyerere's case matters precisely because it rules out malice: a confident blueprint plus enough coercion suffices."
+  },
+  {
+   "id": "63be63240d",
+   "question": "工人们不罢工，只是一字不差地严格遵守所有规章制度，工厂和铁路却几乎立刻停摆。斯科特用这种「照章办事」式罢工证明了什么？",
+   "options": [
+    "现有规章写得太宽松、漏洞太多，应当制定更细致完备的新规则",
+    "规则越详尽越被严格执行，系统的效率就越高",
+    "正式规则能运转，靠的是执行者在规则外补上的非正式判断",
+    "工人缺乏职业道德，严格执行规则只是消极怠工的借口"
+   ],
+   "answer": 2,
+   "explanation": "正式秩序寄生在非正式的 mētis 之上：那种地方性的、依情境而定、难以言传的实践知识。规则写得再细也无法替代它，因为恰恰是规则之外的变通在让系统运转；所以「写更细的规则」正好走反了方向。",
+   "question_en": "Workers don't strike; they simply follow every rule and regulation to the letter, and factories and railways grind almost immediately to a halt. What does Scott use this \"work-to-rule\" action to show?",
+   "options_en": [
+    "The existing regulations are too loose and full of gaps; more detailed, complete rules are needed",
+    "The more detailed the rules and the more strictly they're followed, the more efficient the system",
+    "Formal rules work only because those carrying them out supply informal judgment beyond them",
+    "Workers lack professional ethics; strict compliance is just an excuse for shirking"
+   ],
+   "explanation_en": "Formal order is parasitic on informal mētis — local, situational, hard-to-articulate practical knowledge. No amount of rule detail can replace it, since the improvisation outside the rules is what keeps things running; \"write more detailed rules\" heads the wrong way."
+  },
+  {
+   "id": "abb60cb135",
+   "question": "18 世纪普鲁士和萨克森把森林改种成同龄、等距的单一云杉方阵，第一代产量惊人，第二代却出现大面积「森林死亡」。斯科特从中提炼的一般道理是什么？",
+   "options": [
+    "说明科学方法不适用于林业，森林应当完全放任不管",
+    "为单一目的简化的系统短期高效、长期脆弱；被删掉的「杂乱」不是噪音，而是系统的免疫系统",
+    "失败只是因为选错了树种，换一种更强健的单一树种即可",
+    "第一代的高产是统计造假，科学林业从一开始就没有成功过"
+   ],
+   "answer": 1,
+   "explanation": "只看可售木材体积，就把灌木、落叶层、昆虫和鸟类当成多余删掉，结果土壤失衡、病虫害和风暴一来就全军覆没，之后还得人工把这些生态重建回来。斯科特反对的是这种单一目的的简化，而不是一切管理；他的处方是小步、可逆、为意外留余地。",
+   "question_en": "In the 18th century, Prussia and Saxony replanted forests as even-aged, evenly spaced monocultures of spruce; the first rotation yielded spectacularly, but the second brought widespread \"forest death.\" What general lesson does Scott draw?",
+   "options_en": [
+    "It shows scientific methods don't apply to forestry, so forests should be left entirely alone",
+    "A system simplified for a single purpose is efficient short term and fragile long term; the \"mess\" that was removed wasn't noise but the system's immune system",
+    "It failed only because the wrong species was chosen; a hardier monoculture would have worked",
+    "The first rotation's high yields were statistical fraud; scientific forestry never succeeded at all"
+   ],
+   "explanation_en": "Seeing only saleable timber volume, foresters cleared undergrowth, litter, insects and birds as surplus; soils became unbalanced and pests or storms flattened whole stands, forcing costly reconstruction of that ecology. Scott opposes single-purpose simplification, not all management; his prescription is small, reversible steps that leave room for surprise."
+  }
+ ]
+}

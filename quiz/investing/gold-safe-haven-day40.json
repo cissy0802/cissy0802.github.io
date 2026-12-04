@@ -1,0 +1,69 @@
+{
+ "page": "/investing/gold-safe-haven-day40.html",
+ "title": "投资经典：黄金与避险资产 — Day 40",
+ "page_en": "/investing/gold-safe-haven-day40.en.html",
+ "title_en": "Investing Classics: Gold & Safe Havens — Day 40",
+ "src_hash": "6b7e47d1a34c",
+ "questions": [
+  {
+   "id": "1c5754aa46",
+   "question": "某年通胀创下几十年新高，但央行激进加息，把利率提到了通胀之上。按「黄金真正跟随什么」的框架，这时黄金最可能怎样？",
+   "options": [
+    "不受影响：金价只取决于地缘冲突，与利率无关",
+    "对冲逻辑可能失效：实际利率转正，持有不生息黄金的机会成本上升",
+    "必然上涨：激进加息会引发恐慌，资金涌入避险资产",
+    "必然上涨：通胀越高纸币贬值越快，资金会纷纷涌入黄金来保住购买力"
+   ],
+   "answer": 1,
+   "explanation": "驱动金价的是实际利率而非通胀本身。2022 年美国通胀约 9%，黄金却几乎原地踏步，正因美联储加息推高了实际利率。「通胀一来黄金就涨」是文章点名的最常见误解。",
+   "question_en": "Inflation hits a multi-decade high, but the central bank hikes aggressively and pushes rates above inflation. Under the framework of what gold actually tracks, what is gold most likely to do?",
+   "options_en": [
+    "Nothing: gold depends only on geopolitical conflict and ignores rates",
+    "Its hedge may fail: real rates turn positive, raising the opportunity cost of holding a non-yielding metal",
+    "It must rise: aggressive hikes trigger panic and money floods into safe havens",
+    "It must rise: higher inflation erodes paper money faster, so money floods into gold to preserve purchasing power"
+   ],
+   "explanation_en": "Gold follows real interest rates, not inflation itself. In 2022 US inflation hit about 9% yet gold went roughly nowhere, because the Fed drove real rates up. \"Inflation means gold goes up\" is the misconception the article singles out."
+  },
+  {
+   "id": "9f765e259c",
+   "question": "一位投资者把应急资金全部换成黄金，理由是「一旦股市崩盘，黄金当天就会涨，我随时能卖金应急」。按黄金避险边界的分析，问题出在哪？",
+   "options": [
+    "没有问题：黄金与股票长期负相关，历次股市崩盘当天它总会在第一时间上涨避险",
+    "问题在于黄金流动性太差，平时就很难卖出变现",
+    "问题在于黄金只对冲温和通胀，对任何危机都无效",
+    "急性流动性危机中黄金常被一起抛售、先跌后涨，危机当天的流动性只能靠现金"
+   ],
+   "answer": 3,
+   "explanation": "黄金对冲的是货币信用崩塌等慢变量风险和危机的结局；在去杠杆的流动性风暴里，人们卖掉一切换现金，2008 年和 2020 年 3 月黄金都先跟跌。说它「总会第一时间上涨」正是把它当成即时保险的误用。",
+   "question_en": "An investor moves all emergency money into gold, reasoning: \"If stocks crash, gold will rise that same day and I can sell it for cash.\" Based on the limits of gold as a safe haven, what's wrong with this plan?",
+   "options_en": [
+    "Nothing — gold is negatively correlated with stocks and always jumps on the very day of a crash",
+    "Gold is so illiquid that it is hard to sell even in normal times",
+    "Gold only hedges mild inflation and is useless in any kind of crisis",
+    "In an acute liquidity crunch gold often gets sold along with everything else and drops before rebounding; day-one liquidity has to come from cash"
+   ],
+   "explanation_en": "Gold hedges slow-moving risks like a collapse of monetary trust — the crisis's aftermath, not its first days. In a deleveraging scramble people sell anything for cash; gold fell first in both 2008 and March 2020. Treating it as instant insurance is the misuse the article warns about."
+  },
+  {
+   "id": "52945a818f",
+   "question": "按「黄金在组合中的角色」这一框架，持有黄金的正当理由和定仓位的方式是什么？",
+   "options": [
+    "因为它五千年价值不灭、长期必然跑赢生产性资产，应作为核心仓位重仓",
+    "因为它是最精准的 CPI 对冲，通胀预期升高时就该大幅加仓",
+    "因为它比现金流动性更好，可替代现金承担日常应急需要",
+    "靠股债同时失灵时可能独善其身的分散作用当尾部保险，按保险费逻辑配一个小而有度的仓位"
+   ],
+   "answer": 3,
+   "explanation": "黄金零收益还有仓储成本，超长期跑输生产性资产；它的正当理由只有分散，所以要按保险费定仓位：够大到危机时有意义、够小到平时拖累有限。精准的 CPI 对冲是 TIPS，不是黄金。",
+   "question_en": "Under the framework for gold's role in a portfolio, what justifies holding gold, and how should the position be sized?",
+   "options_en": [
+    "Because its value has endured for 5,000 years and it must beat productive assets long term, it deserves a large core position",
+    "Because it is the most precise CPI hedge, the position should be ramped up whenever inflation expectations rise",
+    "Because it is more liquid than cash, it can replace cash for everyday emergency needs",
+    "As tail insurance that may hold up when stocks and bonds fail together, sized like an insurance premium — small but meaningful"
+   ],
+   "explanation_en": "Gold yields nothing and costs money to store, so over the very long run it lags productive assets. Its only real justification is diversification, so it should be sized like a premium: large enough to matter in a crisis, small enough not to drag in normal times. The precise CPI hedge is TIPS, not gold."
+  }
+ ]
+}

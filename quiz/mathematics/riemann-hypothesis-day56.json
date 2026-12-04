@@ -1,0 +1,69 @@
+{
+ "page": "/mathematics/riemann-hypothesis-day56.html",
+ "title": "黎曼猜想与素数 · Day 56 — Mathematics",
+ "page_en": "/mathematics/riemann-hypothesis-day56.en.html",
+ "title_en": "The Riemann Hypothesis & Primes · Day 56 — Mathematics",
+ "src_hash": "04c03d154808",
+ "questions": [
+  {
+   "id": "c2d23b256a",
+   "question": "从 ζ 函数零点的视角看，素数定理（ψ(x) ~ x）真正等价于哪一句话？",
+   "options": [
+    "ζ 函数的欧拉乘积在 Re(s)>1 时收敛",
+    "ζ 函数在竖直线 Re(s)=1 上一个零点都没有",
+    "ζ 函数所有非平凡零点都落在 Re(s)=1/2 上",
+    "相邻素数之间的间隙始终有一个固定上界"
+   ],
+   "answer": 1,
+   "explanation": "把误差 ψ(x)−x 看成每个零点贡献的波，波会不会失控取决于零点实部靠多右；素数定理成立恰好等价于边界线 Re(s)=1 上无零点。所有零点在 1/2 线上是更强的黎曼猜想，不是素数定理本身；欧拉乘积在 Re(s)>1 收敛则是出发点而非结论。",
+   "question_en": "Seen through the zeros of the zeta function, the Prime Number Theorem (ψ(x) ~ x) is exactly equivalent to which statement?",
+   "options_en": [
+    "The Euler product for ζ converges for Re(s)>1",
+    "ζ has no zeros at all on the vertical line Re(s)=1",
+    "All nontrivial zeros of ζ lie on Re(s)=1/2",
+    "Gaps between consecutive primes are bounded by a fixed constant"
+   ],
+   "explanation_en": "Viewing the error ψ(x)−x as a sum of waves, one per zero, whether the waves blow up depends on how far right the zeros sit; the PNT is precisely equivalent to no zeros on the boundary line Re(s)=1. Zeros all on the 1/2 line is the much stronger Riemann Hypothesis, and convergence for Re(s)>1 is the starting point, not the result."
+  },
+  {
+   "id": "e737f0d371",
+   "question": "在黎曼显式公式里，每个非平凡零点 ρ=β+iγ 贡献一个「波」。用这个图景，黎曼猜想说的是什么？",
+   "options": [
+    "每个波的频率都相同，所以素数的分布是严格周期的",
+    "零点越多波越多，所以素数会越来越稀，最终只有有限个",
+    "每个波振幅都恰为 √x，没有声部压过其他，误差达到随机涨落的最好水平",
+    "素数分布完全规则，ψ(x) 与 x 之间没有任何误差，每个素数都可被精确预言"
+   ],
+   "answer": 2,
+   "explanation": "代入后 x^ρ = x^β·e^{iγ ln x}：实部 β 决定振幅、虚部 γ 决定频率。RH 让所有 β=1/2，于是振幅一律是 √x，误差界 O(√x ln²x) 正是平方根消去律给出的随机涨落最优水平。它并不是说没有误差，也不是说频率相同。",
+   "question_en": "In Riemann's explicit formula, each nontrivial zero ρ=β+iγ contributes a \"wave.\" In this picture, what does the Riemann Hypothesis say?",
+   "options_en": [
+    "Every wave has the same frequency, so primes are distributed with strict periodicity",
+    "More zeros mean more waves, so primes thin out until only finitely many remain",
+    "Every wave has amplitude exactly √x, so no voice dominates and the error is as small as randomness allows",
+    "Primes are perfectly regular, with no error between ψ(x) and x, so every prime can be predicted exactly"
+   ],
+   "explanation_en": "Writing x^ρ = x^β·e^{iγ ln x}, the real part β sets the amplitude and the imaginary part γ the frequency. RH puts every β at 1/2, so every amplitude is √x and the error bound O(√x log² x) matches square-root cancellation — the best randomness permits. It doesn't claim zero error or equal frequencies."
+  },
+  {
+   "id": "04f6cb11ed",
+   "question": "已有超过 10^13 个 ζ 零点被验证落在临界线上，数学家却仍不放心黎曼猜想。按对此的分析，主要原因是什么？",
+   "options": [
+    "历史教训：π(x)<Li(x) 曾在所有检验范围内成立，却被证明会无穷多次反转",
+    "数学界原则上不承认任何依赖计算机的结果，数值验证再多也不算数",
+    "这些数值验证本身依赖尚未证明的广义黎曼猜想，因此存在循环论证",
+    "数值验证中已经发现少数零点稍稍偏离临界线，只是偏离量太小还没被公认"
+   ],
+   "answer": 0,
+   "explanation": "高斯与黎曼都以为 π(x)<Li(x) 永远成立，Littlewood 却证明它会无穷多次反转，首次反转的位置上界曾高达天文数字。在增长如此缓慢的量面前，10^13 与 10 没有区别。并没有发现偏离临界线的零点，担忧来自这段历史教训。",
+   "question_en": "More than 10^13 zeta zeros have been verified on the critical line, yet mathematicians remain uneasy about the Riemann Hypothesis. According to the analysis, why?",
+   "options_en": [
+    "A lesson from history: π(x)<Li(x) held everywhere it was checked, yet was proved to reverse infinitely often",
+    "Mathematicians in principle reject computer-dependent results, so no amount of checking counts",
+    "The numerical checks themselves rely on the unproven Generalized Riemann Hypothesis, making them circular",
+    "A few zeros found in the checks lie slightly off the critical line, though the deviation is too small to be accepted yet"
+   ],
+   "explanation_en": "Gauss and Riemann believed π(x)<Li(x) always held, but Littlewood proved it flips infinitely often, with the first crossing once bounded by an astronomically large number. Against quantities growing that slowly, 10^13 is no different from 10. No off-line zeros have been found; the unease is a lesson from history."
+  }
+ ]
+}

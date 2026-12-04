@@ -1,0 +1,69 @@
+{
+ "page": "/deep-research/release-detection-deep.html",
+ "title": "AI 能接住坏发布吗?——离线验证漏掉的问题,上线后多快被发现(深入版) — BigCat Deep Research",
+ "page_en": "/deep-research/release-detection-deep.en.html",
+ "title_en": "Can AI Catch Bad Releases? What Offline Checks Miss, and How Fast It Gets Found in Production (Deep Dive) — BigCat Deep Research",
+ "src_hash": "9963d5b82fcd",
+ "questions": [
+  {
+   "id": "b1e1e8889a",
+   "question": "某 AI 排障平台宣称「把 MTTR 平均降低了 20%」，其 MTTR 定义为「解决时间戳减检测时间戳」。按把事故拆成检测、定位、缓解三段的框架，能从中得出什么？",
+   "options": [
+    "不能读作更快发现：这个 MTTR 从检测之后才起算，不含检测段",
+    "说明检测、定位、缓解三段都整体缩短了约 20%",
+    "说明 AI 已经能在告警之前主动发现坏发布",
+    "说明首个检测信号比以前出现得更早，这正是 MTTR 下降 20% 的主因"
+   ],
+   "answer": 0,
+   "explanation": "业界的 MTTR 常把三段混成一个数，而这一定义本身就不含检测段，所以凡是「把 MTTR 降低 X%」都不能读作更快发现。文章还指出均值很脆弱：即使工具真的有效，MTTR 前后差值也有不小的概率是负的。",
+   "question_en": "An AI troubleshooting platform claims it \"cut average MTTR by 20%,\" where MTTR is defined as resolution timestamp minus detection timestamp. Using the framework that splits an incident into detection, localization and mitigation, what follows?",
+   "options_en": [
+    "It can't be read as faster discovery: this MTTR starts after detection and excludes it",
+    "All three phases — detection, localization and mitigation — shrank by about 20% overall",
+    "AI can now proactively spot bad releases before any alert fires",
+    "The first detection signal now arrives earlier than before, which is the main reason MTTR fell 20%"
+   ],
+   "explanation_en": "MTTR usually lumps the three phases together, and this definition doesn't even include detection, so any \"MTTR down X%\" says nothing about faster discovery. The article also notes averages are fragile: even a genuinely effective tool can show a negative before-and-after MTTR difference with real probability."
+  },
+  {
+   "id": "10a380ba7f",
+   "question": "按对公开大事故复盘和各家发布机制的分析，canary 与渐进发布最主要的结构性盲区是什么？",
+   "options": [
+    "代码发布节奏太慢，导致坏代码迟迟不能被回滚",
+    "canary 只检查性能指标，完全不检查错误率等正确性信号",
+    "配置和数据走更快、往往不经分阶段门禁的通道；还有潜伏代码路径，要等合法但没见过的输入才被触发",
+    "canary 流量太大，经常把正常发布误判为故障而拦下"
+   ],
+   "answer": 2,
+   "explanation": "9 起由发布引起的大事故中，5 起出在设计上就全局或不分阶段的配置、数据、内容通道。走了渐进发布也会被穿透：坏代码在逐区域发布期间从未被执行，14 天后才被一条带空字段的策略触发。测试和 canary 测的都是已经见过的输入。",
+   "question_en": "Based on the analysis of public postmortems and vendors' rollout mechanisms, what is the main structural blind spot of canaries and progressive delivery?",
+   "options_en": [
+    "Code rollouts are so slow that bad code can't be rolled back in time",
+    "Canaries check only performance metrics, never correctness signals like error rates",
+    "Config and data travel through faster channels that often skip staged gates, plus latent code paths that only fire on legitimate but never-seen inputs",
+    "Canary traffic is so heavy that healthy releases are often misjudged as failures and blocked"
+   ],
+   "explanation_en": "Of nine release-caused major incidents, five came through config, data or content channels that were global or unstaged by design. Progressive delivery can still be bypassed: bad code was never executed during a region-by-region rollout and fired 14 days later on a policy with an empty field. Tests and canaries only exercise inputs already seen."
+  },
+  {
+   "id": "f01d583cb9",
+   "question": "截至 2026 年的证据，LLM agent（所谓「AI SRE」）在处理坏发布的流程中实际处在什么位置？",
+   "options": [
+    "主要在告警触发之后做定位；「AI 缩短了检测时间」至今没有测量",
+    "主要负责在告警之前首次发现异常，已经显著缩短了坏发布的平均检测时间",
+    "在严格口径的独立基准上，根因准确率已稳定超过九成",
+    "主要负责自动回滚止血，已取代人工缓解"
+   ],
+   "answer": 0,
+   "explanation": "公开的产品流程里，调查主要由告警触发，也有人工发起，LLM 不负责首次发现异常。准确率高的数字多是宽松口径或厂商口径，换成严格口径的独立基准只剩一到五成。缓解是瓶颈，但主要不是 AI 问题。",
+   "question_en": "As of the 2026 evidence, where do LLM agents (\"AI SREs\") actually sit in the handling of bad releases?",
+   "options_en": [
+    "Mainly in localization after an alert fires; the claim that AI shortened detection time has never been measured",
+    "Mainly in first detecting anomalies before any alert, where they have markedly cut average time to detect",
+    "On strict, independent benchmarks their root-cause accuracy is now reliably above 90%",
+    "Mainly in automatic rollback and mitigation, replacing human responders"
+   ],
+   "explanation_en": "In public product workflows, investigations are mostly triggered by alerts (sometimes by humans); LLMs don't do first detection. The high accuracy figures are mostly lenient or vendor-reported; strict independent benchmarks give roughly 10–50%. Mitigation is the bottleneck, but mostly not an AI problem."
+  }
+ ]
+}

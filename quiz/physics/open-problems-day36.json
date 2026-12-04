@@ -1,0 +1,69 @@
+{
+ "page": "/physics/open-problems-day36.html",
+ "title": "物理：物理学的未解之谜 · Day 36",
+ "page_en": "/physics/open-problems-day36.en.html",
+ "title_en": "Physics: The Open Problems of Physics · Day 36",
+ "src_hash": "6fcfbec5157a",
+ "questions": [
+  {
+   "id": "b51a02360a",
+   "question": "关于「引力至今无法量子化」，按有效理论的视角，哪种说法最准确？",
+   "options": [
+    "引力一量子化就冒出无法吸收的无穷大，因此在任何能量尺度下都完全无法计算",
+    "实验已经在微观尺度推翻了广义相对论的预言",
+    "低能下引力的量子理论早已能算且与实验相符，真正的空缺在普朗克能标附近",
+    "电磁力同样不可重整，引力的困难与它并无本质不同"
+   ],
+   "answer": 2,
+   "explanation": "引力不可重整，每多一层修正就多一个只能实验测的常数；但在加速器能量下，(E/E_P) 的高次项小到没影，只剩开头那一项起作用，所以低能那一段早就有了。电磁力的无穷大能被有限几个常数吸收，引力要无穷多个，这正是二者的区别。",
+   "question_en": "From the effective-field-theory viewpoint, which statement about \"gravity can't yet be quantized\" is most accurate?",
+   "options_en": [
+    "Quantizing gravity produces infinities that can't be absorbed, so nothing can be calculated at any energy scale",
+    "Experiments have already overturned general relativity's predictions at microscopic scales",
+    "A quantum theory of gravity at low energies already works and matches experiment; the real gap lies near the Planck scale",
+    "Electromagnetism is equally non-renormalizable, so gravity's difficulty is no different in kind"
+   ],
+   "explanation_en": "Gravity is non-renormalizable: each order of correction brings a new constant that must be measured. But at accelerator energies the higher powers of E/E_P are vanishingly small, so only the leading term matters and the low-energy theory is in hand. Electromagnetism's infinities are absorbed by a few constants; gravity would need infinitely many — that's the difference."
+  },
+  {
+   "id": "1d2b688813",
+   "question": "弦论与圈量子引力常被描述为「两个候选答案在等实验来选」。按对两条路线的分析，更诚实的说法是什么？",
+   "options": [
+    "两者像当年波动说与粒子说，各自有定量预言，只等判决性实验",
+    "两边都还不算完整的答案，连能区分彼此的预言都难写出来",
+    "弦论要求 10 维时空，与看到的 4 维矛盾，已经被观测证伪",
+    "圈量子引力已能从时空小块推出平滑时空并装进标准模型，领先一步"
+   ],
+   "answer": 1,
+   "explanation": "弦论的卷法多到天文数字，几乎什么低能物理都凑得出；圈量子引力至今说不清怎样长回平滑时空、装进标准模型。波动说与粒子说能对同一批实验给出定量预言，这两派做不到。多余维度卷得极小就看不见，所以「已被证伪」也不成立，问题反而是这份自洽太便宜。",
+   "question_en": "String theory and loop quantum gravity are often described as \"two candidate answers waiting for experiment to choose.\" What is the more honest description?",
+   "options_en": [
+    "Like the wave and particle theories of light, each makes quantitative predictions and awaits a decisive experiment",
+    "Neither is yet a complete answer, and it is hard even to write down predictions that would tell them apart",
+    "String theory needs 10 dimensions, contradicting the 4 we see, so observation has already falsified it",
+    "Loop quantum gravity already recovers smooth spacetime and the Standard Model from its chunks, putting it ahead"
+   ],
+   "explanation_en": "String theory's compactifications are so numerous that almost any low-energy physics can be produced; loop quantum gravity still can't show how smooth spacetime and the Standard Model emerge. Wave and particle theories made quantitative predictions for the same experiments — these two can't. Tiny extra dimensions are invisible, so it isn't falsified; the trouble is that consistency comes too cheaply."
+  },
+  {
+   "id": "4a4d5fc6d0",
+   "question": "真空能的理论估计比观测大约 10^120 倍，要靠巨大项逐位抵消才对得上。物理学家不肯接受「常数就是这么大，没有理由」，主要原因是什么？",
+   "options": [
+    "这种巧合在审美上不够美，物理学家对理论有简洁优雅的偏好",
+    "观测值误差太大，等测量更准之后差距自然会消失",
+    "别处的精确抵消背后总有对称性负责，找不到它就意味着漏了机制；接受「没理由」等于关掉一个提问方向",
+    "这是计算精度不够造成的，提高数值精度就能消除差距"
+   ],
+   "answer": 2,
+   "explanation": "精确抵消通常由对称性保证，比如光子严格无质量；找不到这样的机制说明假设该换。周期表、强子质量谱都曾被当成「就是这样」，后来分别由电子壳层和夸克解释。文章强调不接受它不是嫌它不美；数值计算里对付灾难性抵消也不是提高精度，而是改写公式。",
+   "question_en": "Theory overestimates vacuum energy by about 10^120 relative to observation, matching only through digit-by-digit cancellation of huge terms. Why won't physicists accept \"the constant is just that size, no reason\"?",
+   "options_en": [
+    "The coincidence is aesthetically ugly, and physicists prefer theories that are simple and elegant",
+    "The observed value is too uncertain; better measurements will make the gap disappear",
+    "Precise cancellations elsewhere are always enforced by a symmetry, so missing one means a missing mechanism; accepting \"no reason\" closes off a line of inquiry",
+    "It comes from insufficient numerical precision; computing more digits would close the gap"
+   ],
+   "explanation_en": "Exact cancellations are normally guaranteed by a symmetry — the photon is exactly massless because of gauge symmetry — so the lack of one signals a wrong assumption. The periodic table and the hadron spectrum were once \"just how it is\" until electron shells and quarks explained them. The article stresses this isn't about beauty, and catastrophic cancellation is fixed by rewriting formulas, not adding precision."
+  }
+ ]
+}

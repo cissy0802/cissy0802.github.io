@@ -1,0 +1,69 @@
+{
+ "page": "/personal-finance/option-tax-traps-day11.html",
+ "title": "个人理财 · Day 11 · 期权的税务地雷",
+ "page_en": "/personal-finance/option-tax-traps-day11.en.html",
+ "title_en": "Personal Finance · Day 11 · Option Tax Landmines",
+ "src_hash": "532adf88f724",
+ "questions": [
+  {
+   "id": "7bf068ffb5",
+   "question": "某人今年行权了一批 ISO，一股没卖，触发了 AMT；年底前公司股价跌到接近零。那一年因 ISO 产生的 AMT 会怎样？",
+   "options": [
+    "不用交：ISO 行权本来就是免税的，AMT 与它无关",
+    "可以当年立刻全额退回，作为资本损失抵扣",
+    "照样要交：AMT 只认行权当天的价差，之后股价下跌不会让它消失",
+    "自动免除：股票既然已经不值钱，当初的行权价差也随之归零，税基不复存在"
+   ],
+   "answer": 2,
+   "explanation": "ISO 行权在常规税下不计收入，但 AMT 会把行权当日的价差计进税基，之后跌到零那年的 AMT 也不消失。多交的 AMT 虽会形成最低税抵免，但可能要很多年才能取回，不能当成短期回笼的现金。「ISO 免税」是文章点名的误区，准确说法是递延加换税率。",
+   "question_en": "This year someone exercised a batch of ISOs, sold nothing, and triggered AMT; by year-end the company's stock has fallen to nearly zero. What happens to that year's ISO-driven AMT?",
+   "options_en": [
+    "Nothing is owed: ISO exercises are tax-free, so AMT doesn't apply",
+    "It is fully refunded in the same year as a capital-loss deduction",
+    "It is still owed: AMT is locked to the spread on exercise day, and a later price drop doesn't erase it",
+    "It is waived automatically: with the stock now worthless, the original spread falls to zero and the tax base disappears"
+   ],
+   "explanation_en": "Regular income tax ignores an ISO exercise, but AMT counts the spread on exercise day, and that year's AMT survives even if the stock goes to zero. The extra AMT creates a minimum tax credit, but it may take many years to recover, so it isn't near-term cash. \"ISOs are tax-free\" is the myth the article calls out — it's deferral plus a rate swap."
+  },
+  {
+   "id": "c62e9007f4",
+   "question": "一位员工刚拿到一批 RSU，听说「83(b) 选择能把税钉在今天的低价上」，想在 30 天内提交。按股权税务的规则，这样做可以吗？",
+   "options": [
+    "可以：只要在授予日起 30 天内寄出表格，任何形式的股权激励都适用",
+    "不可以：RSU 是一纸承诺而非股票，报不了 83(b)，只在 vest 时计税",
+    "没必要：RSU 在授予时就已经按当天价值计过税",
+    "可以，但只限公司上市之前；上市后发放的 RSU 已有公开市价，才不能报"
+   ],
+   "answer": 1,
+   "explanation": "83(b) 只适用于附带没收风险的实际股票，例如创始人限制性股票或提前行权得到的未 vest 股票。RSU 没有可提前锁定的时点，这是最常被问错的一题。RSU 也不是在授予时计税，而是在 vest 交割时计税。",
+   "question_en": "An employee just received RSUs and heard that \"an 83(b) election locks in today's low price for tax,\" so they want to file within 30 days. Under equity tax rules, can they?",
+   "options_en": [
+    "Yes: as long as the form is mailed within 30 days of grant, any kind of equity award qualifies",
+    "No: an RSU is a promise, not stock, so it can't take an 83(b); it's taxed at vesting",
+    "It's unnecessary: RSUs are already taxed at grant at that day's value",
+    "Yes, but only before the IPO; RSUs granted after listing already have a market price, so they can't"
+   ],
+   "explanation_en": "83(b) applies only to actual stock subject to forfeiture, such as founders' restricted stock or unvested shares from early exercise. RSUs have no point at which tax can be locked in early — the most commonly botched question. Nor are RSUs taxed at grant; they're taxed at vesting and delivery."
+  },
+  {
+   "id": "10a11635a5",
+   "question": "公司上市，一名员工攒了几年的双触发 RSU 在同一年集中 vest，随后进入 180 天锁定期。解禁那天股价只有 vest 当日的一半。按文章的分析，这名员工的税务处境是？",
+   "options": [
+    "税按 vest 当天股价定死，不随解禁价减半；22% 预扣若不够，次年还要补",
+    "税按最终的卖出价计算：在真正卖出之前，持有这些股票不产生任何纳税义务",
+    "税会按锁定期结束那天的股价重新计算，股价减半，应纳税额也随之减半",
+    "锁定期内股票不能卖，因此这部分收入可以推迟到解禁年度再申报"
+   ],
+   "answer": 0,
+   "explanation": "IPO 时纳税时点、预扣比例、能卖出的时点三者错开：收入在 vest 日确认，锁定期结束只恢复卖出能力，不会改写那笔收入。补充性工资默认联邦预扣只有 22%，边际税率在 32%–37% 的人会在次年报税时面对一张真实账单。",
+   "question_en": "A company IPOs, and an employee's double-trigger RSUs, accumulated over several years, all vest in one year, followed by a 180-day lock-up. On the day the lock-up ends, the stock is half its vesting-day price. According to the article, what is the employee's tax position?",
+   "options_en": [
+    "Tax was fixed at the vesting-day price and won't halve; if 22% withholding falls short, more is owed next year",
+    "Tax is based on the eventual sale price: merely holding the shares creates no tax obligation until they're sold",
+    "Tax is recalculated at the price on the day the lock-up ends, so halving the price halves the tax",
+    "Since the shares can't be sold during lock-up, the income can be reported in the year the lock-up ends"
+   ],
+   "explanation_en": "At an IPO, the taxable moment, the withholding rate and the moment you can sell all diverge: income is recognized at vesting, and lock-up expiry merely restores the ability to sell. Default federal withholding on supplemental wages is only 22%, so anyone in the 32–37% brackets faces a real bill the following year."
+  }
+ ]
+}

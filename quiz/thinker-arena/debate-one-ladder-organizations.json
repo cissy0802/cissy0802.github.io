@@ -1,0 +1,69 @@
+{
+ "page": "/thinker-arena/debate.html?d=one-ladder-organizations",
+ "title": "辩论：只有一条晋升阶梯的组织，浪费了谁？",
+ "page_en": "/thinker-arena/debate.en.html?d=one-ladder-organizations",
+ "title_en": "Who is wasted by an organisation with only one ladder?",
+ "src_hash": "fdcc2e87fba7",
+ "questions": [
+  {
+   "id": "12d7c62f1e",
+   "question": "一家公司里，技术顶尖的工程师不愿转管理岗，结果薪酬、话语权都停滞，被评价为「缺乏进取心」。按「只有一条晋升阶梯的组织」这场讨论的共识，问题的本质是什么？",
+   "options": [
+    "个人缺乏进取心：既然加入了这个组织，就该接受它的阶梯规则、主动往上爬",
+    "公司管理岗位太少，多设几个管理职位就能安置这类人",
+    "组织把报酬、尊严和决策权只绑在管理职位上，听不见没有名分的贡献",
+    "层级本身就是错的，彻底扁平化、取消职级就能解决"
+   ],
+   "answer": 2,
+   "explanation": "共识是：这不是个人够不够上进，而是组织能否承认没有名分的贡献；单一阶梯逼高手用离开手艺、去管人来换收入与话语权。彻底扁平化并不能解决，因为人会转入更看不清的权力游戏，被承认的需求也会让层级重新长出来。",
+   "question_en": "At a company, a top engineer won't move into management, so their pay and influence stall and they're labeled \"unambitious.\" According to the consensus of the debate on single-ladder organizations, what is the real problem?",
+   "options_en": [
+    "The individual lacks drive: having joined the organization, they should accept its ladder and actively climb it",
+    "There are too few management posts; creating more would accommodate such people",
+    "The organization ties pay, dignity and decision rights solely to management posts and can't recognize contributions that come without a title",
+    "Hierarchy itself is the mistake; flattening completely and abolishing levels would fix it"
+   ],
+   "explanation_en": "The consensus: the question isn't personal ambition but whether the organization can recognize untitled contributions. A single ladder forces experts to trade their craft for managing people in exchange for pay and voice. Full flattening doesn't fix it — people slip into murkier power games, and the need for recognition regrows hierarchy."
+  },
+  {
+   "id": "4a25f51985",
+   "question": "一家公司决定直接取消管理晋升序列，但年终评奖、加薪比例、带新人的认可仍和原来的职级挂钩。按这场讨论的结论，最可能发生什么？",
+   "options": [
+    "这些回路会很快长回一把新梯子，因为除梯子外仍无别的被看见的路径",
+    "专业序列不会再长出等级：没有管理头衔可争之后，大家自然只关心把事做好",
+    "员工会立刻更自由、更专注，组织效率显著提升",
+    "组织会陷入混乱，最终只能恢复原来的管理序列"
+   ],
+   "answer": 0,
+   "explanation": "让梯子有力量的是：多数组织除了梯子已没有别的「被看见」的合法路径。需求还在，拔掉梯子回路就会再长出一把。真正的问题是敢不敢建一套不依赖梯子的承认机制，如按作品评奖、同侪评审配预算、按培养出的后生给分。",
+   "question_en": "A company abolishes its management promotion track outright, but year-end awards, raise percentages and credit for mentoring are still pegged to the old levels. According to the debate's conclusion, what is most likely to happen?",
+   "options_en": [
+    "Those channels quickly grow a new ladder, since there's still no other path to being seen",
+    "The expert track won't develop rank again: with no management titles to chase, everyone will just care about good work",
+    "Employees immediately become freer and more focused, and efficiency rises markedly",
+    "The organization descends into chaos and has to restore the old management track"
+   ],
+   "explanation_en": "What gives the ladder its power is that most organizations have no other legitimate path to recognition. The need persists, so pulling the ladder lets a new one grow back. The real question is whether you dare build recognition that doesn't depend on a ladder — awards for work, peer-reviewed budgets, credit for developing independent juniors."
+  },
+  {
+   "id": "213304a449",
+   "question": "一位资深专家想多拿钱、扩大专业判断权，公司给出的方案却是「升你当经理，给你配五个下属」。按讨论中「拆包」的思路，更好的做法是什么？",
+   "options": [
+    "不谈判，把精力全放在修心上，等组织自己发现你的价值",
+    "接受带人：在多数公司里，管人仍是获得加薪和话语权唯一可靠的通道",
+    "坚持要一个更高的头衔，头衔到位其他自然跟上",
+    "把钱、名分、影响力、安全感拆开谈：按贡献加薪，按领域授决策权"
+   ],
+   "answer": 3,
+   "explanation": "病根是组织把钱、名分、影响力、安全感打包出售，员工想多拿钱，组织却给他下属。把晋升拆成几种可单独谈判的货币，普通人才有真正选择。只修心、不谈判也不是结论：讨论明确提醒不要让「心里也要修」替组织不修护栏找台阶下。",
+   "question_en": "A senior specialist wants higher pay and more professional decision authority; the company's offer is \"become a manager with five reports.\" Following the debate's \"unbundling\" idea, what's the better move?",
+   "options_en": [
+    "Don't negotiate; focus entirely on inner cultivation and wait for the company to notice your value",
+    "Accept the reports: at most companies, managing people is still the only reliable path to pay and influence",
+    "Insist on a higher title; once the title is right, everything else follows",
+    "Negotiate money, status, influence and security separately: raises for contribution, decision rights by domain"
+   ],
+   "explanation_en": "The root problem is that organizations sell money, status, influence and security as one bundle — you want more pay and get handed subordinates. Splitting promotion into separately negotiable currencies gives people real choices. Pure inner work isn't the answer either: the debate warns against letting \"fix your mindset\" become an excuse for the employer not to build guardrails."
+  }
+ ]
+}

@@ -3692,6 +3692,141 @@
     "5c04cd0355",
     "abfcc5d81b"
    ]
+  },
+  "/cs-papers-deepread/constitutional-ai-paper15.html": {
+   "t": "Constitutional AI（宪法 AI）— IT 论文精读 Paper 15",
+   "f": "cs-papers-deepread/constitutional-ai-paper15.json",
+   "q": [
+    "63779b3c57",
+    "bbd3edca79",
+    "9b4e2b7418"
+   ]
+  },
+  "/investing/gold-safe-haven-day40.html": {
+   "t": "投资经典：黄金与避险资产 — Day 40",
+   "f": "investing/gold-safe-haven-day40.json",
+   "q": [
+    "1c5754aa46",
+    "9f765e259c",
+    "52945a818f"
+   ]
+  },
+  "/deep-reading/brave-new-world-read79.html": {
+   "t": "《美丽新世界》— 好书精读 Read 79",
+   "f": "deep-reading/brave-new-world-read79.json",
+   "q": [
+    "0bf50ceca1",
+    "2de42e6d67",
+    "8ae7fa60f3"
+   ]
+  },
+  "/civics-geopolitics/local-urban-governance-day33.html": {
+   "t": "政治·法律·地缘：地方与城市治理",
+   "f": "civics-geopolitics/local-urban-governance-day33.json",
+   "q": [
+    "0a019ba05a",
+    "2766ebdd2d",
+    "fca08054a4"
+   ]
+  },
+  "/thinker-arena/debate.html?d=one-ladder-organizations": {
+   "t": "辩论：只有一条晋升阶梯的组织，浪费了谁？",
+   "f": "thinker-arena/debate-one-ladder-organizations.json",
+   "q": [
+    "12d7c62f1e",
+    "4a25f51985",
+    "213304a449"
+   ]
+  },
+  "/physics/open-problems-day36.html": {
+   "t": "物理：物理学的未解之谜 · Day 36",
+   "f": "physics/open-problems-day36.json",
+   "q": [
+    "b51a02360a",
+    "1d2b688813",
+    "4a4d5fc6d0"
+   ]
+  },
+  "/mathematics/riemann-hypothesis-day56.html": {
+   "t": "黎曼猜想与素数 · Day 56 — Mathematics",
+   "f": "mathematics/riemann-hypothesis-day56.json",
+   "q": [
+    "c2d23b256a",
+    "e737f0d371",
+    "04f6cb11ed"
+   ]
+  },
+  "/novel-deepread/dangerous-liaisons-novel131.html": {
+   "t": "危险关系 — 小说精读 No.131",
+   "f": "novel-deepread/dangerous-liaisons-novel131.json",
+   "q": [
+    "b8c332677e",
+    "6a61ee26c0",
+    "b8c414bfae"
+   ]
+  },
+  "/novel-deepread/one-hundred-years-solitude-novel12.html": {
+   "t": "百年孤独 — 小说精读 No.12",
+   "f": "novel-deepread/one-hundred-years-solitude-novel12.json",
+   "q": [
+    "6e1da62334",
+    "7ae45a1511",
+    "848fdec569"
+   ]
+  },
+  "/deep-reading/myth-of-sisyphus-read77.html": {
+   "t": "《西西弗神话》— 好书精读 Read 77a",
+   "f": "deep-reading/myth-of-sisyphus-read77.json",
+   "q": [
+    "838e37f107",
+    "7cb82831c8",
+    "03e0ba6c58"
+   ]
+  },
+  "/personal-finance/option-tax-traps-day11.html": {
+   "t": "个人理财 · Day 11 · 期权的税务地雷",
+   "f": "personal-finance/option-tax-traps-day11.json",
+   "q": [
+    "7bf068ffb5",
+    "c62e9007f4",
+    "10a11635a5"
+   ]
+  },
+  "/history/engineering-disaster-day42.html": {
+   "t": "历史：技术失败与灾难史 — Day 42",
+   "f": "history/engineering-disaster-day42.json",
+   "q": [
+    "723c2d16d9",
+    "3742b503c4",
+    "7bab9ed1d5"
+   ]
+  },
+  "/deep-reading/spirit-of-the-laws-read126.html": {
+   "t": "《论法的精神》",
+   "f": "deep-reading/spirit-of-the-laws-read126.json",
+   "q": [
+    "0776aa9d7e",
+    "d2e91fc95d",
+    "0c316d1bab"
+   ]
+  },
+  "/deep-research/release-detection-deep.html": {
+   "t": "AI 能接住坏发布吗?——离线验证漏掉的问题,上线后多快被发现(深入版) — BigCat Deep Research",
+   "f": "deep-research/release-detection-deep.json",
+   "q": [
+    "b1e1e8889a",
+    "10a380ba7f",
+    "f01d583cb9"
+   ]
+  },
+  "/deep-reading/seeing-like-a-state-read1003.html": {
+   "t": "《国家的视角》",
+   "f": "deep-reading/seeing-like-a-state-read1003.json",
+   "q": [
+    "8128f39168",
+    "63be63240d",
+    "abb60cb135"
+   ]
   }
  },
  "aliases": {
@@ -3702,6 +3837,7 @@
   "/deep-research/agent-readme-plain.html": "/deep-research/agent-readme-deep.html",
   "/deep-research/spec-driven-development-plain.html": "/deep-research/spec-driven-development-deep.html",
   "/deep-research/longevity-evidence-plain.html": "/deep-research/longevity-evidence-deep.html",
-  "/deep-research/learning-science-plain.html": "/deep-research/learning-science-deep.html"
+  "/deep-research/learning-science-plain.html": "/deep-research/learning-science-deep.html",
+  "/deep-research/release-detection-plain.html": "/deep-research/release-detection-deep.html"
  }
 }

@@ -1,0 +1,69 @@
+{
+ "page": "/deep-reading/brave-new-world-read79.html",
+ "title": "《美丽新世界》— 好书精读 Read 79",
+ "page_en": "/deep-reading/brave-new-world-read79.en.html",
+ "title_en": "Brave New World — Deep Reading Read 79",
+ "src_hash": "35fc8f017dbb",
+ "questions": [
+  {
+   "id": "0bf50ceca1",
+   "question": "在《美丽新世界》与《一九八四》的对照中，赫胥黎笔下的统治让人顺从，核心靠的是什么？",
+   "options": [
+    "焚毁和篡改书籍，切断人接触危险思想的渠道",
+    "在人产生欲望之前就把欲望装好，让人打心底爱上被分配的命运",
+    "删除词汇，让人连「自由」这个念头都想不出来",
+    "持续监视并纠正人的欲望，一旦有人偏离，就用刑讯把它强行掰弯回来"
+   ],
+   "answer": 1,
+   "explanation": "奥威尔怕被剥夺，赫胥黎怕被给予：新世界用条件设定和睡眠教育安装欲望，你无法反抗打心底想要的东西。监视刑讯、删词、焚书都是《一九八四》的手法；新世界不必禁书，因为没人还想读。",
+   "question_en": "Contrasting Brave New World with Nineteen Eighty-Four, what is the core mechanism by which Huxley's regime secures obedience?",
+   "options_en": [
+    "It burns and rewrites books to cut people off from dangerous ideas",
+    "It installs desires before people ever form their own, so they genuinely love the lot assigned to them",
+    "It deletes words so that people cannot even think the thought of freedom",
+    "It watches people's desires constantly and, when anyone strays, twists them back by torture"
+   ],
+   "explanation_en": "Orwell feared what would be taken from us; Huxley feared what would be given. Conditioning and sleep-teaching install desires, and you cannot rebel against what you truly want. Surveillance, torture, deleted vocabulary and book-burning are Orwell's methods; the World State needn't ban books because nobody wants to read them."
+  },
+  {
+   "id": "2de42e6d67",
+   "question": "按对小说的分析，「唆麻」（soma）对新世界的稳定真正起的作用是什么？",
+   "options": [
+    "让人保持快乐与精力，从而提高流水线上的劳动生产率",
+    "在不满攒够重量、长成追问和行动之前，把它即时化学清零",
+    "取代宗教仪式，彻底消灭人们对超越性与神圣之物的一切渴望",
+    "让人对药物成瘾，从而在物质上依赖国家的配给"
+   ],
+   "answer": 1,
+   "explanation": "不满是政治行动的燃料，唆麻把本可能变成政治问题的情绪变成五分钟结束的私事。社会不必禁止思考，只需保证人永远不会难受到非想不可。宗教冲动在书中并未被消灭，而是被回收利用；成瘾依赖也不是文章强调的机制，唆麻恰恰被设计成没有副作用。",
+   "question_en": "According to the analysis of the novel, what does soma really do for the World State's stability?",
+   "options_en": [
+    "It keeps people cheerful and energetic, raising productivity on the assembly line",
+    "It chemically wipes out discontent before it builds up enough to become questioning and action",
+    "It replaces religious ritual and abolishes all longing for the transcendent and the sacred",
+    "It gets people addicted so they depend materially on state rations"
+   ],
+   "explanation_en": "Discontent fuels political action; soma turns what might become a political problem into a private, five-minute chemical event. A society needn't ban thinking if it ensures nobody ever feels bad enough to have to think. The religious impulse isn't abolished in the book but recycled, and soma is deliberately side-effect-free, so addiction isn't the point."
+  },
+  {
+   "id": "8ae7fa60f3",
+   "question": "野蛮人约翰最后说「我要求不快乐的权利」。按对全书的解读，这句话的意思最接近哪一项？",
+   "options": [
+    "他要的不是痛苦本身，而是一个痛苦仍然可能的世界，因为爱、勇气与自我都以可能失去为前提",
+    "他其实是在抗议自己没能分到更高的种姓和更多的享乐",
+    "他代表作者给出的答案：唯有回到原始生活才能保住人性",
+    "他认为痛苦本身使人高尚，人应当主动追求受苦"
+   ],
+   "answer": 0,
+   "explanation": "没人想得梅毒；约翰要的是风险仍然存在的世界，拿掉风险，所有值得的东西也一并被拿掉。但约翰不是作者的代言人：赫胥黎在 1946 年前言里承认只给了两种疯狂，若重写会加入第三条路，「回到野蛮」并非答案。",
+   "question_en": "John the Savage ends up \"claiming the right to be unhappy.\" According to the reading of the novel, what does this mean?",
+   "options_en": [
+    "He wants not suffering itself but a world where suffering is still possible, since love, courage and selfhood all presuppose the risk of loss",
+    "He is really protesting that he wasn't assigned a higher caste and more pleasure",
+    "He voices the author's answer: only a return to primitive life can preserve humanity",
+    "He believes suffering itself ennobles people, so one should actively seek it out"
+   ],
+   "explanation_en": "Nobody wants syphilis; John wants a world where risk still exists, because removing it removes everything worth having. Yet John is not Huxley's mouthpiece: in the 1946 foreword Huxley admitted he offered only two kinds of madness and would add a third option if rewriting, so going back to the savage isn't the answer."
+  }
+ ]
+}

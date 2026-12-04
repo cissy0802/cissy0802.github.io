@@ -1,0 +1,69 @@
+{
+ "page": "/civics-geopolitics/local-urban-governance-day33.html",
+ "title": "政治·法律·地缘：地方与城市治理",
+ "page_en": "/civics-geopolitics/local-urban-governance-day33.en.html",
+ "title_en": "Civics & Geopolitics: Local and Urban Governance",
+ "src_hash": "5e54d4c8b47c",
+ "questions": [
+  {
+   "id": "0a019ba05a",
+   "question": "要判断一个国家的地方政府实际有多大自主权，按「中央—地方委托系统」的分析，最可靠的看法是什么？",
+   "options": [
+    "分别看立法权、财权、人事权三条通道如何配置，而不是看体制名称",
+    "看它是联邦制还是单一制：联邦制下地方权力由宪法保障，因而必然更大",
+    "看地方政府的层级数量和辖区划分有多细",
+    "看宪法是否明文写入「去中心化」等分权条款"
+   ],
+   "answer": 0,
+   "explanation": "三条通道可以任意组合，比如财政很分权、人事很集权。有的联邦国家地方收入大头靠中央转移支付、实质高度依附，有的单一制国家地方反而颇有自主，所以把联邦制等同于地方权力大是常见误解。",
+   "question_en": "To judge how much real autonomy a country's local governments have, what is the most reliable approach under the central–local delegation framework?",
+   "options_en": [
+    "Examine separately how lawmaking, fiscal and personnel powers are allocated, not the regime's label",
+    "Check whether it is federal or unitary — federal localities have constitutionally guaranteed power, so they always have more",
+    "Count the tiers of local government and how finely jurisdictions are divided",
+    "Check whether the constitution explicitly writes in decentralization clauses"
+   ],
+   "explanation_en": "The three channels combine freely — fiscally decentralized yet centralized in personnel, for instance. Some federations' localities depend on central transfers for most revenue, while some unitary states grant real autonomy, so equating federalism with strong local power is a common mistake."
+  },
+  {
+   "id": "2766ebdd2d",
+   "question": "某国把大量支出权下放给地方，但上级多次出面为陷入困境的地方债务兜底。此后地方举债持续膨胀。按财政分权的分析，最贴切的诊断是？",
+   "options": [
+    "软预算约束：地方预期有人兜底，举债的理性水平就高于自担后果时，这是激励问题",
+    "地方官员缺乏财经素养和责任心，加强培训与道德教育即可解决",
+    "分权必然带来更小更有效率的政府，债务膨胀只是短期波动",
+    "转移支付不足，只要上级给更多一般性转移，地方就会停止举债"
+   ],
+   "answer": 0,
+   "explanation": "花钱的人不承担后果，分权就只是把账单换个地方开；巴西州债被联邦反复重组就是典型循环。文章强调这是激励问题而非道德问题，也指出缺少硬预算约束时分权反而可能同时抬高总支出与总负债。",
+   "question_en": "A country devolves much of its spending power to local governments, but the center repeatedly bails out localities in debt trouble. Local borrowing then keeps ballooning. What is the most fitting diagnosis?",
+   "options_en": [
+    "A soft budget constraint: expecting a rescue, localities rationally borrow more than if they bore the consequences — an incentive problem",
+    "Local officials lack financial skill and integrity; more training and ethics education will fix it",
+    "Decentralization always yields smaller, more efficient government, so the debt surge is just a short-term blip",
+    "Transfers are too small; more general-purpose transfers would make localities stop borrowing"
+   ],
+   "explanation_en": "If those who spend don't bear the consequences, decentralization just moves the bill elsewhere — Brazil's repeated federal restructuring of state debt is the classic cycle. The article stresses this is about incentives, not morals, and that without hard budget constraints decentralization can raise both total spending and total debt."
+  },
+  {
+   "id": "fca08054a4",
+   "question": "某地一项改革试点效果显著，有人提议立刻全国推广。按对地方试验的分析，最该先问的是什么？",
+   "options": [
+    "试点是否已经运行足够长的时间，效果是否稳定",
+    "试点期间参与的居民人数是否足够多、各方意见是否高度一致、有没有人公开反对",
+    "试点依赖的条件——额外资源、上级关注、容错空间——在别处是否同样存在",
+    "试点方案是否经过居民投票或参与式预算程序通过"
+   ],
+   "answer": 2,
+   "explanation": "试点地点通常不是随机选的，常挑条件好、受关注的地方，还额外获得资源与容错，这重选择性偏差让试点效果系统性高于全面推开。运行时间长短解决不了这个问题，该问的是条件能否在别处复制。",
+   "question_en": "A local reform pilot shows striking results, and someone proposes rolling it out nationwide right away. Per the analysis of local experimentation, what should be asked first?",
+   "options_en": [
+    "Whether the pilot has run long enough for its effects to stabilize",
+    "Whether enough residents took part in the pilot, whether views were broadly aligned, and whether anyone objected",
+    "Whether the conditions the pilot relied on — extra resources, official attention, room for error — exist elsewhere",
+    "Whether the pilot plan was approved by a resident vote or participatory budgeting"
+   ],
+   "explanation_en": "Pilot sites are rarely random; they tend to be well-resourced, closely watched places with extra slack, so selection bias makes pilots look systematically better than full rollouts. Running longer doesn't fix that; the real question is whether the conditions can be replicated."
+  }
+ ]
+}

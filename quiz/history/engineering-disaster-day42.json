@@ -1,0 +1,69 @@
+{
+ "page": "/history/engineering-disaster-day42.html",
+ "title": "历史：技术失败与灾难史 — Day 42",
+ "page_en": "/history/engineering-disaster-day42.en.html",
+ "title_en": "History: Failures & Disasters of Technology — Day 42",
+ "src_hash": "b39e36ea9c88",
+ "questions": [
+  {
+   "id": "723c2d16d9",
+   "question": "1907 年魁北克大桥坍塌，调查认定自重计算错误是直接原因。按 Petroski 读出的更深一层，这场事故真正缺的是什么？",
+   "options": [
+    "制度：设计施工审核同属一家，否决权交给远程的人，现场无人有权停工",
+    "施工质量：铆工操作失误导致下弦杆在运输和安装中受损",
+    "通信手段：只要那封要求停止加载的电报能早到一天，这场悲剧本可以避免",
+    "技术知识：当时的工程学还算不清这么长的悬臂跨受力"
+   ],
+   "answer": 0,
+   "explanation": "Petroski 认为技术知识够用，缺的是制度。约束很硬：即使电报当天送达，工地也无人被授权停工，所以「电报早到就能避免」并不成立。加拿大此后确立了强制独立复核。",
+   "question_en": "The 1907 Quebec Bridge collapse was officially blamed on a dead-load calculation error. On Petroski's deeper reading, what was really missing?",
+   "options_en": [
+    "Institutions: one firm designed, built and reviewed; veto power sat with a remote man; no one on site could halt work",
+    "Workmanship: riveters' errors damaged the lower chords during transport and erection",
+    "Communication: had the telegram ordering a halt to loading arrived a day earlier, the disaster would have been averted",
+    "Technical knowledge: engineering at the time couldn't compute loads on such a long cantilever span"
+   ],
+   "explanation_en": "Petroski argues the technical knowledge was adequate; what was missing was institutional. The constraint is stark: even if the telegram had arrived that day, nobody on site was authorized to stop work, so \"an earlier telegram would have saved it\" doesn't hold. Canada afterwards mandated independent review."
+  },
+  {
+   "id": "3742b503c4",
+   "question": "挑战者号事故的通俗说法是「管理层明知危险仍强行发射」。Diane Vaughan 的研究给出了怎样不同的解释？",
+   "options": [
+    "偏差的正常化：没人隐瞒数据，「O 形圈被侵蚀但没出事」被逐次当成仍在裕度内的证据，标准在十年里缓慢下移",
+    "真正原因是当晚天气预报失误，低估了发射时的气温",
+    "工程师从未提出低温风险，管理层是在信息不足的情况下做出决定",
+    "主要是图表呈现失误：数据按发射编号而非温度排序，掩盖了低温风险"
+   ],
+   "answer": 0,
+   "explanation": "Vaughan 推翻了「明知故犯」的版本：每次 near-miss 都被判为在可接受的经验范围内，容忍阈值一格格抬高。归咎图表排序是 Tufte 的观点，Vaughan 反驳说那条曲线是知道答案后才画得出来的。工程师其实早有备忘录警告、当晚也建议推迟。",
+   "question_en": "The popular account of the Challenger disaster is that \"managers knowingly launched despite the danger.\" What different explanation does Diane Vaughan's research offer?",
+   "options_en": [
+    "Normalization of deviance: nobody hid data, but \"O-rings eroded yet nothing happened\" was repeatedly taken as evidence of remaining margin, and the standard drifted down over a decade",
+    "The real cause was a botched weather forecast that underestimated launch-time temperature",
+    "Engineers never raised the low-temperature risk, so managers decided with insufficient information",
+    "Mainly a charting failure: the data were sorted by flight number rather than temperature, hiding the cold-weather risk"
+   ],
+   "explanation_en": "Vaughan overturned the \"knowing wrongdoing\" story: each near-miss was judged within acceptable experience, ratcheting up tolerance. Blaming the chart ordering is Tufte's view, which Vaughan counters by noting the curve is only obvious once you know the answer. Engineers had in fact written warning memos and urged delay that night."
+  },
+  {
+   "id": "7bab9ed1d5",
+   "question": "关于切尔诺贝利事故的根因，国际原子能机构 1992 年的修正报告和 Plokhy 的研究把它推到了哪里？",
+   "options": [
+    "主要是夜班操作员违反规程，擅自抽出控制棒造成的人为失误",
+    "主要是电网调度临时推迟测试，打乱了原本安全的计划",
+    "设计缺陷是主因，而保密切断了组织学习：1975 年列宁格勒类似事故的报告被列为机密，其他电站一无所知",
+    "苏联工程师根本不了解正空泡系数，选择 RBMK 是一次技术疏忽"
+   ],
+   "answer": 2,
+   "explanation": "1986 年 INSAG-1 基本归咎操作员，1992 年 INSAG-7 大幅修正为设计缺陷是主因；Plokhy 再推一层：1975 年的教训若公开，规程和控制棒设计有十一年可以改。选 RBMK 是工业条件下的自觉取舍，不是疏忽。",
+   "question_en": "Where did the IAEA's revised 1992 report and Serhii Plokhy's research locate the root cause of Chernobyl?",
+   "options_en": [
+    "Mainly the night shift's violation of procedures by pulling out control rods on their own",
+    "Mainly the grid dispatcher's last-minute postponement of the test, which upset an otherwise safe plan",
+    "Design flaws were primary, and secrecy severed organizational learning: a report on a similar 1975 accident at Leningrad was classified, leaving other plants unaware",
+    "Soviet engineers didn't understand the positive void coefficient, so choosing the RBMK was a technical oversight"
+   ],
+   "explanation_en": "INSAG-1 in 1986 largely blamed the operators; INSAG-7 in 1992 revised this, making design flaws the main cause. Plokhy goes further: had the 1975 lessons been shared, there were eleven years to fix procedures and rod design. Choosing the RBMK was a conscious trade-off under industrial constraints, not an oversight."
+  }
+ ]
+}
