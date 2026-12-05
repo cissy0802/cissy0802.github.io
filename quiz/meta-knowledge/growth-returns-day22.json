@@ -1,0 +1,69 @@
+{
+ "page": "/meta-knowledge/growth-returns-day22.html",
+ "title": "元知识详解：增长与收益结构 — Day 22",
+ "page_en": "/meta-knowledge/growth-returns-day22.en.html",
+ "title_en": "Meta Knowledge Explained: Growth & Returns Structure — Day 22",
+ "src_hash": "68d3a8e7a4eb",
+ "questions": [
+  {
+   "id": "21b146d490",
+   "question": "你的一项核心技能或业务过去几年增长很快，最近却越来越费力、增长明显放缓。按 S 曲线的思路，最合理的解读是？",
+   "options": [
+    "说明正处在指数曲线早期的平台期，再坚持一段就会迎来爆发",
+    "说明投入还不够，只要加倍努力，就能回到原来那样的增长速度",
+    "增长放缓是随机波动，不需要据此调整方向",
+    "当前曲线可能接近饱和，该布局第二曲线，而非一味加倍努力"
+   ],
+   "answer": 3,
+   "explanation": "现实中的增长最终都是 S 形：资源或市场逐渐耗尽，增长率随饱和度上升而下降。快速增长之后的停滞常是曲线触顶的信号，此时加倍努力回报越来越薄。「早期平台期」说的是还没起飞的阶段，不适用于已经高速增长过的东西。",
+   "question_en": "A core skill or business of yours grew fast for several years, but lately growth has slowed and every gain takes more effort. Through the lens of the S-curve, what is the most reasonable reading?",
+   "options_en": [
+    "You're in the early flat stretch of an exponential curve, and takeoff is just ahead",
+    "You haven't invested enough; doubling your effort will restore the old growth rate",
+    "The slowdown is random noise and doesn't call for any change of direction",
+    "The current curve may be nearing saturation, so start building a second curve rather than simply doubling down"
+   ],
+   "explanation_en": "Real-world growth ends up S-shaped: as resources or markets are used up, the growth rate falls with saturation. A stall after rapid growth is often the sign of a topping curve, where extra effort yields thinner returns. The \"early plateau\" idea applies to something that hasn't taken off yet, not to something that already grew quickly."
+  },
+  {
+   "id": "c59b0058b8",
+   "question": "在由学习曲线、网络效应和规模经济主导的市场里，最终胜出的通常是谁？",
+   "options": [
+    "长期看技术最优的一方，市场终会纠正早期偏差",
+    "最早达到临界规模的一方，未必是技术上最好的",
+    "单位成本最低的一方，因为边际收益终会递减",
+    "没有赢家，市场会趋向几家势均力敌的均衡"
+   ],
+   "answer": 1,
+   "explanation": "收益递增靠正反馈让早期的微小领先自我放大，系统有多重可能的均衡，落在哪一个取决于早期偶然差异，一旦锁定，更优方案也难撼动——QWERTY 压过更高效的 Dvorak 就是例子。「市场终会纠正」和「趋向均衡」都是边际收益递减世界的直觉。",
+   "question_en": "In a market dominated by learning curves, network effects and economies of scale, who usually ends up winning?",
+   "options_en": [
+    "Whoever is technically best, since the market eventually corrects early accidents",
+    "Whoever reaches critical mass first, not necessarily the technically best option",
+    "Whoever has the lowest unit cost, since marginal returns eventually diminish",
+    "Nobody; the market settles into a balance among several evenly matched players"
+   ],
+   "explanation_en": "Increasing returns use positive feedback to amplify small early leads; such systems have multiple possible equilibria, and which one they land in depends on early chance. Once locked in, even a better alternative struggles — QWERTY beating the more efficient Dvorak layout is the classic case. \"The market will correct\" and \"it will balance out\" are intuitions from a diminishing-returns world."
+  },
+  {
+   "id": "d14241be59",
+   "question": "一个奢侈品牌大幅打折后，销量反而下降了。最贴切的解释是？",
+   "options": [
+    "它属于吉芬商品，消费者只有在价格上涨时才会被迫多买",
+    "奢侈品需求完全不受价格影响，销量下降另有原因",
+    "高价本身就是买点，降价削弱了它作为地位信号的作用",
+    "打折让消费者怀疑产品质量出了问题，这仍是常规的需求定律"
+   ],
+   "answer": 2,
+   "explanation": "韦布伦商品的效用很大一部分来自「贵到旁人一眼可见」，价格是信号而不只是成本，所以降价会瓦解稀缺信号、吓跑真正的买家。吉芬商品则是穷人在涨价时被迫多买的劣等必需品，机制完全不同。",
+   "question_en": "After a luxury brand cut its prices sharply, its sales actually fell. What is the best explanation?",
+   "options_en": [
+    "It is a Giffen good, which people are forced to buy more of only when prices rise",
+    "Luxury demand is completely unaffected by price, so the drop must have another cause",
+    "The high price was itself the selling point, and cutting it weakened its role as a status signal",
+    "The discount made buyers suspect a quality problem, which is still just the ordinary law of demand"
+   ],
+   "explanation_en": "Much of a Veblen good's value comes from being visibly expensive: price is a signal, not just a cost, so discounting erodes the scarcity signal and drives off the real buyers. A Giffen good is an inferior necessity that poor households buy more of when prices rise — a completely different mechanism."
+  }
+ ]
+}

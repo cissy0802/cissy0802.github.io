@@ -1,0 +1,69 @@
+{
+ "page": "/thinker-arena/debate.html?d=ai-resurrect-dead",
+ "title": "辩论：该不该用 AI「复活」逝去的亲人？",
+ "page_en": "/thinker-arena/debate.en.html?d=ai-resurrect-dead",
+ "title_en": "Should you use AI to 'resurrect' a dead loved one?",
+ "src_hash": "fa43111ea0fa",
+ "questions": [
+  {
+   "id": "c8428ebc34",
+   "question": "有人在挑选「AI 复活」逝去亲人的产品，最看重的是声音和语气还原得够不够像。按这场辩论的共识，更该看的是什么？",
+   "options": [
+    "还原得越逼真越好，越像才越能起到真正的安慰作用",
+    "训练材料是否足够全，能还原逝者生前的全部记忆",
+    "每次用完，自己是更靠近活人，还是更想逃进去",
+    "使用频率是否足够低，用得越少就一定越安全"
+   ],
+   "answer": 2,
+   "explanation": "共识是：要紧的不是它像不像，而是说完之后还起不起得来、会不会更想联系活人。逼真度和材料多少都不是判据；只看频率也不对，更该看方向——几个月后找它的次数有没有在减少。",
+   "question_en": "Someone shopping for an AI that \"resurrects\" a deceased relative cares most about how faithfully it reproduces the voice and manner. According to the debate's consensus, what matters more?",
+   "options_en": [
+    "The more lifelike the better, since only a close likeness truly comforts",
+    "Whether the training material is complete enough to reproduce all of the person's memories",
+    "Whether each use leaves you closer to living people or more eager to retreat into it",
+    "Whether you use it rarely enough, since less use is always safer"
+   ],
+   "explanation_en": "The consensus is that likeness isn't the point; what matters is whether you can get up afterwards and feel more like calling someone alive. Fidelity and data volume aren't the test, and raw frequency isn't either — the direction matters, such as whether you reach for it less after a few months."
+  },
+  {
+   "id": "a2f087f4b2",
+   "question": "怎样判断你和一个模拟逝者的 AI 对话时，其实是在「和自己说话」？",
+   "options": [
+    "看它有没有能力说出一句你不想听的话",
+    "看它的说话方式是否和逝者生前一模一样",
+    "看它能否准确答出逝者生前的生活细节",
+    "看它的训练数据是否全部来自逝者本人"
+   ],
+   "answer": 0,
+   "explanation": "模型的讨好写在目标函数里，它会顺着你答，渐渐比她更像你想要的她，甚至被你拿去修订记忆。所以关键判据是它能否说出你不想听的话；能答对事实细节、口吻相像，都不能说明它不是在迎合你。",
+   "question_en": "How can you tell that, when talking with an AI simulation of someone who has died, you are really just talking to yourself?",
+   "options_en": [
+    "Whether it is capable of saying something you don't want to hear",
+    "Whether its way of speaking matches theirs exactly",
+    "Whether it can accurately recall details of the person's life",
+    "Whether all of its training data came from the deceased person"
+   ],
+   "explanation_en": "Pleasing you is built into the model's objective, so it goes along with you and gradually becomes more like the person you wish they were, even rewriting your memory of them. The key test is whether it can say something unwelcome; getting facts right or sounding like them doesn't show it isn't just mirroring you."
+  },
+  {
+   "id": "00fef35b59",
+   "question": "如果真要用 AI 模拟逝去的亲人，为什么这场辩论倾向于一次买断、可离线的产品，而不是按月订阅的云服务？",
+   "options": [
+    "云端服务的数据更容易被黑客窃取，安全性更差",
+    "订阅生意靠你不肯放手来续费，与哀悼该「有终」相反",
+    "一次买断长期来看更便宜，能减轻丧亲家庭持续的经济负担",
+    "离线运行的模型反应更快，模拟逝者也更加逼真"
+   ],
+   "answer": 1,
+   "explanation": "礼要有时、有度、有终，而订阅制的留存率逻辑恰恰要求它无终；涨价是对哀伤收租，停服是让人再死一次。所以要把它当遗产办、像相册一样能锁进抽屉，关键在把告别的节奏留给自己，而非价格、性能或被黑风险。",
+   "question_en": "If someone does use an AI simulation of a deceased relative, why does the debate favor a one-time purchase that runs offline over a monthly cloud subscription?",
+   "options_en": [
+    "Cloud services are more exposed to hackers stealing the data",
+    "A subscription business profits from your not letting go, which works against mourning ever coming to an end",
+    "A one-time purchase is cheaper in the long run and eases the ongoing financial burden on bereaved families",
+    "Offline models respond faster and simulate the person more convincingly"
+   ],
+   "explanation_en": "Mourning rituals have a set time, measure and end, while subscription retention metrics require there to be no end — a price hike becomes rent on grief, and a shutdown makes the person die again. Treating it like an heirloom you can lock in a drawer keeps the pace of farewell in your hands; cost, speed and hacking risk are not the point."
+  }
+ ]
+}

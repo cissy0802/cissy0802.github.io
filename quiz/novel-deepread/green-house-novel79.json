@@ -1,0 +1,69 @@
+{
+ "page": "/novel-deepread/green-house-novel79.html",
+ "title": "绿房子 — 小说精读 No.79",
+ "page_en": "/novel-deepread/green-house-novel79.en.html",
+ "title_en": "The Green House — Novels, Deep-Read No.79",
+ "src_hash": "cdfa5ee9eb40",
+ "questions": [
+  {
+   "id": "d6f7d410de",
+   "question": "《绿房子》把五条故事线剪碎、交错排列，读者得自己拼。按文章的辩护，这种结构最重要的作用是什么？",
+   "options": [
+    "主要是展示作者的形式技巧，和人物的命运关系不大",
+    "像推理小说那样层层制造悬念，把所有真相都留到最后一章才揭晓",
+    "让读者看见一张没有罪魁、人人自认没错的网，而非个人堕落史",
+    "模仿雨林部落口述传统的讲故事方式，向原住民文化致敬"
+   ],
+   "answer": 2,
+   "explanation": "线性讲法会让读者把原因归于运气、某个坏男人或某个错误选择；只有把乌拉库萨的鞭子、修道院的门、皮乌拉的轮盘赌剪在一起，才看得见那张网。文章明说身份的隐藏不是推理式谜底，而是结构替作者说出他不肯在句子里说的判断。",
+   "question_en": "The Green House cuts its five storylines into fragments and interleaves them, leaving readers to piece them together. According to the essay's defense, what is the most important thing this structure does?",
+   "options_en": [
+    "It mainly showcases the author's formal skill and has little to do with the characters' fates",
+    "It builds suspense layer by layer like a mystery novel, holding every truth until the final chapter",
+    "It shows a web with no single culprit, where everyone thinks they did nothing wrong, rather than one girl's personal fall",
+    "It imitates the oral storytelling of rainforest peoples as a tribute to Indigenous culture"
+   ],
+   "explanation_en": "Told in order, the story would invite blaming luck, one bad man or one wrong choice; only by cutting the whip at Urakusa, the convent door and the roulette in Piura together can you see the web. The essay explicitly says the hidden identities are not a whodunit reveal — the structure states a judgment the author won't put into sentences."
+  },
+  {
+   "id": "92a3e09e40",
+   "question": "《绿房子》里，修道院收养长大的博妮法西娅夜里放走了被锁住的部落女孩，受审时却说不出理由。拼完全书后，这一幕得到的解释是？",
+   "options": [
+    "她多年受修女苛待，想借放走女孩来报复她们",
+    "她本人就是当年从乌拉库萨被带走、交给修女的女婴",
+    "她受了教部落算账的外来青年影响，有意组织部落反抗",
+    "她已经爱上了驻在镇上的中士，想趁着混乱离开修道院"
+   ],
+   "answer": 1,
+   "explanation": "镇长惩罚头人胡姆那天顺手带走一个女婴交给修女，那就是博妮法西娅。小说从不让人物说破，只让它在碎片间自己成立；所以她说不出的不是理由，而是来历。其余选项都把一个她自己也没有词说的动机，换成了清楚的个人算计。",
+   "question_en": "In The Green House, Bonifacia, raised in the mission convent, frees the tribal girls locked in a storeroom one night but can't explain why when questioned. Once the whole novel is pieced together, what explains this scene?",
+   "options_en": [
+    "She wanted revenge on the nuns after years of harsh treatment",
+    "She herself was the baby taken from Urakusa and handed to the nuns",
+    "She had been influenced by the outsiders teaching the tribe to keep accounts and was organizing resistance",
+    "She had fallen for the sergeant stationed in town and wanted to use the chaos to leave"
+   ],
+   "explanation_en": "On the day the governor punished the chief Jum, he casually took a baby girl and gave her to the nuns — that baby was Bonifacia. The novel never has anyone say so; it lets the fact emerge between fragments. What she can't articulate isn't a reason but her origin; the other options replace that wordless motive with a clear personal calculation."
+  },
+  {
+   "id": "627db07fd4",
+   "question": "《绿房子》迟迟不告诉读者，雨林章节里只被叫作「中士」的人就是皮乌拉章节里的混混利图马。文章认为这样处理是为了什么？",
+   "options": [
+    "避免读者过早对这个人物产生同情，保持叙事的距离",
+    "让读者体会：人换一个地方，就被重新命名、重新定价",
+    "暗示这个人物患有双重人格，在两个地方内心分裂",
+    "制造推理小说式的谜底，在结尾给读者一个出人意料的反转"
+   ],
+   "answer": 1,
+   "explanation": "文章明说略萨不是在藏谜底：在雨林里他是穿制服的权力，回到芒加切里亚只是四个混混之一。读者识破「这两个是同一个人」的那一刻，就是理解这个国家怎么运转的那一刻；博妮法西娅/塞尔瓦蒂卡也是同一种身份陈述。",
+   "question_en": "The Green House long withholds that the man called only \"the sergeant\" in the jungle chapters is the same person as Lituma, the barrio idler in the Piura chapters. What does the essay say this is for?",
+   "options_en": [
+    "To keep readers from sympathizing with him too early and preserve narrative distance",
+    "To make readers feel how moving to another place gets a person renamed and revalued",
+    "To suggest the character has a split personality, divided between the two places",
+    "To set up a mystery-style twist that surprises readers at the end"
+   ],
+   "explanation_en": "The essay says Vargas Llosa isn't hiding a solution: in the jungle he is uniformed authority, back in the Mangachería just one of four layabouts. The moment readers realize the two are one man is the moment they grasp how the country works — Bonifacia becoming la Selvática makes the same statement about identity."
+  }
+ ]
+}

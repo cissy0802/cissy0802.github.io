@@ -1,0 +1,69 @@
+{
+ "page": "/thinker-arena/debate.html?d=ai-and-inequality",
+ "title": "辩论：AI 创造的财富，会让社会更不平等吗？",
+ "page_en": "/thinker-arena/debate.en.html?d=ai-and-inequality",
+ "title_en": "Will the wealth AI creates make society more unequal?",
+ "src_hash": "03eda15ec021",
+ "questions": [
+  {
+   "id": "8d7ea2637f",
+   "question": "有人说：「只要人人都能用上同一个 AI 模型，起跑线自然就拉平了。」按「AI 财富会不会让社会更不平等」这场辩论的共识，这句话缺了什么？",
+   "options": [
+    "方向错了：AI 必然会加剧不平等，这是技术本身注定的物理宿命",
+    "没缺什么：智能变得像电一样便宜后，专业能力的稀缺自然消失",
+    "工具普及没有意义，唯一能缩小差距的是直接再分配财富",
+    "拥有工具不等于拥有能力，还要靠制度和互补资源才能兑现"
+   ],
+   "answer": 3,
+   "explanation": "共识是：AI 会不会造出更公平的社会不是芯片的宿命，而是制度与人心的选择，光把工具发到人人手里并不自动兑换成机会。「必然加剧」同样把它当成技术宿命；完全否定普及、只谈再分配也不是共识。",
+   "question_en": "Someone says: \"As long as everyone has access to the same AI model, the starting line evens out on its own.\" According to the consensus of the debate on whether AI wealth will deepen inequality, what is this missing?",
+   "options_en": [
+    "It has the direction wrong: AI is bound to deepen inequality as a law of the technology itself",
+    "Nothing — once intelligence is as cheap as electricity, the scarcity of expertise naturally disappears",
+    "Spreading tools is pointless; only direct redistribution of wealth can narrow the gap",
+    "Having a tool isn't having a capability; turning it into opportunity takes institutions and complementary resources"
+   ],
+   "explanation_en": "The consensus is that whether AI yields a fairer society is not destiny written in the chips but a choice of institutions and people; handing everyone the tool does not automatically convert into opportunity. \"Bound to deepen\" treats it as technological destiny too, and dismissing diffusion in favor of redistribution alone isn't the consensus either."
+  },
+  {
+   "id": "4851f2faee",
+   "question": "为什么把 AI 与不平等的问题问成「会加剧还是会拉平」，本身就有偏差？",
+   "options": [
+    "长期看创造性毁灭必然拉平差距，短期的变化无关紧要",
+    "同一技术常同时抬高地板、拉陡坡度，体感看谁跑得快",
+    "AI 对财富分配几乎没有实质影响，两种情况都不会发生",
+    "因为不平等本身无法被可靠地测量，这样问也得不到确定的答案"
+   ],
+   "answer": 1,
+   "explanation": "二选一的问法预设两件事只会发生一件，现实里常常一起发生。决定体感的不是财富平均值，而是赛跑速度差：普及跑赢集中，人们感到解放；集中跑赢普及，人们感到被劫。",
+   "question_en": "Why is it misleading to frame the AI-and-inequality question as \"will it widen or level the gap?\"",
+   "options_en": [
+    "Creative destruction always levels things in the long run, so short-term changes don't matter",
+    "The same technology often raises the floor and steepens the slope together; how it feels depends on which runs faster",
+    "AI has almost no real effect on wealth distribution, so neither will happen",
+    "Inequality itself can't be measured reliably, so the question can't get a definite answer"
+   ],
+   "explanation_en": "The either/or framing assumes only one will happen, but in reality both often happen together. What shapes people's experience isn't average wealth but the race between them: when diffusion outpaces concentration, people feel liberated; when concentration wins, they feel robbed."
+  },
+  {
+   "id": "15fd3a302e",
+   "question": "按这场辩论的结论，AI 时代普通人之间的分水岭更可能落在哪里？",
+   "options": [
+    "是否从事和技术相关的职业，有没有编程的背景",
+    "能否第一时间用上最新、最贵、最强的那个模型",
+    "会不会写出更高级、更精巧的提示词，把每个模型的能力都用到极致",
+    "能否把 AI 嵌进可交付的系统，并握有客户、数据等互补资源"
+   ],
+   "answer": 3,
+   "explanation": "AI 更像放大器：谁有客户、数据、流程、品牌和行动速度，谁被放大得更多。会用提示词不等于能把结果变成收入，一家小店把 AI 接进获客、报价、客服反而收益实在；普通人不必和巨头拼模型。",
+   "question_en": "According to the debate's conclusions, where is the dividing line among ordinary people in the AI era most likely to fall?",
+   "options_en": [
+    "Whether they work in tech or have a programming background",
+    "Whether they get the newest, most expensive, most powerful model first",
+    "Whether they can write more advanced, cleverer prompts that push every model to its limits",
+    "Whether they can build AI into a deliverable system and hold complementary assets like customers and data"
+   ],
+   "explanation_en": "AI acts more like an amplifier: whoever has customers, data, processes, brand and speed gets amplified most. Knowing how to prompt doesn't turn output into income, while a small shop that wires AI into lead generation, quoting and support sees real gains; ordinary people needn't compete with the giants on models."
+  }
+ ]
+}

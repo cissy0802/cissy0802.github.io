@@ -1,0 +1,69 @@
+{
+ "page": "/parenting/generational-legacy-day46.html",
+ "title": "育儿与教育：祖辈与代际传承 — Day 46",
+ "page_en": "/parenting/generational-legacy-day46.en.html",
+ "title_en": "Parenting & Education: Grandparents & Generational Legacy — Day 46",
+ "src_hash": "30e99a0bc7e8",
+ "questions": [
+  {
+   "id": "3fb07f2500",
+   "question": "孩子刚被父母批评，转身躲进奶奶怀里求安慰。按「第二重安全基地」的思路，父母最好怎么看待和处理？",
+   "options": [
+    "把它当作亲子依恋不够安全的信号，适当减少孩子和祖辈的相处",
+    "请老人也明确表态支持批评，让孩子明白规矩对所有人都一样",
+    "请老人在管教上和父母保持口径一致，免得孩子找到靠山钻空子",
+    "把它看作孩子的另一个安全基地：管教归父母，疼爱归祖辈"
+   ],
+   "answer": 3,
+   "explanation": "祖辈不背养育 KPI，能给孩子「无论我怎样都被接住」的冗余依恋，这不是拆台。真正需要协商的是「无底线满足」，而不是这种无条件接纳；要求所有大人一口径，反而丢掉了这份缓冲。",
+   "question_en": "A child who was just scolded by a parent runs to Grandma for comfort. Under the \"second secure base\" view, how should the parent see and handle this?",
+   "options_en": [
+    "Treat it as a sign that the parent–child attachment is insecure and cut back the child's time with grandparents",
+    "Have the grandparent openly endorse the scolding so the child learns the rules apply to everyone",
+    "Ask the grandparent to back up the parent's discipline so the child can't find a protector to play against them",
+    "See it as the child's second secure base: discipline is the parent's job, affection the grandparent's"
+   ],
+   "explanation_en": "Grandparents carry no parenting KPIs, so they can offer a redundant, unconditional attachment — that is a buffer, not sabotage. What needs negotiating is indulgence without limits, not this acceptance; insisting every adult speak with one voice throws the buffer away."
+  },
+  {
+   "id": "49752651f6",
+   "question": "请祖辈给孩子讲家族往事时，哪一种讲法最能培养孩子的韧性？",
+   "options": [
+    "多讲祖辈吃过的苦，让孩子懂得知足和感恩",
+    "有起有落：家里跌过谷底，又一次次挺了过来",
+    "多讲家族的辉煌和成就，给孩子建立自豪感",
+    "等孩子长大到能理解时再完整地讲给他听"
+   ],
+   "answer": 1,
+   "explanation": "最有力的是「震荡型叙事」，它给孩子一个模板：困难是可以熬过去的，所以重点要问「后来怎么挺过来的」。只讲苦容易变成比惨和说教，只讲辉煌缺了跌落；而从很小就讲简单的故事也有效。",
+   "question_en": "When a grandparent tells a child family stories, which kind of telling best builds the child's resilience?",
+   "options_en": [
+    "Mostly the hardships the elders endured, so the child learns gratitude",
+    "The ups and downs: the family hit bottom and pulled through again and again",
+    "Mostly the family's successes and achievements, to build pride",
+    "Saving the full story until the child is old enough to understand it"
+   ],
+   "explanation_en": "The most powerful is the \"oscillating narrative,\" which gives the child a template that hardship can be survived — so the key question is \"how did you get through it?\" Only hardships turns into a guilt lecture, only triumphs leaves out the fall, and even very young children benefit from simple stories."
+  },
+  {
+   "id": "ff2dd786a8",
+   "question": "老人总在饭前给孩子塞糖，而你家规矩是饭前不吃零食。按「两个家，两套规则」的思路，较好的做法是？",
+   "options": [
+    "私下和老人守住这一条，其余放手；对孩子承认两家规矩不同",
+    "要求家里所有大人的规则完全一致，否则孩子会被不同标准弄糊涂",
+    "既然在奶奶家，就全听老人的安排，回到自己家再按自己的规矩来",
+    "当着孩子的面温和而坚定地纠正老人，让孩子看到规矩是算数的"
+   ],
+   "answer": 0,
+   "explanation": "孩子能情境化地理解不同场合有不同规则，需要的是主责父母的底线稳定，而不是所有大人完全一致。办法是只守少数核心底线、明确让出其余，并且私下沟通；当面纠正会拆台、教孩子钻空子，全部让出则丢了底线。",
+   "question_en": "A grandparent keeps slipping the child candy before dinner, but your rule is no snacks before meals. Under the \"two homes, two sets of rules\" approach, what works best?",
+   "options_en": [
+    "Hold this one line privately with the grandparent, let the rest go, and tell the child the two homes have different rules",
+    "Require every adult in the family to enforce identical rules, or differing standards will confuse the child",
+    "At Grandma's, defer to her completely and apply your own rules back home",
+    "Correct the grandparent gently but firmly in front of the child so the child sees the rule counts"
+   ],
+   "explanation_en": "Children readily learn that different settings have different rules; what they need is a stable core from the primary parent, not perfect agreement among adults. So keep a few non-negotiables, explicitly concede the rest, and negotiate in private — correcting in front of the child undermines the grandparent and teaches loophole-hunting, while conceding everything abandons the core."
+  }
+ ]
+}

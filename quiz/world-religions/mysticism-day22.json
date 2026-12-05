@@ -1,0 +1,69 @@
+{
+ "page": "/world-religions/mysticism-day22.html",
+ "title": "世界宗教 Day 22：神秘主义的共与不共",
+ "page_en": "/world-religions/mysticism-day22.en.html",
+ "title_en": "World Religions Day 22: Mysticism, Shared and Not",
+ "src_hash": "d95bbb397962",
+ "questions": [
+  {
+   "id": "f1eeda82fd",
+   "question": "来自互不相识的传统的神秘家，描述修行之路的措辞常常惊人地相似。按文章，能从中得出什么？",
+   "options": [
+    "说明各家其实体验的是同一件事，教义差异只是事后的外衣",
+    "路径的描述相似，但对终点的判断彼此排斥；不能从说法相似直接推出体验相同",
+    "说明这些传统在历史上互相借鉴，才形成了相似的说法",
+    "说明神秘体验本质上只是一种共同的神经现象"
+   ],
+   "answer": 1,
+   "explanation": "共同的是净化、专注、主客消融、不可言说这类路径描述；不共的是终点——一神论要说「与神联合」而非「成为神」，不二论说本来就是梵，佛教连可合一的「我」都不承认。「各家讲的是同一件事」是常青论一派的主张，不是学界共识；常青论与建构论都同意不能从说法相似推出体验相同。",
+   "question_en": "Mystics from traditions that never met often describe the path in strikingly similar words. According to the article, what can be concluded from this?",
+   "options_en": [
+    "It shows they all experience the same thing, and doctrinal differences are just after-the-fact clothing",
+    "The descriptions of the path converge, but judgments about the destination exclude one another; similar wording doesn't show the experiences are the same",
+    "It shows the traditions borrowed from each other historically, producing similar language",
+    "It shows mystical experience is essentially one shared neurological phenomenon"
+   ],
+   "explanation_en": "What's shared is the phenomenology of the path — purification, concentration, dissolving subject and object, ineffability. What's not shared is the end point: monotheisms insist on union with God rather than becoming God, Advaita says you already are Brahman, Buddhism denies any self to unite. \"They all mean the same thing\" is the perennialist position, not scholarly consensus; perennialists and constructivists alike agree that similar wording doesn't prove identical experience."
+  },
+  {
+   "id": "cf8b8e8748",
+   "question": "一位修行者报告自己经历了强烈的异象与出神。在多数神秘主义传统内部，这通常会被怎样看待？",
+   "options": [
+    "体验强度本身不算数，要看日常品格有没有持久改变",
+    "应该加大修行强度，让这种体验更频繁、更稳定地出现",
+    "说明他已经可以离开导师，从此独立修行了",
+    "这是修行成功的标志，可以据此认定他已经抵达了终点"
+   ],
+   "answer": 0,
+   "explanation": "各传统普遍设有刹车：帕坦伽利把神通列为障碍，东正教有专指把幻觉当恩典的「灵性迷妄」，苏菲区分转瞬即逝的状态与稳固的品级。担心的是强烈体验让人自以为完成、实则未变；师承正是为了替人判别自欺，而不是体验一来就可以离开。",
+   "question_en": "A practitioner reports intense visions and ecstatic states. Within most mystical traditions, how is this usually regarded?",
+   "options_en": [
+    "Intensity itself doesn't count; what matters is lasting change in everyday character",
+    "As something to intensify practice for, so it comes more often and more steadily",
+    "As a sign the practitioner can now leave the teacher and practice alone",
+    "As a mark of success, showing the practitioner has reached the goal"
+   ],
+   "explanation_en": "Traditions build in brakes: Patanjali lists supernormal powers as obstacles, Orthodoxy has prelest for mistaking illusion for grace, and Sufis distinguish passing states from stable stations. The worry is that vivid experiences make people think they've arrived when nothing has changed; a teacher exists precisely to catch self-deception, not to be outgrown once experiences arrive."
+  },
+  {
+   "id": "52acbe6da8",
+   "question": "有人说：「神秘体验能用药物诱发，可见它只是一种神经化学现象。」按文章，这个推理的问题在哪？",
+   "options": [
+    "相关实验样本太小，还不足以证明药物能诱发神秘体验",
+    "药物诱发的体验和自然发生的体验在神经成像上完全不同，不能类比",
+    "它把发生机制和所体验对象的地位混为一谈：视觉也能被电极诱发，桌子并不因此是假的",
+    "各传统内部都认为药物诱发的体验比修行得来的更真实"
+   ],
+   "answer": 2,
+   "explanation": "从「有神经或化学相关物」跳到「只是神经化学现象」是被跳过的一步：发生机制与所见对象的地位是两个问题。文章还指出，传统内部本来就不把体验本身当证据，而是看它是否带来持久的品格改变；这也不是靠更多数据就能关掉的问题。",
+   "question_en": "Someone argues: \"Mystical experiences can be induced by drugs, so they're just neurochemical events.\" According to the article, what's wrong with this reasoning?",
+   "options_en": [
+    "The experiments are too small to show that drugs can induce mystical experiences at all",
+    "Drug-induced and spontaneous experiences look completely different on brain scans, so the analogy fails",
+    "It conflates how an experience is produced with the status of what is experienced — vision can be triggered by electrodes, yet the table isn't thereby unreal",
+    "The traditions themselves hold drug-induced experiences to be more genuine than those from practice"
+   ],
+   "explanation_en": "Jumping from \"it has neural or chemical correlates\" to \"it's only a neural or chemical event\" skips a step: the mechanism that produces an experience and the status of its object are separate questions. The article also notes that traditions never treated the experience itself as evidence but looked for lasting change in character — and this isn't a question more data can settle."
+  }
+ ]
+}

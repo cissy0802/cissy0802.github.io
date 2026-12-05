@@ -1,0 +1,69 @@
+{
+ "page": "/sociology-anthropology/media-attention-day27.html",
+ "title": "社会学与人类学 Day 27：媒介与注意力",
+ "page_en": "/sociology-anthropology/media-attention-day27.en.html",
+ "title_en": "Sociology & Anthropology Day 27: Media and Attention",
+ "src_hash": "1ca065ed5ccc",
+ "questions": [
+  {
+   "id": "c84c8bc57f",
+   "question": "1968 年教堂山研究发现，未决选民心中的议题排序与当地媒体的报道排序几乎一致。为什么单凭它还不能说媒体决定了公众关心什么？",
+   "options": [
+    "这只是相关，也可能是媒体在反映公众原有的关切",
+    "样本只有一百人，规模太小，结果在统计上并不显著",
+    "当时的媒体都有鲜明的党派立场，结果被立场污染了",
+    "研究只访问了未决选民，结论无法推广到已有立场的人"
+   ],
+   "answer": 0,
+   "explanation": "教堂山的等级相关高达 0.97 左右，但相关不等于因果，作者自己也写明了反向的可能。后来艾英加与金德把晚间新闻剪过、悄悄加多某个议题的报道，看到受试者评价总统的标准随之偏移，才把方向定下来。",
+   "question_en": "The 1968 Chapel Hill study found that undecided voters' ranking of issues almost exactly matched local media's ranking by coverage. Why can't that alone show that the media set what the public cares about?",
+   "options_en": [
+    "It's only a correlation — the media may have been reflecting concerns the public already had",
+    "With only a hundred respondents the sample was too small to be statistically significant",
+    "The outlets of the day were openly partisan, so the results were contaminated by bias",
+    "It interviewed only undecided voters, so the result can't be generalized to people who had already decided"
+   ],
+   "explanation_en": "The rank correlations were around .97, but correlation isn't causation, and the authors themselves flagged the reverse possibility. The direction was settled later when Iyengar and Kinder edited evening newscasts to quietly add coverage of one issue and found viewers then judged the president more by that issue."
+  },
+  {
+   "id": "0241e9c50d",
+   "question": "按新闻价值与「新闻网」的分析，新闻报道中最稳定、最不挑立场的那种偏向是什么？",
+   "options": [
+    "可及性与节奏：跟出版周期合拍、发生在驻点的事更易上新闻",
+    "广告主的商业利益，决定了哪些事情能够登上版面",
+    "编辑和记者各自的政治立场，决定了哪些事情会被他们悄悄压下去",
+    "受众的口味，媒体只报道读者最爱看、最爱转发的事"
+   ],
+   "answer": 0,
+   "explanation": "一件事的时间尺度要跟出版周期对得上才被认作「事件」，记者又被钉在市政厅、警察局、法院这些驻点；网眼之间的事不是被压下，而是根本没经过网。所以换一批立场相反的人来做，只要网眼和班表不变，捞上来的还是那批鱼。",
+   "question_en": "According to the analysis of news values and the \"news net,\" what is the most stable, least partisan bias in news coverage?",
+   "options_en": [
+    "Accessibility and rhythm: things that fit the publication cycle and happen on reporters' beats make the news more easily",
+    "Advertisers' commercial interests, which decide what gets printed",
+    "The personal politics of editors and reporters, which decide what they quietly bury",
+    "Audience taste, since outlets cover only what readers most like to read and share"
+   ],
+   "explanation_en": "An event has to unfold on a timescale that matches the publication cycle to count as an event, and reporters are pinned to beats like city hall, police and the courts. What falls between the strands isn't suppressed — it simply never passes through the net. Swap in staff with opposite politics and, with the same net and roster, the same fish come up."
+  },
+  {
+   "id": "8290193fa2",
+   "question": "从编辑部挑新闻到平台算法排序，真正新出现的是什么？",
+   "options": [
+    "排序从这时起才第一次开始决定每个人能看见什么、看不见什么",
+    "算法已经确定地把每个人都关进了只看同一立场的回音室",
+    "被排序的人会猜规则并改变行为，行为又喂回算法",
+    "数据化让排序变得客观中立，不再有网眼和量尺的问题"
+   ],
+   "answer": 2,
+   "explanation": "「选择谁看见什么」本来就是编辑部的活，只是换了执行者和量尺。新的是算法想象：用户按自己对规则的猜测调整发什么、何时发，行为又喂回算法，测量因此测不干净。回音室效应的证据仍有争议，不能当定论。",
+   "question_en": "Moving from newsroom editors to platform algorithms ranking content, what is genuinely new?",
+   "options_en": [
+    "Only now, for the first time, does ranking decide what each person sees and doesn't see",
+    "Algorithms have definitively locked everyone into single-viewpoint echo chambers",
+    "The people being ranked guess the rules and change their behavior, which feeds back into the algorithm",
+    "Datafication makes ranking objective and neutral, so there is no longer any mesh or yardstick"
+   ],
+   "explanation_en": "Deciding who sees what was always the newsroom's job; only the operator and yardstick changed. What's new is the algorithmic imaginary: users adjust what and when they post according to their guesses about the rules, and that behavior feeds the algorithm, so the measurement can never be clean. Evidence on echo chambers is still contested."
+  }
+ ]
+}

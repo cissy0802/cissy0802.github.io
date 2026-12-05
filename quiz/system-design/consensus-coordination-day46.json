@@ -1,0 +1,69 @@
+{
+ "page": "/system-design/consensus-coordination-day46.html",
+ "title": "Day 46 · 分布式共识与协调 (Consensus & Coordination) — System Design",
+ "page_en": "/system-design/consensus-coordination-day46.en.html",
+ "title_en": "Day 46 · Distributed Consensus & Coordination — System Design",
+ "src_hash": "d0d5f3ccac08",
+ "questions": [
+  {
+   "id": "046a49251f",
+   "question": "在 Raft 集群里，让读请求直接读 leader 的本地状态，会出什么问题？",
+   "options": [
+    "leader 的日志可能比多数 follower 更旧，读到的是未同步的数据",
+    "leader 可能已被罢免而不自知，会读到旧值；应先确认领导权",
+    "所有读都压到 leader 会让它过载，应该改为分摊到各个 follower",
+    "leader 内存里的数据还没有落盘持久化，节点一旦重启就会丢失"
+   ],
+   "answer": 1,
+   "explanation": "直觉上 leader 有最新数据，但它可能已被孤立、多数派已选出新 leader，此时读本地状态会破坏线性化——Jepsen 就在早期 etcd 上测出过这种倒退。Raft 的 ReadIndex 先确认领导权仍在再读。负载问题是性能而非正确性，而且 follower 读默认也不线性化。",
+   "question_en": "In a Raft cluster, what goes wrong if read requests are served straight from the leader's local state?",
+   "options_en": [
+    "The leader's log may be older than most followers', so it serves unsynchronized data",
+    "The leader may have been deposed without knowing it and return stale data; it should confirm leadership first",
+    "Sending every read to the leader overloads it, so reads should be spread across the followers",
+    "The leader's in-memory data hasn't been flushed to disk yet and will be lost if the node restarts"
+   ],
+   "explanation_en": "Intuitively the leader has the latest data, but it may be isolated while a majority has already elected a new leader, so a local read breaks linearizability — Jepsen caught exactly such backwards reads in early etcd. Raft's ReadIndex confirms leadership before reading. Load is a performance concern, not correctness, and follower reads aren't linearizable by default either."
+  },
+  {
+   "id": "cfd3baf4bb",
+   "question": "客户端拿到分布式锁后遭遇一次长时间 GC 停顿，期间锁过期被别人拿走，它醒来后继续写数据。根治这个问题的办法是？",
+   "options": [
+    "锁服务发单调递增的令牌，存储端拒收比已见过更小的",
+    "用独立的后台线程更频繁地续租，保证锁永远不会过期",
+    "写入数据之前，让客户端再检查一遍自己是否仍然持有这把锁",
+    "把锁的 TTL 设得足够长，超过可能出现的最长 GC 停顿"
+   ],
+   "answer": 0,
+   "explanation": "「检查锁」和「实际写入」之间永远有时间窗，停顿可以正好落在里面，所以这是时序问题而非时长问题；停顿期间整个进程冻结，也跑不了续租。fencing token 把判定权交给下游存储的单调校验，正确性不再依赖任何时间假设。",
+   "question_en": "A client holding a distributed lock hits a long GC pause; the lock expires and someone else takes it, then the client wakes up and keeps writing. What actually fixes this?",
+   "options_en": [
+    "The lock service issues monotonically increasing fencing tokens, and storage rejects any lower than it has seen",
+    "Renew the lease more often from a separate background thread so it never expires",
+    "Have the client check once more that it still holds the lock right before writing",
+    "Set the lock TTL longer than the longest GC pause that could occur"
+   ],
+   "explanation_en": "There is always a window between checking the lock and doing the write, and a pause can land right in it — a timing problem, not a duration problem. During the pause the whole process is frozen, so renewals can't run either. Fencing tokens move the decision to a monotonic check in downstream storage, so correctness no longer depends on any timing assumption."
+  },
+  {
+   "id": "0b9c6fb4b9",
+   "question": "一个 5 节点的共识组部署在 3 个可用区，要求任意一整个可用区故障后仍可写。应该怎么摆放？",
+   "options": [
+    "怎么摆都行，只要节点总数是奇数",
+    "3-1-1：把多数派集中在一个可用区，选举最快",
+    "只用两个可用区按 3-2 摆放，第三个可用区留作备用",
+    "2-2-1：任何一个可用区挂掉，剩下的节点仍有 3 个，凑得齐多数派"
+   ],
+   "answer": 3,
+   "explanation": "关键是任意一个可用区挂掉后，剩余节点仍要凑够 3/5。2-2-1 挂掉任何一区都剩至少 3 个；3-1-1 挂掉大区只剩 2 个，整个集群不可写；两区部署时大区一挂同样失去多数，分区时小区一侧也永远选不出 leader。",
+   "question_en": "A 5-node consensus group spans 3 availability zones and must stay writable if any one entire zone fails. How should the nodes be placed?",
+   "options_en": [
+    "Any placement works as long as the total node count is odd",
+    "3-1-1, keeping a majority in one zone so elections are fastest",
+    "3-2 across just two zones, holding the third zone in reserve",
+    "2-2-1, so losing any one zone still leaves 3 nodes — a majority"
+   ],
+   "explanation_en": "Whatever zone fails, the survivors still need 3 of 5. With 2-2-1, losing any zone leaves at least 3; with 3-1-1, losing the big zone leaves 2 and the cluster can't write. With two zones, losing the larger one also loses the majority, and in a partition the smaller side can never elect a leader."
+  }
+ ]
+}

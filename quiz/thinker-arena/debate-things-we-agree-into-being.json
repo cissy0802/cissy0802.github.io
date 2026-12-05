@@ -1,0 +1,69 @@
+{
+ "page": "/thinker-arena/debate.html?d=things-we-agree-into-being",
+ "title": "辩论：钱、婚姻、国界，是真实的东西吗？",
+ "page_en": "/thinker-arena/debate.en.html?d=things-we-agree-into-being",
+ "title_en": "Are money, marriage and borders real things?",
+ "src_hash": "3bef5dd5f496",
+ "questions": [
+  {
+   "id": "f35e3f80f2",
+   "question": "有人说：「钱和婚姻不过是人编出来的约定，所以没必要太当真。」按「钱、婚姻、国界是否真实」这场辩论的共识，这句话错在哪里？",
+   "options": [
+    "这些东西和物理规律同属一类，本来就不可更改，谈不上当不当真",
+    "约定只有在背后站着国家强制时才真实，其余部分确实不必太当真",
+    "只要足够多的人同时不再相信，它们就会自动失效",
+    "人造的东西照样稳定地产生后果，看穿它是约定也不会让它变轻"
+   ],
+   "answer": 3,
+   "explanation": "最大共识是「由人订立」和「坚硬无比」可以同时成立：它们通过预期、习惯、法律、记录与强制持续起作用，个人不信也不会消失。只靠国家强制是其中一种被讨论的解释，而非共识；把它们等同于自然律则走到了另一头。",
+   "question_en": "Someone says: \"Money and marriage are just conventions people made up, so there's no need to take them too seriously.\" According to the consensus of the debate on whether money, marriage and borders are real, what's wrong with this?",
+   "options_en": [
+    "These things belong with physical laws and can never be changed, so seriousness doesn't come into it",
+    "Conventions are only real when the state enforces them; the rest really needn't be taken seriously",
+    "If enough people stop believing at the same moment, they will automatically dissolve",
+    "Human-made things still reliably produce consequences; seeing that something is a convention doesn't make it weigh less"
+   ],
+   "explanation_en": "The core consensus is that \"made by people\" and \"rock-hard\" can both be true: such things work through expectations, habits, law, records and enforcement, and don't vanish because one person disbelieves. State coercion was one contested explanation, not the consensus; equating them with natural law goes too far the other way."
+  },
+  {
+   "id": "2b97958594",
+   "question": "同一次货币贬值，有外币账户的人损失一段数字，只有工资的人损失一生积蓄。按这场辩论的结论，这说明了什么？",
+   "options": [
+    "货币的价值归根到底来自国家强制力，而不是人们的共同预期",
+    "只要更早看穿货币不过是约定，工资族也能避开这种损失",
+    "货币只对没有退路的人才真实，对有退路的人它确实只是虚构",
+    "「它只是约定」说不说得出口，取决于一个人退出的代价"
+   ],
+   "answer": 3,
+   "explanation": "同一套共同承认，对有退路的人是可以换的皮，对没退路的人是唯一的房子，所以「它只是约定」本身是分阶层的。揭穿从不等于松绑：看穿它是人编的，并不会让它对你变轻。",
+   "question_en": "In the same currency devaluation, someone with a foreign-currency account loses a number on a screen while someone living on wages loses a lifetime of savings. What does the debate's conclusion say this shows?",
+   "options_en": [
+    "Money's value ultimately comes from state coercion rather than people's expectations",
+    "Wage earners could avoid such losses by recognizing earlier that money is a convention",
+    "Money is only real for people with no way out; for those with options it really is fiction",
+    "Whether someone can say \"it's only a convention\" depends largely on how cheap it is for them to opt out"
+   ],
+   "explanation_en": "The same shared agreement is a replaceable skin for those with an exit and the only house for those without one, so \"it's just a convention\" is itself a class-dependent statement. Debunking never equals release: seeing that something is made up doesn't make it lighter on you."
+  },
+  {
+   "id": "5958fd7e17",
+   "question": "你觉得行业里那张「必须有」的证书要求很荒唐。按这场辩论给出的做法，第一步最该做什么？",
+   "options": [
+    "把它当作和天气一样的既定事实，坦然接受并尽快适应",
+    "查清它谁在哪年为何而定、归谁管、改一次要过几关",
+    "既然它是人定的，就可以不去理会，按自己的判断行事",
+    "在心里否定它，保持清醒，不让它再牵动自己的情绪"
+   ],
+   "answer": 1,
+   "explanation": "共识建议先查规矩的出生年份：多数比你以为的年轻，当初的问题往往已不在；再弄清它归谁管、怎么改。人造不等于可以无视，也不等于只能当天气；只在心里判它死刑则停在愤世嫉俗的半路。",
+   "question_en": "You find your industry's \"mandatory\" certification requirement absurd. Following the approach this debate recommends, what should you do first?",
+   "options_en": [
+    "Treat it as a fact like the weather and adapt to it as quickly as possible",
+    "Find out who set it, in what year, to solve what problem, who controls it, and what it takes to change it",
+    "Since people made it, ignore it and act on your own judgment",
+    "Reject it in your own mind and stay clear-eyed so it no longer gets to you"
+   ],
+   "explanation_en": "The recommendation is to look up the rule's birth year — most are younger than you think and the original problem is often gone — and then find out who owns it and how it changes. Man-made doesn't mean ignorable, nor something to endure like the weather; merely condemning it privately leaves you stuck halfway, in cynicism."
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "page": "/physics/symmetry-breaking-order-day35.html",
+ "title": "物理：对称性破缺与秩序 · Day 35",
+ "page_en": "/physics/symmetry-breaking-order-day35.en.html",
+ "title_en": "Physics: Symmetry Breaking & Order · Day 35",
+ "src_hash": "2a7948d065dc",
+ "questions": [
+  {
+   "id": "68d2c20d5d",
+   "question": "一块铁降到居里点以下，磁矩自发排向同一个方向。按「自发对称性破缺」的理解，原来那份「所有方向一视同仁」的对称性去哪了？",
+   "options": [
+    "描述铁的方程本身已经发生了改变，不再对所有方向一视同仁",
+    "并没有消失：它体现为一整组能量相等、可互相变换的基态",
+    "它转移到了序参量上，所以破缺后序参量变回 0",
+    "被铁内部的杂质、热噪声和微弱的外场永久地破坏掉了"
+   ],
+   "answer": 1,
+   "explanation": "「破缺」这名字骗人：方程照旧完全对称，只是能量最低的状态不对称，而且有一大堆等价答案。对称性从「每个状态都对称」变成「状态们互相之间对称」，这份简并正是它还活着的证据。方程本身偏心叫明显破缺；序参量在破缺相里恰恰不为 0。",
+   "question_en": "When iron cools below its Curie point, its magnetic moments spontaneously line up in one direction. Under spontaneous symmetry breaking, where did the original \"all directions are equal\" symmetry go?",
+   "options_en": [
+    "The equations describing iron have changed and no longer treat all directions equally",
+    "Nowhere: it survives as a whole family of equal-energy ground states that transform into one another",
+    "It moved into the order parameter, which is why the order parameter returns to zero after breaking",
+    "It was permanently destroyed by impurities, thermal noise and weak stray fields inside the iron"
+   ],
+   "explanation_en": "The name misleads: the equations stay fully symmetric; only the lowest-energy state isn't, and there is a whole set of equivalent such states. Symmetry shifts from \"each state is symmetric\" to \"the states are symmetric with respect to each other,\" and that degeneracy is the evidence it survives. Lopsided equations would be explicit breaking, and the order parameter is precisely nonzero in the broken phase."
+  },
+  {
+   "id": "5a7ebf843e",
+   "question": "铁磁体破缺后会出现能量可以任意小的自旋波，而只有「上」「下」两个基态的伊辛磁体破缺后却没有这种模式。原因是什么？",
+   "options": [
+    "破缺的是离散对称，两个基态间没有连续通路可以慢慢转过去",
+    "伊辛磁体的这种模式能隙太小，用现有的实验手段根本测不出来",
+    "这种模式被电磁场「吃掉」了，就像超导体里的相位模那样",
+    "伊辛磁体其实并没有发生真正意义上的对称性破缺"
+   ],
+   "answer": 0,
+   "explanation": "Goldstone 定理说的是破缺连续对称才必然欠下一个无能隙模式：沿一整圈等价基态缓慢扭动几乎免费。离散对称的两个基态之间每一步都不是基态，代价不随波长趋零，留下的是畴壁而不是软模。被电磁场吃掉是超导体相位模那个例外，与此无关。",
+   "question_en": "A broken-symmetry ferromagnet has spin waves whose energy can be made arbitrarily small, but an Ising magnet with only \"up\" and \"down\" ground states has no such mode after breaking. Why?",
+   "options_en": [
+    "Its broken symmetry is discrete: there's no continuous path to rotate slowly from one ground state to the other",
+    "The mode's energy gap is too small to detect with current experimental methods",
+    "The mode is \"eaten\" by the electromagnetic field, like the phase mode in a superconductor",
+    "The Ising magnet never undergoes symmetry breaking in the true sense"
+   ],
+   "explanation_en": "Goldstone's theorem guarantees a gapless mode only when a continuous symmetry breaks, because twisting slowly around a circle of equivalent ground states is nearly free. Between two discrete ground states every intermediate step costs energy that doesn't vanish at long wavelength, so what's left behind is domain walls, not soft modes. Being eaten by the field is the superconductor's separate exception."
+  },
+  {
+   "id": "066881f3c4",
+   "question": "系统降温时各处独立「选边」，冷透后会留下一些拓扑缺陷（如涡旋、位错）。为什么这些缺陷用局部调整原则上抹不平？",
+   "options": [
+    "绕它走一圈，序参量方向的变化必须是 360° 的整数倍，整数无法靠连续形变改变",
+    "缺陷处能量太高，只有降到绝对零度才能把它退火消除",
+    "局部调整需要的能量随样品体积增长，大样品里实际做不到",
+    "缺陷是材料杂质造成的，只要材料足够纯就不会出现"
+   ],
+   "answer": 0,
+   "explanation": "能不能抹平是纯拓扑问题：绕数是整数，整数只能整跳，连续形变不许整跳。所以只能让正反两个缺陷相遇对消，或把它赶到边界。它们也不是杂质造成的瑕疵，而是秩序的必然副产品，冷得越快留下的反而越密。",
+   "question_en": "When a system cools, different regions \"pick a side\" independently, leaving topological defects such as vortices and dislocations. Why can't such a defect, in principle, be smoothed out by local adjustments?",
+   "options_en": [
+    "Going once around it, the order parameter must rotate by a whole multiple of 360°, and an integer can't change under continuous deformation",
+    "The energy at the defect is so high that only cooling to absolute zero can anneal it away",
+    "The energy needed for local adjustment grows with sample volume, making it impractical in large samples",
+    "Defects come from impurities, so a pure enough material wouldn't have them"
+   ],
+   "explanation_en": "Whether it can be removed is purely topological: the winding number is an integer, integers can only jump, and continuous deformation forbids jumps. So defects can only annihilate in opposite pairs or be pushed out to a boundary. They aren't impurity flaws but an inevitable by-product of ordering — and faster cooling leaves more of them, not fewer."
+  }
+ ]
+}

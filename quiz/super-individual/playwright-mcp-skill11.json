@@ -1,0 +1,69 @@
+{
+ "page": "/super-individual/playwright-mcp-skill11.html",
+ "title": "Skill 11 · 浏览器自动化 MCP — Super Individual",
+ "page_en": "/super-individual/playwright-mcp-skill11.en.html",
+ "title_en": "Skill 11 · Browser-Automation MCP — Super Individual",
+ "src_hash": "a160cc28a21d",
+ "questions": [
+  {
+   "id": "ba382f65e8",
+   "question": "让 AI 用浏览器自动化检查网页时，依据「无障碍树快照 + 元素引用」而不是「截图 + 猜坐标」，最根本的好处是什么？",
+   "options": [
+    "主要是省 token，文本节点比截图便宜得多",
+    "出错时当场报错停下，而不是点错了还悄悄往下走",
+    "点击位置更精确，换分辨率或滚动页面后依然能准确命中",
+    "能同时看清 canvas 绘图和元素是否对齐这类视觉问题"
+   ],
+   "answer": 1,
+   "explanation": "两条路线的差别在失败方式：坐标点错不会报错，模型会悄悄继续；ref 失效则立即抛错。省 token 只是结果，可被引用才是原因；而 canvas、视觉对齐恰恰是无障碍树看不到、要靠截图补的部分。",
+   "question_en": "When an AI agent drives a browser, what is the most fundamental advantage of using an accessibility-tree snapshot with element refs instead of screenshots plus guessed coordinates?",
+   "options_en": [
+    "Mainly token savings, since text nodes are far cheaper than screenshots",
+    "It fails loudly on the spot instead of quietly carrying on after a wrong click",
+    "Clicks land more precisely and still hit the target after resizing or scrolling the page",
+    "It can also inspect canvas drawings and whether elements are visually aligned"
+   ],
+   "explanation_en": "The real difference is how each approach fails: a wrong coordinate raises no error and the model keeps going, while a stale ref throws immediately. Token savings are a side effect of being referenceable, and canvas or alignment checks are exactly what the accessibility tree cannot see, which is why screenshots still exist as a complement."
+  },
+  {
+   "id": "d32bd8b25f",
+   "question": "用浏览器自动化跑完一个流程后，判断它该算「测试」还是「抓取」的那条简单标准是什么？",
+   "options": [
+    "这次跑的过程中是否需要用到登录后的会话",
+    "这次跑完，有没有东西值得留下来明天再跑一次",
+    "这次操作是否只读取页面，而没有点击或提交",
+    "目标页面是否需要等动态内容加载完成"
+   ],
+   "answer": 1,
+   "explanation": "值得明天再跑一次的就是测试，应该沉淀成可重跑的 .spec.ts；跑完只要数据、不需要再跑的就是抓取。是否登录、是否动态加载、有没有点击，都不决定它属于哪一类。",
+   "question_en": "After running a flow with browser automation, what is the simple test for deciding whether it was \"testing\" or \"scraping\"?",
+   "options_en": [
+    "Whether the run needed a logged-in session",
+    "Whether anything from this run is worth keeping so it can be run again tomorrow",
+    "Whether the run only read the page without clicking or submitting anything",
+    "Whether the page needed to wait for dynamic content to load"
+   ],
+   "explanation_en": "If it is worth rerunning tomorrow, it is a test and belongs in a re-runnable .spec.ts; if you only wanted the data once, it is scraping. Login state, dynamic loading, and whether you clicked anything do not decide the category."
+  },
+  {
+   "id": "101168a924",
+   "question": "把 Playwright MCP、chrome-devtools-mcp、Firecrawl 等几个浏览器类 MCP 同时常驻，最主要的问题是什么？",
+   "options": [
+    "几个 server 会争夺同一个浏览器实例，经常互相把对方挤崩",
+    "「打开页面」有几个工具抢答，不知道这次走了哪条链路",
+    "每个 server 都单独上报使用统计，隐私暴露面成倍增加",
+    "它们依赖的 Node 版本互相冲突，往往装不到同一台机器上"
+   ],
+   "answer": 1,
+   "explanation": "多个工具都能导航、抓取，模型每次随手挑一个，结果不可预期，所以同一层只留一个。崩溃、版本冲突并不是文章指出的问题；上报统计只是 chrome-devtools-mcp 单独要知情的一条。",
+   "question_en": "What is the main problem with keeping several browser MCP servers — say Playwright MCP, chrome-devtools-mcp and Firecrawl — loaded at the same time?",
+   "options_en": [
+    "The servers fight over one browser instance and often crash each other",
+    "Several tools compete to answer \"open a page,\" so you never know which path a given run took",
+    "Each server reports its own usage statistics, multiplying the privacy exposure",
+    "Their Node version requirements conflict, so they often can't be installed on one machine"
+   ],
+   "explanation_en": "With several tools able to navigate or scrape, the model picks one more or less arbitrarily each time, so behavior becomes unpredictable — hence the rule of keeping only one per layer. Crashes and version conflicts aren't the issue; usage telemetry is a separate caveat specific to chrome-devtools-mcp."
+  }
+ ]
+}

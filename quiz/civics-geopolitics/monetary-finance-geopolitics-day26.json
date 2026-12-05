@@ -1,0 +1,69 @@
+{
+ "page": "/civics-geopolitics/monetary-finance-geopolitics-day26.html",
+ "title": "政治·法律·地缘：货币与金融的地缘",
+ "page_en": "/civics-geopolitics/monetary-finance-geopolitics-day26.en.html",
+ "title_en": "Civics & Geopolitics: The Geopolitics of Money and Finance",
+ "src_hash": "5b2e2b70b154",
+ "questions": [
+  {
+   "id": "d6b8d1414f",
+   "question": "美国的次级制裁能让第三国银行远离制裁对象，哪怕这些银行所在国的法律并不禁止交易。这种强制力主要来自哪里？",
+   "options": [
+    "SWIFT 会直接冻结这些银行账户里的资金",
+    "银行怕失去美元清算而主动自我规避，范围常宽于法律要求",
+    "联合国安理会的授权让各国都必须执行这些制裁",
+    "美国法律在其他国家同样具有直接效力，当地法院会配合执行"
+   ],
+   "answer": 1,
+   "explanation": "失去美元清算对国际银行约等于关门，于是它们自己远离制裁对象。真正的强制力不来自法律的域外效力，而来自私人机构的自我规避。SWIFT 只传报文、不转账，也就谈不上冻结资金。",
+   "question_en": "U.S. secondary sanctions push third-country banks away from sanctioned parties even when their home countries' laws don't forbid the business. Where does this coercive power mainly come from?",
+   "options_en": [
+    "SWIFT directly freezes the funds in those banks' accounts",
+    "Banks, fearing loss of access to dollar clearing, steer clear on their own — often more broadly than the law requires",
+    "A UN Security Council mandate obliges every country to comply",
+    "U.S. law has direct force abroad and local courts enforce it"
+   ],
+   "explanation_en": "Losing dollar clearing is close to fatal for an international bank, so banks distance themselves voluntarily. The real force comes not from extraterritorial law but from private institutions' self-protective avoidance. SWIFT only carries payment messages and doesn't move money, so it can't freeze funds."
+  },
+  {
+   "id": "dfe3e01151",
+   "question": "两个国家宣布双边贸易改用本币结算，有评论据此断言「美元体系即将瓦解」。按文章，这个推断错在哪里？",
+   "options": [
+    "错在本币结算实际上仍要经过美国银行清算，并没有绕开美元",
+    "犯了跨层谬误：结算层的变化推不出储备层和体系层的结论，结算货币也不等于储备货币",
+    "没有错：结算层是去美元化最难突破的一层，突破了就意味着全局翻转",
+    "错在忽略了这两国的黄金储备规模"
+   ],
+   "answer": 1,
+   "explanation": "去美元化包含三件独立的事：结算层门槛最低、确有增长；储备层需要等量级的安全资产替代，移动缓慢；体系层要求网络效应整体翻转，尚无实据。出口方收了对方本币，若买不到想要的东西或无法安全存放，最终仍要换回可自由使用的货币。",
+   "question_en": "Two countries announce they'll settle bilateral trade in their own currencies, and a commentator concludes the dollar system is about to collapse. According to the article, what's wrong with this inference?",
+   "options_en": [
+    "Local-currency settlement still clears through U.S. banks, so it doesn't bypass the dollar",
+    "It's a cross-layer fallacy: a change at the settlement layer says nothing directly about the reserve or system layers, and a settlement currency isn't a reserve currency",
+    "Nothing — settlement is the hardest layer to crack, so breaking it means a total reversal",
+    "It ignores the two countries' gold reserves"
+   ],
+   "explanation_en": "De-dollarization bundles three separate things: settlement, the lowest bar, which really is growing; reserves, which need an equally deep safe asset and move slowly; and the system layer, which requires the whole network effect to flip and shows no evidence yet. An exporter paid in a partner's currency that can't buy what it wants or be stored safely still ends up converting back to a freely usable one."
+  },
+  {
+   "id": "f7bd6cf37b",
+   "question": "为什么说用金融制裁施压是「一种会随使用而折旧的权力」？",
+   "options": [
+    "制裁的法律授权有时限，到期后会自动失效",
+    "受制裁国用不了多久就会适应，经济不再受影响",
+    "效力靠各方自愿留在体系里，用得越多，各方越想另建通道",
+    "每实施一次制裁，都要实打实地消耗掉发行国自身的外汇储备"
+   ],
+   "answer": 2,
+   "explanation": "中心节点的咽喉控制权是效率的副产品，只在别人自愿使用时存在；冻结先例已经写进各国储备管理者的风险模型，每次动用都在消耗这份自愿。但消耗真实而缓慢，储备份额从约 71% 到约 57% 用了二十多年。",
+   "question_en": "Why is financial-sanctions leverage described as \"a power that depreciates with use\"?",
+   "options_en": [
+    "The legal authority for sanctions is time-limited and lapses automatically",
+    "Sanctioned countries soon adapt until their economies are no longer affected",
+    "Its force depends on others choosing to stay in the system; the more it's used, the more they build alternatives",
+    "Each round of sanctions really does drain the issuing country's own foreign-exchange reserves"
+   ],
+   "explanation_en": "The chokepoint power of the central node is a by-product of efficiency and exists only while others choose to use it; the freeze precedent is now built into reserve managers' risk models, and every use spends some of that willingness. The erosion is real but slow — the dollar's reserve share took over twenty years to slide from about 71% to about 57%."
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "page": "/investing/jim-simons-day36.html",
+ "title": "投资经典：量化传奇 Jim Simons — Day 36",
+ "page_en": "/investing/jim-simons-day36.en.html",
+ "title_en": "Investing Classics: Jim Simons — Day 36",
+ "src_hash": "5a24550cf95c",
+ "questions": [
+  {
+   "id": "2de736db47",
+   "question": "2020 年文艺复兴只对员工开放的大奖章大涨约 76%，同一家公司面向外部的基金却亏了约两成。这最能说明什么？",
+   "options": [
+    "优势靠短持有、高杠杆、小容量这些结构条件，人才搬不走它",
+    "量化策略整体正在失效，大奖章只是极少数还在赚钱的幸存者",
+    "公司有意把对外基金做差，以免外部资金分走大奖章的收益和容量",
+    "2020 年行情极端，两只基金的业绩分化主要是运气，说明不了什么"
+   ],
+   "answer": 0,
+   "explanation": "同一批人、同一栋楼，为外人管的钱却平庸，原因是外部基金持有期长、容量大、杠杆低，拿不到大奖章那种短周期高杠杆信号。所以它的辉煌几乎不可外推，能学的是态度而不是策略。",
+   "question_en": "In 2020, Renaissance's employee-only Medallion fund gained about 76% while the firm's outside-investor fund lost roughly 20%. What does this best show?",
+   "options_en": [
+    "Medallion's edge rests on structural conditions — short holding periods, heavy leverage, small capacity — that talent alone can't carry over",
+    "Quant strategies are broadly failing and Medallion is one of very few survivors still making money",
+    "The firm deliberately ran the outside fund poorly so outsiders wouldn't dilute Medallion's returns and capacity",
+    "2020 was an extreme year and the gap between the funds was mostly luck, proving nothing"
+   ],
+   "explanation_en": "Same people, same building, yet the money run for outsiders was mediocre, because the outside funds hold longer, are bigger and use less leverage, so they can't harvest Medallion's short-horizon, high-leverage signals. That is why its record barely generalizes: what transfers is the attitude, not the strategy."
+  },
+  {
+   "id": "bbb2300e0b",
+   "question": "某人持有几十个仓位，每个看起来都有小优势，但其中大多数其实都押在「利率会下行」上。按「微小胜率 × 大数定律」的框架，这属于哪种失效？",
+   "options": [
+    "下注不独立：看似分散，实为同一个赌注",
+    "胜率不够：单笔优势太小，大数定律放大不了",
+    "优势是假的：模型过拟合了历史上的利率噪声",
+    "仓位过大：连输几次就会被打出局"
+   ],
+   "answer": 0,
+   "explanation": "小优势要变成确定收益，需要优势真实、下注足够多且彼此独立、单笔仓位够小。几十个仓位押同一宏观方向就是不独立，一次剧震会一起下跌，LTCM 就是这样爆的。单笔优势小本身并不是问题。",
+   "question_en": "Someone holds dozens of positions, each with an apparent small edge, but most of them are really bets that interest rates will fall. In the \"tiny edge × law of large numbers\" framework, which failure is this?",
+   "options_en": [
+    "The bets aren't independent: apparent diversification is really one wager",
+    "The win rate is too low: each edge is too small for the law of large numbers to amplify",
+    "The edge is fake: the model overfit noise in past interest rates",
+    "Positions are too large: a short losing streak wipes you out"
+   ],
+   "explanation_en": "A small edge compounds into near-certainty only if it is real, the bets are numerous and independent, and each bet is small. Dozens of positions on one macro view are not independent and will fall together in a shock — exactly how LTCM blew up. A small per-bet edge is not itself the problem."
+  },
+  {
+   "id": "baf3aa7fcf",
+   "question": "文艺复兴的纪律是模型上线后「从不推翻计算机」。对一个没有量化模型的普通投资者，这条纪律真正可迁移的是什么？",
+   "options": [
+    "尽量用算法或量化工具代替自己做买卖决定",
+    "只看价格数据，不再研究公司的基本面",
+    "别让临场的故事和情绪推翻自己事先定好的规则",
+    "无论结果多差，都坚持手上的方法不做任何修改"
+   ],
+   "answer": 2,
+   "explanation": "「不推翻模型」只在模型有真实、持续检验过的统计优势时才成立，否则就是盲从坏模型。普通人能带走的是：别让一个讲得通的故事或一时情绪推翻事先定好的纪律，而不是去模仿量化本身。",
+   "question_en": "Renaissance's rule was to never override the computer once a model is live. For an ordinary investor with no quant model, what is the genuinely transferable lesson?",
+   "options_en": [
+    "Replace your own buy and sell decisions with algorithms or quant tools where possible",
+    "Look only at price data and stop studying company fundamentals",
+    "Don't let an in-the-moment story or emotion override the rules you set in advance",
+    "Stick with your method unchanged no matter how badly it performs"
+   ],
+   "explanation_en": "\"Never override the model\" only holds when the model has a real, continually tested statistical edge; otherwise it means blindly following a bad model. What an individual can take away is not quant trading itself but refusing to let a plausible story or a passing emotion override discipline set beforehand."
+  }
+ ]
+}

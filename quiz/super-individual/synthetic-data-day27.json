@@ -1,0 +1,69 @@
+{
+ "page": "/super-individual/synthetic-data-day27.html",
+ "title": "Day 27 · Synthetic Data & Self-Improvement — Super Individual",
+ "page_en": "/super-individual/synthetic-data-day27.en.html",
+ "title_en": "Day 27 · Synthetic Data & Self-Improvement — Super Individual",
+ "src_hash": "0a6bfa485ffa",
+ "questions": [
+  {
+   "id": "dbee474f28",
+   "question": "想让模型靠「过量采样 → 筛出对的 → 只在对的上微调」不断自我变强，这个循环能否成立的关键是什么？",
+   "options": [
+    "有没有一个比生成更便宜、更可靠的验证器，能判断输出对错",
+    "能否让生成答案的同一个模型给自己打分",
+    "每道题能否采样出足够多的候选答案",
+    "teacher 模型本身是否足够强"
+   ],
+   "answer": 0,
+   "explanation": "自改进的根基是「验证比生成便宜」的不对称：数学有标准答案、代码能跑单测，循环就能持续爬坡；开放写作这类没有可靠验证器的任务，循环只会放大噪声。让同一个模型自评恰恰缺少独立信号。",
+   "question_en": "For a model to keep improving itself through \"oversample, keep the correct ones, fine-tune only on those,\" what decides whether the loop works?",
+   "options_en": [
+    "Whether there is a verifier that judges outputs more cheaply and reliably than generating them",
+    "Whether the same model that generated the answers can grade itself",
+    "Whether you can sample enough candidates per problem",
+    "Whether the teacher model is strong enough"
+   ],
+   "explanation_en": "Self-improvement rests on the asymmetry that verifying is cheaper than generating: math has reference answers and code has unit tests, so the loop keeps climbing. For open-ended writing with no reliable verifier, the loop amplifies noise. Having the same model grade itself is exactly the missing independent signal."
+  },
+  {
+   "id": "c2dc629f0d",
+   "question": "一个团队递归地用上一代模型的产出训练下一代，常见任务的 benchmark 分数还在上涨。这时最该警惕什么？",
+   "options": [
+    "分布尾部在无声消失：罕见知识和多样性先丢",
+    "模型会越来越偏向罕见样本，导致常见任务反而变差",
+    "训练集重复度太高，会导致算力成本失控",
+    "模型正在整体变笨，准确率很快就会出现断崖式下跌"
+   ],
+   "answer": 0,
+   "explanation": "Model collapse 的危险不是变笨，而是长尾先丢、收敛到平庸的高频中心，而且很隐蔽：benchmark 还在涨，多样性已经塌了。所以要用真实数据锚定、累积而非替换，并监控多样性和长尾覆盖，而不只看准确率。",
+   "question_en": "A team recursively trains each model generation on the previous generation's outputs, and benchmark scores on common tasks are still rising. What should worry them most?",
+   "options_en": [
+    "The distribution's tails are silently vanishing: rare knowledge and diversity go first",
+    "The model will drift ever more toward rare samples, making common tasks worse",
+    "The training set is too repetitive and compute costs will spiral",
+    "The model is getting dumber overall and accuracy will soon fall off a cliff"
+   ],
+   "explanation_en": "The danger of model collapse isn't getting dumber but losing the long tail and converging on a bland high-frequency center — and it's hidden, because benchmarks keep rising while diversity dies. Hence: anchor on real data, accumulate rather than replace, and monitor diversity and tail coverage, not just accuracy."
+  },
+  {
+   "id": "c8d420ae27",
+   "question": "用一个强模型大批量生成训练数据，再让同一个模型当评委过滤。这样做最主要的风险是什么？",
+   "options": [
+    "同一个模型既生成又打分，算力成本直接翻倍",
+    "评委会偏爱长回答，导致学生模型的输出越来越啰嗦冗长",
+    "生成器的系统性盲区评委也看不出，错误被当真写进学生模型",
+    "评委往往过于严格，会删掉太多好样本，最后剩下的数据量不够"
+   ],
+   "answer": 2,
+   "explanation": "过滤是合成数据的杠杆，但生成器和过滤器若是同一个脑子，盲区会无声继承。解法是用异构信号过滤：不同家族的评委模型、可执行验证、人工抽审。删得多恰恰是对的，不是问题。",
+   "question_en": "You use a strong model to mass-generate training data and then have the same model act as the judge that filters it. What is the main risk?",
+   "options_en": [
+    "Using one model to generate and grade doubles the compute cost",
+    "The judge will favor long answers, making the student increasingly verbose",
+    "The generator's systematic blind spots go undetected by the judge too, so errors are written into the student with high confidence",
+    "The judge will be too strict and delete so many good samples that too little data is left"
+   ],
+   "explanation_en": "Filtering is the lever in synthetic data, but when generator and filter are the same brain, blind spots are inherited silently. The fix is heterogeneous signals: judges from a different model family, executable checks, human spot audits. Deleting a lot is actually correct, not the problem."
+  }
+ ]
+}

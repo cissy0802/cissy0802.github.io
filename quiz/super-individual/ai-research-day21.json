@@ -1,0 +1,69 @@
+{
+ "page": "/super-individual/ai-research-day21.html",
+ "title": "Day 21 · AI for Research — Super Individual",
+ "page_en": "/super-individual/ai-research-day21.en.html",
+ "title_en": "Day 21 · AI for Research — Super Individual",
+ "src_hash": "6c35ae197619",
+ "questions": [
+  {
+   "id": "5255f6ec14",
+   "question": "以下哪个任务最值得交给 Deep Research 这类「搜索—阅读—再搜索」的迭代研究 agent？",
+   "options": [
+    "查一下某个开源库最新发布的版本号，以及它的具体发布日期",
+    "查询某只股票今天的收盘价",
+    "比较三家方案的取舍，读完一批才知道下一步搜什么",
+    "在公司内部的合同库里，找出所有包含某一特定条款的合同"
+   ],
+   "answer": 2,
+   "explanation": "判据是「下一步搜什么取决于上一步读到什么」，这正是一次性检索做不到的。版本号、股价是事实查询，一次搜索更快更准，用 Deep Research 反而引入二手噪声；固定文档集里一次就能命中的问答用 RAG 即可。",
+   "question_en": "Which task is most worth handing to an iterative search-read-search research agent like Deep Research?",
+   "options_en": [
+    "Looking up an open-source library's latest version and its exact release date",
+    "Checking a stock's closing price today",
+    "Comparing three vendors' trade-offs, where you only know what to search next after reading a first batch",
+    "Finding every contract containing a particular clause in your company's internal contract repository"
+   ],
+   "explanation_en": "The test is whether what you search next depends on what you just read — something one-shot retrieval can't do. Version numbers and stock prices are fact lookups where a single search is faster and more accurate, and Deep Research only adds second-hand noise; Q&A over a fixed document set that one query can hit is a job for RAG."
+  },
+  {
+   "id": "7b7341a52b",
+   "question": "研究 agent 发现有 8 个网站给出了同一个结论。按文章，应该怎么看待这件事？",
+   "options": [
+    "8 个不同网站互相印证，这本身已经构成了相当强有力的证据",
+    "可能都转自同一篇通稿；要按内容去重，回溯一手出处",
+    "只要这 8 个链接都能正常打开，就可以放心地引用",
+    "给这 8 个网站按域名权威度打分，取平均分作为可信度"
+   ],
+   "answer": 1,
+   "explanation": "群体判断只有彼此独立时才可靠，N 个网站抄同一份稿本质是单一来源被放大 N 次。去重要按内容而不是 URL；链接能打开也不代表它真说了那句话。",
+   "question_en": "A research agent finds 8 websites stating the same conclusion. According to the article, how should this be treated?",
+   "options_en": [
+    "Eight different sites confirming each other is in itself quite strong evidence",
+    "They may all copy one press release; deduplicate by content and trace back to the primary source",
+    "As long as all 8 links open properly, they're safe to cite",
+    "Score each site by domain authority and use the average as the credibility"
+   ],
+   "explanation_en": "Crowd judgments are reliable only when independent; N sites copying one piece are really one source amplified N times. Deduplicate by content, not URL — and a link that opens doesn't mean it actually says what's claimed."
+  },
+  {
+   "id": "be5509062c",
+   "question": "要抓出 AI 研究报告里编造或张冠李戴的引用，以下哪种做法最有效？",
+   "options": [
+    "让模型为每条结论报告置信度，删掉低置信度的",
+    "检查报告里的每个引用链接能否正常打开",
+    "让模型在写综述的同时自检每一条引用",
+    "写完综述后单独跑一轮挑刺式核对，逐条检查每个结论是否被它引用的原句直接支撑"
+   ],
+   "answer": 3,
+   "explanation": "同一轮自检时模型处于生成模式，会顺着刚写的内容合理化；只验证 URL 能否打开，抓不到「链接真实但内容没说那句话」这种最隐蔽的错；模型自报的置信度又和真实正确率不校准。所以要把生成和验证拆成两轮。",
+   "question_en": "What is the most effective way to catch fabricated or misattributed citations in an AI-written research report?",
+   "options_en": [
+    "Have the model report a confidence for each claim and drop the low-confidence ones",
+    "Check that every cited link in the report opens properly",
+    "Have the model self-check every citation while it writes the synthesis",
+    "After the synthesis, run a separate adversarial pass that checks each claim against the exact quote it cites"
+   ],
+   "explanation_en": "Checking in the same pass leaves the model in generation mode, rationalizing what it just wrote; checking only that URLs resolve misses the sneakiest error — a real link that doesn't say that; and self-reported confidence isn't calibrated to actual accuracy. So generation and verification must be split into separate passes."
+  }
+ ]
+}

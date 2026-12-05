@@ -3827,6 +3827,141 @@
     "63be63240d",
     "abb60cb135"
    ]
+  },
+  "/super-individual/playwright-mcp-skill11.html": {
+   "t": "Skill 11 · 浏览器自动化 MCP — Super Individual",
+   "f": "super-individual/playwright-mcp-skill11.json",
+   "q": [
+    "ba382f65e8",
+    "d32bd8b25f",
+    "101168a924"
+   ]
+  },
+  "/parenting/generational-legacy-day46.html": {
+   "t": "育儿与教育：祖辈与代际传承 — Day 46",
+   "f": "parenting/generational-legacy-day46.json",
+   "q": [
+    "3fb07f2500",
+    "49752651f6",
+    "ff2dd786a8"
+   ]
+  },
+  "/investing/jim-simons-day36.html": {
+   "t": "投资经典：量化传奇 Jim Simons — Day 36",
+   "f": "investing/jim-simons-day36.json",
+   "q": [
+    "2de736db47",
+    "bbb2300e0b",
+    "baf3aa7fcf"
+   ]
+  },
+  "/thinker-arena/debate.html?d=things-we-agree-into-being": {
+   "t": "辩论：钱、婚姻、国界，是真实的东西吗？",
+   "f": "thinker-arena/debate-things-we-agree-into-being.json",
+   "q": [
+    "f35e3f80f2",
+    "2b97958594",
+    "5958fd7e17"
+   ]
+  },
+  "/thinker-arena/debate.html?d=ai-resurrect-dead": {
+   "t": "辩论：该不该用 AI「复活」逝去的亲人？",
+   "f": "thinker-arena/debate-ai-resurrect-dead.json",
+   "q": [
+    "c8428ebc34",
+    "a2f087f4b2",
+    "00fef35b59"
+   ]
+  },
+  "/meta-knowledge/growth-returns-day22.html": {
+   "t": "元知识详解：增长与收益结构 — Day 22",
+   "f": "meta-knowledge/growth-returns-day22.json",
+   "q": [
+    "21b146d490",
+    "c59b0058b8",
+    "d14241be59"
+   ]
+  },
+  "/sociology-anthropology/media-attention-day27.html": {
+   "t": "社会学与人类学 Day 27：媒介与注意力",
+   "f": "sociology-anthropology/media-attention-day27.json",
+   "q": [
+    "c84c8bc57f",
+    "0241e9c50d",
+    "8290193fa2"
+   ]
+  },
+  "/novel-deepread/green-house-novel79.html": {
+   "t": "绿房子 — 小说精读 No.79",
+   "f": "novel-deepread/green-house-novel79.json",
+   "q": [
+    "d6f7d410de",
+    "92a3e09e40",
+    "627db07fd4"
+   ]
+  },
+  "/super-individual/synthetic-data-day27.html": {
+   "t": "Day 27 · Synthetic Data & Self-Improvement — Super Individual",
+   "f": "super-individual/synthetic-data-day27.json",
+   "q": [
+    "dbee474f28",
+    "c2dc629f0d",
+    "c8d420ae27"
+   ]
+  },
+  "/thinker-arena/debate.html?d=ai-and-inequality": {
+   "t": "辩论：AI 创造的财富，会让社会更不平等吗？",
+   "f": "thinker-arena/debate-ai-and-inequality.json",
+   "q": [
+    "8d7ea2637f",
+    "4851f2faee",
+    "15fd3a302e"
+   ]
+  },
+  "/system-design/consensus-coordination-day46.html": {
+   "t": "Day 46 · 分布式共识与协调 (Consensus & Coordination) — System Design",
+   "f": "system-design/consensus-coordination-day46.json",
+   "q": [
+    "046a49251f",
+    "cfd3baf4bb",
+    "0b9c6fb4b9"
+   ]
+  },
+  "/physics/symmetry-breaking-order-day35.html": {
+   "t": "物理：对称性破缺与秩序 · Day 35",
+   "f": "physics/symmetry-breaking-order-day35.json",
+   "q": [
+    "68d2c20d5d",
+    "5a7ebf843e",
+    "066881f3c4"
+   ]
+  },
+  "/super-individual/ai-research-day21.html": {
+   "t": "Day 21 · AI for Research — Super Individual",
+   "f": "super-individual/ai-research-day21.json",
+   "q": [
+    "5255f6ec14",
+    "7b7341a52b",
+    "be5509062c"
+   ]
+  },
+  "/world-religions/mysticism-day22.html": {
+   "t": "世界宗教 Day 22：神秘主义的共与不共",
+   "f": "world-religions/mysticism-day22.json",
+   "q": [
+    "f1eeda82fd",
+    "cf8b8e8748",
+    "52acbe6da8"
+   ]
+  },
+  "/civics-geopolitics/monetary-finance-geopolitics-day26.html": {
+   "t": "政治·法律·地缘：货币与金融的地缘",
+   "f": "civics-geopolitics/monetary-finance-geopolitics-day26.json",
+   "q": [
+    "d6b8d1414f",
+    "dfe3e01151",
+    "f7bd6cf37b"
+   ]
   }
  },
  "aliases": {
