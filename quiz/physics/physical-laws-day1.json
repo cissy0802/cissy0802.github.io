@@ -1,0 +1,69 @@
+{
+ "page": "/physics/physical-laws-day1.html",
+ "title": "物理：物理定律是什么 · Day 1",
+ "page_en": "/physics/physical-laws-day1.en.html",
+ "title_en": "Physics: What Is a Physical Law · Day 1",
+ "src_hash": "10d1defee02b",
+ "questions": [
+  {
+   "id": "2b90147ebc",
+   "question": "在膨胀的宇宙里，宇宙学上的「总能量」并不是严格守恒量。按 Noether 定理，这该怎么理解？",
+   "options": [
+    "时空随时间变化，时间平移对称被打破，对应的守恒随之失效",
+    "宇宙膨胀打破了空间平移对称，所以能量不再严格守恒，需要修正",
+    "能量守恒只是经验规律，在宇宙尺度上尚未被观测验证",
+    "总能量其实守恒，只是暗能量让我们暂时测不准"
+   ],
+   "answer": 0,
+   "explanation": "Noether 定理把因果倒过来：能量守恒是因为物理定律不随时间改变。膨胀宇宙的尺度随时间涨大，时间平移对称失效，能量守恒便不再严格成立。空间平移对称对应的是动量守恒，不是能量守恒。",
+   "question_en": "In an expanding universe, the cosmological \"total energy\" isn't a strictly conserved quantity. How does Noether's theorem make sense of this?",
+   "options_en": [
+    "Spacetime itself changes over time, breaking time-translation symmetry, so the matching conservation law no longer holds",
+    "Expansion breaks spatial-translation symmetry, so energy is no longer conserved",
+    "Energy conservation is an empirical rule that hasn't yet been verified at cosmic scales",
+    "Total energy really is conserved; dark energy just keeps us from measuring it accurately"
+   ],
+   "explanation_en": "Noether reverses the usual story: energy is conserved because the laws don't change with time. In an expanding universe the scale grows with time, time-translation symmetry fails, and energy conservation no longer strictly holds. Spatial-translation symmetry corresponds to momentum, not energy."
+  },
+  {
+   "id": "15cb080f04",
+   "question": "牛顿力学已被相对论和量子力学超越，工程师却仍用它造桥、发火箭。用「有效理论」的视角，这说明什么？",
+   "options": [
+    "工程只求近似，科学上应尽量从最底层的方程算起才算真正严谨",
+    "每个尺度有够用的有效定律；牛顿在其尺度内有效，超出才失效",
+    "只要算力足够，用夸克方程算桥会比牛顿力学更可靠",
+    "牛顿力学其实没有错，相对论只是换了一套数学写法"
+   ],
+   "answer": 1,
+   "explanation": "有效理论把更微观的细节平均掉，只留该尺度的有效自由度和定律，所以不必先懂夸克就能把这一层算对。「错」的真正含义是超出尺度会失效，而没有哪条定律号称适用于所有尺度。坚持从最底层算起，恰恰否定了科学之所以可能的分层结构。",
+   "question_en": "Newtonian mechanics has been superseded by relativity and quantum theory, yet engineers still use it to build bridges and launch rockets. From the effective-theory viewpoint, what does this show?",
+   "options_en": [
+    "Engineering settles for approximation; rigorous science should always compute from the most fundamental equations",
+    "Each scale has its own adequate laws with finer details averaged out; Newton holds within its scale and fails only beyond it",
+    "Given enough computing power, calculating a bridge from quark equations would be more reliable than Newton",
+    "Newtonian mechanics was never wrong; relativity just rewrote it in different mathematics"
+   ],
+   "explanation_en": "An effective theory averages out finer detail, keeping only that scale's effective degrees of freedom and laws, so you can get one layer right without knowing quarks. Being \"wrong\" means failing beyond its scale; no law claims to hold at every scale. Insisting on computing from the bottom denies the layered structure that makes science possible at all."
+  },
+  {
+   "id": "8fc4562117",
+   "question": "假设物理学家终于找到了统一四种基本力的「万物理论」。按「还原论 vs 涌现」的区分，它能带来什么？",
+   "options": [
+    "给出最底层的字母表，但不会自动解出湍流、意识这类问题",
+    "证明还原论是错的，因为高层现象并非由基本粒子构成",
+    "能直接预测所有高层规律，涌现从此可以被彻底还原掉",
+    "物理学基本完成，剩下的高层现象只是计算量和算力的问题"
+   ],
+   "answer": 0,
+   "explanation": "还原论（万物由基本粒子构成）成立，但「构成论」（从粒子拼回并预测所有高层现象）常常失败。高层问题的答案在「很多」的组织方式里，不在基本粒子清单里。说它证伪还原论则搞反了：万物理论恰恰是还原论的胜利。",
+   "question_en": "Suppose physicists finally find a \"theory of everything\" unifying the four fundamental forces. Given the distinction between reductionism and emergence, what would it deliver?",
+   "options_en": [
+    "The bottom-level \"alphabet,\" but no automatic answers to turbulence, protein folding or consciousness",
+    "Proof that reductionism is wrong, since higher-level phenomena aren't made of fundamental particles",
+    "Direct prediction of every higher-level law, so emergence could finally be reduced away",
+    "Physics would be essentially finished, with higher-level phenomena reduced to computation"
+   ],
+   "explanation_en": "Reductionism (everything is made of fundamental particles) holds, but constructionism (rebuilding and predicting all higher phenomena from particles) often fails. Higher-level answers lie in how the many are organized, not in the particle list. Saying it disproves reductionism gets it backwards: a TOE would be reductionism's triumph."
+  }
+ ]
+}

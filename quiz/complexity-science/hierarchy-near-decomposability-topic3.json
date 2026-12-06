@@ -1,0 +1,69 @@
+{
+ "page": "/complexity-science/hierarchy-near-decomposability-topic3.html",
+ "title": "层级与近可分解性 — 能活下来的复杂，都是搭起来的 · 复杂性科学 T3",
+ "page_en": "/complexity-science/hierarchy-near-decomposability-topic3.en.html",
+ "title_en": "Hierarchy & Near-Decomposability — Survivable Complexity Is Assembled · Complexity Science T3",
+ "src_hash": "5f01a5bdc6e5",
+ "questions": [
+  {
+   "id": "4c07887766",
+   "question": "一个服务越来越难改，团队打算拆分，习惯按订单、用户、支付这些业务功能画边界。按近可分解性的思路，定边界前最该先做什么？",
+   "options": [
+    "翻版本历史，看哪些文件总被一起改，按共变更画边界",
+    "先定下要拆成几块，再按业务功能把代码平均切开",
+    "按组织图让每个团队各负责一块，边界随着团队划分走",
+    "把每个处理步骤拆成一个模块，读入、处理、输出各自独立"
+   ],
+   "answer": 0,
+   "explanation": "系统真正的接缝在耦合图上，常与按功能或组织图画的边界不重合。「总一起改」是强耦合的证据，边界要切在连累最少的弱耦合处。按处理步骤拆正是 Parnas 1972 年指出的错误做法，他主张按「哪些设计决定会一起改变」来拆。",
+   "question_en": "A service is getting hard to change and the team plans to split it, habitually drawing boundaries by business function: orders, users, payments. From a near-decomposability perspective, what should come first?",
+   "options_en": [
+    "Mine version history for files that keep changing in the same commits, and draw boundaries by co-change",
+    "Decide how many pieces you want, then cut the code evenly by business function",
+    "Follow the org chart so each team owns one piece and boundaries track teams",
+    "Make each processing step its own module, with input, processing and output independent"
+   ],
+   "explanation_en": "A system's real seams live in its coupling graph and often don't match boundaries drawn by function or org chart. Files that always change together are evidence of strong coupling; cut where changes ripple least. Splitting by processing steps is exactly what Parnas criticized in 1972; he argued for modularizing around design decisions likely to change together."
+  },
+  {
+   "id": "2dda769d0b",
+   "question": "有人把仓位分散到不同行业、地区和资产，认为它们平时各跌各的，风险已被隔开。用近可分解性的局限来看，最大的隐患是什么？",
+   "options": [
+    "不同资产之间本来就毫无联系，所以分散不会失效",
+    "好天气性质：危机中弱相关会一起变强，组合塌成一块",
+    "分散得越细越安全，问题只在于目前分得还不够多、不够散",
+    "平时的相关性统计样本太短，只要拉长历史数据就能解决"
+   ],
+   "answer": 1,
+   "explanation": "平时弱的跨模块连接在受压时可能一起加深，相关性在危机中趋近于 1，按平时接缝做的隔离恰在最需要时失效，所以仓位要按危机相关性来定。「切得越细越好」也被文章否定：模块化有接口成本，「近」字有分寸。",
+   "question_en": "An investor spreads positions across sectors, regions and asset classes, reasoning they normally move independently so risk is contained. In light of near-decomposability's limits, what is the biggest hidden danger?",
+   "options_en": [
+    "Different assets are fundamentally unconnected, so diversification can't fail",
+    "Near-decomposability is a fair-weather property: in a crisis weak correlations strengthen together and the portfolio collapses into one block",
+    "Finer diversification is always safer; the only problem is not splitting enough",
+    "Normal-time correlation samples are too short; longer history would fix it"
+   ],
+   "explanation_en": "Weak cross-module links can tighten together under stress, with correlations heading toward 1 in a crisis, so isolation planned on fair-weather seams fails exactly when needed. Size positions by crisis correlation. The idea that finer is always better is also rejected: modularity has interface costs and \"near\" implies a right grain."
+  },
+  {
+   "id": "1c92de8c87",
+   "question": "西蒙的钟表匠论证常被概括成「复杂系统必然分层」。按对这一论证边界的分析，更准确的说法是？",
+   "options": [
+    "分层是「可被逐步建造」的复杂所交的入场费",
+    "分层只是人类为方便理解而强加的描述，系统本身并无接缝",
+    "分层系统运行效率更高，所以在竞争中淘汰了非分层系统",
+    "分层是复杂系统在逻辑上必须具备的结构，没有任何例外"
+   ],
+   "answer": 0,
+   "explanation": "钟表匠论证只证明：靠逐步搭建且会被打断的过程，造得出来的复杂系统里分层占压倒多数。自旋玻璃等阻挫系统复杂却无干净接缝，说明「必然」被幸存者偏差撑大了。分层胜出的理由是稳定中间态让它搭得成，而不是运行效率更高。",
+   "question_en": "Simon's watchmaker argument is often summarized as \"complex systems are necessarily hierarchical.\" Given the limits of that argument, what is the more accurate claim?",
+   "options_en": [
+    "Hierarchy is the entry fee for complexity that can be built up step by step, not the definition of complexity",
+    "Hierarchy is just a description humans impose for convenience; systems have no real seams",
+    "Hierarchical systems run more efficiently, so they out-competed non-hierarchical ones",
+    "Hierarchy is a logically required structure of every complex system, without exception"
+   ],
+   "explanation_en": "The watchmaker argument only shows that among complex systems built by an interruptible stepwise process, hierarchical ones dominate overwhelmingly. Spin glasses and other frustrated systems are complex without clean seams, so \"necessarily\" is inflated by survivorship. Hierarchy wins because stable intermediates make it buildable, not because it runs more efficiently."
+  }
+ ]
+}

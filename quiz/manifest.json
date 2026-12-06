@@ -3962,6 +3962,132 @@
     "dfe3e01151",
     "f7bd6cf37b"
    ]
+  },
+  "/meta-knowledge/zombie-statistics-day66.html": {
+   "t": "元知识详解：僵尸统计 — Day 66",
+   "f": "meta-knowledge/zombie-statistics-day66.json",
+   "q": [
+    "4f51398920",
+    "50460cd074",
+    "b7a66cbbbd"
+   ]
+  },
+  "/deep-reading/masnavi-read121.html": {
+   "t": "《玛斯纳维》",
+   "f": "deep-reading/masnavi-read121.json",
+   "q": [
+    "3340e15323",
+    "c356f92ba0",
+    "09035446f8"
+   ]
+  },
+  "/civics-geopolitics/election-design-day15.html": {
+   "t": "政治·法律·地缘：选举的设计与操纵",
+   "f": "civics-geopolitics/election-design-day15.json",
+   "q": [
+    "026497cb6b",
+    "6dbf66ea3c",
+    "192c053164"
+   ]
+  },
+  "/philosophy/mind-body-day17.html": {
+   "t": "哲学经典详解：身心问题 · Day 17 — Philosophy",
+   "f": "philosophy/mind-body-day17.json",
+   "q": [
+    "690ff8e2f2",
+    "2d7dc632a9",
+    "5ff42363d4"
+   ]
+  },
+  "/complexity-science/hierarchy-near-decomposability-topic3.html": {
+   "t": "层级与近可分解性 — 能活下来的复杂，都是搭起来的 · 复杂性科学 T3",
+   "f": "complexity-science/hierarchy-near-decomposability-topic3.json",
+   "q": [
+    "4c07887766",
+    "2dda769d0b",
+    "1c92de8c87"
+   ]
+  },
+  "/podcast-deepread/ethan-evans-promotion-topic2.html": {
+   "t": "Ethan Evans 专题 · 晋升的机制",
+   "f": "podcast-deepread/ethan-evans-promotion-topic2.json",
+   "q": [
+    "cccbc2d969",
+    "d19a557fab",
+    "a51f42c8c8"
+   ]
+  },
+  "/physics/physical-laws-day1.html": {
+   "t": "物理：物理定律是什么 · Day 1",
+   "f": "physics/physical-laws-day1.json",
+   "q": [
+    "2b90147ebc",
+    "15cb080f04",
+    "8fc4562117"
+   ]
+  },
+  "/novel-deepread/trial-novel10.html": {
+   "t": "审判 — 小说精读 No.10",
+   "f": "novel-deepread/trial-novel10.json",
+   "q": [
+    "814c3e5b1e",
+    "b634c58b6e",
+    "ff07359f0b"
+   ]
+  },
+  "/book-recommendations/poetry-language-book53.html": {
+   "t": "Issue 53：诗的语言 — 同样是词，诗到底做了日常语言做不到的什么 | 好书推荐",
+   "f": "book-recommendations/poetry-language-book53.json",
+   "q": [
+    "c2c68d951e",
+    "cb8941b506",
+    "2e98f4fe37"
+   ]
+  },
+  "/leadership/public-nonprofit-leadership-day66.html": {
+   "t": "领导力 Day 66：公共与非营利领导",
+   "f": "leadership/public-nonprofit-leadership-day66.json",
+   "q": [
+    "c4f2023e75",
+    "a0cf1062a4",
+    "3c19b6fe47"
+   ]
+  },
+  "/book-recommendations/ancient-greece-echo-book19.html": {
+   "t": "Issue 19：古希腊的回响 — 两千年前的希腊人，为何仍在定义我们怎么活、怎么想 | 好书推荐",
+   "f": "book-recommendations/ancient-greece-echo-book19.json",
+   "q": [
+    "a2207175ee",
+    "11019f598d",
+    "ef902dadd6"
+   ]
+  },
+  "/mathematics/beauty-day1.html": {
+   "t": "数学之美 · Day 1 — Mathematics",
+   "f": "mathematics/beauty-day1.json",
+   "q": [
+    "3d6524e11a",
+    "fbcf72952e",
+    "02ccf67afd"
+   ]
+  },
+  "/deep-reading/leadership-self-deception-read959.html": {
+   "t": "《领导与自欺》",
+   "f": "deep-reading/leadership-self-deception-read959.json",
+   "q": [
+    "a309708f30",
+    "1d132e4b1f",
+    "09c40b1522"
+   ]
+  },
+  "/health-longevity/balance-proprioception-day51.html": {
+   "t": "健康长寿 Day 51 — 平衡与本体感觉",
+   "f": "health-longevity/balance-proprioception-day51.json",
+   "q": [
+    "7d4b0294e7",
+    "ee18f0f767",
+    "9fee37bcab"
+   ]
   }
  },
  "aliases": {

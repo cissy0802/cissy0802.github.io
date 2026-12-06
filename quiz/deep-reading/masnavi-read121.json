@@ -1,0 +1,69 @@
+{
+ "page": "/deep-reading/masnavi-read121.html",
+ "title": "《玛斯纳维》",
+ "page_en": "/deep-reading/masnavi-read121.en.html",
+ "title_en": "The Masnavi",
+ "src_hash": "2699ea45cdc1",
+ "questions": [
+  {
+   "id": "3340e15323",
+   "question": "鲁米版本的「黑屋里的大象」与常见的「盲人摸象」有一处关键不同。按他的版本，分歧该怎么化解？",
+   "options": [
+    "点一支蜡烛，提升看的层次直到看见整头大象",
+    "承认每人都只摸到一部分，所以各说各的都算对",
+    "让更多人去摸，把各自的局部拼成全貌",
+    "放下对一切观点的执取，不再争论大象像什么"
+   ],
+   "answer": 0,
+   "explanation": "鲁米的屋里是黑的，人并不瞎：缺的是光，不是手。每人摸到的都是真的，错在把局部的形式当整体的意义，解法是点亮蜡烛去看见整体，而不是「都对」的相对主义。放下对观点的执取是佛经版本的落点，和鲁米不同。",
+   "question_en": "Rumi's \"elephant in the dark\" differs in one key way from the familiar \"blind men and the elephant.\" In his version, how is the disagreement resolved?",
+   "options_en": [
+    "Light a candle: raise your level of seeing until you perceive the whole elephant",
+    "Accept that each person touched only one part, so every account is equally right",
+    "Have more people touch it and piece their parts together into the whole",
+    "Let go of clinging to any view and stop arguing about what the elephant is like"
+   ],
+   "explanation_en": "In Rumi's telling the room is dark; the people aren't blind. What's missing is light, not hands. Each touch is real; the error is mistaking a partial form for the whole meaning, and the cure is a candle that reveals the whole, not an everyone-is-right relativism. Letting go of views is where the Buddhist sutra lands, not Rumi."
+  },
+  {
+   "id": "c356f92ba0",
+   "question": "有人说：「我从来不贪权，给我权力我也不会滥用。」按鲁米「冻僵的龙」的比喻，该怎么看？",
+   "options": [
+    "他的自我已被长期修行彻底杀死，所以对权力没有欲望",
+    "也许只是还没条件；有了钱权名和观众，它会醒",
+    "真正危险的是苛责他人贪权，那才是自我的倒影",
+    "这正说明他的自我只是性格中较弱的一部分，不足为患"
+   ],
+   "answer": 1,
+   "explanation": "捕蛇人以为龙死了，带到巴格达晒了太阳，龙就醒了。你没机会贪就以为不贪，自我没有死，只是缺条件而冻住。「在别人身上看到的是自己的倒影」出自井中狮子的故事，讲的是投射，不是对这种自我评估的回答。",
+   "question_en": "Someone says, \"I've never craved power, and I wouldn't abuse it if I had it.\" Through Rumi's image of the frozen dragon, how should we read this?",
+   "options_en": [
+    "Spiritual practice has already killed his ego, so he has no desire for power",
+    "Maybe the conditions just haven't arisen; the ego is frozen and will wake with money, power, fame and an audience",
+    "The real danger is condemning others' lust for power, which is the ego's own reflection",
+    "It shows the ego is only a weak strand of his character and not much of a threat"
+   ],
+   "explanation_en": "The snake-catcher thought the dragon was dead; in the Baghdad sun it thawed and woke. Lacking a chance to be greedy, you think you aren't. The ego isn't dead, only frozen for want of conditions. Seeing yourself in others comes from the lion-at-the-well story about projection, not this kind of self-assessment."
+  },
+  {
+   "id": "09035446f8",
+   "question": "关于「摩西与牧羊人」（神责备摩西「你是来连接的，不是来割断的」），哪种理解最符合鲁米本人的立场？",
+   "options": [
+    "神看内心胜过言辞，但鲁米并不因此认为教法无所谓",
+    "摩西的神学是错的，牧羊人对神的具体想象反倒更接近真相",
+    "每个人都该用自己的方式信仰，经典和导师的作用可以放下",
+    "只要内心真诚就可以绕开教法，形式化的宗教规范本身就是障碍"
+   ],
+   "answer": 0,
+   "explanation": "牧羊人的话形式粗鄙、意义上是纯粹的爱，摩西形式正确却伤了人，所以神看内心和状态。但鲁米在第五卷序言里把教法比作照路的蜡烛，没有它无法上路；把这个故事读成「苏非可以不守教法」正是文中列出的误读。",
+   "question_en": "In the story of Moses and the shepherd (God rebukes Moses: \"You were sent to unite, not to sever\"), which reading best fits Rumi's own position?",
+   "options_en": [
+    "God looks at the heart over the words, but that doesn't make religious law and form irrelevant; Rumi goes deeper within the law",
+    "Moses' theology was wrong, and the shepherd's concrete picture of God was closer to the truth",
+    "Everyone should believe in their own way, so scripture and teachers can be set aside",
+    "As long as the heart is sincere one may bypass the law; formal religious norms are themselves the obstacle"
+   ],
+   "explanation_en": "The shepherd's words were crude in form but pure love in meaning; Moses was formally correct yet wounded him, so God looks at heart and state. But in the preface to Book Five Rumi calls the sharia a candle that lights the path, without which you can't set out. Reading the story as license to ignore the law is one of the misreadings the piece names."
+  }
+ ]
+}

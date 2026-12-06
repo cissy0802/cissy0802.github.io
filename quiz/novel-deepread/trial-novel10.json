@@ -1,0 +1,69 @@
+{
+ "page": "/novel-deepread/trial-novel10.html",
+ "title": "审判 — 小说精读 No.10",
+ "page_en": "/novel-deepread/trial-novel10.en.html",
+ "title_en": "The Trial — Novel Deep-Read No.10",
+ "src_hash": "4d1cdc6dcacc",
+ "questions": [
+  {
+   "id": "814c3e5b1e",
+   "question": "《审判》第一句：「有人一定诬告了约瑟夫·K，因为他没做什么坏事，一天早上却被捕了。」细读这个「因为」，会发现什么？",
+   "options": [
+    "推理是 K. 自己的；读者拿到的只是被告的自我判断",
+    "这句话是布罗德整理时补写的，并非卡夫卡原稿",
+    "叙述者在开篇就确认了 K. 的无辜，全书据此展开一场冤案",
+    "这是作者的反讽，暗示 K. 确实犯下了某个具体的罪行"
+   ],
+   "answer": 0,
+   "explanation": "这是自由间接引语：语法第三人称，逻辑是 K. 的。全书没有一句越过 K. 的意识，所以「无辜」唯一的证据出自被告之口。说作者在暗示一个具体罪行也不对：书里从不给罪名，罪名的缺席正是它全部力量的来源。",
+   "question_en": "The Trial opens: \"Someone must have slandered Josef K., for without having done anything wrong he was arrested one morning.\" What does a close look at that \"for\" reveal?",
+   "options_en": [
+    "The reasoning is K.'s own; readers get only the defendant's self-assessment",
+    "The sentence was added by Brod while editing and isn't in Kafka's manuscript",
+    "The narrator establishes K.'s innocence up front, and the novel unfolds as a miscarriage of justice",
+    "It's authorial irony hinting that K. really did commit some specific crime"
+   ],
+   "explanation_en": "It's free indirect discourse: third-person grammar, K.'s logic. The book never steps outside K.'s consciousness, so the only evidence of innocence comes from the accused himself. Nor does it hint at a specific crime: the charge is never named, and that absence is the source of the book's power."
+  },
+  {
+   "id": "b634c58b6e",
+   "question": "画家蒂托雷利给出三条出路：真正无罪、表面无罪、无限期拖延。谷物商布洛克走的是哪条，付出了什么？",
+   "options": [
+    "拒绝三条路，试图当众揭发并推翻法庭本身",
+    "表面无罪：靠法官签名担保获释，随后一次次被重新逮捕",
+    "无限期拖延：没被定罪，却把生意和尊严都耗进了案子",
+    "真正无罪：靠多请几位律师和讼棍，终于让案子撤销"
+   ],
+   "answer": 2,
+   "explanation": "布洛克五年做对了每一步：多请律师、学看脸色、搬进律师家随叫随到。他没有被定罪，只是不再是个人，被当众叫作「律师的狗」。拖延的账单是分期扣掉你的一生。想推翻法庭、一条路都不选的是 K. 本人，而真正无罪蒂托雷利一辈子没见过一例。",
+   "question_en": "The painter Titorelli lists three ways out: actual acquittal, apparent acquittal, and indefinite postponement. Which did the grain merchant Block take, and at what cost?",
+   "options_en": [
+    "He rejected all three and tried to expose and overthrow the court itself",
+    "Apparent acquittal: released on judges' signatures, then rearrested again and again",
+    "Indefinite postponement: five years without conviction, but his business, time and dignity all poured into the case",
+    "Actual acquittal: by hiring several more lawyers he finally got the case dropped"
+   ],
+   "explanation_en": "Block did every step \"right\": extra lawyers, reading officials' moods, moving into the lawyer's house on call. He was never convicted; he simply stopped being a person and was called \"the lawyer's dog.\" Postponement bills you your life in installments. Refusing all three to overthrow the court is K.'s own path, and Titorelli had never seen a single actual acquittal."
+  },
+  {
+   "id": "ff07359f0b",
+   "question": "神父说：「法庭对你无所求。你来，它接待你；你走，它放你走。」按对全书结构的分析，K. 走向毁灭的引信在哪里？",
+   "options": [
+    "他自己去应了第一个星期天那张没写时间门牌的传票",
+    "在初审时当众告了看守的状，从而激怒了整个法庭",
+    "辞退律师胡尔德，失去了唯一能维持关系的人",
+    "被捕那天早上看守的强制，从此他失去了行动和居住的自由"
+   ],
+   "answer": 0,
+   "explanation": "逮捕那天没有任何强制，他们通知完就走了。引信是第一个星期天：传票不写时间门牌、不派人押送，他完全可以不去，却为了把话说清楚而去了。小说把囚笼做成一间随时可以出去的房间，然后证明没有人会出去。",
+   "question_en": "The priest says: \"The court wants nothing from you. It receives you when you come and dismisses you when you go.\" Per the analysis of the novel's structure, where is the fuse of K.'s ruin?",
+   "options_en": [
+    "He chose to answer that first Sunday summons, which named no time or room",
+    "Publicly denouncing the guards at the first hearing, which provoked the whole court",
+    "Dismissing the lawyer Huld and losing the one man who could maintain connections",
+    "The guards' coercion on the morning of the arrest, after which he lost his freedom of movement"
+   ],
+   "explanation_en": "The arrest involved no coercion; they informed him and left. The fuse is the first Sunday: the summons named no time or door and sent no escort, so he could have stayed away, yet he went to set the record straight. The novel builds a cage as a room you can leave at any moment, then shows that no one leaves."
+  }
+ ]
+}

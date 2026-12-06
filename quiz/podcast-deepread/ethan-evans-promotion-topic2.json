@@ -1,0 +1,69 @@
+{
+ "page": "/podcast-deepread/ethan-evans-promotion-topic2.html",
+ "title": "Ethan Evans 专题 · 晋升的机制",
+ "page_en": "/podcast-deepread/ethan-evans-promotion-topic2.en.html",
+ "title_en": "Ethan Evans Series · How Promotion Works",
+ "src_hash": "d2ac11e519c2",
+ "questions": [
+  {
+   "id": "cccbc2d969",
+   "question": "Ethan Evans 的「魔法循环」（干好本职、问上司还能帮什么、把那件事干好、再问）的要害在哪里？",
+   "options": [
+    "持续超额完成本职，让绩效自己说话，不必依赖上司的态度",
+    "把关系翻个面：我做你需要的事，你负责让我得到回报",
+    "先争取更高头衔，再用新职位去承担更大的职责",
+    "绕过直属上司，直接向更高层展示自己的额外贡献"
+   ],
+   "answer": 1,
+   "explanation": "Evans 说循环的要害不在多干活，而在第二步主动问上司，他在 2025 年访谈里直说这是一笔交易：我超额付出，你确保我得到回报。他明确反对「只看表现」的晋升观，所以「让绩效自己说话」恰是他否定的想法。",
+   "question_en": "What is the crux of Ethan Evans's \"Magic Loop\" (do your job well, ask your manager what else you can help with, do that well, ask again)?",
+   "options_en": [
+    "Keep overdelivering on your core job so performance speaks for itself, without depending on your manager",
+    "It flips the manager relationship: I do what you need, and you make sure I get rewarded",
+    "Win a bigger title first, then use the new role to take on larger responsibilities",
+    "Bypass your direct manager and show your extra contributions straight to senior leadership"
+   ],
+   "explanation_en": "Evans says the loop isn't about working more but about step two, asking your manager; in a 2025 interview he called it a deal: I go above and beyond, you make sure there's a payoff. He explicitly rejects performance-only promotion, so letting results speak for themselves is the view he argues against."
+  },
+  {
+   "id": "d19a557fab",
+   "question": "在晋升评审会上，一位不认识候选人的 SVP 出面替他辩护，晋升随即通过。Evans 从中得出的结论是什么？",
+   "options": [
+    "级别越高的人说话越有分量，所以要尽早结交公司最高层",
+    "评审会更看重临场表现，材料写得好坏影响不大",
+    "无利害关系的声音被当作独立判断，这种证人可提前安排",
+    "经理的辩护往往不够有力，晋升最好由候选人自己陈述"
+   ],
+   "answer": 2,
+   "explanation": "这位 SVP 与候选人没有利害关系，他的话才被当作独立判断。Evans 认为这种独立声音可以事先安排：他升 VP 前，上司就请另一位 SVP 带了他一年。关键在于无利害关系带来的可信度，单靠级别高并不够。",
+   "question_en": "At a promotion review, an SVP who didn't know the candidate stepped in to argue for them, and the promotion went through. What lesson does Evans draw?",
+   "options_en": [
+    "The higher someone's rank, the more their words count, so befriend the most senior people",
+    "Review committees weigh live performance most; the written packet matters little",
+    "A voice with no stake is heard as independent judgment, and such witnesses can be lined up in advance",
+    "Managers' advocacy is usually weak, so candidates should present their own case"
+   ],
+   "explanation_en": "The SVP had no stake in the candidate, so his words counted as an independent judgment. Evans says such independent voices can be arranged ahead of time: before his own VP promotion, his manager had another SVP mentor him for a year. The weight comes from having no stake, not from rank alone."
+  },
+  {
+   "id": "a51f42c8c8",
+   "question": "Evans 的晋升建议从 2023 年的「耐心，这是几十年的游戏」变成 2026 年的「别做安静等待的人」。文中怎么解释这一转变？",
+   "options": [
+    "他发现耐心的人会被上司误认为能力不足、缺乏野心",
+    "他的价值观变了，开始认为头衔比长期发展和兴趣更重要",
+    "他早年的耐心建议被学员证明无效，于是彻底推翻",
+    "坑位供给变了：增长期能等，停滞期等的人会被排到后面"
+   ],
+   "answer": 3,
+   "explanation": "文中说变的不是他的价值观，而是坑位的供给。上司面对两个同样努力的人，会想安静的那个「下一轮再说」，明确要往上走的那个「不升可能就走了」。他也没有彻底推翻旧说法：2024 年那句「别为最快的下一次晋升做优化」仍和新的紧迫感并排放着。",
+   "question_en": "Evans's promotion advice shifted from 2023's \"be patient, it's a decades-long game\" to 2026's \"don't be the one quietly waiting.\" How is the shift explained?",
+   "options_en": [
+    "He found that managers mistake patient people for less capable ones",
+    "His values changed and he came to see titles as more important than long-term growth",
+    "Students proved his early patience advice useless, so he overturned it entirely",
+    "The supply of openings changed: in growth you can wait, but in stagnation quiet waiters get pushed back in line"
+   ],
+   "explanation_en": "The piece says what changed wasn't his values but the supply of slots. A manager with two equally hard workers thinks the quiet one can wait for next cycle while the one who has asked to move up might leave. Nor did he discard the old view: his 2024 line about not optimizing for the fastest next promotion still sits unreconciled beside the new urgency."
+  }
+ ]
+}

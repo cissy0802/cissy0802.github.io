@@ -1,0 +1,69 @@
+{
+ "page": "/deep-reading/leadership-self-deception-read959.html",
+ "title": "《领导与自欺》",
+ "page_en": "/deep-reading/leadership-self-deception-read959.en.html",
+ "title_en": "Leadership and Self-Deception",
+ "src_hash": "6f87d0415acf",
+ "questions": [
+  {
+   "id": "a309708f30",
+   "question": "夜里婴儿哭了，巴德第一个念头是该起来让妻子多睡会儿，却没起；接着他越想越觉得妻子在装睡、不体贴。按《领导与自欺》，这里的因果顺序是？",
+   "options": [
+    "因为没起来，他才需要妻子不体贴；那是事后造出的理由",
+    "因为他太累，疲劳让他暂时看错了妻子，休息后就会恢复",
+    "因为两人早有积怨，夜里只是让旧矛盾浮出水面",
+    "因为妻子平时就不体贴，所以他不愿起来，这份不满有事实依据"
+   ],
+   "answer": 0,
+   "explanation": "这是全书的发动机：不是因为对方不好我才不帮，而是因为我没帮，所以我需要对方不好。几分钟前妻子还是值得照顾的人，她什么都没做，变的是巴德。把不满归于「事实依据」正是盒子里的视角：放大别人的错、抬高自己的好。",
+   "question_en": "The baby cries at night; Bud's first thought is to get up so his wife can sleep, but he doesn't, and he increasingly sees her as faking sleep and inconsiderate. In Leadership and Self-Deception, what is the causal order here?",
+   "options_en": [
+    "Because he didn't get up, he needed her to be inconsiderate; her \"laziness\" is a justification manufactured afterward",
+    "Because he's exhausted, fatigue briefly distorted his view of her and rest will fix it",
+    "Because of long-standing grievances, the night simply brought old conflict to the surface",
+    "Because she's usually inconsiderate, he didn't want to get up, so his resentment is grounded in fact"
+   ],
+   "explanation_en": "This is the book's engine: I don't fail to help because the other is bad; having failed to help, I need them to be bad. Minutes earlier his wife was someone worth caring for; she did nothing, Bud changed. Treating the resentment as fact-based is the in-the-box view: inflating others' faults and one's own virtues."
+  },
+  {
+   "id": "1d132e4b1f",
+   "question": "一位经理认定团队有问题，去上了「积极倾听」课，回来开会频频点头、复述下属的话，下属却觉得他只是换了方式在忍他们。按《领导与自欺》，为什么没用？",
+   "options": [
+    "积极倾听本身是过时的技巧，应该改用更直接的反馈方式",
+    "下属对管理者的任何改变都本能地怀疑，需要更长时间建立信任",
+    "几乎任何行为都能在盒子里做；下属回应的是他怎么看人",
+    "他的倾听技巧还不熟练，多练一段时间、形成习惯后就会见效"
+   ],
+   "answer": 2,
+   "explanation": "书中反复强调，同一行为既可出自把对方当人，也可出自把对方当物件，对方感受到的是背后那种看法。大多数人不缺技能，缺的是看见别人是人，所以「学新技巧」被列为盒子里不管用的做法之一。归因于技巧不熟，恰是大部分管理培训默认的思路，也正是这本书挑战的对象。",
+   "question_en": "A manager convinced his team is the problem takes an \"active listening\" course, then nods and paraphrases in meetings, yet his reports feel he's just tolerating them in a new way. Per Leadership and Self-Deception, why doesn't it work?",
+   "options_en": [
+    "Active listening is an outdated technique; he should switch to more direct feedback",
+    "Reports instinctively distrust any change in a manager, so trust simply needs more time",
+    "Almost any behavior can be done from inside the box; people respond to how he sees them, not to which moves he makes",
+    "His listening technique isn't polished yet; more practice will make it work"
+   ],
+   "explanation_en": "The book stresses that the same behavior can come from seeing someone as a person or as an object, and people feel the latter. Most of us don't lack skills; we fail to see others as people, which is why \"learning new skills\" is listed among in-the-box fixes that don't work. Blaming unpolished technique is the default assumption of most management training, the very thing the book challenges."
+  },
+  {
+   "id": "09c40b1522",
+   "question": "你一再纠正孩子的某个行为，却总是不奏效。按《化解冲突》的「和平金字塔」，该从哪里找办法？",
+   "options": [
+    "请孩子更信任的人出面替你纠正，自己退到幕后",
+    "往下一层找：先倾听，再往下是关系，底座是自己心怀平和",
+    "停止一切纠正，只给支持和顺从，避免把孩子推远",
+    "加大纠正的力度并始终保持一致，让孩子明白底线不可动摇"
+   ],
+   "answer": 1,
+   "explanation": "金字塔从下到上是：走出盒子、与对方身边的人建立关系、与对方本人建立关系、倾听、教导、纠正。某一层出了问题，解法通常在它下面那一层，塔尖的时间应远少于塔底。停止一切纠正也不对：书中明确说盒子外依然可以坚定、问责，反对的是背后的视角。",
+   "question_en": "You keep correcting a child's behavior and it never works. Using the \"peace pyramid\" from The Anatomy of Peace, where should you look?",
+   "options_en": [
+    "Have someone the child trusts more do the correcting while you step back",
+    "One level down: correction fails when you haven't listened first; beneath listening is relationship, and the base is your own heart at peace",
+    "Stop correcting entirely and offer only support and compliance so you don't push the child away",
+    "Correct more firmly and consistently so the child knows the line won't move"
+   ],
+   "explanation_en": "From bottom to top: get out of the box, build relationships with those around them, build a relationship with them, listen and learn, teach and communicate, correct. When one level fails, the fix usually lies in the level below; time at the top should be far less than at the base. Dropping correction altogether is wrong too: the book says you can still be firm and hold people accountable outside the box; what it opposes is the underlying view."
+  }
+ ]
+}

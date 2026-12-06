@@ -1,0 +1,69 @@
+{
+ "page": "/meta-knowledge/zombie-statistics-day66.html",
+ "title": "元知识详解：僵尸统计 — Day 66",
+ "page_en": "/meta-knowledge/zombie-statistics-day66.en.html",
+ "title_en": "Meta-Knowledge: Zombie Statistics — Day 66",
+ "src_hash": "2293566db0b7",
+ "questions": [
+  {
+   "id": "4f51398920",
+   "question": "管理界常说「70% 的变革努力都会失败」。追到最接近的源头，这个数字最初是什么？",
+   "options": [
+    "咨询公司调研多家企业得出的统计，只是样本偏向大企业",
+    "一项大样本追踪研究的结论，后来因重复实验失败被撤回",
+    "作者明说是非科学估计，且说的是没达到戏剧性成果",
+    "作者确实写了 70% 会失败，只是没说明统计方法和样本"
+   ],
+   "answer": 2,
+   "explanation": "源头是 1993 年企业再造书中的一句自我设限：非科学估计，且说的是「没达到戏剧性成果」而非「失败」。转述中限定词被剥掉、口径被换、又被安上假出处。说它来自被撤回的研究，是给数字补了一个它从未有过的科学身世。",
+   "question_en": "Managers often repeat that \"70% of change efforts fail.\" Traced back to its closest source, what was this figure originally?",
+   "options_en": [
+    "A consulting firm's survey of many companies, merely skewed toward large firms",
+    "The finding of a large longitudinal study, later retracted after failed replications",
+    "An estimate its authors called unscientific, about falling short of dramatic results",
+    "The authors did write that 70% fail; they just didn't explain their method or sample"
+   ],
+   "explanation_en": "The source is a hedged line in a 1993 reengineering book: an unscientific guess, about failing to reach dramatic results rather than outright failure. Retelling stripped the hedges, swapped the definition, and attached fake citations. Calling it a retracted study invents a scientific pedigree the number never had."
+  },
+  {
+   "id": "50460cd074",
+   "question": "团队里流传着一个早被证伪、但很好讲的说法。想真正让大家放下它，哪种做法最可能奏效？",
+   "options": [
+    "在多个场合反复强调它是错的，直到大家记住",
+    "给出一个同样好讲、同样有用的替代说法去顶替它",
+    "把证伪它的研究原文发给大家，用一手证据说明它错了",
+    "不再提起它，避免重复反而加深印象"
+   ],
+   "answer": 1,
+   "explanation": "僵尸数字靠满足叙事需求而活，光宣布「这是错的」会留下一个故事空洞，人脑会把旧故事捡回来，加上持续影响效应，纠正后旧说法仍影响判断。摆出一手证据听起来最严谨，但辟谣本身是弱信号，杀不死一个仍然「有用」的说法。",
+   "question_en": "A catchy claim that was debunked long ago still circulates on your team. What is most likely to actually make people let go of it?",
+   "options_en": [
+    "Repeat in many settings that it's false until it sticks",
+    "Offer an equally catchy, equally useful replacement story to take its place",
+    "Send everyone the original debunking research so primary evidence shows it's wrong",
+    "Stop mentioning it so repetition doesn't reinforce it"
+   ],
+   "explanation_en": "Zombie numbers survive because they serve a narrative need. Merely declaring them false leaves a hole in the story, the mind picks the old one back up, and the continued influence effect keeps the corrected claim shaping judgment. Sharing primary evidence sounds most rigorous, but debunking is a weak signal that can't kill a claim that is still useful."
+  },
+  {
+   "id": "b7a66cbbbd",
+   "question": "一个说法被几百篇论文引用，已成领域共识。按「引用制造的权威」的分析，最该警惕什么？",
+   "options": [
+    "引用多的说法容易被同行审稿人放松审查",
+    "高引用论文往往发表较早，结论已被后来的新方法超越",
+    "共识一旦形成，反对的研究就难以发表",
+    "引用彼此支撑，真正含一手数据的只有寥寥几篇"
+   ],
+   "answer": 3,
+   "explanation": "引用次数和实际证据可以完全脱钩：偏倚、综述层层转述、引用不含该数据的文献，三条通道能让一个假设获得近乎公理的地位。2009 年那项引用网络研究中，242 篇论文里含支持性实验数据的只有极少数。「反对研究难发表」只触及偏倚一条，没抓住「权威来自转述密度」这个核心。",
+   "question_en": "A claim is cited by hundreds of papers and has become field consensus. Per the analysis of citation-manufactured authority, what should worry you most?",
+   "options_en": [
+    "Heavily cited claims get softer scrutiny from peer reviewers",
+    "Highly cited papers tend to be older and superseded by newer methods",
+    "Once consensus forms, contrary studies struggle to get published",
+    "The citations may prop each other up while only a handful contain primary supporting data"
+   ],
+   "explanation_en": "Citation counts can decouple entirely from evidence: selective citation, reviews citing reviews, and citing papers that lack the data can turn a hypothesis into near-axiom. In the 2009 citation-network study, only a few of 242 papers held supporting experimental data. Publication bias against contrary studies captures one channel but misses the core point: authority grows from the density of retelling."
+  }
+ ]
+}

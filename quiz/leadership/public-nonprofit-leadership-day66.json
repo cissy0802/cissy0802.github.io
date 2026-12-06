@@ -1,0 +1,69 @@
+{
+ "page": "/leadership/public-nonprofit-leadership-day66.html",
+ "title": "领导力 Day 66：公共与非营利领导",
+ "page_en": "/leadership/public-nonprofit-leadership-day66.en.html",
+ "title_en": "Leadership Day 66: Public & Nonprofit Leadership",
+ "src_hash": "084faad45b86",
+ "questions": [
+  {
+   "id": "c4f2023e75",
+   "question": "季度 review 上 VP 问平台团队的价值。按「活动、产出、结果」分层的思路，下面哪种汇报最站得住？",
+   "options": [
+    "部署耗时 22 分钟降到 6 分钟、发布频率翻倍，并配报安全检查覆盖率",
+    "去年处理 2000 个 ticket，可用性 99.95%，支撑 40 个业务团队的日常交付",
+    "公司今年业务增长 20%，平台是其中的核心驱动力",
+    "内部满意度调查显示 92% 的用户对平台表示满意"
+   ],
+   "answer": 0,
+   "explanation": "守住产出与结果两层，并主动配一个制衡指标防止靠砍安全检查刷耗时。ticket 数和可用性是活动量，ticket 越多甚至可能说明自助文档越差。满意度是感受不是结果；把业务增长揽为己功则会被业务线指为抢功。",
+   "question_en": "At a quarterly review a VP asks what the platform team is worth. Using the activities/outputs/outcomes layering, which report holds up best?",
+   "options_en": [
+    "Deploy time for 40 teams fell from 22 to 6 minutes and release frequency doubled, reported alongside security-check coverage",
+    "We handled 2,000 tickets last year at 99.95% availability, supporting 40 business teams",
+    "Company revenue grew 20% this year, with the platform as a core driver",
+    "An internal survey shows 92% of users are satisfied with the platform"
+   ],
+   "explanation_en": "Stick to the output and outcome layers, and volunteer a counterweight metric so deploy time can't be gamed by cutting security checks. Tickets and uptime are activity; more tickets may even signal worse self-serve docs. Satisfaction is sentiment, not outcome, and claiming company growth invites charges of stealing credit."
+  },
+  {
+   "id": "a0cf1062a4",
+   "question": "关键里程碑前，你要动员已经超载的团队再多投入两周。按「使命不能拿来买加班」的原则，哪一条最关键？",
+   "options": [
+    "承诺上线后安排补休，并免除第一周的 oncall",
+    "明确说「我不行」一句就够，不需要理由，也不影响任何评价",
+    "自己带头加班最多，用以身作则代替要求",
+    "把使命讲透，让每个人理解这是公司未来两年的地基"
+   ],
+   "answer": 1,
+   "explanation": "可核查的对价（砍 scope、补休、写进 perf）都有必要，但文章说没有无成本的退出，前面这些都只是包装。只讲使命恰是常见错误：用使命兑换无偿劳动，并把不愿参与的人自动变成不够忠诚的人。",
+   "question_en": "Before a key milestone you need an already overloaded team to push for two more weeks. Under the principle that mission can't buy overtime, what matters most?",
+   "options_en": [
+    "Promise comp time after launch and no on-call in the first week",
+    "Saying \"I can't\" is enough, with no reason needed and no effect on any evaluation",
+    "Lead by example by putting in the most overtime yourself",
+    "Explain the mission fully so everyone sees this is the company's foundation for two years"
+   ],
+   "explanation_en": "Verifiable trade-offs (cut scope, time off, credit in perf) are all needed, but without a costless exit the piece says they're just packaging. Leaning on the mission alone is the classic mistake: trading mission for unpaid work and quietly branding anyone who opts out as disloyal."
+  },
+  {
+   "id": "3c19b6fe47",
+   "question": "平台团队本季度只有 6 个工程师季度，VP、两条业务线和安全部门的诉求合计要 11 个，而你对谁都没有拍板权。按立法式领导，该怎么做？",
+   "options": [
+    "把容量和诉求写进同一份文档公开排序，要改须说出让出哪项",
+    "把冲突上交给 VP，请名义上的老板直接拍板定优先级",
+    "按比例平均分配容量，让每一方都拿到一部分，以示公平",
+    "分别私下沟通，对每一方都给出尽量让对方满意的承诺，避免当面冲突"
+   ],
+   "answer": 0,
+   "explanation": "分头安抚的结果是三周后四方都觉得被骗，尽管你没说一句谎。没有职权时，把「加」的请求强制转成「换」的请求，是唯一守得住的边界。指望名义老板拍板忽略了这类位置的前提：没有任何人有足够结构性权力独自决定。",
+   "question_en": "Your platform team has 6 engineer-quarters this quarter; requests from a VP, two business lines and security total 11, and you have no authority over any of them. Under legislative leadership, what should you do?",
+   "options_en": [
+    "Put capacity and every request in one shared document with a ranked proposal; anyone who wants a change must name what they'll give up",
+    "Escalate to the VP and have the nominal boss set priorities directly",
+    "Split capacity proportionally so every party gets something, as a show of fairness",
+    "Talk to each party privately and make each the most satisfying promise you can, avoiding open conflict"
+   ],
+   "explanation_en": "Placating each side privately ends with all four feeling deceived three weeks later, though you never lied. Without authority, forcing \"add\" requests into \"swap\" requests is the one boundary you can hold. Counting on the nominal boss ignores the premise: nobody has enough structural power to decide alone."
+  }
+ ]
+}

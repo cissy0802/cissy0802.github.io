@@ -1,0 +1,69 @@
+{
+ "page": "/civics-geopolitics/election-design-day15.html",
+ "title": "政治·法律·地缘：选举的设计与操纵",
+ "page_en": "/civics-geopolitics/election-design-day15.en.html",
+ "title_en": "Civics · Law · Geopolitics: The Design and Manipulation of Elections",
+ "src_hash": "fb6f0d9f21d6",
+ "questions": [
+  {
+   "id": "026497cb6b",
+   "question": "某国实行单一选区制，一方拿到全国多数选票，却只拿到少数席位。按选举机制分析，最恰当的判断是？",
+   "options": [
+    "票数与席位明显对不上，说明计票或汇总环节很可能存在舞弊",
+    "这是比例代表制特有的失真，单一选区制下不会出现",
+    "可能是选区划分与赢者通吃规则的正常产物，不等于点错票",
+    "只要选区形状足够紧凑，这种结果就不可能发生"
+   ],
+   "answer": 2,
+   "explanation": "单一选区制下重要的是在多少个区赢，而不是赢多少票；「打包」与「打散」能让多数选票变成少数席位。票多席少是规则的产物，不等于点错票。把它当舞弊，是把制度设计问题误当技术问题。比例代表制恰恰是议席最贴近得票的制度。",
+   "question_en": "A country uses single-member districts. One side wins a nationwide majority of votes but only a minority of seats. What is the most appropriate judgment?",
+   "options_en": [
+    "Votes and seats clearly don't match, so the counting or tallying was likely rigged",
+    "This distortion is unique to proportional representation and can't happen with single-member districts",
+    "It can be a normal product of district lines and winner-take-all rules, not a miscount",
+    "As long as districts are compact enough, this outcome is impossible"
+   ],
+   "explanation_en": "Under single-member districts what matters is how many districts you win, not how many votes; packing and cracking can turn a vote majority into a seat minority. That's the rules at work, not miscounting. Calling it fraud mistakes a design question for a technical one. Proportional representation is precisely the system where seats track votes most closely."
+  },
+  {
+   "id": "6dbf66ea3c",
+   "question": "一项政策民调支持率很高，有评论者因此称它「民粹」。按政治学的分析性定义，判断它是否民粹该看什么？",
+   "options": [
+    "是否用「纯洁人民对腐败精英」的二分叙事来动员",
+    "推动者是否来自体制之外",
+    "它属于左翼的经济议题，还是右翼的文化与移民议题",
+    "政策是否迎合了大多数人的短期利益而忽视长期后果"
+   ],
+   "answer": 0,
+   "explanation": "民粹是一种「稀薄的意识形态」，判据是「纯洁人民 vs 腐败精英」的二分叙事，而不是是否讨喜：受欢迎不等于民粹。因为稀薄，它可左可右，所以看左右也判断不了。",
+   "question_en": "A policy polls very well, and a commentator calls it \"populist\" for that reason. Under political science's analytic definition, what should decide whether it's populist?",
+   "options_en": [
+    "Whether it mobilizes through a \"pure people\" versus \"corrupt elite\" framing",
+    "Whether its backers come from outside the establishment",
+    "Whether it's a left-wing economic issue or a right-wing cultural and immigration issue",
+    "Whether it panders to most people's short-term interests at the expense of the long run"
+   ],
+   "explanation_en": "Populism is a \"thin ideology\" defined by the pure-people-versus-corrupt-elite frame, not by popularity: being popular isn't being populist. Being thin, it attaches to left or right, so the ideological side can't settle the question."
+  },
+  {
+   "id": "192c053164",
+   "question": "现行选举制度明显让议席与得票失真，改革却几乎总是难以推动。最根本的原因是什么？",
+   "options": [
+    "新制度的计票技术太复杂，行政上难以落地",
+    "阿罗不可能定理表明没有更好的制度，改了也是白改",
+    "现行规则的受益者恰恰握有修改规则的权力，形成自我锁定",
+    "选民普遍更看重稳定，不愿承受改制带来的不确定性"
+   ],
+   "answer": 2,
+   "explanation": "靠简单多数制上台的大党没有动力改成会削弱自己的比例制，握有划界权的一方也不愿交出去，所以改革常要靠外部压力或独立机构。阿罗定理说的是没有满足所有公平条件的完美规则，不是说现有制度无法改进。",
+   "question_en": "An electoral system clearly distorts the link between votes and seats, yet reform almost never gets through. What is the most fundamental reason?",
+   "options_en": [
+    "A new system's counting methods are too complex to implement administratively",
+    "Arrow's impossibility theorem shows no better system exists, so change is pointless",
+    "Those who benefit from the current rules are exactly the ones with power to change them, a self-locking loop",
+    "Voters generally prize stability and won't accept the uncertainty of reform"
+   ],
+   "explanation_en": "Big parties that won under first-past-the-post have no incentive to adopt PR that would weaken them, and whoever draws the lines won't give that power away, so reform usually needs outside pressure or independent bodies. Arrow's theorem says no rule satisfies every fairness condition, not that current systems can't be improved."
+  }
+ ]
+}

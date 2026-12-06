@@ -1,0 +1,69 @@
+{
+ "page": "/book-recommendations/ancient-greece-echo-book19.html",
+ "title": "Issue 19：古希腊的回响 — 两千年前的希腊人，为何仍在定义我们怎么活、怎么想 | 好书推荐",
+ "page_en": "/book-recommendations/ancient-greece-echo-book19.en.html",
+ "title_en": "Issue 19: The Echo of Ancient Greece — Why People From 2,000 Years Ago Still Define How We Live and Think | Book Recommendations",
+ "src_hash": "05f48865d21a",
+ "questions": [
+  {
+   "id": "a2207175ee",
+   "question": "按阿多的解读，古代各哲学派别的学说常常互相矛盾，却不太妨碍它们都「管用」。为什么？",
+   "options": [
+    "各派的矛盾只是表面措辞，深层的形而上学体系其实一致",
+    "各派面向不同阶层的听众，彼此并不真正竞争",
+    "关键在能否帮人活得更自由，理论只是练习的脚手架",
+    "古人缺乏严格的形式逻辑，对理论之间的矛盾并不敏感"
+   ],
+   "answer": 2,
+   "explanation": "阿多认为古代哲学首先是改造自身的精神修炼，标准是疗效，不是逻辑自洽，命题是为默想死亡、俯瞰视角、每晚自省这类练习服务的。说深层体系其实一致恰恰相反：文中指出阿多对体系性的形而上学论证重视不足，甚至把各派的真实分歧压平了。",
+   "question_en": "On Hadot's reading, ancient philosophical schools often contradicted one another, yet that hardly kept them from \"working.\" Why?",
+   "options_en": [
+    "The contradictions were only surface wording; their deeper metaphysical systems actually agreed",
+    "Each school addressed a different social class, so they never truly competed",
+    "What mattered was not whether propositions were true but whether they helped one live more freely; theory was scaffolding for spiritual exercises",
+    "The ancients lacked rigorous formal logic and were insensitive to theoretical contradiction"
+   ],
+   "explanation_en": "For Hadot, ancient philosophy was above all a practice of self-transformation judged by its therapeutic effect, not logical coherence; doctrines served exercises like meditating on death, the view from above, and nightly self-examination. Claiming their deep systems agreed gets it backwards: the piece notes Hadot underweights systematic metaphysics and even flattens real disagreements."
+  },
+  {
+   "id": "11019f598d",
+   "question": "在柏拉图洞穴隐喻所包含的教育观里，教育是什么？",
+   "options": [
+    "帮人更准确地解释和预测墙上的影子",
+    "让灵魂转身朝向光，而非往里灌知识",
+    "把正确的知识系统地灌输给尚无知识的头脑",
+    "让已看见真相的人回到洞中，直接替众人做出判断"
+   ],
+   "answer": 1,
+   "explanation": "第七卷明说教育并非把知识灌进空灵魂、仿佛给盲眼注入视力，而是让灵魂「转身」。更准确地预测影子仍停留在洞里，只是更熟练的囚徒。哲学王的话题与回洞相关，但那讲的是统治与知识分子的困境，不是教育的定义。",
+   "question_en": "In the view of education contained in Plato's allegory of the cave, what is education?",
+   "options_en": [
+    "Helping people interpret and predict the shadows on the wall more accurately",
+    "Turning the soul around toward the light, not pouring knowledge into an empty soul",
+    "Systematically instilling correct knowledge into minds that lack it",
+    "Having those who have seen the truth return to the cave and judge on everyone's behalf"
+   ],
+   "explanation_en": "Book VII says education isn't putting knowledge into an empty soul, like putting sight into blind eyes, but turning the soul around. Predicting shadows better still leaves you in the cave, just a more skilled prisoner. The philosopher-king theme connects to the return, but it concerns rule and the intellectual's predicament, not the definition of education."
+  },
+  {
+   "id": "ef902dadd6",
+   "question": "伊迪丝·汉密尔顿在《希腊精神》里怎么看希腊悲剧？",
+   "options": [
+    "悲剧源于希腊人面对命运无能为力时的深刻悲观与绝望",
+    "悲剧需要一个相信人有尊严、痛苦有意义的民族",
+    "悲剧主要是宗教仪式，用来替城邦集体净化恐惧",
+    "悲剧反映了奴隶制社会底层的苦难，是被压迫者的声音"
+   ],
+   "answer": 1,
+   "explanation": "汉密尔顿认为对生命冷漠的民族不会为生命的痛苦如此动容，所以悲剧是高度文明的产物，是希腊人直视苦难却不退场的证明。把悲剧归于对命运的悲观，正是她要反驳的流行看法。",
+   "question_en": "How does Edith Hamilton view Greek tragedy in The Greek Way?",
+   "options_en": [
+    "Tragedy grew out of the Greeks' profound pessimism about helplessness before fate",
+    "Tragedy isn't pessimism; it takes a people who believe in human dignity and meaningful suffering to write it",
+    "Tragedy was mainly a religious rite for purging the city's collective fear",
+    "Tragedy reflected the suffering of a slave society's lowest ranks, the voice of the oppressed"
+   ],
+   "explanation_en": "Hamilton argues a people indifferent to life wouldn't be so moved by its pain, so tragedy is a product of high civilization, proof that the Greeks faced suffering without leaving the stage. Attributing tragedy to pessimism about fate is exactly the common view she rejects."
+  }
+ ]
+}

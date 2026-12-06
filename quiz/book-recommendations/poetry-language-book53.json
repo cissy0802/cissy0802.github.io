@@ -1,0 +1,69 @@
+{
+ "page": "/book-recommendations/poetry-language-book53.html",
+ "title": "Issue 53：诗的语言 — 同样是词，诗到底做了日常语言做不到的什么 | 好书推荐",
+ "page_en": "/book-recommendations/poetry-language-book53.en.html",
+ "title_en": "Issue 53: The Language of Poetry — What Poems Do That Everyday Words Cannot | Book Recommendations",
+ "src_hash": "99e200bd833b",
+ "questions": [
+  {
+   "id": "c2c68d951e",
+   "question": "里尔克第九哀歌说：「也许我们在此只为说出：房屋，桥，喷泉，门，罐，果树，窗。」在他的思路里，这句话的意思是？",
+   "options": [
+    "语言触不到存在本身，诗人只能罗列事物以示沉默",
+    "诗应放下天使与存在这些玄思，回到日常物件本身的朴素之美",
+    "人的天职是用语言把易逝的可见之物说进内心，转化为不朽",
+    "通过平等罗列万物，让语言演出一种没有高下的民主"
+   ],
+   "answer": 2,
+   "explanation": "这就是里尔克的「转化」：把外在转化为内在、可见转化为不可见，为易逝者找到词，就是把世界从消逝里救出来一次。平等罗列以演出民主是惠特曼「目录」手法的用意；为平凡之物写颂歌则是聂鲁达的方向。",
+   "question_en": "Rilke's Ninth Elegy says: \"Perhaps we are here in order to say: house, bridge, fountain, gate, jug, fruit tree, window.\" In his thinking, what does this mean?",
+   "options_en": [
+    "Language can't reach Being itself, so the poet can only list things as a kind of silence",
+    "Poetry should drop angels and Being and return to the plain beauty of everyday objects",
+    "Our task is to say perishable visible things into our inner life, transforming them into something lasting",
+    "Listing all things as equals lets language enact a democracy without rank"
+   ],
+   "explanation_en": "This is Rilke's Verwandlung: turning outer into inner, visible into invisible; finding words for transient things rescues the world from vanishing once more. Listing things as equals to enact democracy is the point of Whitman's catalogs; odes to humble things are Neruda's direction."
+  },
+  {
+   "id": "cb8941b506",
+   "question": "聂鲁达在《元素颂》里用庄严的颂歌语调写洋葱、番茄、袜子。这么做的用意是什么？",
+   "options": [
+    "用史诗腔调写琐物制造反差，以此嘲讽传统颂歌的浮夸",
+    "让平凡物件充当象征，借它们暗指更高的精神存在",
+    "为卑微之物找到配得上的词，本身就是爱",
+    "日常事物不受语言隔阂影响，诗因此更易被译介到世界"
+   ],
+   "answer": 2,
+   "explanation": "聂鲁达是真诚的，不是降格的玩笑：他认为为一颗番茄找到准确而深情的词，就是爱与尊重的行动，这也和他「语言不该是精英私产」的信念一致。把物件当象征去暗指更高存在，更接近里尔克的路子。",
+   "question_en": "In his Elemental Odes, Neruda addresses onions, tomatoes and socks in a solemn odic tone. What is he after?",
+   "options_en": [
+    "Creating contrast by using epic tone for trivia, to mock the pomposity of traditional odes",
+    "Making ordinary objects stand as symbols that point to a higher spiritual reality",
+    "Finding worthy words for humble things is itself an act of love",
+    "Everyday objects cross language barriers, so the poems translate more easily worldwide"
+   ],
+   "explanation_en": "Neruda is sincere, not joking: finding exact, tender words for a tomato is an act of love and respect, in line with his belief that language shouldn't be an elite possession. Using objects as symbols of a higher reality is closer to Rilke's way."
+  },
+  {
+   "id": "2e98f4fe37",
+   "question": "惠特曼砸碎格律求自由，杜甫拥抱最严的格律求精确。面对一个创作或工程问题，该怎么在两者间取舍？",
+   "options": [
+    "两种路径效果相当，取决于个人性格与风格偏好",
+    "约束总能逼出更高质量，所以任何阶段都应优先给自己设硬框",
+    "看阶段：探索时用解放，收敛打磨时用约束",
+    "自由更有利于原创，约束只适合模仿和练基本功"
+   ],
+   "answer": 2,
+   "explanation": "两者都对，关键看阶段：「我现在是在找山，还是在爬山？」危险在于用反了：该收敛时还在无限发散，出不了活；该探索时就自缚手脚，只能做局部最优。说约束任何时候都更好，忽略了探索期需要的解放。",
+   "question_en": "Whitman shattered meter for freedom; Du Fu embraced the strictest forms for precision. Facing a creative or engineering problem, how should you choose between them?",
+   "options_en": [
+    "Both work about equally well, so it comes down to personality and taste",
+    "Constraint always yields higher quality, so impose hard limits at every stage",
+    "By phase: liberation when exploring and breaking frames, constraint when converging and polishing to the limit",
+    "Freedom favors originality; constraint suits only imitation and drilling basics"
+   ],
+   "explanation_en": "Both are right; it depends on the phase: \"Am I looking for the mountain, or climbing it?\" The danger is using them backwards: endless divergence when you should converge, or tying your hands while still exploring. Saying constraint is always better ignores what exploration needs."
+  }
+ ]
+}

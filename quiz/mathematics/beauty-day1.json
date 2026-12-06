@@ -1,0 +1,69 @@
+{
+ "page": "/mathematics/beauty-day1.html",
+ "title": "数学之美 · Day 1 — Mathematics",
+ "page_en": "/mathematics/beauty-day1.en.html",
+ "title_en": "The Beauty of Mathematics · Day 1 — Mathematics",
+ "src_hash": "35508bb8ded1",
+ "questions": [
+  {
+   "id": "3d6524e11a",
+   "question": "为什么说 e^{iπ}+1=0 不是一个「巧合的算式」？",
+   "options": [
+    "沿虚轴「增长」就是转向，复指数即旋转，转半圈到 -1",
+    "五个来自不同分支的常数偶然在一行相遇，正因无法解释才显得深刻",
+    "这是欧拉为统一记号而人为定义的等式，本身不需要推导",
+    "π 与 e 都是无理数，它们的组合在数值上恰好抵消为整数"
+   ],
+   "answer": 0,
+   "explanation": "直觉版把指数想成连续复利，方向换成虚轴后不是变大而是画圆，所以 e^{iπ}=-1 是「指数 = 旋转」结构的必然推论。五个常数相遇确实是它好看的地方，但按 Hardy 的标准，理解之后它不再是奇迹，而是不可避免。",
+   "question_en": "Why is e^{iπ}+1=0 said not to be a \"coincidental equation\"?",
+   "options_en": [
+    "\"Growing\" along the imaginary axis means turning at every instant, so the complex exponential is rotation on the unit circle and a half-turn lands exactly on −1",
+    "Five constants from separate branches happen to meet in one line, and it's profound precisely because it can't be explained",
+    "Euler defined it by convention to unify notation, so it needs no derivation",
+    "π and e are both irrational, and their combination numerically cancels out to an integer"
+   ],
+   "explanation_en": "The intuition treats the exponential as continuous compounding; point the growth along the imaginary axis and you circle instead of grow, so e^{iπ}=−1 follows necessarily from \"exponential = rotation.\" The meeting of five constants is part of its charm, but by Hardy's standard, once understood it stops being a miracle and becomes inevitable."
+  },
+  {
+   "id": "fbcf72952e",
+   "question": "向日葵的种子排列里出现黄金比例 φ。真正的原因是什么？",
+   "options": [
+    "φ 是自然界唯一的自相似比例，一切生长都必然遵循它",
+    "φ 最难用分数逼近，按黄金角放种子最不易对齐成辐条",
+    "φ 的比例在视觉上最和谐，花序越接近它就越能吸引传粉昆虫",
+    "换成 √2 等任何无理数效果都一样，φ 只是最早被注意到"
+   ],
+   "answer": 1,
+   "explanation": "φ 的连分数全是 1，是收敛最慢、最难用分数逼近的数，所以按 360°/φ² 旋转放种子最不会对齐成辐条。不是植物「喜欢美」：φ 让人觉得最美的说法，文章明确归为缺乏证据的神话。",
+   "question_en": "The golden ratio φ shows up in how sunflower seeds are arranged. What's the real reason?",
+   "options_en": [
+    "φ is nature's only self-similar ratio, so all growth must follow it",
+    "φ is the irrational number hardest to approximate by fractions, so seeds placed at the golden angle least line up into sparse spokes and pack most evenly",
+    "φ is the most visually harmonious proportion, and flower heads closer to it attract more pollinators",
+    "Any irrational such as √2 would work just as well; φ was simply noticed first"
+   ],
+   "explanation_en": "φ's continued fraction is all 1s, converging most slowly, so rotating each seed by 360°/φ² least lines up into spokes. It isn't that plants \"like beauty\": the piece files φ-as-most-beautiful under myths without good evidence."
+  },
+  {
+   "id": "02ccf67afd",
+   "question": "四色定理 1976 年的原始证明靠计算机检查了上千种情况。许多数学家对它不满意，主要原因是什么？",
+   "options": [
+    "计算机可能出错，所以这个结论至今仍不被数学界认为可靠",
+    "它依赖一个尚未被证明的猜想，因此不算完整证明",
+    "它对，但只穷举排除反例，没解释为何四色就够",
+    "它太短太取巧，跳过了必要的严谨步骤"
+   ],
+   "answer": 2,
+   "explanation": "在数学家眼里证明是解释：美的证明给你洞见（为什么必须如此），丑的证明只给你确信（每一步查不出错）。四色定理的原始证明是正确的，问题不在可靠性，而在它没有回答「为什么」。",
+   "question_en": "The original 1976 proof of the four color theorem had a computer check over a thousand cases. Why were many mathematicians dissatisfied with it?",
+   "options_en": [
+    "Computers can err, so the result remains unreliable to this day",
+    "It relies on an unproven conjecture, so it isn't a complete proof",
+    "It's correct, but it only shows by exhaustion that no counterexample exists, without explaining why four colors suffice",
+    "It is too short and slick, skipping necessary steps of rigor"
+   ],
+   "explanation_en": "To mathematicians a proof is an explanation: a beautiful one gives insight into why it must be so, an ugly one only certainty that no step is wrong. The original four color proof is correct; the complaint isn't reliability but that it never answers \"why.\""
+  }
+ ]
+}

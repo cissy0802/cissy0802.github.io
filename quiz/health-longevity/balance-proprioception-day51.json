@@ -1,0 +1,69 @@
+{
+ "page": "/health-longevity/balance-proprioception-day51.html",
+ "title": "健康长寿 Day 51 — 平衡与本体感觉",
+ "page_en": "/health-longevity/balance-proprioception-day51.en.html",
+ "title_en": "Health & Longevity Day 51 — Balance & Proprioception",
+ "src_hash": "f153ce669d2f",
+ "questions": [
+  {
+   "id": "7d4b0294e7",
+   "question": "有人说：「我每天走一万步，平衡能力自然就练出来了。」按平衡训练的原理，这个说法的问题在哪？",
+   "options": [
+    "走路几乎不挑战平衡；要推到站不太稳的边缘才会适应",
+    "走路确实有效，只是一万步还不够，需要更大的每日累计步数",
+    "走路练的是力量而非平衡，所以应改做力量训练替代",
+    "平衡主要是天生的，走路和专门训练都只能维持现状"
+   ],
+   "answer": 0,
+   "explanation": "平衡训练遵循渐进超负荷：停留在轻松动作不产生适应，只有接近失衡的高挑战训练才有效，所以要靠缩小支撑面、闭眼、不稳定平面、叠加认知任务来加难度。「平衡天生、练不了」也是文中点名的误区，平衡通路具高度可塑性，任何年龄训练都有效。",
+   "question_en": "Someone says, \"I walk 10,000 steps a day, so my balance will take care of itself.\" Based on how balance training works, what's wrong with this?",
+   "options_en": [
+    "Walking is automatic and barely challenges the balance system; the nervous system adapts only when pushed to the edge of losing balance",
+    "Walking does work; 10,000 steps just isn't enough and the total needs to be higher",
+    "Walking trains strength rather than balance, so strength training should replace it",
+    "Balance is mostly innate, so walking and dedicated training can only maintain it"
+   ],
+   "explanation_en": "Balance training follows progressive overload: easy movements produce no adaptation, only near-imbalance challenge does, so you add difficulty by narrowing the base, closing the eyes, using unstable surfaces and adding cognitive tasks. \"Balance is innate and can't be trained\" is another myth the piece names; balance pathways are highly plastic and training works at any age."
+  },
+  {
+   "id": "ee18f0f767",
+   "question": "一位老人睁眼单腿站能稳稳撑过 30 秒，却仍在边走边打电话时摔倒。按文中的机制，最好的解释是？",
+   "options": [
+    "说明他的静态平衡测试不准确，实际平衡能力比测出来的差很多",
+    "说明他视力下降，在动态中无法依靠视觉维持平衡",
+    "跌倒取决于分心时的步态和被绊后的快速保护步",
+    "说明他下肢力量不足，力量是跌倒的唯一决定因素"
+   ],
+   "answer": 2,
+   "explanation": "真实跌倒多发生在边走边分心或被绊之后。失衡后能否在 200–300 毫秒内迈出保护步取决于反应与协调，它们随年龄下降快于力量；老龄大脑维持步态还要占用更多认知资源，一分心就乱。所以扰动反应训练和双任务训练最贴近防摔场景。",
+   "question_en": "An older adult can stand steadily on one leg with eyes open for 30 seconds, yet falls while walking and talking on the phone. Per the mechanisms described, what's the best explanation?",
+   "options_en": [
+    "The static test was inaccurate, and his real balance is worse than measured",
+    "His vision has declined, so he can't rely on sight to stay balanced while moving",
+    "Good static balance doesn't prevent falls: falls hinge on gait under distraction and a quick protective step after a trip",
+    "His leg strength is lacking, and strength alone determines falls"
+   ],
+   "explanation_en": "Real falls mostly happen while distracted or after a trip. Whether you can take a protective step within 200–300 ms depends on reaction and coordination, which decline with age faster than strength; the aging brain also needs more cognitive resources to keep gait steady, so distraction disrupts it. That's why perturbation and dual-task training best match real fall scenarios."
+  },
+  {
+   "id": "9fee37bcab",
+   "question": "家中长辈刚跌倒过一次。按防跌倒的循证思路，最有效的做法是？",
+   "options": [
+    "先风险分层，再叠加运动、查药、居家改造等干预",
+    "让长辈尽量少走动、多坐着，减少暴露在跌倒风险中的时间",
+    "运动之外的因素影响很小，专心把平衡训练做足做够就可以了",
+    "以补钙和佩戴护具为主，运动只作为辅助"
+   ],
+   "answer": 0,
+   "explanation": "跌倒是多因素事件：肌力平衡、视力、体位性低血压、药物、居家环境、维 D 与骨密度都在其中，所以先分层再叠加干预。运动几乎总是权重最大的一块，但从不只是运动。「怕摔就少动」恰恰相反：不动会加速肌力与平衡流失，把风险越养越高。",
+   "question_en": "An older relative has just had a fall. Following the evidence-based approach to fall prevention, what works best?",
+   "options_en": [
+    "Stratify risk first, then layer individualized interventions: exercise, medication review, home changes, vision and more, with exercise weighted most",
+    "Have them move less and sit more to cut time exposed to fall risk",
+    "Factors other than exercise matter little, so focus solely on balance training",
+    "Rely mainly on calcium and protective gear, with exercise as a supplement"
+   ],
+   "explanation_en": "Falls are multifactorial: strength and balance, vision, orthostatic hypotension, medications, home hazards, vitamin D and bone density all play a part, so stratify first and then layer interventions. Exercise is almost always the biggest lever but never the only one. Moving less backfires: inactivity accelerates loss of strength and balance and raises risk further."
+  }
+ ]
+}

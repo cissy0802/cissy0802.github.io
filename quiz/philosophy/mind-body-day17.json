@@ -1,0 +1,69 @@
+{
+ "page": "/philosophy/mind-body-day17.html",
+ "title": "哲学经典详解：身心问题 · Day 17 — Philosophy",
+ "page_en": "/philosophy/mind-body-day17.en.html",
+ "title_en": "Philosophy Classics: The Mind–Body Problem · Day 17 — Philosophy",
+ "src_hash": "a1ab36b35d16",
+ "questions": [
+  {
+   "id": "690ff8e2f2",
+   "question": "有人引庄子「薪尽而火传」来支持意识上传：心是模式，换个载体照样延续。按庄子与功能主义的区分，这个引用错在哪？",
+   "options": [
+    "庄子的火是与薪共燃的过程，离不开薪，只能不断点燃新薪",
+    "庄子主张心就是身，否认任何脱离这具身体的延续",
+    "庄子把精神看作独立于形体的实体，这其实就是笛卡尔式二元论",
+    "庄子认为精神随形体一同消散，「火传」只是比喻名声的流传"
+   ],
+   "answer": 0,
+   "explanation": "薪火之喻乍看对应「基质独立」，但功能主义把心当作可精确复制迁移的功能结构，庄子的火却是离开燃烧便不存在的过程。传承靠点燃新薪，而不是拷贝旧火。把火说成独立于薪的实体，恰好落回了庄子要避开的二元论。",
+   "question_en": "Someone cites Zhuangzi's \"the firewood burns out but the fire passes on\" to support mind uploading: mind is a pattern that persists on a new substrate. Per the contrast between Zhuangzi and functionalism, what's wrong with this?",
+   "options_en": [
+    "Zhuangzi's fire is a process burning with the wood; it can't leave the fuel, only kindle new wood",
+    "Zhuangzi held that mind simply is the body and denied any continuation beyond it",
+    "Zhuangzi treated spirit as a substance independent of the body, which is really Cartesian dualism",
+    "Zhuangzi held that spirit perishes with the body; the passing fire is just a metaphor for reputation"
+   ],
+   "explanation_en": "The image looks like substrate independence, but functionalism treats mind as a precisely copyable, transferable structure, while Zhuangzi's fire exists only as burning. It passes on by lighting new wood, not by copying the old flame. Making the fire a substance apart from wood lands back in the dualism Zhuangzi sidesteps."
+  },
+  {
+   "id": "2d7dc632a9",
+   "question": "伸手接住一只正在下落的杯子。梅洛-庞蒂会怎么解释这个动作？",
+   "options": [
+    "身体在反思之前，已凭前反思的身体图式「知道」怎么做",
+    "大脑快速计算了杯子的坐标，再由心灵指挥身体这台机器执行",
+    "杯子与手都只是意识流变现出的相，动作本身并无主体",
+    "这是一段被训练好的程序，可以原样迁移到别的载体上"
+   ],
+   "answer": 0,
+   "explanation": "梅洛-庞蒂反对心灵操控身体机器的图景：接杯时没有心灵在算坐标，是身体自己知道，知觉先于「我思」。「心灵指挥身体机器」正是他要推翻的笛卡尔模型；「都是识所变现」是唯识的说法。",
+   "question_en": "You reach out and catch a falling cup. How would Merleau-Ponty explain this action?",
+   "options_en": [
+    "Before any reflection on \"having a body,\" the body already knows what to do through its pre-reflective body schema",
+    "The brain rapidly computes coordinates and the mind then directs the body-machine to execute",
+    "Hand and cup are only appearances manifested by a stream of consciousness, so the act has no subject",
+    "It is a trained routine that could be transferred intact to another substrate"
+   ],
+   "explanation_en": "Merleau-Ponty rejects the mind-piloting-a-machine picture: no mind computes coordinates as you catch the cup; the lived body itself knows, and perception precedes the cogito. Mind directing the body-machine is the Cartesian model he overturns; everything as manifestation of consciousness is Yogācāra."
+  },
+  {
+   "id": "5ff42363d4",
+   "question": "唯识学说身与心都是同一识流变现的相，于是没有「心如何推动身」的难题。对这种「取消难题」的方案，最中肯的评价是？",
+   "options": [
+    "它彻底解决了交互难题，因为世界上不再有两种实体需要互动",
+    "它只是换了一套术语，本质上和笛卡尔的二元论没有区别",
+    "它把心还原为大脑活动，因此与现代神经科学完全一致",
+    "取消不等于解决：它仍要解释识为何变现出稳定一致的世界"
+   ],
+   "answer": 3,
+   "explanation": "唯识釜底抽薪，确实不再需要两个实体互动，但难题被挪了位置：为什么识流会变现出稳定一致的世界？这和笛卡尔用上帝担保外部世界的角色对称。说它「彻底解决」只看到了消解，没看到留下的新问题。",
+   "question_en": "Yogācāra holds that body and mind are both appearances of one stream of consciousness, so there is no puzzle of how mind moves body. What is the fairest assessment of this \"dissolve the problem\" move?",
+   "options_en": [
+    "It fully solves the interaction problem, since there are no longer two substances needing to interact",
+    "It merely renames things and is essentially the same as Cartesian dualism",
+    "It reduces mind to brain activity and therefore fully agrees with modern neuroscience",
+    "Dissolving isn't solving: it still owes an account of why consciousness manifests such a stable, consistent physical world"
+   ],
+   "explanation_en": "Yogācāra pulls the rug out, so no two substances need to interact, but the puzzle moves: why does the stream manifest a stable, shared world? That role mirrors Descartes' God guaranteeing the external world. Calling it a full solution sees the dissolution but misses the new question left behind."
+  }
+ ]
+}
