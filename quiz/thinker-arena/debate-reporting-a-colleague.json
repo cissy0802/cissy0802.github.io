@@ -1,0 +1,69 @@
+{
+ "page": "/thinker-arena/debate.html?d=reporting-a-colleague",
+ "title": "辩论：举报同事，是尽责还是告密？",
+ "page_en": "/thinker-arena/debate.en.html?d=reporting-a-colleague",
+ "title_en": "Is reporting a colleague duty or betrayal?",
+ "src_hash": "6c00a6764f10",
+ "questions": [
+  {
+   "id": "4e3ab9e365",
+   "question": "一名实习生发现比自己高两级的主管在持续欺负另一位实习生。按关于举报同事的这场讨论的共识，最恰当的做法是什么？",
+   "options": [
+    "先私下温和地提醒这位主管，给他改正的机会，不改再考虑上报",
+    "保持沉默，等到自己转正、有了足够的地位后再开口",
+    "不必先私下对质，直接把记录下的事实交给能制止伤害的正式渠道",
+    "先在同事中打听，确认别人也看到了，再一起决定怎么办"
+   ],
+   "answer": 2,
+   "explanation": "共识把举报看作一架有顺序的梯子：平级可逆的小错先当面说；但有人正在受害，或对方位高权重，就直接跳到能止损的那一级。让最弱的人去当面对质最强的人，等于让他独自扛下全部风险。四处打听则是找听众，不是找能管事的人。",
+   "question_en": "An intern sees a manager two levels above them repeatedly bullying another intern. According to the consensus of this debate on reporting colleagues, what is the most appropriate course of action?",
+   "options_en": [
+    "First have a gentle private word with the manager to give them a chance to change, and report only if they don't",
+    "Stay silent until they've been hired permanently and have enough standing to speak up",
+    "Skip private confrontation and take the documented facts straight to a formal channel that can stop the harm",
+    "First ask around among colleagues to confirm others have seen it too, then decide together what to do"
+   ],
+   "explanation_en": "The consensus treats reporting as an ordered ladder: a reversible minor slip by a peer is raised face to face first, but when someone is being harmed, or the wrongdoer holds more power, you go straight to the rung that can stop it. Asking the weakest person to confront the strongest puts all the risk on them, and canvassing colleagues means finding an audience rather than someone who can act."
+  },
+  {
+   "id": "b41085a854",
+   "question": "一位员工怀疑同事在报销上造假，但手里只有部分迹象，还拿不出完整铁证。按这场关于举报同事的讨论的结论，他向能处理的部门反映时应该怎么做？",
+   "options": [
+    "证据不全就不该开口，等到对方的问题彻底暴露后再说",
+    "先自己设法调出对方的账目和往来邮件，凑齐完整的证据链之后再正式提交，免得冤枉了好人",
+    "用尽量有力的措辞描述问题的严重性，确保管理层足够重视",
+    "写清楚时间、数据等具体事实，把亲眼所见和推测分开标注，交由独立调查者取证判断"
+   ],
+   "answer": 3,
+   "explanation": "结论认为不该逼举报者同时当侦探、检察官和法官：可以提交可信的风险信号，但要诚实、具体、不过度声称，把「我看到」和「我推测」分栏，再由独立调查者取证、听取对方陈述。越权窃取资料被明确反对；加形容词渲染则违背了只写事实的要求。",
+   "question_en": "An employee suspects a colleague of falsifying expense claims but has only partial signs, not airtight proof. According to the conclusion of this debate on reporting colleagues, how should they raise it with the people who can deal with it?",
+   "options_en": [
+    "Without complete evidence they shouldn't speak up at all; wait until the problem is fully exposed",
+    "First find a way to pull the colleague's accounts and emails and assemble complete proof before submitting, so no one is wrongly accused",
+    "Describe the seriousness in the strongest possible terms so management takes it seriously enough",
+    "State concrete facts such as times and figures, clearly separate what they saw from what they infer, and let an independent investigator gather evidence and decide"
+   ],
+   "explanation_en": "The conclusion says reporters shouldn't be forced to act as detective, prosecutor and judge at once: they can submit a credible risk signal, provided it is honest, specific and not overstated, keeping \"what I saw\" apart from \"what I infer\", with independent investigators gathering evidence and hearing the other side. Taking records beyond one's access is explicitly ruled out, and dramatic language breaks the facts-only rule."
+  },
+  {
+   "id": "ce68a60adb",
+   "question": "一位员工发现部门报表长期造假，而他自己也在其中几份报表上签过字。按这场关于举报同事的讨论，下面哪种看法最准确？",
+   "options": [
+    "既然自己也有份，就失去了举报的资格，应当保持沉默",
+    "只要自己不是主谋，就可以只陈述别人的问题，不必提自己签过字",
+    "这种沉默常常不是出于忠诚，而是因为开口等于自首；越早说出，要承认的越少",
+    "应该先匿名举报其他参与者，等调查结束、看清处理结果之后，再决定要不要承认自己的部分"
+   ],
+   "answer": 2,
+   "explanation": "讨论指出普通人常遇到的灰色地带是自己也在其中，这时很多沉默其实是因为说出来等于自首。所以个人越早开口，要承认的部分越小，拖得越久越说不出口；组织若想让问题浮出水面，也该对主动说出、自己有份的人从轻处理。",
+   "question_en": "An employee discovers that their department's reports have been falsified for a long time — and they themselves signed several of them. According to this debate on reporting colleagues, which view is most accurate?",
+   "options_en": [
+    "Having taken part, they've lost the standing to report and should stay quiet",
+    "As long as they weren't the ringleader, they can describe only others' wrongdoing and leave out their own signatures",
+    "Such silence often isn't loyalty but the fact that speaking up means confessing; the sooner one speaks, the less there is to admit",
+    "They should report the others anonymously first and decide whether to admit their own part after the investigation"
+   ],
+   "explanation_en": "The debate notes that ordinary people's usual gray zone is being implicated themselves, and much silence then comes from the fact that speaking up amounts to confessing. So the earlier one speaks, the smaller the part to admit — delay makes it ever harder — and organizations that want problems to surface should treat those who come forward about their own role leniently."
+  }
+ ]
+}

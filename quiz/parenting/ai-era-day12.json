@@ -1,0 +1,69 @@
+{
+ "page": "/parenting/ai-era-day12.html",
+ "title": "育儿与教育：AI 时代的孩子 — Day 12",
+ "page_en": "/parenting/ai-era-day12.en.html",
+ "title_en": "Parenting & Education: Raising Kids in the AI Era — Day 12",
+ "src_hash": "621b53a6e218",
+ "questions": [
+  {
+   "id": "4ae0e8c723",
+   "question": "孩子做题卡了半分钟就想打开 AI。按把 AI 当「脚手架」而不是「拐杖」的思路，家长最好的回应是什么？",
+   "options": [
+    "让孩子打开 AI，但只能看提示、不能看完整答案，避免直接抄",
+    "先陪孩子把这道题完整讲一遍，示范正确的解题思路，然后再让孩子独立做一道类似的题",
+    "先问孩子卡在哪一步：看不懂题、算不出，还是不知道用哪个方法",
+    "明确规定做作业期间不许用 AI，让孩子养成凡事自己硬想的习惯"
+   ],
+   "answer": 2,
+   "explanation": "文章主张先让孩子用语言给卡点定位——这本身就是学习的一半，然后再决定再想一会儿、翻书、问家长还是问 AI。一刀切禁用会让 AI 变成禁果，孩子在看不见的地方照用；家长直接讲题则是让大人的大脑替孩子挣扎。",
+   "question_en": "A child gets stuck on a problem for thirty seconds and immediately wants to open an AI tool. If AI is meant to be a scaffold rather than a crutch, what is the parent's best response?",
+   "options_en": [
+    "Let the child open the AI but only look at hints, never a full answer, so they can't copy",
+    "Walk the child through the problem first to model the right approach, then have them try a similar one",
+    "First ask which step they're stuck on — not understanding the problem, not managing the calculation, or not knowing which method to use",
+    "Ban AI during homework so the child learns to always think things through alone"
+   ],
+   "explanation_en": "The article recommends having the child put the sticking point into words first — that alone is half the learning — and only then choose between thinking a bit longer, checking the book, asking a parent or asking the AI. A blanket ban makes AI forbidden fruit used out of sight, and explaining the problem yourself means your brain does the struggling for them."
+  },
+  {
+   "id": "38415950ce",
+   "question": "孩子做完一道题说「我懂了，下一题」。如果目标是培养元认知，下面哪种回应最合适？",
+   "options": [
+    "马上再出一道同类型的题考一考，用做题结果来确认孩子是不是真的懂了",
+    "相信孩子的判断直接进入下一题，避免过度干预打击积极性",
+    "对照答案逐步检查孩子的解题过程，把错漏之处指出来",
+    "请孩子不看书讲讲这一步为什么这样做，或说说自己有几成把握"
+   ],
+   "answer": 3,
+   "explanation": "元认知是孩子自己觉察懂没懂。让孩子复述原理或给自己的确信度打分，是把监控权交回给他。家长再出一道题来考，看似严谨，但监控权仍在家长手上，元认知一直外挂在大人身上。",
+   "question_en": "A child finishes a problem and says, \"Got it, next one.\" If the goal is to build metacognition, which response fits best?",
+   "options_en": [
+    "Immediately give another problem of the same type and use the result to check whether they really understand",
+    "Trust their judgment and move on, to avoid dampening their motivation by over-intervening",
+    "Check their working against the answer key step by step and point out the mistakes",
+    "Ask them to explain why that step works without the book, or to say how sure they are"
+   ],
+   "explanation_en": "Metacognition means the child noticing for themselves what they do and don't understand. Having them explain the reasoning or rate their own confidence hands the monitoring back to them. Setting another test problem looks rigorous, but the parent is still doing the monitoring, so the child's metacognition stays outsourced to the adult."
+  },
+  {
+   "id": "0560632906",
+   "question": "一位家长让孩子学编程，希望顺带把数学和语文成绩也提上去。按文章引用的研究和观点，应该怎样看待编程教育？",
+   "options": [
+    "AI 已经能写大部分代码，编程教育已无必要，应把时间转到写 prompt 上",
+    "编程的价值主要在掌握一门主流语言的语法，为将来的就业储备技能",
+    "编程是通用思维训练，研究表明能普遍提升各学科成绩，越早开始越好",
+    "编程对同类任务的迁移稳健，对数学语文等远迁移有限，价值在于分解问题、调试因果的思维训练"
+   ],
+   "answer": 3,
+   "explanation": "文章引用的元分析显示编程对近迁移效果稳健、对远迁移效果有限，所以别把它当万灵药，但作为分解、抽象、调试的思维训练自身就有价值。「AI 能写代码所以不用学」也不对：文章认为写好 prompt 本身就依赖同一套分解能力。",
+   "question_en": "A parent signs their child up for coding classes, hoping it will also boost their math and language grades. According to the research and views cited in the article, how should coding education be viewed?",
+   "options_en": [
+    "AI already writes most code, so coding education is obsolete and the time should go to prompt writing instead",
+    "Its main value is mastering the syntax of a mainstream language as a job skill for the future",
+    "Coding is general-purpose thinking training that research shows raises performance across subjects, so the earlier the better",
+    "Transfer to similar tasks is robust but far transfer to subjects like math and language is limited; its value is training in decomposition and causal debugging"
+   ],
+   "explanation_en": "The meta-analysis the article cites finds robust near transfer but limited far transfer, so coding isn't a cure-all — yet as training in decomposition, abstraction and debugging it is valuable in itself. \"AI can code, so don't bother\" is also wrong: the article argues good prompting depends on the very same decomposition skill."
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "page": "/linguistics/the-grid-over-sound-day3.html",
+ "title": "大脑给声音画的格子 — 语言学 Day 3",
+ "page_en": "/linguistics/the-grid-over-sound-day3.en.html",
+ "title_en": "The Grid Your Brain Draws Over Sound — Linguistics Day 3",
+ "src_hash": "5db46dfa3c7a",
+ "questions": [
+  {
+   "id": "1b7e85799a",
+   "question": "日语母语者在语音里分不清英语的 r 和 l；但把区分这两个音的那段共振峰单独抽出、听起来已经不像语音时，他们和英语母语者辨别得一样好。这说明什么？",
+   "options": [
+    "日语母语者其实能区分 r 和 l，只是发音时习惯性地混用",
+    "去掉语音外壳后刺激变得更简单，所以任何人都容易分辨",
+    "差别不在听觉系统，而在把声音当语言处理时被归进了同一格",
+    "日语母语者的听觉对高频共振峰天生不敏感，需要更响的刺激"
+   ],
+   "answer": 2,
+   "explanation": "同样两组人、同样的物理差距，当成语言听时只有英语母语者分得出，剥掉语音外壳后两组表现拉平。所以不是耳朵收不到，而是收到之后在语言分类那一步被归进了同一个音位。「听觉天生不敏感」正是这个实验排除掉的解释。",
+   "question_en": "Native Japanese speakers struggle to tell English r from l in speech; but when the formant that distinguishes them is extracted on its own and no longer sounds like speech, they discriminate it as well as native English speakers. What does this show?",
+   "options_en": [
+    "Japanese speakers can actually distinguish r and l but habitually mix them up when speaking",
+    "Stripping away the speech context makes the stimulus simpler, so anyone can tell it apart",
+    "The difference isn't in the auditory system but in the step where sound is processed as language and sorted into the same category",
+    "Japanese speakers' hearing is innately less sensitive to high formants and needs louder stimuli"
+   ],
+   "explanation_en": "Same listeners, same physical difference: heard as speech, only English speakers discriminate it; stripped of its speech form, the two groups perform alike. So the ear receives the difference fine — it's the linguistic sorting step that files both sounds under one phoneme. Innately weaker hearing is exactly the explanation the experiment rules out."
+  },
+  {
+   "id": "b110992634",
+   "question": "人们听一串在同一音位内部微调的声音时，嘴上始终报同一个词，眼睛却会随声音靠近音位边界而越来越多地瞟向竞争词。这对范畴知觉意味着什么？",
+   "options": [
+    "眼动反映的是注意力分散，与对声音的加工无关",
+    "格内差别在耳蜗阶段就被过滤掉，眼动只是随机的视觉搜索",
+    "范畴知觉被彻底推翻了，人其实能清楚地意识到并准确报告出格内的所有细微差别",
+    "被压平的是人的判断，格内的声音差别其实仍然进入并影响着大脑的处理"
+   ],
+   "answer": 3,
+   "explanation": "范畴知觉本身很稳，但它的强版本「格内差别完全听不见」被这个眼动实验推翻：报告不变，注视却随声学距离连续变化。所以更准确的说法是被压平的是判断，不是进到脑子里的信号。这也不等于人能有意识地报告格内差别。",
+   "question_en": "When people hear sounds varied slightly within a single phoneme category, they keep reporting the same word, yet their eyes glance more and more at a competitor word as the sound nears the category boundary. What does this imply about categorical perception?",
+   "options_en": [
+    "The eye movements reflect distraction and have nothing to do with processing the sound",
+    "Within-category differences are filtered out in the cochlea, and the eye movements are just random visual search",
+    "Categorical perception is refuted — people can actually consciously perceive all within-category differences",
+    "What gets flattened is the judgment; within-category differences still get in and shape how the brain processes the sound"
+   ],
+   "explanation_en": "Categorical perception itself is robust, but its strong form — within-category differences are simply inaudible — is overturned by this eye-tracking result: the report stays the same while gaze shifts continuously with acoustic distance. So the flattening is in the decision, not the signal. That doesn't mean people can consciously report the differences either."
+  },
+  {
+   "id": "a17a93f1d7",
+   "question": "英语环境的婴儿在 6 到 8 个月时还能分辨印地语里两个不同的 t，到 10 到 12 个月就分不出了。下面哪种理解最准确？",
+   "options": [
+    "这是知觉重组：不用的分辨被关掉，同期对母语对立的分辨反而变好",
+    "这是暂时现象，等孩子学会说话后这些分辨会自动恢复",
+    "这是听觉器官的退化，婴儿听力在一岁前会自然下降",
+    "这说明婴儿天生只能分辨少数几种辅音，学得越多忘得越多"
+   ],
+   "answer": 0,
+   "explanation": "同一段时间里，婴儿对母语对立的分辨在变好，所以这不是退化，而是把资源挪到母语真正用到的那几条线上。格子也不是牢房：成年人通过训练还能部分补画界线，但不会自动恢复，需要改变输入分布加外部反馈。",
+   "question_en": "Infants raised in English can distinguish two different Hindi t sounds at 6–8 months but not at 10–12 months. Which interpretation is most accurate?",
+   "options_en": [
+    "This is perceptual reorganization: unused distinctions are switched off while discrimination of native contrasts improves",
+    "It's temporary — the distinctions come back automatically once the child learns to talk",
+    "This is degeneration of the hearing organs; infant hearing naturally declines before age one",
+    "It shows infants can only distinguish a few consonants, so the more they learn the more they forget"
+   ],
+   "explanation_en": "Over the same period, infants get better at their native contrasts, so this isn't decline but reallocation of resources to the lines their language actually uses. The categories aren't a prison: adults can partly redraw a boundary through training, but it doesn't return by itself — it takes a changed input distribution plus external feedback."
+  }
+ ]
+}

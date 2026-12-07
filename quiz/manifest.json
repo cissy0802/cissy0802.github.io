@@ -4088,6 +4088,132 @@
     "ee18f0f767",
     "9fee37bcab"
    ]
+  },
+  "/thinker-arena/debate.html?d=who-keeps-the-ties": {
+   "t": "辩论：关系是谁在维护？",
+   "f": "thinker-arena/debate-who-keeps-the-ties.json",
+   "q": [
+    "fa6d58a200",
+    "13c35de2ff",
+    "6477bfbf71"
+   ]
+  },
+  "/chapter-deepread/aposd-ch03-working-code-isnt-enough-book167.html": {
+   "t": "A Philosophy of Software Design 第 3 章 · 光能跑还不够 — 专业书籍精读 Book 167",
+   "f": "chapter-deepread/aposd-ch03-working-code-isnt-enough-book167.json",
+   "q": [
+    "23235f5a71",
+    "57f6016cd0",
+    "d85db42229"
+   ]
+  },
+  "/parenting/ai-era-day12.html": {
+   "t": "育儿与教育：AI 时代的孩子 — Day 12",
+   "f": "parenting/ai-era-day12.json",
+   "q": [
+    "4ae0e8c723",
+    "38415950ce",
+    "0560632906"
+   ]
+  },
+  "/deep-reading/why-nations-fail-read134.html": {
+   "t": "《国家为什么会失败》",
+   "f": "deep-reading/why-nations-fail-read134.json",
+   "q": [
+    "13715dc9fb",
+    "a73e7bce41",
+    "3f845d410d"
+   ]
+  },
+  "/mathematics/number-theory-day6.html": {
+   "t": "数论之美 · Day 6 — Mathematics",
+   "f": "mathematics/number-theory-day6.json",
+   "q": [
+    "2537798817",
+    "5d833bbe45",
+    "68cc5d5ce2"
+   ]
+  },
+  "/thinker-arena/debate.html?d=leave-it-to-kids": {
+   "t": "辩论：该不该把家底留给孩子？",
+   "f": "thinker-arena/debate-leave-it-to-kids.json",
+   "q": [
+    "ffecf15ac6",
+    "a0a3bc00c7",
+    "251478e89d"
+   ]
+  },
+  "/linguistics/the-grid-over-sound-day3.html": {
+   "t": "大脑给声音画的格子 — 语言学 Day 3",
+   "f": "linguistics/the-grid-over-sound-day3.json",
+   "q": [
+    "1b7e85799a",
+    "b110992634",
+    "a17a93f1d7"
+   ]
+  },
+  "/personal-finance/retirement-mechanics-day18.html": {
+   "t": "个人理财 · Day 18 · 退休规划机制",
+   "f": "personal-finance/retirement-mechanics-day18.json",
+   "q": [
+    "d6dd81a17f",
+    "a33cedcf28",
+    "746b56e157"
+   ]
+  },
+  "/cs-papers-deepread/seq2seq-paper8.html": {
+   "t": "Sequence to Sequence Learning（Seq2Seq）— IT 论文精读 Paper 8",
+   "f": "cs-papers-deepread/seq2seq-paper8.json",
+   "q": [
+    "c73b077491",
+    "e526063f5b",
+    "fc6239fdc8"
+   ]
+  },
+  "/thinker-arena/debate.html?d=reporting-a-colleague": {
+   "t": "辩论：举报同事，是尽责还是告密？",
+   "f": "thinker-arena/debate-reporting-a-colleague.json",
+   "q": [
+    "4e3ab9e365",
+    "b41085a854",
+    "ce68a60adb"
+   ]
+  },
+  "/novel-deepread/great-expectations-novel72.html": {
+   "t": "远大前程 — 小说精读 No.72",
+   "f": "novel-deepread/great-expectations-novel72.json",
+   "q": [
+    "2ad9332f1e",
+    "38168c5777",
+    "abdd9e6fa6"
+   ]
+  },
+  "/ai-ml/world-models-embodied-day41.html": {
+   "t": "AI/ML 详解：世界模型与具身智能 — Day 41",
+   "f": "ai-ml/world-models-embodied-day41.json",
+   "q": [
+    "7af0f7e934",
+    "52e70b787e",
+    "ea369fba3a"
+   ]
+  },
+  "/thinker-arena/debate.html?d=moral-limits-of-markets": {
+   "t": "辩论：有什么是金钱不该买卖的？",
+   "f": "thinker-arena/debate-moral-limits-of-markets.json",
+   "q": [
+    "c867972b21",
+    "29f4b6bf54",
+    "11d038c598"
+   ]
+  },
+  "/chapter-deepread/sdi1-ch11-news-feed-book63.html": {
+   "t": "System Design Interview 卷一 第 11 章 · 设计信息流 — 专业书籍精读 Book 63",
+   "f": "chapter-deepread/sdi1-ch11-news-feed-book63.json",
+   "q": [
+    "2dc0a6e642",
+    "3730b8621a",
+    "faf12502a3"
+   ]
   }
  },
  "aliases": {

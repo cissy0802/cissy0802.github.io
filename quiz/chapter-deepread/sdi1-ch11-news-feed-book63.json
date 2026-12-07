@@ -1,0 +1,69 @@
+{
+ "page": "/chapter-deepread/sdi1-ch11-news-feed-book63.html",
+ "title": "System Design Interview 卷一 第 11 章 · 设计信息流 — 专业书籍精读 Book 63",
+ "page_en": "/chapter-deepread/sdi1-ch11-news-feed-book63.en.html",
+ "title_en": "System Design Interview Vol 1 · Ch 11 · Design a News Feed System — Books Deep-Read Book 63",
+ "src_hash": "448891450096",
+ "questions": [
+  {
+   "id": "2dc0a6e642",
+   "question": "设计信息流时采用混合扇出策略：一部分走写时扇出，一部分走读时扇出。按《System Design Interview》第 11 章，应该按什么来分流，为什么？",
+   "options": [
+    "按时间段：高峰期改走拉取减轻写入压力，低峰期再走推送",
+    "按内容类型：图片和视频体积大走拉取，纯文字轻量走推送",
+    "按发布者的粉丝数：粉丝数极端长尾而关注数有天花板，摘出少数大账号走拉取",
+    "按读者的活跃度：活跃用户走推送，其余用户一律走拉取，因为浪费主要来自不活跃读者"
+   ],
+   "answer": 2,
+   "explanation": "分流键是发布者，不是用户也不是内容。写侧成本正比于粉丝数，读侧成本正比于关注数；粉丝数是极端长尾，关注数却有上限，所以把长尾那一小撮大账号从推送里摘出来，就消掉了热点键，而它们走拉取带来的读放大因为每人关注的大 V 只有几十个而可控。过滤不活跃用户是另一个省写入的优化，不是混合策略的分流依据。",
+   "question_en": "A news feed design uses a hybrid fan-out strategy, with some content pushed on write and some pulled on read. According to Chapter 11 of System Design Interview, what should determine the split, and why?",
+   "options_en": [
+    "The time of day: pull during peak hours to ease write pressure, push during off-peak",
+    "The content type: pull large images and videos, push lightweight text",
+    "By the publisher's follower count: follower counts are extremely long-tailed while following counts are capped, so pull only the few huge accounts",
+    "The reader's activity: push to active users and make everyone else pull, since waste comes mainly from inactive readers"
+   ],
+   "explanation_en": "The split key is the publisher — not the reader or the content. Write cost scales with follower count and read cost with following count; follower counts have an extreme long tail while following counts are capped, so pulling only the small set of huge accounts eliminates hot keys, and the extra read work stays bounded because each user follows only a few dozen such accounts. Filtering inactive users is a separate write-saving optimization, not the basis of the hybrid split."
+  },
+  {
+   "id": "3730b8621a",
+   "question": "一个日活千万的信息流系统选择了写时扇出，团队按「用户每天刷新多少次」来估算后端容量。按《System Design Interview》第 11 章的分析，这个估算错在哪里？",
+   "options": [
+    "写时扇出会让每次刷新都去查询所有关注对象，所以读取量还应当再乘以每人的关注人数",
+    "上了写时扇出后每条帖子写进所有好友的收件箱，写远多于读，应按扇出写入量估",
+    "估算漏掉了图片和视频的带宽，应把 CDN 流量计入后端容量",
+    "刷新次数应该按峰值而不是平均值估算，团队低估了高峰期的读取压力"
+   ],
+   "answer": 1,
+   "explanation": "信息流看起来是读多写少的产品，但选了写时扇出，每条帖子要写进几百份收件箱，在章节的场景里写读比约 40:1。按刷新次数估会低估两个数量级。每次刷新都要查所有关注对象的是读时扇出，不是写时扇出。",
+   "question_en": "A news feed system with ten million daily active users has chosen fan-out on write, and the team estimates backend capacity from how many times users refresh each day. According to Chapter 11 of System Design Interview, what is wrong with this estimate?",
+   "options_en": [
+    "Fan-out on write makes every refresh query all followed accounts, so reads should be multiplied by the number followed",
+    "With fan-out on write each post goes into every friend's inbox, so writes far outnumber reads; size by fan-out writes",
+    "The estimate omits image and video bandwidth; CDN traffic should be counted as backend capacity",
+    "Refreshes should be estimated at peak rather than average, so the team underestimated peak read load"
+   ],
+   "explanation_en": "A feed looks like a read-heavy product, but with fan-out on write each post lands in hundreds of inboxes — in the chapter's scenario writes outnumber reads by about 40 to 1. Sizing by refresh count underestimates by two orders of magnitude. Querying every followed account on each refresh describes fan-out on read, not on write."
+  },
+  {
+   "id": "faf12502a3",
+   "question": "写时扇出的收件箱里，按《System Design Interview》第 11 章的建议应只存 <post_id, user_id>，而不存完整的帖子内容。除了节省内存，最重要的理由是什么？",
+   "options": [
+    "只存 ID 可以保证扇出过程恰好执行一次，避免重复写入",
+    "只存 ID 能让收件箱的读取速度更快，省去反序列化帖子对象的开销",
+    "帖子内容涉及隐私，不宜复制到其他用户的存储空间里",
+    "内容只保留一份真相源，作者编辑或删除时只需改一处，不必追改成百上千份副本"
+   ],
+   "answer": 3,
+   "explanation": "按章节的估算，只存 ID 总共约 128 GB，存整个对象要 8 TB，差 64 倍。但更重要的是内容保持单一真相源：编辑或删除时改一处即可，否则要去追杀几百上千份副本。扇出走队列本来就是「至少一次」，重复写入靠按 post_id 幂等解决，与只存 ID 无关。",
+   "question_en": "According to Chapter 11 of System Design Interview, a fan-out-on-write inbox should store only <post_id, user_id>, not the full post. Besides saving memory, what is the most important reason?",
+   "options_en": [
+    "Storing only IDs guarantees fan-out runs exactly once and avoids duplicate writes",
+    "Storing only IDs makes inbox reads faster by skipping deserialization of post objects",
+    "Post content is private and shouldn't be copied into other users' storage",
+    "Content keeps a single source of truth, so an edit or deletion changes one place instead of chasing hundreds or thousands of copies"
+   ],
+   "explanation_en": "By the chapter's estimate, IDs alone take about 128 GB versus 8 TB for full objects — a 64× difference. More important, content stays a single source of truth: an edit or deletion changes one place rather than hunting down hundreds of copies. Queue-based fan-out is at-least-once regardless; duplicates are handled by making inbox writes idempotent on post_id, which has nothing to do with storing only IDs."
+  }
+ ]
+}

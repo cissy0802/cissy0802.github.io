@@ -1,0 +1,69 @@
+{
+ "page": "/personal-finance/retirement-mechanics-day18.html",
+ "title": "个人理财 · Day 18 · 退休规划机制",
+ "page_en": "/personal-finance/retirement-mechanics-day18.en.html",
+ "title_en": "Personal Finance · Day 18 · Retirement Planning Mechanics",
+ "src_hash": "d1e3b7a2bcf2",
+ "questions": [
+  {
+   "id": "d6dd81a17f",
+   "question": "一位高收入、储蓄率很高的工程师想估算退休目标。按个人理财 Day 18 的退休规划机制，哪种做法最合理？",
+   "options": [
+    "按「到 67 岁存够若干倍年薪」的经验法则，用当前年薪乘倍数",
+    "按退休前税前年收入的 70–80% 作为退休后每年所需，再倒推总额",
+    "以收入峰值年的总薪酬为基准，确保退休后生活水平不下降",
+    "算出过去一年的真实年支出，乘以约 25 作为目标"
+   ],
+   "answer": 3,
+   "explanation": "退休后要买的是生活，生活成本等于支出而不是收入，所以目标约为年支出乘以 25（对应 4% 起始提取率）。按收入定标的法则对高收入、高储蓄率的人会系统性高估：工资税和储蓄在退休后消失，收入与真实开销的缺口越大，替代 80% 收入就越可能远超实际在花的钱。",
+   "question_en": "A high-earning engineer with a very high savings rate wants to estimate a retirement target. According to Day 18 of the personal finance series on retirement mechanics, which approach is most sensible?",
+   "options_en": [
+    "Use the rule of thumb of having some multiple of salary saved by 67, applied to current pay",
+    "Assume you'll need 70–80% of pre-retirement gross income each year and work back to a total",
+    "Base it on total compensation in the peak-income year so your lifestyle never declines",
+    "Total up actual spending over the past year and multiply by about 25"
+   ],
+   "explanation_en": "In retirement you're buying a life, and the cost of a life is spending, not income — so the target is roughly annual spending times 25, matching a 4% initial withdrawal rate. Income-based rules systematically overshoot for high earners and heavy savers: payroll taxes and saving disappear in retirement, and the bigger the gap between income and spending, the more an 80% replacement target exceeds what you actually spend."
+  },
+  {
+   "id": "a33cedcf28",
+   "question": "两位退休者组合相同、每年提取同样的金额，几十年的平均回报也一模一样，但一位钱花不完，另一位七十多岁就见了底。最可能的原因是什么？",
+   "options": [
+    "见底的那位在大跌时恐慌卖出了全部股票，没有坚持长期持有",
+    "其中一位的平均回报其实被高估了，算术平均与几何平均之间的差别导致了两人结果截然不同",
+    "两人的通胀经历不同，见底的那位退休期间物价涨得更快",
+    "大跌出现的时间不同：在退休初期遇到大跌，被迫低价卖出的份额永久失去了反弹的机会"
+   ],
+   "answer": 3,
+   "explanation": "这是序列风险：积累期回报的顺序无关紧要，一旦开始提取，熊市里卖掉的份额就永久没了，等反弹时能涨的份额已经变少。所以在退休前后的「脆弱十年」遇到大跌最伤。题设两人行为完全一样，差别只在回报出现的先后。",
+   "question_en": "Two retirees hold the same portfolio, withdraw the same amount each year and earn exactly the same average return over decades, yet one never runs out while the other is broke in their seventies. What is the most likely reason?",
+   "options_en": [
+    "The one who ran out panic-sold all their stocks in a crash instead of holding for the long term",
+    "One retiree's average return was overstated — the gap between arithmetic and geometric means explains the difference",
+    "They lived through different inflation; prices rose faster for the one who ran out",
+    "The crashes came at different times: a crash early in retirement forces selling shares cheaply, and those shares permanently miss the rebound"
+   ],
+   "explanation_en": "This is sequence-of-returns risk: during accumulation the order of returns doesn't matter, but once withdrawals begin, shares sold in a bear market are gone for good and fewer remain to recover. That's why crashes in the \"fragile decade\" around retirement hurt most. The two retirees behave identically here; only the order of returns differs."
+  },
+  {
+   "id": "746b56e157",
+   "question": "一个人五十八岁停止工作，计划七十岁开始领社保，手里有应税账户、税前退休账户和 Roth 账户。按个人理财 Day 18 关于提取顺序的建议，这中间的几年最值得怎么用？",
+   "options": [
+    "趁这段很可能是一生税率最低的时期，主动从税前账户提取或做 Roth 转换",
+    "尽量不确认任何收入，全部靠现金过活，把各类账户都留到后面",
+    "优先动用 Roth 账户，因为它的提取免税，可以避免当前交税",
+    "先把应税账户花光，让税前账户和 Roth 账户继续延税复利越久越好"
+   ],
+   "answer": 0,
+   "explanation": "停工到社保开领、RMD 起点之间的空档期往往税率最低，主动在这几年用低税率格子从税前账户提取或做 Roth 转换，能削平晚年被 RMD 推高的税率。机械地先花光应税账户、让税前账户一路滚大，正是文章说的会制造晚年税率高峰的做法。",
+   "question_en": "Someone stops working at 58 and plans to claim Social Security at 70; they hold taxable, pre-tax retirement and Roth accounts. Following the withdrawal-sequencing advice in Day 18 of the personal finance series, how are the years in between best used?",
+   "options_en": [
+    "Treat them as likely the lowest-tax years of their life and deliberately draw from pre-tax accounts or do Roth conversions",
+    "Recognize as little income as possible, live on cash, and leave every account untouched for later",
+    "Draw on the Roth account first, since withdrawals are tax-free and avoid paying tax now",
+    "Spend down the taxable account first so the pre-tax and Roth accounts can compound tax-deferred as long as possible"
+   ],
+   "explanation_en": "The gap between stopping work and the start of Social Security and RMDs is often the lowest-tax stretch of a lifetime; filling low brackets then with pre-tax withdrawals or Roth conversions flattens the tax spike RMDs would otherwise create later. Mechanically emptying the taxable account first while the pre-tax balance balloons is exactly what the article says causes that late-life tax peak."
+  }
+ ]
+}

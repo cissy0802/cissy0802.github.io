@@ -1,0 +1,69 @@
+{
+ "page": "/thinker-arena/debate.html?d=moral-limits-of-markets",
+ "title": "辩论：有什么是金钱不该买卖的？",
+ "page_en": "/thinker-arena/debate.en.html?d=moral-limits-of-markets",
+ "title_en": "Is there anything money should not be able to buy?",
+ "src_hash": "0fbafa9b02b5",
+ "questions": [
+  {
+   "id": "c867972b21",
+   "question": "一个人在考虑接一份报酬很高的有偿试药工作。按「有什么是金钱不该买卖的」这场讨论的共识，判断这桩交易是否正当，最该先查什么？",
+   "options": [
+    "自己能否拒绝、能否中途退出，以及事后风险由谁承担",
+    "这份工作的报酬是否与承担的风险相称，价格是否公道",
+    "法律是否明文允许这类交易",
+    "这件事是否让人本能地感到不适或有损尊严"
+   ],
+   "answer": 0,
+   "explanation": "共识是决定一桩买卖正不正当的，不是钱本身，而是卖方有没有退路、这件事会不会因此被改写。所以要先翻退出条款和事后保障，这几页比薪资那一行更决定处境；凭「恶心」直觉下禁令，是讨论明确不认可的判据。",
+   "question_en": "Someone is considering a well-paid job as a paid clinical-trial volunteer. According to the consensus of the debate on what money shouldn't buy, what should they check first to judge whether the deal is legitimate?",
+   "options_en": [
+    "Whether they can refuse, whether they can quit midway, and who bears the risk afterwards",
+    "Whether the pay is proportionate to the risk and the price is fair",
+    "Whether the law explicitly permits this kind of transaction",
+    "Whether the activity instinctively feels distasteful or degrading"
+   ],
+   "explanation_en": "The consensus is that what makes a transaction legitimate isn't the money itself but whether the seller has a way out and whether the thing is changed by being sold. So check the exit clauses and aftercare first — those pages shape your situation more than the pay line. Banning things on gut disgust is the criterion the debate explicitly rejected."
+  },
+  {
+   "id": "29f4b6bf54",
+   "question": "一个收入很高的人习惯用钱绕开一切公共不便：付费插队、雇人代排、请人代陪诊。按这场关于金钱边界的讨论中常被忽视的那一侧，这种做法最值得警惕的后果是什么？",
+   "options": [
+    "他让替他排队、跑腿的人被迫出卖时间，构成了剥削",
+    "他会因为缺少锻炼和耐心，个人品格逐渐退化",
+    "他悄悄退出了与别人的共同处境，从而不再在意公立医院、学校和交通的好坏",
+    "他在这些服务上的花费过高，长期会影响个人的财务健康"
+   ],
+   "answer": 2,
+   "explanation": "讨论指出几乎没人审视买方被改造成了什么：用钱绕开所有不便，买走的不只是时间，还有与别人共处同一条队伍的经验，而正是这点共处维持着他对公共事物的利害感。所以一条实用的检验在买方：这桩交易会不会让付得起的人从某个共同处境里退出。",
+   "question_en": "A high earner habitually pays to bypass every public inconvenience: paid queue-jumping, hiring people to wait in line, paying someone to accompany them to the doctor. From the often-overlooked side raised in this debate on the limits of markets, what consequence is most worrying?",
+   "options_en": [
+    "They force the people who queue and run errands for them to sell their time, which is exploitation",
+    "Lacking practice in patience, their personal character gradually deteriorates",
+    "They quietly exit a shared condition with others, and so stop caring how good public hospitals, schools and transport are",
+    "They overspend on these services, which harms their personal finances in the long run"
+   ],
+   "explanation_en": "The debate notes almost nobody examined what buyers become: paying around every inconvenience buys not just time but exit from standing in the same line as everyone else — and that shared experience is what keeps one invested in public goods. So a practical test sits on the buyer's side: does this deal let those who can pay quietly leave a common condition?"
+  },
+  {
+   "id": "11d038c598",
+   "question": "同样是拿钱交换，付费代排一小时队和有偿出售一颗肾，按这场关于金钱边界的讨论，为什么后者更难只凭「双方自愿、价格谈妥」来正当化？",
+   "options": [
+    "器官属于身体，而身体本身神圣不可交易，与后果无关",
+    "后者的价格远高于前者，金额越大的交易越需要禁止",
+    "后者不可逆、后果难由本人独自承受，单凭当下同意和一次性价格撑不住",
+    "前者属于服务交易，后者属于商品交易，而商品交易天然比服务交易更容易被滥用"
+   ],
+   "answer": 2,
+   "explanation": "讨论提出，比「能不能卖」更该先问「卖了以后能不能修复」：代排一小时可逆，一颗肾却留下难以撤销的身体后果。越不可逆、越难由本人独自承受后果的交易，越不能只靠当下同意和一次性价格来正当化。「身体神圣不可交易」是不看后果的禁忌式判断，讨论恰恰把问题从抽象禁忌拉回制度。",
+   "question_en": "Both are money-for-something deals: paying someone to stand in line for an hour, and selling a kidney for cash. According to this debate on the limits of markets, why is the latter harder to justify just by \"both sides agreed and settled a price\"?",
+   "options_en": [
+    "Organs belong to the body, and the body is sacred and untradeable regardless of consequences",
+    "Its price is far higher, and the larger the sum, the more a transaction should be banned",
+    "It is irreversible and its consequences are hard to bear alone, so a momentary consent and a one-off price can't carry it",
+    "The first is a service and the second a commodity, and commodity trades are inherently easier to abuse"
+   ],
+   "explanation_en": "The debate suggests asking \"can it be undone afterwards?\" before \"may it be sold?\": an hour in a queue is reversible, a kidney leaves bodily consequences that can't be undone. The more irreversible a deal and the harder its consequences are to bear alone, the less a momentary consent and one-off price can justify it. \"The body is sacred\" is a taboo-style verdict blind to consequences — the debate deliberately moves from abstract taboo to institutions."
+  }
+ ]
+}

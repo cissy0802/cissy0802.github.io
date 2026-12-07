@@ -1,0 +1,69 @@
+{
+ "page": "/chapter-deepread/aposd-ch03-working-code-isnt-enough-book167.html",
+ "title": "A Philosophy of Software Design 第 3 章 · 光能跑还不够 — 专业书籍精读 Book 167",
+ "page_en": "/chapter-deepread/aposd-ch03-working-code-isnt-enough-book167.en.html",
+ "title_en": "A Philosophy of Software Design Ch 3 · Working Code Isn't Enough — Book Deep-Read 167",
+ "src_hash": "6cf3ddcc4a37",
+ "questions": [
+  {
+   "id": "23235f5a71",
+   "question": "一个团队决定践行「战略编程」。以下哪种做法最符合《A Philosophy of Software Design》第 3 章的主张？",
+   "options": [
+    "只在设计问题已经阻碍交付时才修，平时以按期交付为第一优先",
+    "每个任务都拿出约一到两成时间：动手前想备选设计，发现结构问题就顺手修好",
+    "项目开工前先花几个月时间把整个系统完整设计出来，之后严格按照蓝图编码实现",
+    "先全速交付功能，每季度安排一个专门的重构周期集中偿还技术债"
+   ],
+   "answer": 1,
+   "explanation": "作者要的是持续的小额投资：每次改动都拿出约 10–20% 的时间，主动想备选、被动发现问题就修。他明确反对瀑布式的巨额前期设计，因为很多设计问题只有用起来才看得到；集中还债则容易一拖再拖。",
+   "question_en": "A team decides to practice \"strategic programming.\" Which approach best matches the argument of Chapter 3 of A Philosophy of Software Design?",
+   "options_en": [
+    "Fix design problems only once they block delivery; otherwise make on-time delivery the top priority",
+    "Spend roughly 10–20% of every task on design: consider alternatives up front and fix structural problems as soon as you find them",
+    "Spend months designing the whole system before starting, then code strictly to the blueprint",
+    "Ship features at full speed and schedule a dedicated refactoring cycle each quarter to pay down technical debt"
+   ],
+   "explanation_en": "Ousterhout wants continuous small investments: about 10–20% of every change goes to design, both proactive (considering alternatives) and reactive (fixing problems when they appear). He explicitly rejects big up-front waterfall design, since many design problems only show up in use, and batched debt paydown tends to be postponed indefinitely."
+  },
+  {
+   "id": "57f6016cd0",
+   "question": "团队里有位工程师交付功能的速度远超同事，管理层把他当作标杆。按《A Philosophy of Software Design》第 3 章的分析，最需要警惕的是什么？",
+   "options": [
+    "他可能是「战术龙卷风」：自己快，留下的清理成本却让全队变慢",
+    "他的速度会给同事带来压力，导致团队士气和协作下降",
+    "他交付太快会挤压测试时间，主要风险是线上故障率上升、事故频发且难以追查",
+    "他依赖个人技巧，一旦离职，团队会失去这部分产能"
+   ],
+   "answer": 0,
+   "explanation": "作者描绘的「战术龙卷风」实现功能比谁都快，却完全以战术方式工作，身后的混乱要别人花大量时间收拾，反而显得别人更慢。关键是这笔成本分摊到别人头上，按交付数算的绩效看不出来。测试与故障是另一类问题，不是本章的论点。",
+   "question_en": "One engineer ships features far faster than colleagues, and management holds them up as the model. According to Chapter 3 of A Philosophy of Software Design, what should worry you most?",
+   "options_en": [
+    "They may be a \"tactical tornado\": fast themselves, but the cleanup they leave slows the whole team",
+    "Their pace pressures colleagues and erodes team morale and collaboration",
+    "Shipping so fast squeezes testing time, so the main risk is a rising production incident rate",
+    "They rely on personal skill, so the team loses that capacity if they leave"
+   ],
+   "explanation_en": "Ousterhout's \"tactical tornado\" implements features faster than anyone but works purely tactically; others then spend a lot of time cleaning up the mess and look slower as a result. The key point is that this cost lands on other people and doesn't show up in output-based performance metrics. Testing and incidents are a different concern, not the chapter's argument."
+  },
+  {
+   "id": "d85db42229",
+   "question": "代码评审时，一个改动通过新增一个特殊判断就让新功能跑通了，测试也全过。按《A Philosophy of Software Design》第 3 章的标准，评审者最该问的是什么？",
+   "options": [
+    "这个改动是否在排期内完成，没有拖慢交付节奏",
+    "这次改动之后，系统的设计是否至少和改动前一样好",
+    "这个特殊判断是否有足够的测试覆盖，能保证不出回归",
+    "这个补丁以后是否容易在专门的重构中被清理掉"
+   ],
+   "answer": 1,
+   "explanation": "本章的判据是：改动交付时，设计应当至少和改动前一样好；若设计变差了，就该多花那点时间修好，而不是绕过去打补丁。「以后再清理」正是作者批评的心态——技术债很少被还清，「以后」通常不会来。",
+   "question_en": "In code review, a change gets a new feature working by adding one more special-case check, and all tests pass. By the standard of Chapter 3 of A Philosophy of Software Design, what should the reviewer most ask?",
+   "options_en": [
+    "Was the change finished on schedule without slowing delivery?",
+    "After this change, is the system's design at least as good as it was before?",
+    "Does the special case have enough test coverage to rule out regressions?",
+    "Will this patch be easy to clean up later in a dedicated refactoring pass?"
+   ],
+   "explanation_en": "The chapter's criterion is that when a change ships, the design should be at least as good as before; if it got worse, spend the extra time fixing it rather than patching around it. \"Clean it up later\" is exactly the mindset Ousterhout criticizes — technical debt is rarely paid off, and \"later\" usually never comes."
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "page": "/deep-reading/why-nations-fail-read134.html",
+ "title": "《国家为什么会失败》",
+ "page_en": "/deep-reading/why-nations-fail-read134.en.html",
+ "title_en": "Why Nations Fail",
+ "src_hash": "3af0b1a212b4",
+ "questions": [
+  {
+   "id": "13715dc9fb",
+   "question": "某个穷国长期不推行经济学家公认有益的改革。按《国家为什么会失败》的思路，分析这种情况最该先问什么？",
+   "options": [
+    "这个国家的气候、疾病和地理位置是否拖累了生产率",
+    "这个国家的领导人是否缺乏懂经济的顾问",
+    "谁会因为这项改革而失去财路和权力",
+    "这个国家的传统文化是否缺乏勤劳节俭的价值观"
+   ],
+   "answer": 2,
+   "explanation": "作者反对「无知假说」：精英并非不懂什么政策能致富，而是正确的政策会断掉支撑他们的那群人的财路，加纳的布西亚听从建议让货币贬值后很快被推翻。所以要把问题从「为什么他们不知道该怎么做」换成「谁会因为改革而输」。",
+   "question_en": "A poor country keeps failing to adopt reforms that economists broadly agree would help. Following the reasoning of Why Nations Fail, what question should you ask first?",
+   "options_en": [
+    "Are the country's climate, diseases and geography holding back productivity?",
+    "Do the country's leaders lack advisers who understand economics?",
+    "Who would lose income and power if the reform went through?",
+    "Does the country's traditional culture lack values of hard work and thrift?"
+   ],
+   "explanation_en": "The authors reject the \"ignorance hypothesis\": elites usually know which policies would make the country richer, but those policies would cut off the rents of the groups keeping them in power — Ghana's Busia devalued the currency on expert advice and was soon overthrown. So the question shifts from \"why don't they know what to do\" to \"who loses from reform.\""
+  },
+  {
+   "id": "a73e7bce41",
+   "question": "一个政治权力高度集中的国家连续几十年保持高速增长。按《国家为什么会失败》的框架，应该怎样解读这种增长？",
+   "options": [
+    "这说明制度不是根本原因，地理和文化条件才决定了增长",
+    "汲取性制度也能靠强行搬运资源高速增长，但缺少创造性破坏，终会停下",
+    "只要领导人足够开明、政策选对，这种增长就可以无限持续下去",
+    "高速增长本身就说明它的制度已经足够包容，政治上是否多元只是锦上添花、无关根本"
+   ],
+   "answer": 1,
+   "explanation": "作者认为汲取性制度也能出现一阵猛烈增长，比如苏联把农民赶进工厂，但那是搬运而非创新；接下来的增长需要创造性破坏，而这正是精英要阻挡的，再加上抢夺权力的内斗，增长终会停下。所以增长率本身不是制度好坏的证据。",
+   "question_en": "A country with highly concentrated political power sustains rapid growth for decades. Within the framework of Why Nations Fail, how should this growth be read?",
+   "options_en": [
+    "It shows institutions aren't the root cause after all — geography and culture determine growth",
+    "Extractive institutions can grow fast by forcibly shifting resources, but without creative destruction the growth eventually stalls",
+    "As long as the leaders are enlightened and pick the right policies, such growth can continue indefinitely",
+    "Rapid growth itself shows the institutions are already inclusive enough; political pluralism is merely a bonus"
+   ],
+   "explanation_en": "The authors argue extractive institutions can produce bursts of rapid growth — the Soviet Union moving peasants into factories — but that is reallocation, not innovation. Further growth requires creative destruction, which is exactly what the elite blocks, and the scramble for power adds infighting, so growth eventually stalls. A high growth rate is not evidence of good institutions."
+  },
+  {
+   "id": "3f845d410d",
+   "question": "一场革命推翻了长期压榨民众的统治集团，新领导人上台。按《国家为什么会失败》，判断这个国家能否走出贫困，最关键要看什么？",
+   "options": [
+    "新政府能否争取到足够多的外国援助和技术顾问",
+    "权力是否因此变得更分散、受约束，而不只是换了一批人掌权",
+    "革命是否得到了大多数民众的支持，新政权是否受欢迎",
+    "新领导人是否比旧统治者更有能力、更懂经济政策"
+   ],
+   "answer": 1,
+   "explanation": "作者用「寡头铁律」说明，推翻旧精英的新精英常常原样接手那台抽血机器，比如塞拉利昂独立后沿用殖民时期的营销局。所以换人不等于换制度。外援和顾问在书里被认为治标不治本，受欢迎也不等于权力被分散。",
+   "question_en": "A revolution topples a ruling group that long exploited the population, and new leaders take over. According to Why Nations Fail, what matters most in judging whether the country can escape poverty?",
+   "options_en": [
+    "Whether the new government can secure enough foreign aid and technical advisers",
+    "Whether power becomes more dispersed and constrained, not just held by a different group",
+    "Whether the revolution had majority support and the new regime is popular",
+    "Whether the new leaders are more capable and understand economic policy better than the old rulers"
+   ],
+   "explanation_en": "The authors invoke the \"iron law of oligarchy\": new elites who overthrow the old often take over the same extraction machine intact — Sierra Leone kept the colonial marketing boards after independence. Replacing people is not replacing institutions. The book treats aid and advisers as treating symptoms, and popularity is not the same as dispersed power."
+  }
+ ]
+}

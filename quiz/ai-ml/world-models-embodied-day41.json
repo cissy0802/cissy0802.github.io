@@ -1,0 +1,69 @@
+{
+ "page": "/ai-ml/world-models-embodied-day41.html",
+ "title": "AI/ML 详解：世界模型与具身智能 — Day 41",
+ "page_en": "/ai-ml/world-models-embodied-day41.en.html",
+ "title_en": "AI/ML Explained: World Models & Embodied Intelligence — Day 41",
+ "src_hash": "f4b407b2f187",
+ "questions": [
+  {
+   "id": "7af0f7e934",
+   "question": "某视频生成模型画面极其逼真，但常出现物体穿模、水量凭空变化。按世界模型的思路，评价它是否是一个好的世界模型，最该看什么？",
+   "options": [
+    "它能否准确预测「这样行动后状态会怎么变」，从而支持在想象中规划",
+    "它生成的画面分辨率是否足够高，纹理、光影等细节是否足够逼真，能否以假乱真",
+    "它能否生成足够长、足够连贯的视频片段",
+    "它的参数规模和训练数据量是否足够大"
+   ],
+   "answer": 0,
+   "explanation": "世界模型的价值在于潜空间里的动态预测准不准、能不能拿来做规划，让 agent 在「梦」里试错，而不在于画面好看。画面惊艳但物理常出错的视频模型，不一定是好的世界模型。",
+   "question_en": "A video generation model produces stunningly realistic footage, yet objects often pass through each other and water appears or vanishes. From the world-model perspective, what matters most in judging whether it is a good world model?",
+   "options_en": [
+    "Whether it accurately predicts how the state changes in response to actions, so it can support planning in imagination",
+    "Whether its frames have high enough resolution and photorealistic detail",
+    "Whether it can generate long enough, coherent enough video clips",
+    "Whether its parameter count and training data are large enough"
+   ],
+   "explanation_en": "A world model's value lies in accurate latent dynamics that can support planning — letting an agent practice by trial and error inside its \"dream\" — not in pretty pictures. A video model with dazzling visuals but frequently broken physics is not necessarily a good world model."
+  },
+  {
+   "id": "52e70b787e",
+   "question": "训练 JEPA 类模型时，如果去掉目标编码器的 EMA 更新和 stop-gradient，让两个编码器对称地一起训练，最可能出现什么情况？",
+   "options": [
+    "模型学到的表示会自动对应真实的因果变量",
+    "loss 始终降不下来，训练无法收敛",
+    "模型被迫逐像素重建图像，算力浪费在不可预测的噪声细节上",
+    "模型把所有输入映射成同一个常数向量，loss 迅速降到很低，但表示毫无信息"
+   ],
+   "answer": 3,
+   "explanation": "不对称设计是为了防止表示坍缩：否则模型可以把一切输入映射成同一个常数，让 loss 瞬间归零却学不到任何东西。所以低 loss 本身不说明表示学得好，必须配合防坍缩设计才有意义。逐像素重建是生成式方法的问题，与这里无关。",
+   "question_en": "When training a JEPA-style model, if you remove the target encoder's EMA update and stop-gradient and train both encoders symmetrically, what is most likely to happen?",
+   "options_en": [
+    "The learned representation automatically aligns with the true causal variables",
+    "The loss never goes down and training fails to converge",
+    "The model is forced to reconstruct images pixel by pixel, wasting compute on unpredictable noise",
+    "The model maps every input to the same constant vector; the loss drops very low quickly, but the representation carries no information"
+   ],
+   "explanation_en": "The asymmetric design exists to prevent representation collapse: without it, the model can map everything to one constant, driving the loss to zero while learning nothing. So a low loss alone doesn't mean good representations — it only means something alongside anti-collapse design. Pixel-level reconstruction is a problem of generative methods, not this one."
+  },
+  {
+   "id": "ea369fba3a",
+   "question": "一家公司发现两个业务指标多年来总是同涨同跌，想知道主动拉高其中一个能否带动另一个。按因果表示学习一节的观点，下面哪种说法正确？",
+   "options": [
+    "必须靠干预实验或结构假设来判断，再多的观测数据也无法单独确定因果方向",
+    "两者相关系数越高，主动拉高一个带动另一个的效果就越确定",
+    "只要彻底排除了数据中的噪声和异常值，这种长期稳定的相关关系就可以直接用于决策",
+    "只要积累足够多年的观测数据，相关性就会逼近因果"
+   ],
+   "answer": 0,
+   "explanation": "观察到 X 时 Y 的分布 P(Y|X) 不等于主动设定 X 后的 P(Y|do(X))，因为干预会切断 X 原本的成因。两个指标可能由同一个共因驱动，就像公鸡打鸣和日出都由地球自转决定。大数据只会放大相关，不会自动产生因果，必须靠实验或结构假设来定向。",
+   "question_en": "A company notices two business metrics have risen and fallen together for years, and wants to know whether pushing one up would lift the other. According to the section on causal representation learning, which statement is correct?",
+   "options_en": [
+    "It takes an intervention experiment or structural assumptions; no amount of observational data alone can settle the causal direction",
+    "The higher the correlation, the more certain it is that raising one will lift the other",
+    "Once noise and outliers are removed, the correlation can be used directly for decisions",
+    "With enough years of observational data, correlation converges to causation"
+   ],
+   "explanation_en": "The distribution of Y given that you observe X, P(Y|X), differs from P(Y|do(X)) after you set X, because intervening cuts X off from its usual causes. Both metrics may share a hidden common cause — like a rooster's crowing and sunrise, both driven by Earth's rotation. Big data amplifies correlation but doesn't produce causation; direction requires experiments or structural assumptions."
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "page": "/mathematics/number-theory-day6.html",
+ "title": "数论之美 · Day 6 — Mathematics",
+ "page_en": "/mathematics/number-theory-day6.en.html",
+ "title_en": "The Beauty of Number Theory · Day 6 — Mathematics",
+ "src_hash": "b40021f5be58",
+ "questions": [
+  {
+   "id": "2537798817",
+   "question": "按素数定理，N 附近一个随机整数是素数的概率约为 1/ln N。如果把随机整数从 100 位换成 200 位，其中素数所占的比例大致会怎样变化？",
+   "options": [
+    "大约变成原来的平方，即从约 1/230 降到约 1/53000",
+    "大约减半",
+    "几乎不变，因为素数分布局部没有规律",
+    "急剧下降到几乎为零，因为大数中素数呈指数级稀少"
+   ],
+   "answer": 1,
+   "explanation": "ln N 与 N 的位数成正比，位数翻倍，ln N 也翻倍，所以素数密度约减半：100 位约 1/230，200 位约 1/460。素数变稀的速度只是对数级的，这也是为什么生成 2048 位素数只需试一千多个候选。",
+   "question_en": "By the prime number theorem, a random integer near N is prime with probability about 1/ln N. If you move from random 100-digit integers to random 200-digit integers, roughly how does the fraction that are prime change?",
+   "options_en": [
+    "It roughly squares, falling from about 1/230 to about 1/53,000",
+    "It roughly halves",
+    "It barely changes, since primes show no local pattern",
+    "It collapses to nearly zero, since primes become exponentially rare among large numbers"
+   ],
+   "explanation_en": "ln N is proportional to the number of digits of N, so doubling the digits doubles ln N and halves the density: about 1/230 at 100 digits, about 1/460 at 200. Primes thin out only logarithmically, which is why generating a 2048-bit prime takes only about a thousand or so candidates."
+  },
+  {
+   "id": "5d833bbe45",
+   "question": "关于 RSA 加密的安全基础，下列哪种说法准确？",
+   "options": [
+    "它依赖于大素数极其稀少、很难找到，攻击者无法枚举出可能用到的素数",
+    "它依赖于数学上已经严格证明：大数的素因子分解不可能在多项式时间内完成",
+    "它依赖于目前没有已知的高效大数分解算法，但这种困难性并未被证明",
+    "它依赖于加密算法本身保密，攻击者不知道公钥是怎样生成的"
+   ],
+   "answer": 2,
+   "explanation": "RSA 的底牌是正反不对称：两个大素数相乘极快，分解乘积却没有已知的高效算法。但这只是经验上的困难，没人证明它必然难，整个非对称密码学都押在未证明的硬度假设上。大素数也并不难找——按素数定理，生成一个 2048 位素数平均只需试一千多个候选。",
+   "question_en": "Which statement about the security basis of RSA encryption is accurate?",
+   "options_en": [
+    "It relies on large primes being extremely rare and hard to find, so attackers cannot enumerate the primes that might be used",
+    "It relies on a rigorous mathematical proof that factoring large numbers cannot be done in polynomial time",
+    "It relies on there being no known efficient algorithm for factoring large numbers, though that hardness has never been proven",
+    "It relies on the algorithm itself being secret, so attackers don't know how public keys are generated"
+   ],
+   "explanation_en": "RSA rests on an asymmetry: multiplying two large primes is fast, but no efficient algorithm is known for factoring the product. That hardness is empirical, not proven — all of public-key cryptography rests on unproven hardness assumptions. Large primes aren't hard to find either: by the prime number theorem, a 2048-bit prime takes only about a thousand or so tries on average."
+  },
+  {
+   "id": "68cc5d5ce2",
+   "question": "黎曼猜想与素数计数函数 π(N) 有什么关系？",
+   "options": [
+    "黎曼猜想断言 ζ 函数的全部零点，包括 −2、−4 等，都落在实部为 1/2 的直线上",
+    "非平凡零点决定 π(N) 围绕主趋势的涨落；若猜想成立，误差约在 √N 量级",
+    "黎曼猜想决定素数是否有无穷多个；如果它被证伪，素数就会在某个很大的数之后彻底终止",
+    "黎曼猜想给出了 π(N) 的主趋势 N/ln N，素数定理是它的直接推论"
+   ],
+   "answer": 1,
+   "explanation": "素数定理给出主旋律 N/ln N，而 π(N) 在它附近的抖动由 ζ 的非平凡零点叠加而成。猜想说这些零点的实部都是 1/2，此时误差为 O(√N ln N)，几乎不可再改进。素数定理在 1896 年已被证明，不依赖黎曼猜想；−2、−4 等平凡零点也不在猜想的断言范围内。",
+   "question_en": "How is the Riemann Hypothesis related to the prime-counting function π(N)?",
+   "options_en": [
+    "The Riemann Hypothesis asserts that all zeros of zeta, including −2, −4 and so on, lie on the line with real part 1/2",
+    "The nontrivial zeros of zeta govern how π(N) fluctuates around its main trend; if the hypothesis holds, the error is roughly of size √N",
+    "The Riemann Hypothesis decides whether there are infinitely many primes; if it were false, the primes would stop beyond some huge number",
+    "The Riemann Hypothesis supplies the main trend N/ln N for π(N), and the prime number theorem is a direct corollary of it"
+   ],
+   "explanation_en": "The prime number theorem gives the main melody N/ln N, while the wobble of π(N) around it is built from the nontrivial zeros of zeta. The hypothesis says all of them have real part 1/2, which would bound the error at O(√N ln N), essentially optimal. The prime number theorem was proved in 1896 without assuming RH, and the trivial zeros −2, −4, … are not part of its claim."
+  }
+ ]
+}

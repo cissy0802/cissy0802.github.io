@@ -1,0 +1,69 @@
+{
+ "page": "/novel-deepread/great-expectations-novel72.html",
+ "title": "远大前程 — 小说精读 No.72",
+ "page_en": "/novel-deepread/great-expectations-novel72.en.html",
+ "title_en": "Great Expectations — Novels, Deep-Read No.72",
+ "src_hash": "6c5416243433",
+ "questions": [
+  {
+   "id": "2ad9332f1e",
+   "question": "《远大前程》里，皮普多年认定自己的匿名恩主是郝维仙小姐。按这篇精读的分析，这个误会是怎么形成的？",
+   "options": [
+    "书里没有任何人这样说过，是皮普自己这样读，郝维仙小姐看着他误会也不纠正",
+    "狄更斯在前半部故意写了误导性的叙述，到第三十九章才揭穿",
+    "律师贾格斯为了保护真正的恩主，在宣布消息时有意暗示这笔钱来自郝维仙小姐",
+    "郝维仙小姐亲口向皮普许诺过，会把艾丝黛拉和财产都留给他"
+   ],
+   "answer": 0,
+   "explanation": "全书从未有人说恩主是郝维仙小姐：贾格斯的措辞始终严格合法，只说恩主不愿透露身份；郝维仙小姐不承认也不否认。那三百页的错觉是皮普和读者一起自愿造的，因为都更愿意相信体面的版本，所以这次翻转像一记打在读者势利心上的耳光，而不是作者骗了读者。",
+   "question_en": "In Great Expectations, Pip believes for years that his anonymous benefactor is Miss Havisham. According to this close reading, how did that misunderstanding arise?",
+   "options_en": [
+    "No one in the book ever says so; Pip reads it that way himself, and Miss Havisham watches him misunderstand without correcting him",
+    "Dickens writes misleading narration in the first half and only exposes it in chapter 39",
+    "The lawyer Jaggers deliberately hints that the money comes from Miss Havisham, to protect the real benefactor",
+    "Miss Havisham explicitly promises Pip that Estella and her fortune will be his"
+   ],
+   "explanation_en": "Nobody in the novel ever says Miss Havisham is the benefactor: Jaggers's wording stays strictly legal — the benefactor wishes to remain unnamed — and Miss Havisham neither confirms nor denies. Pip and the reader build the illusion together because both prefer the genteel version, so the reversal lands as a slap at the reader's own snobbery rather than the author tricking anyone."
+  },
+  {
+   "id": "38168c5777",
+   "question": "按这篇精读，书名 Great Expectations 在狄更斯的时代是什么意思，又引出了全书的什么问题？",
+   "options": [
+    "指一笔预期中的遗产；它引出的问题是，钱的来处是否决定这笔钱的道德重量",
+    "指维多利亚时代的乐观进步观念；它引出的问题是，工业化是否真的带来了幸福",
+    "指一个年轻人前途远大；它引出的问题是，出身寒微的人能否靠努力改变命运",
+    "指人们对他人的过高期待；它引出的问题是，过度的期望如何压垮一个孩子"
+   ],
+   "answer": 0,
+   "explanation": "great expectations 在当时的日常用法里指一笔在等着的遗产，所以书名的内核是会计学的。全书要问的比「金钱腐蚀人」更锋利：同样的五百镑一年，皮普以为来自贵妇时他是绅士，知道来自苦役犯时他又是什么？钱一分没变，变的只是溯源。中译「远大前程」把重心挪到了志向上。",
+   "question_en": "According to this close reading, what did the title Great Expectations mean in Dickens's day, and what central question does it raise?",
+   "options_en": [
+    "An anticipated inheritance; it raises the question of whether where money comes from determines its moral weight",
+    "Victorian optimism about progress; it raises the question of whether industrialization really brought happiness",
+    "A young man's bright future; it raises the question of whether someone of humble birth can change their fate through effort",
+    "Excessive hopes placed on others; it raises the question of how outsized expectations crush a child"
+   ],
+   "explanation_en": "In ordinary usage of the time, \"great expectations\" meant an inheritance one was expecting, so the title has an accounting core. The book's question is sharper than \"money corrupts\": with the same £500 a year, Pip is a gentleman while he thinks it comes from a lady — so what is he once he learns it comes from a convict? The money is unchanged; only its provenance differs. The Chinese title shifts the weight to ambition instead."
+  },
+  {
+   "id": "abdd9e6fa6",
+   "question": "《远大前程》中，康佩生与马格韦契因同一桩案子受审，康佩生判七年，马格韦契判十四年。按这篇精读，这个差别揭示了什么？",
+   "options": [
+    "法官认为马格韦契毫无悔意，而康佩生态度良好、认罪诚恳",
+    "康佩生当庭揭发了马格韦契的其他罪行，以此换取减刑",
+    "马格韦契在案中是主犯，康佩生只是被胁迫参与的从犯",
+    "衣着、口音和绅士派头本身就能换来轻判，这是全书对阶级的政治判断"
+   ],
+   "answer": 3,
+   "explanation": "康佩生穿得像绅士、识字会说话、请了律师，把罪都推给同伙，于是判得更轻。精读把这概括为「同一桩案子，口音和衣服值七年」，称之为整本书的政治。这也解释了第一章里马格韦契为何放弃逃命去抓康佩生。",
+   "question_en": "In Great Expectations, Compeyson and Magwitch are tried for the same crime; Compeyson gets seven years, Magwitch fourteen. According to this close reading, what does the difference reveal?",
+   "options_en": [
+    "The judge saw Magwitch as unrepentant, while Compeyson showed contrition and confessed sincerely",
+    "Compeyson informed on Magwitch's other crimes in court in exchange for leniency",
+    "Magwitch was the ringleader, while Compeyson was a coerced accomplice",
+    "Clothes, accent and a gentleman's manner can by themselves buy a lighter sentence — the novel's political judgment on class"
+   ],
+   "explanation_en": "Compeyson dressed like a gentleman, could read and speak well, hired a lawyer and pinned the blame on his partner, so he got the lighter sentence. The close reading sums it up as \"same case — the accent and the clothes were worth seven years,\" calling it the politics of the whole book. It also explains why Magwitch gives up his escape in chapter one to seize Compeyson."
+  }
+ ]
+}

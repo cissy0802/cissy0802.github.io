@@ -1,0 +1,69 @@
+{
+ "page": "/thinker-arena/debate.html?d=who-keeps-the-ties",
+ "title": "辩论：关系是谁在维护？",
+ "page_en": "/thinker-arena/debate.en.html?d=who-keeps-the-ties",
+ "title_en": "Who does the work of keeping people together?",
+ "src_hash": "71890365c4ae",
+ "questions": [
+  {
+   "id": "fa6d58a200",
+   "question": "一家人决定让长期负责联络张罗的那个人「歇一歇」，改成每人轮流负责，但原负责人仍要提醒、验收和补救，接手的人也不敢简化或取消活动。按关于关系维护的这场讨论的结论，这种轮值为什么常常失败？",
+   "options": [
+    "它只换了执行者，没把标准、信息、决定权和犯错空间一起交出去",
+    "轮值把维护变成了明码记账，敬意当场变成了可计算的债务",
+    "家庭规模超出了人能维持稳定关系的上限，轮值也接不住",
+    "轮流负责的人缺乏真正的感情投入，而关系维护本质上只能靠发自内心的真心"
+   ],
+   "answer": 0,
+   "explanation": "结论指出单纯轮值常失败，是因为只换了执行者、没换治理权；责任要真正转移，必须连同标准、信息、决定权和犯错空间一起转。「只能靠真心」恰恰是结论反对的——维系是实打实的劳动，不是天性或心意。",
+   "question_en": "A family decides to give the person who has always organized everything a break by rotating the job, but the original organizer still reminds, checks and fixes things, and the new person doesn't dare simplify or cancel anything. According to the conclusion of this debate on maintaining relationships, why does this kind of rotation often fail?",
+   "options_en": [
+    "It swaps who does the work but doesn't hand over the standards, information, decision rights and room to fail",
+    "Rotation turns care into explicit bookkeeping, so respect instantly becomes a calculable debt",
+    "The family is larger than the number of stable relationships a person can maintain, so rotation can't cope",
+    "The people taking turns lack emotional investment, and relationships can only really be sustained by genuine feeling"
+   ],
+   "explanation_en": "The conclusion says plain rotation fails because it changes the executor, not the governance: real transfer of responsibility means handing over standards, information, decision rights and room for mistakes. The idea that only genuine feeling can sustain ties is exactly what the conclusion rejects — this is real labor, not a personality trait."
+  },
+  {
+   "id": "13c35de2ff",
+   "question": "有人主张：婚丧嫁娶、年节聚会太累人，干脆把这些集体仪式都废掉，各自私下联系就好。按这场关于谁在维护关系的讨论的共识，这样做最可能的结果是什么？",
+   "options": [
+    "所有人的负担会同步下降，因为仪式本身就是关系之外额外附加的一项消耗",
+    "枢纽失去了组织活动的权力，于是其他人被迫平均分担联络",
+    "批量维护变成一对一零售，担子又落回原来那个张罗的人",
+    "关系会自然退回到真正重要的少数人，维系劳动随之基本消失"
+   ],
+   "answer": 2,
+   "explanation": "共识认为集体仪式是一种批量维护：一次聚餐同时维护几十人；废掉它，维护就压回一对一的电话和私聊，而私聊往往只有一个人在打，最先解放的是从不筹备的人。「仪式是关系之外的消耗」正是讨论中被驳回的看法。",
+   "question_en": "Someone argues that weddings, funerals and holiday gatherings are exhausting, so we should just abolish these collective rituals and keep in touch privately instead. According to the consensus of this debate on who maintains relationships, what is the most likely result?",
+   "options_en": [
+    "Everyone's burden drops equally, because rituals are an extra cost on top of the relationships themselves",
+    "The hub loses the power to organize, so everyone else is forced to share the contact work evenly",
+    "Bulk maintenance turns into one-to-one retail, and the load falls back on the same organizer",
+    "Relationships naturally shrink to the few that matter, and the maintenance labor largely disappears"
+   ],
+   "explanation_en": "The consensus treats collective rituals as bulk maintenance — one shared meal maintains dozens of ties at once. Abolish them and upkeep moves back to one-on-one calls and messages, usually made by one person, so the first people freed are those who never organized anything. The view that rituals are a cost outside the relationship is the one the debate rejected."
+  },
+  {
+   "id": "6477bfbf71",
+   "question": "家里那个一直负责联络所有人的人，一边抱怨没人帮忙，一边又说「你们弄不好，还是我来」。按这场关于关系维护的讨论，对这种现象最贴切的解释是什么？",
+   "options": [
+    "她对完成质量的标准过高，只要别人做得足够好她就会放手",
+    "她其实并不觉得累，抱怨只是为了换取家人的感谢",
+    "她不信任家人的感情，担心关系换人维护后会变质",
+    "掌握所有人的近况常是她唯一的结构性权力，交出去意味着位置的流失"
+   ],
+   "answer": 3,
+   "explanation": "讨论指出常被漏掉的是枢纽自己的意愿：「知道所有人的近况」往往是她唯一拿得到的结构性权力，轮值让她听见的不只是减负，还有位置的流失。所以接手要连同位置一起接，而她放手的前提往往是在别处先拿到同等的被需要。把原因归为标准太高，忽略了这层位置问题。",
+   "question_en": "The person in a family who keeps in touch with everyone complains that nobody helps, yet also says, \"You'll get it wrong — I'll just do it.\" According to this debate on maintaining relationships, what best explains this?",
+   "options_en": [
+    "Her quality standards are too high; once others do it well enough she will let go",
+    "She isn't actually tired; complaining is a way to earn the family's gratitude",
+    "She doesn't trust the others' feelings and fears the relationships will sour under someone else",
+    "Knowing everyone's news is often her only structural power, so handing it over means losing her position"
+   ],
+   "explanation_en": "The debate highlights what gets overlooked: the hub's own wishes. Being the one who knows everyone's news is often her only structural power, so rotation sounds not just like relief but like losing her place. Taking over a task means taking over the position too, and she can usually let go only once she is needed just as much somewhere else. Blaming high standards misses this point about position."
+  }
+ ]
+}

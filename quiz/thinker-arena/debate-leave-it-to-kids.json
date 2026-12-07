@@ -1,0 +1,69 @@
+{
+ "page": "/thinker-arena/debate.html?d=leave-it-to-kids",
+ "title": "辩论：该不该把家底留给孩子？",
+ "page_en": "/thinker-arena/debate.en.html?d=leave-it-to-kids",
+ "title_en": "Should you leave your estate to your children?",
+ "src_hash": "736b17d4a501",
+ "questions": [
+  {
+   "id": "ffecf15ac6",
+   "question": "一对父母想支持刚工作几年的孩子，又担心钱会让孩子失去自立。按「该不该把家底留给孩子」这场讨论的共识，哪种给法最可取？",
+   "options": [
+    "提前给，但附带条件：孩子要按父母的意见选择职业并常回家探望",
+    "一分不提前给，全部留作遗产，以免孩子年轻时养成依赖",
+    "每月固定给孩子一笔生活补贴，一直持续终身，让孩子从此不必为生计发愁",
+    "在孩子二三十岁时一次性给一笔讲明可以花光的钱，用作首付或学费"
+   ],
+   "answer": 3,
+   "explanation": "共识是给「地板」而不是「天花板」：一次性、早给、讲清楚的转移让孩子敢于试错；真正伤人的是可预期、无条件、终身发放的钱。等到五六十岁才到账的遗产能改变的已经很少；附带不断的条件则把礼物变成终身的缰绳，或变成用遗产交换孝顺。",
+   "question_en": "Parents want to support their child, a few years into working life, but worry that money will undermine independence. According to the consensus of the debate on leaving wealth to children, which approach is best?",
+   "options_en": [
+    "Give early, but on conditions: the child picks a career the parents approve of and visits home often",
+    "Give nothing early and leave it all as an inheritance, so the child doesn't become dependent while young",
+    "A fixed monthly allowance for life, so the child never has to worry about making a living",
+    "A one-off sum in the child's twenties or thirties, explicitly theirs to spend, for a down payment or tuition"
+   ],
+   "explanation_en": "The consensus is to provide a floor, not a ceiling: an early, one-off, clearly explained transfer lets a child take risks, while predictable, unconditional, lifelong payments are what actually do harm. An inheritance arriving in one's fifties or sixties changes little, and strings attached turn a gift into a lifelong leash or a trade of money for filial attention."
+  },
+  {
+   "id": "a0a3bc00c7",
+   "question": "一对六十岁的夫妻开始考虑给孩子留多少家底。按这场关于是否把家底留给孩子的讨论，他们最该先做的是什么？",
+   "options": [
+    "先按子女人数把资产平均分好，写进遗嘱避免日后纷争",
+    "假设自己活到九十五岁，扣掉住处、医疗和失能照护的费用，剩下的才是能谈的家底",
+    "先评估每个孩子的能力和品行，再决定谁多留谁少留",
+    "先比较各国遗产税率和过户成本，选择最省税的转移方式"
+   ],
+   "answer": 1,
+   "explanation": "讨论强调次序：先算自己还要活多久，再谈留多少。遗产真正的对手不是遗产税，而是失能后那几年的照护账单；次序反了，最后留下的往往是一笔负债和一场家庭争吵。多数人算完能留的比想象中少，但幻觉换成了计划。",
+   "question_en": "A couple aged sixty start thinking about how much to leave their children. According to this debate on passing wealth to children, what should they do first?",
+   "options_en": [
+    "Split the assets equally among the children right away and put it in the will to prevent future disputes",
+    "Assume they live to ninety-five, subtract housing, medical and long-term care costs, and treat only what's left as wealth to discuss",
+    "Assess each child's ability and character first, then decide who gets more and who gets less",
+    "Compare inheritance tax rates and transfer costs first, to pick the most tax-efficient way to pass assets on"
+   ],
+   "explanation_en": "The debate stresses the order: first work out how long you'll live, then discuss what to leave. The real rival of an inheritance isn't estate tax but the care bills after one becomes frail; get the order wrong and what's left may be a debt and a family fight. Most people find they can leave less than they thought — but an illusion becomes a plan."
+  },
+  {
+   "id": "251478e89d",
+   "question": "三个子女中，有一个辞掉工作照顾失能的父母多年，父母的遗嘱则写着三人平分。按这场关于家底该不该留给孩子的讨论，这种安排的问题在哪里？",
+   "options": [
+    "平分会削弱其他子女的工作动力，应把遗产全部留给照护者",
+    "平分本身并没有问题，只要父母生前不透露遗嘱的具体内容，就能避免子女之间的各种纷争",
+    "照护是子女应尽的孝道，不应与遗产挂钩，平分正是避免把亲情变成交易",
+    "按人头均分看似公平，实际是让付出照护最多的孩子补贴其他人，照护应当明码算进分配"
+   ],
+   "answer": 3,
+   "explanation": "讨论点出，普通家庭里代际转移的净方向常常是反的：失能前后那十年，子女付出现金、假期甚至工作，遗产更像事后结算。照顾最多的孩子议价能力最弱，按人头均分等于让他补贴其他人。所以要么把照护明码算进分配，并趁活着把理由讲清楚，而不是让子女拆信后互相猜。",
+   "question_en": "Of three adult children, one quit their job and spent years caring for their disabled parents, yet the parents' will splits everything three ways. According to this debate on leaving wealth to children, what is the problem with this arrangement?",
+   "options_en": [
+    "An equal split weakens the other children's motivation to work, so everything should go to the caregiver",
+    "An equal split is fine as long as the parents keep the will secret while alive, which prevents disputes among the children",
+    "Care is a filial duty that shouldn't be tied to inheritance; an equal split keeps love from becoming a transaction",
+    "A per-head split looks fair but makes the child who gave the most care subsidize the others; care should be explicitly counted in the division"
+   ],
+   "explanation_en": "The debate points out that in ordinary families the net flow between generations often runs the other way: in the decade around a parent's decline, children give money, leave and even careers, and the inheritance is more a settling of accounts. The main caregiver has the least bargaining power, so a per-head split makes them subsidize their siblings. Either count care explicitly, and explain the reasons while alive, or the heirs are left guessing when they open the will."
+  }
+ ]
+}

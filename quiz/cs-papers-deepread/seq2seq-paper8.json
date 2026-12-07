@@ -1,0 +1,69 @@
+{
+ "page": "/cs-papers-deepread/seq2seq-paper8.html",
+ "title": "Sequence to Sequence Learning（Seq2Seq）— IT 论文精读 Paper 8",
+ "page_en": "/cs-papers-deepread/seq2seq-paper8.en.html",
+ "title_en": "Sequence to Sequence Learning (Seq2Seq) — CS Papers Deep-Read Paper 8",
+ "src_hash": "ad3d75a79e1e",
+ "questions": [
+  {
+   "id": "c73b077491",
+   "question": "Seq2Seq 论文把源句倒序输入编码器（目标句不动），翻译质量大幅提升。这个技巧为什么有效？",
+   "options": [
+    "源句开头紧挨译文开头，制造出短程依赖，而词对的平均距离其实没变",
+    "倒序起到了数据增强的作用，相当于把训练句对的数量翻了一倍",
+    "倒序缩短了源句与译文之间所有词对的平均距离，长程依赖因此基本消失",
+    "倒序后编码器能先看到句子的结尾，从而更好地理解整句的语法结构"
+   ],
+   "answer": 0,
+   "explanation": "正着喂时，源句开头的词要隔很多步才被用到；倒过来后句首词与译文句首离得很近，优化器先轻松建立起开头的对应，长距离部分也跟着顺了。但词对的平均距离并没有变，所以这是个经验性的 hack，也说明模型没真正学会处理长程依赖。",
+   "question_en": "The Seq2Seq paper fed the source sentence into the encoder in reverse order (leaving the target unchanged), and translation quality jumped. Why does this trick work?",
+   "options_en": [
+    "The start of the source sits right next to the start of the output, creating short-range dependencies, while the average word-pair distance is unchanged",
+    "Reversing acts as data augmentation, effectively doubling the number of training sentence pairs",
+    "Reversing shortens the average distance between all source and target word pairs, eliminating long-range dependencies",
+    "Reversing lets the encoder see the end of the sentence first, so it understands the sentence's grammatical structure better"
+   ],
+   "explanation_en": "With normal order, the first source words are used only many steps later; reversed, they sit right next to the first output words, so the optimizer easily locks in early correspondences and the longer-range ones follow. The average pairwise distance doesn't change, though — it's an empirical hack, and a sign the model hadn't truly learned to handle long-range dependencies."
+  },
+  {
+   "id": "e526063f5b",
+   "question": "Seq2Seq 架构中，句子越长翻译越容易丢信息。它的根本原因是什么，后来又是怎么解决的？",
+   "options": [
+    "整句被压进一个固定长度的向量，后来的注意力机制让解码器每生成一个词都能回看整个输入",
+    "解码器生成过长时会失去方向，后来通过强制限制输出长度来解决",
+    "LSTM 的门控机制会遗忘久远的信息，后来改用结构更简单的普通 RNN，让模型的记忆更完整",
+    "词表大小固定导致长句里罕见词太多，后来用束搜索保留更多候选来弥补"
+   ],
+   "answer": 0,
+   "explanation": "编码器和解码器之间只交接一个固定长度的向量 v，不管句子多长都压进去，长句必然丢信息。第二年提出的注意力机制让解码器每一步都能回看整个输入序列，正面解决了这个瓶颈，也让倒序技巧变得多余，这条线后来长成了 Transformer。罕见词问题是另一个局限，靠子词切分解决。",
+   "question_en": "In the Seq2Seq architecture, longer sentences tend to lose more information in translation. What is the root cause, and how was it later addressed?",
+   "options_en": [
+    "The whole sentence is squeezed into one fixed-length vector; attention later let the decoder look back over the entire input at every step",
+    "The decoder loses its way on long outputs; this was later solved by forcibly capping output length",
+    "LSTM gates forget distant information; later work switched to plain RNNs for fuller memory",
+    "A fixed vocabulary leaves long sentences full of rare words; beam search later compensated by keeping more candidates"
+   ],
+   "explanation_en": "The encoder hands the decoder a single fixed-length vector v, however long the sentence, so long inputs inevitably lose information. Attention, introduced the following year, lets the decoder revisit the whole input at every step — directly removing the bottleneck, making the reversal trick unnecessary, and leading to the Transformer. Rare words were a separate limitation, solved by subword tokenization."
+  },
+  {
+   "id": "fc6239fdc8",
+   "question": "Seq2Seq 论文把编码器得到的句向量降维可视化，观察到了什么现象？",
+   "options": [
+    "意思相近的句子聚在一起，对词序敏感，对主动被动语态的转换却不敏感",
+    "句子按包含的高频词聚类，说明向量主要记录了字面用词",
+    "句向量对语态敏感：同一意思的主动句和被动句被分得很开",
+    "句子主要按长度聚类，长句和短句分布在明显不同的区域"
+   ],
+   "answer": 0,
+   "explanation": "可视化显示句向量按意思聚成团：换了词序、意思变了的句子会分开，而主动被动这种只换说法、不换意思的改写则靠得很近。这说明向量 v 编码的确实更接近「意思」，而不是字面形式。",
+   "question_en": "When the Seq2Seq paper projected the encoder's sentence vectors into two dimensions, what did it observe?",
+   "options_en": [
+    "Sentences with similar meanings clustered together; the vectors were sensitive to word order but not to switching between active and passive voice",
+    "Sentences clustered by the frequent words they contained, showing the vectors mainly recorded surface wording",
+    "The vectors were sensitive to voice: active and passive versions of the same meaning were placed far apart",
+    "Sentences clustered mainly by length, with long and short sentences in clearly separate regions"
+   ],
+   "explanation_en": "The projection showed sentence vectors grouping by meaning: reordering words in a way that changes meaning separates sentences, while active/passive rewrites that keep the meaning stay close together. That suggests v encodes something closer to meaning than to surface form."
+  }
+ ]
+}
