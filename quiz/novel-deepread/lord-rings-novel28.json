@@ -1,0 +1,69 @@
+{
+ "page": "/novel-deepread/lord-rings-novel28.html",
+ "title": "指环王 — 小说精读 No.28",
+ "page_en": "/novel-deepread/lord-rings-novel28.en.html",
+ "title_en": "The Lord of the Rings — Novels, Deep-Read No.28",
+ "src_hash": "ad5452700f2e",
+ "questions": [
+  {
+   "id": "0a3d5afe4f",
+   "question": "《指环王》结局里，至尊魔戒最终是怎么被毁掉的？",
+   "options": [
+    "甘道夫率军在黑门前牵制住索伦，弗罗多趁机把戒指投入了火中",
+    "弗罗多戴上戒指据为己有，咕噜抢走后失足坠入火中",
+    "山姆从弗罗多手中夺过戒指，替力竭的主人把它扔进了火中",
+    "弗罗多在火山口经过激烈挣扎，最终凭意志把戒指扔进了火里"
+   ],
+   "answer": 1,
+   "explanation": "弗罗多在终点没有扔，他说戒指是他的并戴上了它。是咕噜抢走戒指后一脚踩空才让戒指入火——全书把胜负手放在怜悯上：比尔博、弗罗多、法拉米尔都曾留手，咕噜才活到那一刻。黑门叫阵只是为两人争取时间。",
+   "question_en": "At the end of The Lord of the Rings, how is the One Ring actually destroyed?",
+   "options_en": [
+    "Gandalf's army pins Sauron down at the Black Gate, giving Frodo the chance to cast it in",
+    "Frodo puts the Ring on and claims it; Gollum seizes it and falls into the fire",
+    "Sam takes the Ring from his exhausted master and throws it into the fire for him",
+    "Frodo struggles fiercely at the brink and finally throws the Ring into the fire by force of will"
+   ],
+   "explanation_en": "Frodo fails at the last step, declaring the Ring his and putting it on. It's Gollum, seizing the Ring and missing his footing, who sends it into the fire—and the book stakes everything on pity: Bilbo, Frodo, and Faramir each spared him, so he was alive to be there. The stand at the Black Gate only bought time."
+  },
+  {
+   "id": "b09172e4cc",
+   "question": "在《指环王》的设定里，为什么不能把戒指交给甘道夫这样的强者去「善用」？按文章的分析，关键理由是什么？",
+   "options": [
+    "戒指只认索伦为主，任何其他人都无法真正驱动它的力量",
+    "强者的品德终究不够坚定，迟早会被戒指的邪恶诱惑腐蚀成坏人",
+    "戒指的力量就是支配，好人越能干越会贯彻到底，效果即暴政",
+    "强者使用戒指会立刻暴露位置，索伦会集中全部兵力来夺回它"
+   ],
+   "answer": 2,
+   "explanation": "戒指的功能不是变强而是支配，它没有「使用」和「被改变」两个可分开的阶段。所以交给强者的路自动关闭——不是因为好人会变坏，而是因为好人会成功。甘道夫自己也说他会从慈悲开始。",
+   "question_en": "In The Lord of the Rings, why can't the Ring simply be given to someone strong like Gandalf to use for good? According to the article's analysis, what is the key reason?",
+   "options_en": [
+    "The Ring answers only to Sauron, so no one else could truly wield its power",
+    "A strong person's virtue would eventually waver and be corrupted into evil by the Ring's temptation",
+    "The Ring's power is domination itself; the more capable a good person is, the more thoroughly they impose their will, and unchecked good intent is in effect tyranny",
+    "Using it would instantly reveal the wielder's location, and Sauron would throw all his forces at reclaiming it"
+   ],
+   "explanation_en": "The Ring doesn't make you stronger; it makes your will prevail over others', with no separable stage of \"using\" it versus \"being changed\" by it. So handing it to the strong is ruled out—not because good people turn bad, but because good people succeed. Gandalf says he would begin from pity."
+  },
+  {
+   "id": "02f173e4d2",
+   "question": "甘道夫劝弗罗多别急着判咕噜死刑。按文章对这番话的解读，它最强的论证核心是什么？",
+   "options": [
+    "对回报的预测：怜悯一个人，日后往往会得到对方的报答",
+    "策略上的考量：留着咕噜当向导，比杀掉他对任务更有用",
+    "道德的纯洁：杀死一个无力反抗的人会玷污行刑者自己的灵魂",
+    "认知谦卑：你无法确知他还连着什么，无权做不可逆处置"
+   ],
+   "answer": 3,
+   "explanation": "正方最强的版本不是「怜悯会有好报」：这套论证不依赖结果，就算咕噜最后毁了一切，「你当时无权确知」依然成立。怜悯在书里不是高明的投资，而是一条关于人类判断力边界的规矩，偶尔救了世界只是附带。",
+   "question_en": "Gandalf urges Frodo not to be quick to deal out death to Gollum. On the article's reading, what is the strongest core of this argument?",
+   "options_en": [
+    "A prediction of reward: show someone mercy and they will often repay you later",
+    "Strategic calculation: keeping Gollum alive as a guide is more useful to the quest than killing him",
+    "Moral purity: killing a defenseless creature would stain the executioner's own soul",
+    "Epistemic humility: you can't know what threads this person still connects to, so you have no right to an irreversible judgment"
+   ],
+   "explanation_en": "The strongest version is not \"mercy pays off\": the argument doesn't depend on outcomes—even if Gollum had ruined everything, \"you couldn't have known\" would still hold. Pity in the book isn't a clever investment but a rule about the limits of human judgment; saving the world was incidental."
+  }
+ ]
+}

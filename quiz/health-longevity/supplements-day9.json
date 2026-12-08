@@ -1,0 +1,69 @@
+{
+ "page": "/health-longevity/supplements-day9.html",
+ "title": "健康长寿 Day 9 — 补剂科学",
+ "page_en": "/health-longevity/supplements-day9.en.html",
+ "title_en": "Health & Longevity Day 9 — Supplement Science",
+ "src_hash": "2b9adbf1cd15",
+ "questions": [
+  {
+   "id": "d2ec73d133",
+   "question": "大型 VITAL 试验发现，常规补维 D 对癌症和心血管复合终点整体没有显著获益，但基线维 D 偏低的预设亚组仍然获益。对个人来说，正确的推论是什么？",
+   "options": [
+    "亚组结果只是统计噪声，应以主要结果为准",
+    "平均无效不等于个体无效，应先检测自己是否缺乏",
+    "既然整体无效，维 D 补剂对任何人都不值得吃",
+    "既然有人获益，人人都按 2000 IU 补上更保险"
+   ],
+   "answer": 1,
+   "explanation": "补剂收益取决于是否缺乏：缺乏区收益大，充足区近乎为零，过量区反而有害。平均值描述人群不描述你，关键在分层，所以要先测后补。人人补一样的剂量忽略了个体差异，也忽略了过量区的风险。",
+   "question_en": "The large VITAL trial found routine vitamin D had no significant overall benefit on cancer and cardiovascular outcomes, yet a pre-specified subgroup with low baseline vitamin D still benefited. What is the right takeaway for an individual?",
+   "options_en": [
+    "The subgroup result is just statistical noise; go with the primary outcome",
+    "No average effect doesn't mean no effect for you—test whether you're deficient before deciding",
+    "Since it failed overall, vitamin D supplements aren't worth taking for anyone",
+    "Since some people benefit, everyone should take 2,000 IU just to be safe"
+   ],
+   "explanation_en": "Supplement benefit depends on deficiency: large when deficient, near zero when sufficient, harmful in excess. Averages describe populations, not you; the key is stratification, so test first. A one-size dose for everyone ignores individual differences and the risk of overshooting."
+  },
+  {
+   "id": "888105b0e1",
+   "question": "人体试验一致显示，服用 NMN 或 NR 确实能升高血液中的 NAD+ 水平。为什么这仍不足以说明它们能抗衰老？",
+   "options": [
+    "NAD+ 升高的幅度太小，只要加大剂量就能看到抗衰老效果",
+    "NAD+ 只是代理指标，临床终点几乎没改善",
+    "这些试验大多由厂家资助，所以 NAD+ 升高的数据不可信",
+    "这些试验的样本量太小，NAD+ 升高本身也没有被可靠测到"
+   ],
+   "answer": 1,
+   "explanation": "代理终点不等于临床获益：NAD+ 被推高了，下游的体能和衰老标志却基本不动，就像 LDL 不等于心梗、骨密度不等于骨折。这不是有人作弊，而是生物通路本身不传导，加大剂量也解决不了这个问题。",
+   "question_en": "Human trials consistently show that NMN or NR does raise blood NAD+ levels. Why is that still not enough to show they slow aging?",
+   "options_en": [
+    "The NAD+ increase is too modest; a higher dose would reveal the anti-aging effect",
+    "Blood NAD+ is only a surrogate; clinical outcomes like fitness and insulin sensitivity barely improve",
+    "Most trials were industry-funded, so the NAD+ data can't be trusted",
+    "The trials were too small, and the rise in NAD+ wasn't reliably measured"
+   ],
+   "explanation_en": "A surrogate marker isn't a clinical benefit: NAD+ goes up, but downstream fitness and aging markers hardly move—just as LDL isn't heart attacks and bone density isn't fractures. Nobody is cheating; the biological pathway simply doesn't carry the signal through, and a bigger dose doesn't fix that."
+  },
+  {
+   "id": "64abfd7903",
+   "question": "一位每天服 5 g 肌酸的健康人，体检时血肌酐偏高。按文章对肌酸的说明，该怎么看？",
+   "options": [
+    "这说明剂量偏高，改为每天 20 g 加载一周后再停用即可",
+    "这是肌酸的激素作用造成的，停用一段时间就会恢复",
+    "这说明肾脏已经开始受损，应立即停用肌酸并复查",
+    "肌酸抬高肌酐读数，但不影响肾脏清除率"
+   ],
+   "answer": 3,
+   "explanation": "肌酸伤肾是常见误区：健康肾脏的多次 RCT 已否决这一点，肌酸只升高肌酐这个检测值，而非降低肌酐清除率。查肾功能时告知医生在吃肌酸即可。肌酸是氨基酸衍生物，没有激素作用。",
+   "question_en": "A healthy person taking 5 g of creatine daily shows elevated serum creatinine at a checkup. Following the article's account of creatine, how should this be read?",
+   "options_en": [
+    "It means the dose is too high; switch to a 20 g loading week and then stop",
+    "It's caused by creatine's hormonal effect and will normalize after a break",
+    "It means kidney damage has begun, so stop creatine immediately and retest",
+    "Creatine raises the creatinine reading, but kidney clearance is unaffected in healthy people—just tell the doctor"
+   ],
+   "explanation_en": "\"Creatine harms the kidneys\" is a common myth: multiple RCTs in healthy kidneys have ruled it out. Creatine raises the creatinine lab value, not reduced creatinine clearance, so just mention it when kidney function is tested. Creatine is an amino-acid derivative with no hormonal action."
+  }
+ ]
+}

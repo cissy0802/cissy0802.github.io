@@ -1,0 +1,69 @@
+{
+ "page": "/history/leaders-day21.html",
+ "title": "历史：复兴与改革中的领导人 — Day 21",
+ "page_en": "/history/leaders-day21.en.html",
+ "title_en": "History: Leaders in Renewal & Reform — Day 21",
+ "src_hash": "af7bc58ff309",
+ "questions": [
+  {
+   "id": "a57dc17e36",
+   "question": "林肯 1862 年的《解放宣言》只解放叛乱州的奴隶，不适用于马里兰、肯塔基等边境州。这一安排背后的逻辑是什么？",
+   "options": [
+    "把废奴变成打击南方的武器，同时不逼留在北方的蓄奴边境州倒向南方",
+    "边境州的奴隶制在法律上早已废除，宣言无需再覆盖它们",
+    "林肯本人对废奴仍有道德犹豫，只敢在他够不到的地方试探",
+    "宣言是对南方的和谈条件，只要叛乱州回归就可撤销"
+   ],
+   "answer": 0,
+   "explanation": "边境州一旦倒向南方，联邦在军事上可能崩溃。宣言限定于叛乱州，是精确算计而非道德犹豫：既把废奴变成打击南方、吸纳黑人参军的武器，又不逼走边境州。他还刻意等到安提坦的胜利再发布，免得像绝望中的求救。",
+   "question_en": "Lincoln's 1862 Emancipation Proclamation freed slaves only in the rebelling states, not in border states like Maryland and Kentucky. What was the logic behind this?",
+   "options_en": [
+    "Turn abolition into a weapon against the South without driving the slaveholding border states into the Confederacy",
+    "Slavery had already been legally abolished in the border states, so they didn't need to be covered",
+    "Lincoln still had moral doubts about abolition and only dared test it where he had no reach",
+    "The proclamation was a peace offer that would be withdrawn if the rebel states rejoined"
+   ],
+   "explanation_en": "Losing the border states could have collapsed the Union militarily. Limiting the proclamation to rebel states was precise calculation, not moral hesitation: it made abolition a weapon against the South and a path for Black enlistment without pushing the border states away. He also waited for the victory at Antietam so it wouldn't look like a desperate plea."
+  },
+  {
+   "id": "9c4a594da5",
+   "question": "1940 年 5 月，哈利法克斯主张趁英国还有筹码经墨索里尼试探和谈。丘吉尔拒绝的核心理由是什么？",
+   "options": [
+    "一旦坐上谈判桌，英国就再也站不起来，希特勒只会越要越多",
+    "英国的军事实力其实足以守住本土，谈判是低估了自己",
+    "美国已经承诺参战，只要撑过几周局势就会逆转",
+    "墨索里尼不可信，换一个中间人谈判才值得考虑"
+   ],
+   "answer": 0,
+   "explanation": "丘吉尔的反驳不是军事的，而是心理的：示弱会永久改变对手对你底线的预期。当时理性的天平其实偏向谈判，他赌的是无法量化的民族意志——有些让步不是输掉一局，而是失去继续玩下去的资格。",
+   "question_en": "In May 1940, Halifax proposed sounding out peace terms via Mussolini while Britain still had leverage. What was the core of Churchill's refusal?",
+   "options_en": [
+    "Once Britain sat down to negotiate it would never get back up, and Hitler would only demand more",
+    "Britain's military was actually strong enough to hold the home islands, so talks undervalued it",
+    "America had already pledged to enter the war, so holding out a few weeks would turn the tide",
+    "Mussolini couldn't be trusted, so talks were worth considering only through another intermediary"
+   ],
+   "explanation_en": "Churchill's rebuttal was psychological, not military: showing weakness permanently resets an opponent's view of your limits. The rational calculus of the moment actually favored talks; he bet on an unquantifiable national will. Some concessions don't just lose a hand—they cost you the right to keep playing."
+  },
+  {
+   "id": "7fddf2050c",
+   "question": "1933 年美国银行挤兑中，连资产健康的银行也在倒闭。按罗斯福的应对逻辑，这类危机的关键是什么？",
+   "options": [
+    "危机的核心是货币短缺，必须先大量注资才谈得上恢复信心",
+    "危机的核心是监管缺位，只有完成新政立法才能根本解决",
+    "危机的核心是信心，讲清楚为什么该信任本身就是一种硬干预",
+    "危机的核心是银行经营不善，必须先清理坏银行才能止住挤兑"
+   ],
+   "answer": 2,
+   "explanation": "只要人人抢在别人前面取钱，再健康的银行也会被挤垮，这是预期的自我实现。罗斯福先用银行假日掐断挤兑，再用炉边谈话解释银行如何运作，次日人们排队存钱。在信心即基本面的系统里，权威的沟通本身就是政策工具，有时比资金见效更快。",
+   "question_en": "During the 1933 U.S. bank runs, even healthy banks were failing. Following Roosevelt's response, what is the crux of this kind of crisis?",
+   "options_en": [
+    "The core is a money shortage, so massive cash injections must come before confidence can return",
+    "The core is missing regulation, so only completing the New Deal legislation can solve it",
+    "The core is confidence, and clearly explaining why people should trust the system is itself a hard intervention",
+    "The core is badly run banks, so the bad ones must be purged before the runs can stop"
+   ],
+   "explanation_en": "When everyone rushes to withdraw before others do, even a sound bank collapses—a self-fulfilling expectation. Roosevelt halted the run with a bank holiday, then used a fireside chat to explain how banks work; the next day people lined up to deposit. Where confidence is the fundamental, authoritative communication is itself a policy tool, sometimes faster than money."
+  }
+ ]
+}

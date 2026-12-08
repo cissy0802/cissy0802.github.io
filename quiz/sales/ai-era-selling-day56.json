@@ -1,0 +1,69 @@
+{
+ "page": "/sales/ai-era-selling-day56.html",
+ "title": "销售 Day 56：AI 时代的销售",
+ "page_en": "/sales/ai-era-selling-day56.en.html",
+ "title_en": "Sales Day 56: Selling in the Age of AI",
+ "src_hash": "68051a2c0349",
+ "questions": [
+  {
+   "id": "9e5435f711",
+   "question": "田野实验发现，对话前告知「我是机器人」会让购买率下降约八成。据此，销售团队该怎么用聊天机器人？",
+   "options": [
+    "不主动披露机器身份，只要它的回答足够专业，客户就不会在意",
+    "干脆不用聊天机器人，因为一旦披露，所有环节的成交都会受损",
+    "先让机器人谈到成交阶段，成交后再告知客户对方是 AI",
+    "照常披露，只让它做排期、查价这类环节，报价和异议交给人"
+   ],
+   "answer": 3,
+   "explanation": "隐瞒既违法也毁信任，正确用法是披露照做、换机器站的位置。贴上机器标签后，买家不再推断意图、只验收输出：只需答案对的环节不掉分；需要判断「出问题时他会不会站我这边」的环节，才由人来。",
+   "question_en": "A field experiment found that telling customers \"I'm a bot\" before the conversation cut purchases by roughly 80%. What should a sales team do with chatbots in light of this?",
+   "options_en": [
+    "Skip disclosing the bot's identity; if its answers are professional enough, customers won't care",
+    "Drop chatbots entirely, since disclosure hurts conversions at every stage",
+    "Let the bot carry the deal to close, then tell the customer afterward that it was AI",
+    "Keep disclosing, but put the bot only where correctness is the whole job—scheduling, price lookups—and leave pricing talks, objections, and bad news to people"
+   ],
+   "explanation_en": "Hiding it is both illegal and corrosive to trust; the fix is to disclose and move where the machine stands. Once labeled a machine, the counterpart gets checked for correctness rather than read for intent—costless where correctness is everything, costly where the buyer is asking whether someone will be on their side when things break."
+  },
+  {
+   "id": "e7481f330f",
+   "question": "大样本现场研究显示，生成式助手让新手客服效率涨约三成，最资深的坐席几乎没涨。对一个资深销售来说，这意味着什么？",
+   "options": [
+    "资深者应该更快学会 AI，用它把自己的效率也提高三成",
+    "可复制技能的溢价归零，价值转到私有输入、担责判断和关系",
+    "资深者已经接近能力上限，AI 对他们没用，可以不必学",
+    "新手很快会全面超过资深者，经验在 AI 时代已经不再重要"
+   ],
+   "answer": 1,
+   "explanation": "AI 把最好那批人的隐性做法变成人人可调用的公共品，所以离最佳实践越远的人受益越多。含义不是「快学 AI」，而是靠可复制技能赚的租金在消失；溢价只剩客户内部的私有信息、要签字负责的判断和人际存量。同时「比平均强一点」也不再值钱。",
+   "question_en": "Large field studies show a generative assistant lifted novice support agents' productivity by about a third while the most experienced barely gained. What does this mean for a veteran salesperson?",
+   "options_en": [
+    "Veterans just need to learn AI faster so they can also boost their output by a third",
+    "Any skill AI can copy is losing its premium; the remaining value lies in inputs AI can't get, judgment someone must answer for, and relationships",
+    "Veterans are already near their ceiling, so AI is useless to them and not worth learning",
+    "Novices will soon surpass veterans across the board, so experience no longer matters"
+   ],
+   "explanation_en": "AI turns top performers' tacit know-how into a public good anyone can call on, so those furthest from best practice gain most. The lesson isn't \"learn AI faster\" but that rent on copyable skills is vanishing; what remains is private customer information, accountable judgment, and relationships—and being slightly above average no longer pays."
+  },
+  {
+   "id": "cad385657d",
+   "question": "你让 AI 起草发给客户的商业案例，能省一半时间，但每次要花四十分钟核对它给出的几个数字。按文章的规则，该怎么处理这类工作？",
+   "options": [
+    "继续用 AI 起草，但发出前交代团队「仔细检查一下」即可",
+    "验证成本必须低于省下的时间，做不到就退回由自己来写",
+    "完全交给 AI 自动生成并发送，人工核对本身就是在浪费时间",
+    "继续用 AI 起草，只要提示词写得更细，它编数字的问题就会消失"
+   ],
+   "answer": 1,
+   "explanation": "回路怎么搭由验证成本决定，不由提示词决定。省时间的假象是最贵的坑：核对成本超过省下的时间，这项就该退回自己写。「仔细检查一下」等于没检查，验证要写成两分钟内能做完的具体动作。",
+   "question_en": "You have AI draft customer-facing business cases, which saves half the time—but each one takes forty minutes to check the numbers it produced. Under the article's rules, how should this work be handled?",
+   "options_en": [
+    "Keep using AI, but tell the team to \"check it carefully\" before anything goes out",
+    "Verification must cost less than the time saved; if it can't, take the task back and write it yourself",
+    "Let AI generate and send it fully automatically, since human checking is a waste of time",
+    "Keep using AI; with a more detailed prompt, the made-up numbers will go away"
+   ],
+   "explanation_en": "The loop is designed by verification cost, not prompt craft. Illusory time savings are the costliest trap: if checking costs more than it saves, the task goes back to you. \"Check it carefully\" is no check at all—verification has to be a concrete action that fits in two minutes."
+  }
+ ]
+}

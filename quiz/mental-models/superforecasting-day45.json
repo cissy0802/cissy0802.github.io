@@ -1,0 +1,69 @@
+{
+ "page": "/mental-models/superforecasting-day45.html",
+ "title": "思维模型详解：超级预测科学 · 2026-06-05",
+ "page_en": "/mental-models/superforecasting-day45.en.html",
+ "title_en": "Mental Models: The Science of Superforecasting · 2026-06-05",
+ "src_hash": "94ff68af418c",
+ "questions": [
+  {
+   "id": "8b12aecdac",
+   "question": "某城市一年中约 30% 的日子下雨。一位气象员每天都报「降雨概率 30%」。按「校准 vs 锐度」的框架，该怎么评价他？",
+   "options": [
+    "两者都差，因为他的预测每天都和实际结果不符",
+    "锐度很好但校准差，因为他从不根据天气调整",
+    "校准完美但毫无锐度，因此几乎没有信息价值",
+    "校准和锐度都很好，因为他的概率长期兑现了"
+   ],
+   "answer": 2,
+   "explanation": "他说 30% 的日子确实约 30% 下雨，所以校准完美；但他从不离开基础率给出果断的概率，锐度为零，预报也就没有信息价值。两种美德彼此独立：真正的高手只在证据支持时果断，其余时候诚实地停在不确定区。",
+   "question_en": "About 30% of days in a city are rainy. A forecaster reports \"30% chance of rain\" every single day. Under the calibration-versus-resolution framework, how should we judge them?",
+   "options_en": [
+    "Weak on both, since the forecast never matches what actually happens on a given day",
+    "Strong on resolution but poorly calibrated, since they never adjust for the weather",
+    "Perfectly calibrated but with zero resolution, so the forecasts carry almost no information",
+    "Strong on both calibration and resolution, since the probability holds up over time"
+   ],
+   "explanation_en": "On days they say 30%, it does rain about 30% of the time, so calibration is perfect; but they never leave the base rate to make a decisive call, so resolution is zero and the forecasts are uninformative. The two virtues are independent: elite forecasters commit only when evidence warrants and otherwise stay honestly uncertain."
+  },
+  {
+   "id": "3f1786f3a9",
+   "question": "你真心认为某件事有 70% 的可能发生。预测比赛用布里尔分数计分，有人建议你报 90% 显得更果断。按布里尔分数的性质，你该报多少？",
+   "options": [
+    "报 100%：猜对时误差为零，能最大程度拉低平均分",
+    "报 70%：如实报出信念才能让期望得分最好",
+    "报 90%：果断的预测锐度更高，平方误差的计分会奖励这种勇气",
+    "报 50%：在不确定时贴近中间最安全，平方惩罚不会太重"
+   ],
+   "answer": 1,
+   "explanation": "布里尔分数是恰当评分规则，数学上能证明只有如实报告信念才能让期望得分最好，任何为显得果断而夸大、为安全而缩水的虚报都会让长期得分变差。锐度要靠证据挣来，而不是靠虚报；平方惩罚还会让自信地说错受罚格外重。",
+   "question_en": "You genuinely believe an event is 70% likely. The contest is scored with the Brier score, and someone suggests reporting 90% to look decisive. Given the Brier score's properties, what should you report?",
+   "options_en": [
+    "100%: if you're right the error is zero, which pulls your average down the most",
+    "70%: the only way to get the best long-run expected score is to report what you truly believe",
+    "90%: decisive forecasts have more resolution, and squared-error scoring rewards that boldness",
+    "50%: hugging the middle is safest under uncertainty, since the squared penalty stays small"
+   ],
+   "explanation_en": "The Brier score is a proper scoring rule: mathematically, reporting your true belief is the only strategy that optimizes your expected score, and any distortion—inflating to look bold or shrinking to play safe—hurts you over time. Resolution must be earned with evidence, not faked, and the squared penalty hits confident misses especially hard."
+  },
+  {
+   "id": "ae9e5d20b8",
+   "question": "团队估计一个新功能「需求清楚，两周够」，而过去 10 个声称两周的类似任务，中位数实际花了五周。按外视的做法，该怎么估？",
+   "options": [
+    "以五周作为起点，再按这次真正的特殊之处做有节制的调整",
+    "只参考和这次一模一样的项目，找不到就按团队判断",
+    "采用两周，因为这次需求清楚，过去的项目情况不同",
+    "取两周和五周的平均，三周半兼顾了两边的信息"
+   ],
+   "answer": 0,
+   "explanation": "外视要求先找参照类、锚定基础率，再用本案特殊性微调；基础率就是贝叶斯里的先验。「这次不一样」正是规划谬误的根源；把参照类收窄到「一模一样的项目」又会退回内视。顺序不能反：先问同类事情通常怎样，再问这件有何特殊。",
+   "question_en": "A team estimates a new feature at \"two weeks—the requirements are clear,\" but ten similar tasks also pitched as two weeks took a median of five. Using the outside view, how should you estimate?",
+   "options_en": [
+    "Start from five weeks, then make a disciplined adjustment for what's genuinely different this time",
+    "Look only at projects identical to this one, and if none exist, trust the team's judgment",
+    "Go with two weeks, because the requirements are clear and past projects were different",
+    "Split the difference at three and a half weeks to balance both sources of information"
+   ],
+   "explanation_en": "The outside view anchors on the reference class's base rate and only then adjusts for specifics—the base rate is the Bayesian prior. \"This time is different\" is the root of the planning fallacy, and narrowing the reference class to identical projects slides back into the inside view. Order matters: first ask how such things usually go, then what's special here."
+  }
+ ]
+}

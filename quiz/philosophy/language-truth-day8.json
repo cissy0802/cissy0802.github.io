@@ -1,0 +1,69 @@
+{
+ "page": "/philosophy/language-truth-day8.html",
+ "title": "哲学经典详解：语言与真理 · Day 8 — Philosophy",
+ "page_en": "/philosophy/language-truth-day8.en.html",
+ "title_en": "Philosophy Classics: Language & Truth · Day 8",
+ "src_hash": "fc75ef3d464b",
+ "questions": [
+  {
+   "id": "b5438ec5fc",
+   "question": "公孙龙主张「白马非马」。为什么说它是一个严格命题而不是诡辩？",
+   "options": [
+    "颜色才是事物的本质属性，形体只是表象，所以白马首先是白而不是马",
+    "白马在生物学上确实是马的一个独立品种，和普通马存在实质区别",
+    "「马」命形，「白马」命形加色，所指属性集合不同",
+    "名称是人为约定的，所以任何两个不同的名都可以宣称指不同的东西"
+   ],
+   "answer": 2,
+   "explanation": "求「马」时黄马黑马皆可，求「白马」时只有白的才行，所以两个名所命的范畴在内涵与外延上都不同。这是对语言层级的早期阐释，类似本体论里子类不能和父类互换。它不是说一切命名随意，也不是说颜色比形体更本质。",
+   "question_en": "Gongsun Long argued that \"a white horse is not a horse.\" Why is this a rigorous claim rather than sophistry?",
+   "options_en": [
+    "Color is a thing's essential property and shape mere appearance, so a white horse is white before it is a horse",
+    "White horses really are a distinct breed, biologically different from ordinary horses",
+    "\"Horse\" names a shape while \"white horse\" names shape plus color, so the terms pick out different property sets and can't be swapped",
+    "Names are arbitrary conventions, so any two different names can claim to refer to different things"
+   ],
+   "explanation_en": "Ask for \"a horse\" and a yellow or black one will do; ask for \"a white horse\" and only a white one will. The two names command categories that differ in both intension and extension—an early account of linguistic levels, like the rule in ontology that a subclass can't stand in for its parent. It doesn't claim naming is arbitrary or that color is more essential than shape."
+  },
+  {
+   "id": "d514186f43",
+   "question": "晚期维特根斯坦说「意义即用法」，不同语言游戏规则各异。有人据此认为他走向了「怎么说都行」的相对主义。按文章的解读，他真正否定的是什么？",
+   "options": [
+    "语言能描述世界的可能性；他认为一切命题都没有真假可言",
+    "所有游戏背后有一个共同本质的假设；每个语言游戏内部的规则依然严格",
+    "语言游戏内部存在规则的看法；他认为用法完全由个人自由决定",
+    "日常语言的价值；他主张用形式化的逻辑语言取代日常用法"
+   ],
+   "answer": 1,
+   "explanation": "维特根斯坦不接受相对主义的解读：下棋时随便挪子就不是下棋了，每个游戏内部规则严格。他否定的是柏拉图式的「所有游戏共享一个本质」，游戏之间只有家族相似。真理在具体语言游戏内部的正确使用中。用形式语言对应世界，恰是他早期图像论的立场，晚年被他自己推翻。",
+   "question_en": "The later Wittgenstein held that meaning is use and that language games have different rules. Some take this as \"anything goes\" relativism. On the article's reading, what is he actually rejecting?",
+   "options_en": [
+    "The possibility that language describes the world; he thought no proposition can be true or false",
+    "The assumption of a common essence behind all games; within each language game the rules stay strict",
+    "The idea that language games have internal rules; he thought usage is entirely up to the individual",
+    "The value of ordinary language; he wanted formal logical language to replace everyday use"
+   ],
+   "explanation_en": "Wittgenstein rejected the relativist reading: move chess pieces however you like and you're no longer playing chess—each game's rules are strict. What he denied was the Platonic idea that all games share one essence; they have only family resemblances. Truth lies in correct use within a particular language game. Matching formal language to the world was his early picture theory, which he later overturned."
+  },
+  {
+   "id": "93dc908541",
+   "question": "德里达说「文本之外别无他物」。下面哪种理解最符合文章的解释？",
+   "options": [
+    "世界本身并不存在，存在的只有人类写下的文字和符号",
+    "我们没有一个能跳出语言去把握世界的位置，而不是说世界不存在",
+    "文本的意义由作者意图唯一决定，读者无法另作解释",
+    "只有书面文字才承载意义，口语和经验都不算数"
+   ],
+   "answer": 1,
+   "explanation": "这句话不是否认世界存在，而是说我们对世界的把握无法脱离广义的语言。它与延异一致：意义只在能指之间的差异中产生并不断被推迟，没有一个「在场」的终极所指，也就谈不上由作者意图一锤定音。",
+   "question_en": "Derrida wrote, \"There is nothing outside the text.\" Which reading best matches the article's explanation?",
+   "options_en": [
+    "The world itself doesn't exist; only the words and signs humans write down do",
+    "We have no position outside language from which to grasp the world—not that the world doesn't exist",
+    "A text's meaning is fixed by the author's intent, so readers can't interpret it otherwise",
+    "Only written text carries meaning; speech and experience don't count"
+   ],
+   "explanation_en": "The line doesn't deny the world exists; it says our grasp of the world can't step outside language in the broad sense. It fits différance: meaning arises only from differences among signifiers and is endlessly deferred, with no final signified \"present\"—so an author's intent can't settle it either."
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "page": "/deep-reading/being-you-read20.html",
+ "title": "《成为你》",
+ "page_en": "/deep-reading/being-you-read20.en.html",
+ "title_en": "Being You",
+ "src_hash": "4b49443186a1",
+ "questions": [
+  {
+   "id": "cee28b886b",
+   "question": "安尼尔·赛斯说正常知觉是一场「受控的幻觉」。按他的说法，正常知觉和真正的幻觉有什么区别？",
+   "options": [
+    "正常知觉直接读取外部世界，幻觉则是大脑凭空生成的影像",
+    "两者没有任何区别，外部世界本身也只是大脑的产物",
+    "是同一个预测过程，区别只在猜测是否被感官信号牢牢拴住、随时纠偏",
+    "正常知觉是众人共享的，幻觉只是个人的，所以现实取决于多数人投票"
+   ],
+   "answer": 2,
+   "explanation": "大脑从不直接读取世界，只是预测世界，感官信号的作用是给预测纠错。正常时猜测被感官拴住，幻觉时缰绳松了。「受控」二字说明这不是唯我论：外部世界真实存在，只是只能建模逼近；众人的猜测一致，是结果而不是判别标准。",
+   "question_en": "Anil Seth calls ordinary perception a \"controlled hallucination.\" On his account, what separates ordinary perception from an actual hallucination?",
+   "options_en": [
+    "Ordinary perception reads the outside world directly, while hallucination is an image the brain conjures from nothing",
+    "There's no difference at all, since the outside world is itself just a product of the brain",
+    "It's the same predictive process; the difference is whether the guess is tightly reined in and corrected by sensory signals",
+    "Ordinary perception is shared by many people and hallucination is private, so reality is a majority vote"
+   ],
+   "explanation_en": "The brain never reads the world directly; it predicts it, and sensory signals serve to correct those predictions. In normal perception the guesses are held on a leash by the senses; in hallucination the leash slips. \"Controlled\" is why this isn't solipsism: the world is real but only approachable through models, and agreement among people is a consequence, not the test."
+  },
+  {
+   "id": "de48198220",
+   "question": "面对「物质为何能产生主观体验」这个难问题，赛斯提出改攻「真问题」，并以「活力论」的历史作类比。这个策略的实质是什么？",
+   "options": [
+    "放弃解释意识，转而只研究可观察的行为，体验本身不在科学范围内",
+    "先接受体验存在，逐条解释体验的具体性质，赌难问题会像活力论那样被解散，但这只是赌注",
+    "先找到大脑中产生体验的那种特殊物质，就像生物学最终找到了活力",
+    "证明难问题本身是一个伪问题，查尔默斯的提问在逻辑上就不成立"
+   ],
+   "answer": 1,
+   "explanation": "生物学没有找到「活力」，而是把生命拆成新陈代谢、繁殖、稳态等性质逐条讲清，活力问题就被解散了。赛斯赌意识也会如此，但他承认这是方法论赌注而非证明，批评者正是抓住这一点说它跳过了「为何有体验」。它也不回避体验本身，而是专门解释体验的性质。",
+   "question_en": "Facing the hard problem of why matter gives rise to experience, Seth proposes tackling the \"real problem\" instead, using the history of vitalism as an analogy. What is the essence of this strategy?",
+   "options_en": [
+    "Give up explaining consciousness and study only observable behavior, since experience lies outside science",
+    "Accept that experience exists, explain its specific properties one by one, and bet the hard problem dissolves like vitalism did—a bet, not a proof",
+    "First find the special substance in the brain that produces experience, just as biology eventually found the life force",
+    "Prove the hard problem is a pseudo-problem, showing Chalmers's question is logically ill-formed"
+   ],
+   "explanation_en": "Biology never found an élan vital; it broke life into metabolism, reproduction, homeostasis, and so on, and the question of a life force dissolved. Seth bets consciousness will go the same way, but admits it's a methodological wager, not a proof—which is exactly where critics say it skips \"why is there experience at all.\" Far from ignoring experience, it targets its properties directly."
+  },
+  {
+   "id": "402d0eac49",
+   "question": "赛斯怀疑一台再逼真的大脑计算机模拟也未必有意识。他这个立场的依据是什么？",
+   "options": [
+    "只要系统的整合信息量 Φ 足够高，就有意识，而计算机的 Φ 恒为零",
+    "现有计算机的算力还远不够，等算力足够模拟每个神经元就会产生意识",
+    "意识扎根于一具活着的身体为求生而对自身内部状态的预测，而不只是信息处理",
+    "意识需要一个非物质的灵魂，而机器无论如何都无法拥有它"
+   ],
+   "answer": 2,
+   "explanation": "「野兽机器」的意思是：最底层的意识来自内感受与稳态调节，是身体为活下去而对自身的预测。所以意识关乎「是一个自我维持的生命」，模拟暴雨不会淋湿电脑。这并非诉诸灵魂，也不是算力问题；功能主义者则会反驳意识应能多重实现，这一争论未有定论。",
+   "question_en": "Seth doubts that even a perfectly realistic computer simulation of a brain would be conscious. What grounds this position?",
+   "options_en": [
+    "Any system with high enough integrated information Φ is conscious, and a computer's Φ is always zero",
+    "Today's computers lack the power; once they can simulate every neuron, consciousness will appear",
+    "Consciousness is rooted in a living body predicting its own internal state to stay alive, not just in processing information",
+    "Consciousness requires an immaterial soul, which no machine could ever have"
+   ],
+   "explanation_en": "The \"beast machine\" idea is that the most basic consciousness comes from interoception and homeostatic regulation—the body predicting itself in order to survive. Consciousness is about being a self-maintaining living thing; simulating a rainstorm doesn't make the computer wet. This isn't an appeal to a soul or a matter of compute, and functionalists counter that consciousness should be multiply realizable—a debate still open."
+  }
+ ]
+}

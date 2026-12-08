@@ -1,0 +1,69 @@
+{
+ "page": "/history/city-rise-fall-day52.html",
+ "title": "历史：城市的兴衰史 — Day 52",
+ "page_en": "/history/city-rise-fall-day52.en.html",
+ "title_en": "History: The Rise & Fall of Cities — Day 52",
+ "src_hash": "7978d6d1f26a",
+ "questions": [
+  {
+   "id": "d28cd58f63",
+   "question": "罗马城从公元 2 世纪约百万人口，跌到 6 世纪末只剩数万。从 537 年哥特人切断引水渠这件事看，这场衰落最该怎么理解？",
+   "options": [
+    "一场破城屠杀消灭了大部分人口，城市此后再也没能恢复",
+    "人口外流到乡间庄园，是市民主动选择的一次温和转型",
+    "建筑和城墙年久失修，城市本身的物质结构先垮了",
+    "供养它的粮道和水道被逐段剪断"
+   ],
+   "answer": 3,
+   "explanation": "罗马本地农田养不活百万人，粮靠国家配给跨海运来、水靠 11 条引水渠。它不是被一场屠杀毁掉的，而是供养体系被逐段剪断；教训是城市的上限由供养链决定，不由建筑决定。",
+   "question_en": "Rome shrank from about a million people in the 2nd century to only tens of thousands by the late 6th. Viewed through the Goths cutting its aqueducts in 537, how is this decline best understood?",
+   "options_en": [
+    "A massacre when the city fell wiped out most of the population, and it never recovered",
+    "Residents chose to move out to rural estates in a gentle, voluntary transition",
+    "Its buildings and walls decayed first, so the city's physical fabric gave way",
+    "The overseas grain routes and aqueducts that fed it were severed piece by piece, leaving its size unsupported"
+   ],
+   "explanation_en": "Local farmland couldn't feed a million people; grain came by sea through the state dole and water through eleven aqueducts. Rome wasn't destroyed by a massacre but by its supply system being cut link by link—a city's ceiling is set by its supply chain, not its buildings."
+  },
+  {
+   "id": "45bed86035",
+   "question": "1183 年康斯坦茨和约中，伦巴第城市在莱尼亚诺打赢了皇帝，却仍承认皇帝的宗主权。这份和约实质上是一笔什么交易？",
+   "options": [
+    "城市放弃自治，换取皇帝对它们长途贸易的保护",
+    "皇帝收回铸币和征税权，作为交换不再派兵镇压",
+    "城市宣布独立，皇帝只保留了在城中驻军的权利",
+    "以形式上的臣属，换取自治的实质"
+   ],
+   "answer": 3,
+   "explanation": "皇帝保留名义宗主权与效忠仪式，城市拿到实质的自治权——用臣属的形式换自治的内容，不是独立宣言。文章的教训是：自治通常不是宣言换来的，而是让对方觉得承认比镇压更便宜。",
+   "question_en": "In the Peace of Constance (1183), the Lombard cities had beaten the emperor at Legnano yet still acknowledged his overlordship. What bargain did the treaty essentially strike?",
+   "options_en": [
+    "The cities gave up self-rule in exchange for imperial protection of their long-distance trade",
+    "The emperor took back coinage and taxation, and in return stopped sending armies against them",
+    "The cities declared independence, and the emperor kept only the right to garrison troops in them",
+    "Formal subordination in exchange for the substance of self-rule: electing consuls, making laws, levying taxes"
+   ],
+   "explanation_en": "The emperor kept nominal suzerainty and oaths of fealty while the cities gained real autonomy—trading the form of subjection for the content of self-government. It wasn't a declaration of independence; freedom came from making recognition cheaper than repression."
+  },
+  {
+   "id": "c4b5bb094c",
+   "question": "雅各布斯阻止了摩西的下曼哈顿高速路。按文章对这段历史争论的判断，她赢来的社区否决权该怎么评价？",
+   "options": [
+    "两面都成立：它保住了苏荷这类既有街区，也被用来阻挡新建住房、推高房价",
+    "它是纯粹的胜利，保住了街区活力，房价上涨另有与它无关的原因",
+    "它是一次失误，高速路本可以带来更多发展，街区活力被高估了",
+    "它的问题在于程序太慢，只要加快听证流程就能兼顾保护与建设"
+   ],
+   "answer": 0,
+   "explanation": "Caro 的叙事把摩西写成不受问责的权力，Glaeser 等则指出同一套社区否决工具后来挡住了几乎一切新建住房。文章的结论是两边都对：否决权保住了既有的好，也锁死了新的可能。",
+   "question_en": "Jane Jacobs stopped Robert Moses's Lower Manhattan Expressway. How does the piece judge the community veto power her fight won?",
+   "options_en": [
+    "Both views hold: it saved neighborhoods like SoHo, and was later used to block new housing and drive up prices",
+    "It was a pure victory that preserved street life; rising rents have unrelated causes",
+    "It was a mistake—the expressway would have brought growth, and street vitality is overrated",
+    "Its only flaw was slow procedure; faster hearings would let protection and building coexist"
+   ],
+   "explanation_en": "Caro cast Moses as unaccountable power, while Glaeser and others note that the same community veto tools later blocked nearly all new housing. The piece concludes both are right: veto power protects existing good but also locks out new possibilities."
+  }
+ ]
+}

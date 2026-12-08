@@ -1,0 +1,69 @@
+{
+ "page": "/leadership/authenticity-day35.html",
+ "title": "领导力 Day 35：真实性的代价",
+ "page_en": "/leadership/authenticity-day35.en.html",
+ "title_en": "Leadership Day 35: The Cost of Authenticity",
+ "src_hash": "733f3b8b7047",
+ "questions": [
+  {
+   "id": "e46ac1dc0b",
+   "question": "一个你也觉得过紧的 deadline 已经定了。下属私下试探：「你心里也觉得这不合理吧？」按「适应性真实」的思路，哪种回应最好？",
+   "options": [
+    "承认确实紧、你提过担心，再讨论该砍什么来按时交付",
+    "坦白说上面根本不懂技术，你和他站在一起，私下说说没关系",
+    "不表态，只说这个问题你不方便评论，让他去问更上一级",
+    "坚定地说这个 deadline 完全合理，避免让下属动摇军心"
+   ],
+   "answer": 0,
+   "explanation": "校准的回应是真实＋边界＋方向：承认真实感受，把问题从「合不合理」转到「如何在约束里交付」。全卸面具是把后台情绪泄给下属并削弱你必须执行的决定；全戴死面具假得刺耳，信任当场流失。",
+   "question_en": "A deadline you also think is too tight has been set. A direct report asks privately, \"You think this is unreasonable too, right?\" Under \"adaptive authenticity,\" which reply is best?",
+   "options_en": [
+    "Admit it's tight and that you raised concerns, but it's now a constraint—then discuss what to cut to deliver",
+    "Say frankly that leadership doesn't understand the tech and you're on their side, since it's just between you",
+    "Decline to comment, say it's not your place, and send them to ask someone higher up",
+    "Insist the deadline is perfectly reasonable so the team doesn't lose its nerve"
+   ],
+   "explanation_en": "The calibrated reply combines honesty, a boundary, and direction: acknowledge the real concern, then shift from \"is it fair?\" to \"how do we deliver within it?\" Dropping the mask leaks backstage frustration and undercuts a decision you must execute; a rigid mask sounds scripted and destroys trust on the spot."
+  },
+  {
+   "id": "fba167d5fc",
+   "question": "老板要你在团队面前热情推销一个你确信会坑用户的政策，你在私下提出异议后被否决了。按「那条不能越的线」，接下来该怎么做？",
+   "options": [
+    "诚实执行：说明会执行到位，但不替它说你不信的话",
+    "照常热情推销，因为表层扮演本来就是情绪劳动的日常成本",
+    "在团队里坦白你反对这个政策，让大家知道你并不认同",
+    "立刻辞职，因为执行一个你不认同的决定本身就已越过红线"
+   ],
+   "answer": 0,
+   "explanation": "表层扮演是工作的正常成本，但热情背书你认为有害的事就是价值出卖。被否之后的中间路是「诚实的执行」：不撒谎、不假热情，也不公开吐槽。把所有不适都升级成道德危机会让人瘫痪；只有被要求主动撒谎时才是红线。",
+   "question_en": "Your boss wants you to enthusiastically sell the team on a policy you're sure will hurt users. You raised your objection privately and were overruled. Under \"the line you don't cross,\" what now?",
+   "options_en": [
+    "Execute honestly: say it's the company's direction and you'll make sure it's done well, without vouching for what you don't believe",
+    "Sell it enthusiastically anyway, since surface acting is a normal cost of emotional labor",
+    "Tell the team openly that you oppose the policy so they know you don't endorse it",
+    "Resign at once, since carrying out a decision you disagree with already crosses the line"
+   ],
+   "explanation_en": "Surface acting is a normal cost of work, but enthusiastically endorsing something you believe is harmful is selling out your values. After being overruled, the middle path is honest execution—no lies, no fake enthusiasm, no public venting. Treating every discomfort as a moral crisis is paralyzing; the red line is being asked to actively lie."
+  },
+  {
+   "id": "25466c4612",
+   "question": "有人担心「适应性真实」会沦为见风使舵的遮羞布。按文章的标准，怎样判断自己是在成熟地调整，还是在机会主义？",
+   "options": [
+    "把半年来在不同人面前的立场摊开：主张一致、只是表达因人而异，才是成熟",
+    "看调整的幅度：语气措辞小改是成熟，大幅改变表达方式就是机会主义",
+    "看自己在不同场合是否感到别扭：越自然越说明是真实，越别扭越说明在演",
+    "看对方的反馈：如果各方都满意，就说明调整的分寸是对的"
+   ],
+   "answer": 0,
+   "explanation": "分界线是价值观这个常量是否动了。适应性真实只调风格（温度、措辞、时机），主张不变；若主张随对方权力大小而翻转，就是机会主义。违背天性时感到别扭恰恰常见，Ibarra 提醒不要把这种不适当成赖在舒适区的借口。",
+   "question_en": "Some worry that \"adaptive authenticity\" becomes cover for simply telling people what they want to hear. By the article's standard, how do you tell mature adjustment from opportunism?",
+   "options_en": [
+    "Lay out the positions you've taken with different people over six months: same claims, different delivery means maturity",
+    "Look at the size of the shift: small tweaks in tone are mature, big changes in delivery are opportunism",
+    "Notice how awkward you feel: the more natural it feels, the more authentic; the more awkward, the more you're acting",
+    "Look at the feedback: if every side is satisfied, your calibration is right"
+   ],
+   "explanation_en": "The dividing line is whether your values—the constant—have moved. Adaptive authenticity changes only style (warmth, wording, timing) while the claims stay the same; if your position flips with the other person's power, that's opportunism. Feeling awkward when stretching is normal, and Ibarra warns against using that discomfort as an excuse to stay in your comfort zone."
+  }
+ ]
+}

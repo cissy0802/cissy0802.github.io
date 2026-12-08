@@ -1,0 +1,69 @@
+{
+ "page": "/blog-deepread/yangzhiping-blog53.html",
+ "title": "阳志平 · 阳志平的网志 — 写作是替读者的大脑付电费，人生是攒作品",
+ "page_en": "/blog-deepread/yangzhiping-blog53.en.html",
+ "title_en": "Yang Zhiping · Yang Zhiping's Weblog — Writing is paying for the reader's brain; a life is a stack of works",
+ "src_hash": "3c4f5eb0a5c0",
+ "questions": [
+  {
+   "id": "e746c276c6",
+   "question": "阳志平主张把「红楼梦是中国文学的名著之一」里的「之一」删掉。按他借用的 Gopen 阅读能量模型，理由是什么？",
+   "options": [
+    "「之一」在语法上是错误用法，规范的中文不应这样表达",
+    "读者的脑力总量固定，「之一」逼他去想之二之三，句法上多花的力气挤掉了理解意思的力气",
+    "句子越短越好，任何能删的字都应该删掉，与读者的理解无关",
+    "「之一」语气过于谦虚，会削弱作者观点的说服力，读者因此不信"
+   ],
+   "answer": 1,
+   "explanation": "Gopen 的模型认为读一个句子的脑力总量固定，等于句法能量加语义能量。「之一」让读者不由自主去选择与辨别，句法上多花一分，理解上就少一分。写作的基本原理是让读者少选择与辨别，而不是一味求短或求语气强硬。",
+   "question_en": "Yang Zhiping says to cut \"one of\" from \"Dream of the Red Chamber is one of the great works of Chinese literature.\" Under the Gopen reading-energy model he borrows, why?",
+   "options_en": [
+    "\"One of\" is grammatically incorrect, and standard Chinese shouldn't phrase it that way",
+    "A reader's mental energy is fixed; \"one of\" makes them wonder which others, and effort spent on syntax is taken from grasping the meaning",
+    "Shorter is always better, so any removable word should go, regardless of reader comprehension",
+    "\"One of\" sounds too modest and weakens the author's authority, so readers believe it less"
+   ],
+   "explanation_en": "Gopen's model holds that the energy a reader spends on a sentence is fixed—syntactic energy plus semantic energy. \"One of\" sets the reader choosing and discriminating, so every bit spent on structure is a bit less for meaning. The principle is to make readers choose and discriminate less, not merely to be shorter or sound more assertive."
+  },
+  {
+   "id": "75accf772a",
+   "question": "阳志平有一条「不买一本书」的原则：学一门新学科时，他不找最好的那本入门书。他背后的理由是什么？",
+   "options": [
+    "同一学科的书价格页数差不多，成批购买更划算，可以分散慢慢读",
+    "入门书大多质量参差，单买一本风险太大，多买几本总有一本是好的",
+    "一本书的观点必然有偏见，只有读完所有教材才能得出客观结论",
+    "人脑不善于在一个问题上深挖，更善于在不同事物间找不同，一次摊开五到十本教材对照，反复出现的就是学科骨头"
+   ],
+   "answer": 3,
+   "explanation": "问你爸妈有什么区别你能脱口说出十条，单独描述一个人却会卡住，这就是大脑爱找不同。他对照几本不同年代、不同国家的认知语言学教材，发现反复在讲「范畴」和「隐喻」，那就是这门学科的骨头。重点是对照，而不是押中一本好书或读完全部。",
+   "question_en": "Yang Zhiping has a rule: never buy just one book. When learning a new field, he doesn't look for the single best introduction. What's the reasoning?",
+   "options_en": [
+    "Books in a field cost about the same, so buying in bulk is cheaper and you can read them slowly",
+    "Intro books vary in quality, so buying several raises the odds that one of them is good",
+    "Every book is biased, so only by reading all the textbooks can you reach an objective view",
+    "The brain is bad at digging deep on one thing but good at spotting differences, so lay out five to ten textbooks side by side—what keeps recurring is the field's backbone"
+   ],
+   "explanation_en": "Asked how your parents differ, you can name ten things instantly; asked to describe one alone, you stall—the brain loves contrasts. Comparing cognitive linguistics textbooks from different eras and countries, he found \"categories\" and \"metaphor\" recurring: that's the backbone. The point is comparison, not finding one good book or finishing them all."
+  },
+  {
+   "id": "f9fc301e44",
+   "question": "按阳志平对「作品」和「工作经历」的区分，下面哪一项算是作品？",
+   "options": [
+    "你在行业里积累了很高声望、拿了多个内部奖项的职业生涯",
+    "你作为合伙人参与创办、拥有利益分配权的一家小公司",
+    "你在一家知名大厂担任了十年的部门总监",
+    "你主导完成、但署名和收益都归公司的一个大型项目"
+   ],
+   "answer": 1,
+   "explanation": "作品是你拥有署名权或利益分配权的知识产权或实体组织。工作经历是被公司驱动的，离职那天起效用开始递减；作品离开公司仍在为你产出、会复利。职位、项目和奖项再亮眼，只要署名和收益不归你，都仍是工作经历。",
+   "question_en": "Using Yang Zhiping's distinction between \"works\" and \"work experience,\" which of these counts as a work?",
+   "options_en": [
+    "A career that earned you high industry standing and several internal awards",
+    "A small company you co-founded as a partner and hold a profit share in",
+    "Ten years as a department director at a well-known big tech company",
+    "A major project you led, though credit and revenue belong to the company"
+   ],
+   "explanation_en": "A work is intellectual property or an organization in which you hold authorship or a share of the profits. Work experience is driven by the company and starts depreciating the day you leave; a work keeps producing for you afterward and compounds. However impressive the title, project, or award, if credit and returns aren't yours, it's still experience."
+  }
+ ]
+}

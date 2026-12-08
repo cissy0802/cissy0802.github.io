@@ -1,0 +1,69 @@
+{
+ "page": "/philosophy/logic-reason-day19.html",
+ "title": "哲学经典详解：逻辑与理性 · Day 19 — Philosophy",
+ "page_en": "/philosophy/logic-reason-day19.en.html",
+ "title_en": "Philosophy Classics: Logic & Reason · Day 19 — Philosophy",
+ "src_hash": "533539e13cc4",
+ "questions": [
+  {
+   "id": "1e0894147b",
+   "question": "一个 AI 给出的论证，每条前提你都核实为真，结论却是错的。按亚里士多德形式逻辑的视角，最可能的问题在哪？",
+   "options": [
+    "前提虽然为真，但不够多，需要补充更多事实才能撑起结论",
+    "论证形式无效：结论并没有从前提中必然推出，问题出在结构",
+    "AI 的措辞带有煽动性，让一个本来有效的论证显得可疑",
+    "某条前提其实是错的，只是你的核实方法不够严谨"
+   ],
+   "answer": 1,
+   "explanation": "有效性属于形式而非内容：结构正确时，前提真则结论必真。前提全真结论却错，说明结构本身无效。很多 AI「幻觉」不是事实错，而是形式无效——前提为真，结论却不跟着来。补充更多事实并不能修好一个无效的结构。",
+   "question_en": "An AI offers an argument whose premises you've each verified as true, yet the conclusion is false. From Aristotle's formal-logic perspective, where is the problem most likely?",
+   "options_en": [
+    "The premises are true but too few; more facts are needed to support the conclusion",
+    "The argument's form is invalid: the conclusion doesn't necessarily follow from the premises",
+    "The AI's loaded wording makes a perfectly valid argument look suspect",
+    "One premise is actually false, and your verification just wasn't rigorous enough"
+   ],
+   "explanation_en": "Validity belongs to form, not content: with a correct structure, true premises guarantee a true conclusion. True premises with a false conclusion mean the structure itself is invalid. Many AI \"hallucinations\" are not factual errors but invalid inferences—and adding more facts can't fix a broken form."
+  },
+  {
+   "id": "3eddcf7789",
+   "question": "同事列出十个成功案例来论证「凡是做了 X 的项目都会成功」。按因明「异品遍无性」的要求，最关键的下一步是什么？",
+   "options": [
+    "把论证改写成三段论形式，检查结构是否有效即可",
+    "再多收集一些做了 X 并成功的案例，让正例数量足够有说服力",
+    "检查这十个案例是否真的成功，确认每一个正例本身可靠",
+    "去找有没有做了 X 却失败的项目，理由成立而结论翻车的反例必须为零"
+   ],
+   "answer": 3,
+   "explanation": "异品遍无性要求理由在一切反例中都缺席：有效不靠正例之多，而靠反例之无。堆更多正例或核实正例都还停在「同品」一侧；只看形式结构则是亚里士多德的路子，因明的独特要求恰恰是主动排除反例。",
+   "question_en": "A colleague cites ten successful projects to argue that \"every project that does X succeeds.\" By the Buddhist-logic requirement that the reason be absent from all dissimilar cases, what is the crucial next step?",
+   "options_en": [
+    "Rewrite the argument as a syllogism and just check that its structure is valid",
+    "Gather more successful projects that did X until the number of positive cases is convincing",
+    "Check whether those ten projects really succeeded, making sure each positive case is solid",
+    "Look for projects that did X and failed—cases where the reason holds but the conclusion doesn't must be zero"
+   ],
+   "explanation_en": "The third mark of a valid reason requires it to be absent in every dissimilar case: validity comes not from many positive instances but from no counter-instances. Collecting or verifying more positives stays on the similar-case side, and checking form alone is Aristotle's approach—Hetuvidyā's distinctive demand is actively ruling out counter-examples."
+  },
+  {
+   "id": "452f1a5e53",
+   "question": "因明的「因三相」和墨家的「三表法」都是三条标准。它们检验的对象有什么根本不同？",
+   "options": [
+    "因三相规定单个推理是否有效，三表法检验一个主张本身是否为真",
+    "因三相只看实际后果，三表法只看能否排除反例",
+    "两者检验同一件事，只是一个用宗教辩论的语言，一个用治国的语言",
+    "因三相检验主张的历史依据，三表法检验推理的形式结构"
+   ],
+   "answer": 0,
+   "explanation": "因三相为单个推理的有效性立规，管「推得对不对」；三表法从历史先例、直接经验和实际后果三方面检验一个主张是否为真，更像实证方法论。两者互补：一个保证推得对，一个保证前提与结论值得信。",
+   "question_en": "Hetuvidyā's \"three marks of a valid reason\" and the Mohist \"Three Gauges\" are both three-part standards. What is the fundamental difference in what they test?",
+   "options_en": [
+    "The three marks govern whether a single inference is valid; the Three Gauges test whether a claim itself is true",
+    "The three marks look only at practical consequences; the Three Gauges look only at excluding counter-examples",
+    "They test the same thing—one in the language of religious debate, the other in the language of governance",
+    "The three marks test a claim's historical grounding; the Three Gauges test an inference's formal structure"
+   ],
+   "explanation_en": "The three marks set rules for the validity of a single inference—whether the reasoning holds. The Three Gauges check whether a claim is true against historical precedent, direct experience, and practical consequences, closer to an empirical methodology. They complement each other: one ensures sound inference, the other that premises and conclusions deserve trust."
+  }
+ ]
+}

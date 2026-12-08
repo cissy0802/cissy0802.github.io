@@ -1,0 +1,69 @@
+{
+ "page": "/chapter-deepread/dbinternals-ch04-implementing-btrees-book49.html",
+ "title": "Database Internals 第 4 章 · 实现 B-Tree — 专业书籍精读 Book 49",
+ "page_en": "/chapter-deepread/dbinternals-ch04-implementing-btrees-book49.en.html",
+ "title_en": "Database Internals Ch 4 · Implementing B-Trees — Book Deep Read 49",
+ "src_hash": "18c5419797b1",
+ "questions": [
+  {
+   "id": "dae60721ab",
+   "question": "磁盘上的 B-Tree 分裂需要把分隔键插入父节点，但页里没有指回父亲的路。生产实现普遍不存父指针，而用「面包屑栈」。主要原因是什么？",
+   "options": [
+    "父指针会占用页内太多空间，导致扇出下降、树变高",
+    "面包屑栈能保证永远不过期，因此并发下比父指针更安全",
+    "分裂时要改几百个子节点的父指针；下行查找时顺手记路径则零成本",
+    "父指针只能指向一个父节点，而 B-Tree 的节点可能同时有多个父节点"
+   ],
+   "answer": 2,
+   "explanation": "存父指针的代价是写放大：扇出 500 的节点分裂就是数百次额外页更新和 WAL 记录，而且没法和分裂放进同一个原子操作。面包屑是查找时白拿的信息。它也可能过期，但靠高键加兄弟指针右移一步即可修正，并非永不过期。",
+   "question_en": "When an on-disk B-Tree node splits, a separator key must go into the parent, but pages have no link back to their parent. Production implementations generally use a \"breadcrumb stack\" instead of parent pointers. Why?",
+   "options_en": [
+    "Parent pointers take up too much page space, lowering fan-out and making the tree taller",
+    "A breadcrumb stack can never go stale, so it's safer than parent pointers under concurrency",
+    "A split would force rewriting hundreds of children's parent pointers, each logged to the WAL; the root-to-leaf descent already passes the parents, so recording them is free",
+    "A parent pointer can reference only one parent, but B-Tree nodes may have several parents"
+   ],
+   "explanation_en": "Parent pointers cause write amplification: splitting a node with fan-out 500 means hundreds of extra page updates and WAL records, and it can't be made atomic with the split. Breadcrumbs come free with the lookup. They can go stale, but the high key plus sibling links let you correct by stepping right—they're not immune to staleness."
+  },
+  {
+   "id": "92cda18c7a",
+   "question": "一张表用自增 ID 作主键，所有插入都落在最右边的叶子上。如果仍按教科书的做法在满页时对半分裂，会发生什么？更好的做法是什么？",
+   "options": [
+    "左半页永远不会再收到新键而永久半空；应改为右倾分裂，只把最后一小撮键挪进新页",
+    "最右叶子会被不断合并又分裂；应提高 MERGE_THRESHOLD 让合并更少发生",
+    "左右两页会被交替写入，频繁加锁导致死锁；应改为每次分裂都加锁整棵树",
+    "树会向左倾斜失去平衡；应定期重建索引让树恢复平衡"
+   ],
+   "answer": 0,
+   "explanation": "新键只会更大，对半劈出的左半页再也收不到任何键，填充率被钉在 50%。右倾分裂把绝大部分键留在原页，InnoDB 顺序插入页约 15/16 满，随机插入只有 1/2 到 15/16。B-Tree 只在根分裂时长高，天然保持平衡，问题出在空间而不是平衡。",
+   "question_en": "A table uses an auto-increment primary key, so every insert lands on the rightmost leaf. If full pages are still split down the middle as textbooks describe, what happens—and what's better?",
+   "options_en": [
+    "The left half never receives another key and stays half-empty forever; use a right-biased split that moves only the last few keys to the new page",
+    "The rightmost leaf keeps merging and splitting; raise MERGE_THRESHOLD so merges happen less often",
+    "The two halves get written alternately, and the extra locking causes deadlocks; lock the whole tree on every split",
+    "The tree leans left and loses balance; rebuild the index periodically to rebalance it"
+   ],
+   "explanation_en": "New keys only get larger, so the left half never gets another key and fill is pinned at 50%. A right-biased split keeps almost everything in the original page; InnoDB reports pages about 15/16 full under sequential inserts versus 1/2 to 15/16 under random ones. B-Trees only grow at the root and stay balanced—the problem is space, not balance."
+  },
+  {
+   "id": "5f66b8fb2a",
+   "question": "一个 PostgreSQL 表的索引里，每个键区间的大多数键都被删掉了，只剩零星几个。运行 VACUUM 之后索引体积几乎没变。原因是什么？",
+   "options": [
+    "删除只是在 WAL 里做了标记，要等 checkpoint 之后索引才会缩小",
+    "VACUUM 只清理表数据不清理索引，索引空间要等下次插入时才会被覆盖",
+    "PostgreSQL 会把半空的页与邻页合并，但合并后很快又分裂，体积因此反复",
+    "仅回收全空页，剩几个键的页仍占着，要 REINDEX 才能收回"
+   ],
+   "answer": 3,
+   "explanation": "PostgreSQL 为并发正确性与实现简单放弃了合并半空页，只回收全空的页，所以这种删除模式会长期浪费空间。合并后又分裂的抖动是 InnoDB 的 MERGE_THRESHOLD 机制的代价，不是 PostgreSQL 的。页级回收通常也不缩小文件，要真收回得重建。",
+   "question_en": "In a PostgreSQL index, most keys in every key range have been deleted, leaving only a few scattered ones. After VACUUM, the index is barely smaller. Why?",
+   "options_en": [
+    "Deletes are only marked in the WAL, and the index shrinks only after the next checkpoint",
+    "VACUUM cleans table data but not indexes, so index space is only reused when new rows overwrite it",
+    "PostgreSQL merges half-empty pages with neighbors, but they soon split again, so the size keeps bouncing back",
+    "PostgreSQL reclaims only completely empty index pages; pages with a few keys stay allocated, so you need REINDEX to recover the space"
+   ],
+   "explanation_en": "PostgreSQL gave up merging half-empty pages for concurrency correctness and simplicity, reclaiming only fully empty ones—so this delete pattern wastes space long-term. Merge-then-split thrashing is the cost of InnoDB's MERGE_THRESHOLD, not PostgreSQL's. Page reclamation usually doesn't shrink the file either; a rebuild is needed."
+  }
+ ]
+}

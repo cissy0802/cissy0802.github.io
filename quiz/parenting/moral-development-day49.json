@@ -1,0 +1,69 @@
+{
+ "page": "/parenting/moral-development-day49.html",
+ "title": "育儿与教育：谎言、偷窃与道德发展 — Day 49",
+ "page_en": "/parenting/moral-development-day49.en.html",
+ "title_en": "Parenting & Education: Lies, Stealing & Moral Development — Day 49",
+ "src_hash": "9d024f639f36",
+ "questions": [
+  {
+   "id": "1e1059ee7c",
+   "question": "你亲眼看见孩子打翻了牛奶，他却说「不是我」。按发展心理学对说谎的研究，哪种回应最可能让他下次说真话？",
+   "options": [
+    "明知故问「这是你弄的吗？说实话」，给他一次主动承认的机会",
+    "平静说明洒了可以擦、你不生气，说出实情你会很高兴",
+    "先不追究谎话，只让他自己把牛奶擦干净，用后果代替说教",
+    "严肃警告「再撒谎就要受罚」，让他明白撒谎的代价比打翻牛奶更大"
+   ],
+   "answer": 1,
+   "explanation": "研究中唯一稳定提高诚实率的做法，是降低说真话的成本、抬高说真话的奖赏。明知故问其实是逼孩子二次撒谎；威胁惩罚反而让孩子更爱撒谎、谎也撒得更好，因为说真话的代价被抬高了。",
+   "question_en": "You saw your child knock over the milk, but they say \"It wasn't me.\" According to developmental research on lying, which response is most likely to get the truth next time?",
+   "options_en": [
+    "Ask \"Did you do this? Tell the truth!\" to give them a chance to confess on their own",
+    "Calmly say spills can be wiped up, you're not angry, and you'd be glad to hear what really happened",
+    "Let the lie go and just have them clean up the milk, using consequences instead of lectures",
+    "Warn firmly that lying will be punished, so they learn lying costs more than the spill"
+   ],
+   "explanation_en": "The only approach that reliably raised honesty in the research was lowering the cost of telling the truth and raising its reward. Asking when you already know just pushes the child into a second lie, and threatening punishment makes children lie more—and better—because truth-telling becomes too costly."
+  },
+  {
+   "id": "1c0c29b3d1",
+   "question": "孩子从超市偷拿了一颗糖。按「内疚 vs 羞耻」的区分，下面哪种说法最能促成他去修复，而不是学会隐藏？",
+   "options": [
+    "「这颗糖还没付钱，拿不属于自己的东西不可以，我们回去还给阿姨」",
+    "「这次就算了，但你要记住，偷东西的孩子以后没人愿意跟他玩」",
+    "「回家后你要罚站半小时，好好反省自己为什么会做出这种事」",
+    "「你怎么能这样？妈妈真为你感到丢脸，你自己想想你是什么样的孩子」"
+   ],
+   "answer": 0,
+   "explanation": "内疚指向行为（我做错了），推动道歉和弥补；羞耻指向自我（我很糟），推动逃避和隐藏。指向行为并带着去归还，才把错变成可操作的修复。让孩子反省「自己是什么样的人」或只罚不补，都在制造羞耻。",
+   "question_en": "A child pockets a piece of candy at the store without paying. Using the guilt-versus-shame distinction, which response is most likely to lead to repair rather than hiding?",
+   "options_en": [
+    "\"We didn't pay for this, and taking what isn't ours isn't okay—let's go give it back\"",
+    "\"I'll let it go this time, but remember: nobody wants to play with a kid who steals\"",
+    "\"When we get home you'll stand in the corner for half an hour and think about why you did this\"",
+    "\"How could you? I'm so ashamed of you—think about what kind of kid you are\""
+   ],
+   "explanation_en": "Guilt targets the behavior (\"I did something wrong\") and drives apology and amends; shame targets the self (\"I am bad\") and drives avoidance and concealment. Naming the act and going back to return it turns the wrong into a concrete repair. Asking the child to reflect on what kind of person they are, or punishing without repair, produces shame."
+  },
+  {
+   "id": "ff4cda7a81",
+   "question": "一个孩子把同学的橡皮偷偷带回了家，他目前的道德推理还停在「会不会被罚」这一级。按道德发展阶梯的思路，家长该怎么说？",
+   "options": [
+    "引向规则权威：「学校规定不许拿别人的东西，老师会批评」",
+    "引向他人感受：「明天明明找不到橡皮，会是什么心情？」",
+    "用他能懂的语言：「再拿别人东西，就没收你的玩具」",
+    "直接讲原则：「诚信是做人的根本，不是自己的东西不能拿」"
+   ],
+   "answer": 1,
+   "explanation": "有效的做法是在孩子够得着的上一级说话，从「会被罚」引到「别人会难过」。讲抽象原则超出他的阶段，他听不懂；只用惩罚则把他摁在最低一级，道德停在「别被抓」。",
+   "question_en": "A child secretly took a classmate's eraser home, and their moral reasoning is still at the \"will I get punished?\" stage. Following the moral-development ladder, what should the parent say?",
+   "options_en": [
+    "Appeal to authority: \"School rules forbid taking others' things—your teacher will scold you\"",
+    "Point to the other child's feelings: \"How will Ming feel tomorrow when he can't find it?\"",
+    "Use terms they understand: \"Take someone's things again and I'll confiscate your toys\"",
+    "State the principle: \"Honesty is the foundation of character—don't take what isn't yours\""
+   ],
+   "explanation_en": "The effective move is to speak one rung above where the child is, nudging from \"I'll be punished\" toward \"someone will be hurt.\" Abstract principles are beyond their stage, and relying only on punishment pins them to the lowest rung, where morality means not getting caught."
+  }
+ ]
+}

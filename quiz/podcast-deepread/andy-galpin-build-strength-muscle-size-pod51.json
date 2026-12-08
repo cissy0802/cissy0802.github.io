@@ -1,0 +1,69 @@
+{
+ "page": "/podcast-deepread/andy-galpin-build-strength-muscle-size-pod51.html",
+ "title": "Huberman Lab × Andy Galpin — 动作不决定结果，执行才决定",
+ "page_en": "/podcast-deepread/andy-galpin-build-strength-muscle-size-pod51.en.html",
+ "title_en": "Huberman Lab × Andy Galpin — The Exercise Doesn't Decide the Result",
+ "src_hash": "ddff34a54b7b",
+ "questions": [
+  {
+   "id": "8f024e36b2",
+   "question": "两个人都练卧推，一个用大重量每组 5 次，一个用轻重量每组 25 次以上。按 Andy Galpin 的「第一定律」，他们会得到什么？",
+   "options": [
+    "相同的适应：只要每组都接近力竭，重量大小对结果没有影响",
+    "相同的适应：都在练胸肌，动作一样，长出的东西就一样",
+    "不同的适应：前者主要长体积，后者主要减脂，因为消耗热量不同",
+    "不同：前者主要长力量，后者主要长肌耐力"
+   ],
+   "answer": 3,
+   "explanation": "选什么动作不决定适应，决定结果的是重量占 1RM 的比例、次数组数、休息和频率。同一个卧推，大重量低次数练力量，轻重量多次数主要练肌耐力；减脂也不是一种独立的训练适应，只是副产品。",
+   "question_en": "Two people both bench press—one with heavy weight for sets of 5, the other with light weight for 25+ reps. According to Andy Galpin's \"first law,\" what will they get?",
+   "options_en": [
+    "The same adaptation: as long as each set nears failure, the load doesn't matter",
+    "The same adaptation: same movement, same muscle, same result",
+    "Different adaptations: mainly size for the first, mainly fat loss for the second, because calorie burn differs",
+    "Different adaptations: mainly strength for the first, mainly muscular endurance for the second, because the loading differs"
+   ],
+   "explanation_en": "Exercise selection doesn't determine the adaptation; load as a percentage of 1RM, sets and reps, rest, and frequency do. The same bench press trains strength when heavy and low-rep, and mostly endurance when light and high-rep. Fat loss isn't a training adaptation at all—just a byproduct."
+  },
+  {
+   "id": "70e4108179",
+   "question": "「力量训练和有氧一起练会互相干扰」有 1980 年的实验和 mTOR/AMPK 分子机制支撑。Galpin 现在怎么看这件事？",
+   "options": [
+    "只要把有氧换成骑车就能避免，因为干扰只来自跑步",
+    "机制和数据都对得上，所以想增肌的人应该把有氧完全停掉",
+    "完全不存在，当年的实验做错了，分子机制也已被证伪",
+    "确实存在但被高估，只在多个条件叠加时才要紧"
+   ],
+   "answer": 3,
+   "explanation": "Galpin 承认自己多年来告诫学生别混练，后来发现这个结论还是错的：干扰效应只在几个条件同时满足时才要紧（高冲击的有氧、量很大、追求极致增肌、热量不足），二十分钟的轻松慢跑几乎不妨碍增肌。文章核查的 43 项研究汇总也没发现跑步比骑车干扰更大。",
+   "question_en": "The idea that lifting and cardio interfere with each other was backed by a 1980 experiment and an mTOR/AMPK mechanism. What is Galpin's current view?",
+   "options_en": [
+    "You can avoid it just by switching to cycling, since only running causes interference",
+    "Mechanism and data line up, so anyone building muscle should cut cardio entirely",
+    "It doesn't exist at all; the original study was flawed and the mechanism has been disproven",
+    "It's real but overblown, mattering only when several conditions stack up"
+   ],
+   "explanation_en": "Galpin admits he warned students against concurrent training for years before concluding it was still wrong: interference matters only when several conditions coincide (high-impact, high-volume cardio, maximal muscle goals, too few calories), and an easy 20-minute jog barely affects muscle growth. The 43-study review cited in the fact-check also found no extra interference from running versus cycling."
+  },
+  {
+   "id": "c17e152a7b",
+   "question": "Galpin 自己喜欢冷水浴，但对「练完立刻泡冰水」给出了因人而异的建议。他判断的关键区分是什么？",
+   "options": [
+    "你练的是力量还是耐力，二者对低温的反应不同",
+    "你此刻追求的是适应，还是恢复和比赛发挥",
+    "你对冷水的主观耐受度，以及泡完是否感觉更好",
+    "泡冰水的时长是否超过十分钟这个阈值"
+   ],
+   "answer": 1,
+   "explanation": "追求适应需要保留压力信号，练完立刻泡冰水会削弱增肌；而赛季中的投手追求恢复和发挥，削弱一点适应无所谓。关键不在训练类型或时长，而在你处在哪个阶段。",
+   "question_en": "Galpin likes cold plunges himself, yet his advice on jumping into ice water right after lifting depends on the person. What is the key distinction he uses?",
+   "options_en": [
+    "Whether you train for strength or endurance, since they respond differently to cold",
+    "Whether you're chasing adaptation right now, or recovery and performance",
+    "How well you tolerate cold and whether you feel better afterward",
+    "Whether the plunge lasts longer than a ten-minute threshold"
+   ],
+   "explanation_en": "Adaptation needs the stress signal intact, so an immediate ice bath blunts muscle growth; an in-season pitcher who needs recovery and performance can accept a bit less adaptation. The deciding factor isn't training type or duration but which phase you're in."
+  }
+ ]
+}
