@@ -1,0 +1,69 @@
+{
+ "page": "/super-individual/streaming-eng-day41.html",
+ "title": "Day 41 · 流式与中断工程 — Super Individual",
+ "page_en": "/super-individual/streaming-eng-day41.en.html",
+ "title_en": "Day 41 · Streaming & Interruption Engineering — Super Individual",
+ "src_hash": "ca743849804b",
+ "questions": [
+  {
+   "id": "0ba63a1a80",
+   "question": "团队给 LLM 接口开了 streaming，随后在周报里写「接口延迟显著降低」。按文章，这个说法该怎么评价？",
+   "options": [
+    "不准确：总生成时长几乎不变，改善的是感知，真正该盯的是 TTFT",
+    "准确：streaming 让模型逐 token 生成得更快，总时长缩短",
+    "准确：streaming 提升了吞吐，后台批处理也应一并开启",
+    "不准确：streaming 一定会让首 token 延迟变得更高"
+   ],
+   "answer": 0,
+   "explanation": "streaming 不改变 TTFT 与逐 token 生成时间之和，只是把空白等待换成有反馈的等待；它也不提升吞吐，后台批处理开它没有意义。如果 TTFT 本身就高，打字机效果救不了。",
+   "question_en": "A team turned on streaming for their LLM endpoint and then wrote in a weekly report that \"endpoint latency dropped significantly.\" According to the article, how should that claim be judged?",
+   "options_en": [
+    "Inaccurate: total generation time barely changes; what improves is perception, and TTFT is what to watch",
+    "Accurate: streaming makes the model generate each token faster, shortening the total",
+    "Accurate: streaming raises throughput, so background batch jobs should enable it too",
+    "Inaccurate: streaming always makes time to first token higher"
+   ],
+   "explanation_en": "Streaming doesn't change the sum of TTFT and per-token generation time; it just turns blank waiting into waiting with feedback. Nor does it raise throughput, so it's pointless for batch jobs. If TTFT itself is high, the typewriter effect won't save you."
+  },
+  {
+   "id": "7553e24777",
+   "question": "一个 agent 的流式输出已经到了 {\"action\":\"delete\" 这一帧，容错 JSON 解析器也能把它解析成部分对象。按文章，此时应该怎么处理？",
+   "options": [
+    "只要 strict 解析恰好通过，就说明意图已完整，可执行",
+    "先执行删除，若最终意图不同再走补偿流程回滚",
+    "只用来渲染预览，等结构完整后才能据此决策或执行副作用",
+    "容错解析器已给出合法对象，可以立刻执行删除操作"
+   ],
+   "answer": 2,
+   "explanation": "中途态只能用于渲染预览，绝不能驱动决策或副作用：完整意图可能是 {\"action\":\"delete_draft\",\"confirm\":false}。「恰好暂时合法」的中间态也不等于完整。",
+   "question_en": "An agent's streamed output has reached the frame {\"action\":\"delete\", and a lenient JSON parser can already turn it into a partial object. According to the article, what should happen now?",
+   "options_en": [
+    "If strict parsing happens to succeed, the intent is complete and can be executed",
+    "Run the delete first, and roll back via compensation if the final intent differs",
+    "Use it only to render a preview; decisions and side effects must wait until the structure is complete",
+    "The lenient parser produced a valid object, so the delete can run immediately"
+   ],
+   "explanation_en": "Intermediate states may only render previews, never drive decisions or side effects: the full intent might be {\"action\":\"delete_draft\",\"confirm\":false}. An intermediate state that happens to parse is still not complete."
+  },
+  {
+   "id": "9dad956d13",
+   "question": "Anthropic 的 fine-grained tool streaming 不缓冲、不校验参数，用更低延迟换可能残缺的 JSON。按文章，什么场景值得开它？",
+   "options": [
+    "任何需要调用工具的场景都该开，因为延迟总是越低越好",
+    "只在 max_tokens 设得很小的时候开，以免参数被截断",
+    "参数是一大段内容、半截也能展示，比如让模型流式写一个长文件",
+    "参数是 action、target_id、confirm 这类小而强耦合的控制结构"
+   ],
+   "answer": 2,
+   "explanation": "判据是参数是「内容」还是「指令」：内容大、可增量消费、残缺仍可用（标为未完成即可），适合开；指令小、buffer 延迟可忽略、字段强耦合，残缺一个字段就可能语义崩坏，绝不该开。",
+   "question_en": "Anthropic's fine-grained tool streaming skips buffering and validation, trading lower latency for possibly incomplete JSON. According to the article, when is it worth enabling?",
+   "options_en": [
+    "For every tool-calling scenario, since lower latency is always better",
+    "Only when max_tokens is set very low, so the arguments don't get cut off",
+    "When the argument is a large body of content that's still useful half-done, like a long file being written",
+    "When the arguments are small, tightly coupled control fields like action, target_id and confirm"
+   ],
+   "explanation_en": "The test is whether the argument is content or command. Content is large, consumable incrementally and still usable if truncated (just mark it unfinished), so enable it. Commands are small, buffering costs little, and fields are tightly coupled, so a missing field can corrupt meaning; never enable it there."
+  }
+ ]
+}

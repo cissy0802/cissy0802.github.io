@@ -1,0 +1,69 @@
+{
+ "page": "/cs-papers-deepread/time-clocks-ordering-paper31.html",
+ "title": "Time, Clocks, and the Ordering of Events（逻辑时钟）— IT 论文精读 Paper 31",
+ "page_en": "/cs-papers-deepread/time-clocks-ordering-paper31.en.html",
+ "title_en": "Time, Clocks, and the Ordering of Events — CS Papers Deep-Read Paper 31",
+ "src_hash": "b02a4edfb529",
+ "questions": [
+  {
+   "id": "8e3e5bff08",
+   "question": "在 Lamport 逻辑时钟下，两个事件的时间戳满足 C(a) < C(b)。由此能得出什么结论？",
+   "options": [
+    "a 和 b 之间一定存在一条消息传递路径把两者连起来",
+    "不能断定 a 先于 b，两者可能根本互不影响",
+    "a 一定 happens-before b，因为号码牌只增不减",
+    "a 在物理时间上一定比 b 更早发生"
+   ],
+   "answer": 1,
+   "explanation": "Lamport 时钟只单向成立：a→b 能推出 C(a)<C(b)，反过来不成立。号小的事件可能与另一个只是并发；要精确刻画因果需要向量时钟。",
+   "question_en": "Under Lamport logical clocks, two events have timestamps with C(a) < C(b). What can you conclude?",
+   "options_en": [
+    "There must be a message path connecting a to b",
+    "Nothing about order: a may not precede b, and the two may not affect each other at all",
+    "a definitely happens-before b, since the counter only ever increases",
+    "a definitely occurred earlier than b in physical time"
+   ],
+   "explanation_en": "Lamport clocks only work in one direction: a→b implies C(a)<C(b), but not the converse. A smaller timestamp may belong to an event merely concurrent with the other; capturing causality exactly requires vector clocks."
+  },
+  {
+   "id": "6637c9d341",
+   "question": "两台机器上的两个事件之间没有任何消息路径相连。按 Lamport 的 happens-before 框架，应如何看待它们的先后？",
+   "options": [
+    "其中必有一方影响了另一方，只是连接它们的那条消息丢失了",
+    "它们是并发的，无所谓先后，硬要排出真实先后反而是错的",
+    "比较两台机器的物理时钟，读数较早的那个就算在前",
+    "它们无法比较，因此系统永远无法给它们排出一致的顺序"
+   ],
+   "answer": 1,
+   "explanation": "happens-before 是偏序：彼此影响不到的事件叫并发，没有客观先后。物理钟会漂移，靠不住；至于一致顺序，加上平局裁判后仍能排出全序，只是这个顺序在并发事件之间是任意约定的。",
+   "question_en": "Two events on different machines have no message path between them. Under Lamport's happens-before framework, how should their order be viewed?",
+   "options_en": [
+    "One must have influenced the other; the message connecting them was simply lost",
+    "They are concurrent with no inherent order; forcing a \"true\" order on them would be wrong",
+    "Compare the two machines' physical clocks; whichever reads earlier comes first",
+    "They are incomparable, so the system can never agree on any consistent ordering of them"
+   ],
+   "explanation_en": "Happens-before is a partial order: events that cannot affect each other are concurrent and have no objective order. Physical clocks drift and can't be trusted. A consistent order is still possible: adding a tie-breaker yields a total order, but it is an arbitrary convention between concurrent events."
+  },
+  {
+   "id": "935b662468",
+   "question": "Lamport 的方法能让多台互为备份的机器始终保持一致，关键机制是什么？",
+   "options": [
+    "每个副本是确定性状态机，大家按同一个全序执行同一串命令",
+    "各副本独立执行命令，再定期互相比对结果、纠正分歧",
+    "由一个中央协调者给每条命令编号，再广播给所有副本执行",
+    "把各副本的物理时钟同步到足够精确，按到达时间执行命令"
+   ],
+   "answer": 0,
+   "explanation": "这就是复制状态机：同样的输入、同样的顺序，确定性状态机必得同样的状态。论文的互斥算法正是在没有中心协调者的情况下，让人人维护同一份全序队列。",
+   "question_en": "What is the key mechanism by which Lamport's approach keeps multiple replica machines consistent?",
+   "options_en": [
+    "Each replica is a deterministic state machine, and all execute the same commands in the same total order",
+    "Each replica executes commands independently, then they periodically compare results and fix divergences",
+    "A central coordinator numbers every command and then broadcasts it to all replicas to execute",
+    "Synchronize the replicas' physical clocks precisely enough and execute commands by arrival time"
+   ],
+   "explanation_en": "This is state machine replication: same inputs in the same order give a deterministic machine the same state. The paper's mutual exclusion algorithm achieves this with no central coordinator, with everyone maintaining the same totally ordered queue."
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "page": "/civics-geopolitics/parties-interest-groups-day16.html",
+ "title": "政治·法律·地缘：政党与利益集团",
+ "page_en": "/civics-geopolitics/parties-interest-groups-day16.en.html",
+ "title_en": "Civics · Law · Geopolitics: Parties & Interest Groups",
+ "src_hash": "9190fe7f97c8",
+ "questions": [
+  {
+   "id": "c154b69a2f",
+   "question": "一项补贴让某行业每家企业多赚上千万，全国每人只多摊几块钱。按奥尔森的集体行动逻辑，这种补贴为什么容易通过？",
+   "options": [
+    "受益行业的人数比纳税人更多，因此在选票上占优",
+    "多数选民其实支持这项补贴，只是平时没有在民调或选举中公开表达出来",
+    "行业向立法者行贿换取补贴，本质上是个人腐败问题",
+    "收益集中、成本分散：受益方有强烈动机游说，被摊薄的大众懒得组织"
+   ],
+   "answer": 3,
+   "explanation": "利害大而人数少的集团有强动机砸钱游说，利害小而人数多的公众懒得组织。文章特别指出合法游说不等于行贿：即便全程合法，组织与资源的不对称也足以让政策偏向少数。",
+   "question_en": "A subsidy earns each firm in an industry tens of millions, while costing each citizen only a few yuan. By Mancur Olson's logic of collective action, why do such subsidies pass easily?",
+   "options_en": [
+    "The beneficiary industry outnumbers the taxpayers, so it wins at the ballot box",
+    "Most voters actually support the subsidy but never say so publicly in polls or elections",
+    "The industry bribes legislators in exchange, so it is essentially individual corruption",
+    "Concentrated benefits, diffuse costs: beneficiaries have strong incentives to lobby while the diluted public won't organize"
+   ],
+   "explanation_en": "Small groups with large stakes have strong incentives to spend on lobbying; large groups with small stakes won't bother to organize. The article stresses lobbying isn't bribery: even when entirely legal, asymmetries in organization and resources skew policy toward the few."
+  },
+  {
+   "id": "28ae25af2f",
+   "question": "按文章的分析，「旋转门」危害监管的核心机制是什么？",
+   "options": [
+    "在任时对未来雇主的预期回报加上与业界共享的世界观，无需交易就能软化监管",
+    "业界出身的监管者不懂公共政策，导致监管变成外行管内行",
+    "官员卸任后收受前监管对象的贿赂和好处，归根结底属于个人道德操守问题",
+    "冷静期规定过严，使政府招不到任何懂行的专业人才"
+   ],
+   "answer": 0,
+   "explanation": "风险不在某笔交易，而在激励结构：盘算卸任去向的监管者仅凭预期就可能手下留情；业界出身者还可能真心认为「对行业好就是对公众好」（认知俘获）。把它当个人道德问题，会错过改造激励和隔离规则的真正解法。",
+   "question_en": "According to the article, what is the core mechanism by which the \"revolving door\" undermines regulation?",
+   "options_en": [
+    "Expected rewards from future employers plus a worldview shared with industry soften oversight with no transaction needed",
+    "Regulators from industry don't understand public policy, so amateurs end up regulating experts",
+    "Former officials take bribes and favors from those they used to regulate, which is ultimately a matter of personal ethics",
+    "Overly strict cooling-off rules leave government unable to hire anyone with expertise"
+   ],
+   "explanation_en": "The risk lies not in any single deal but in incentives: a regulator eyeing a post-government job may go easy on the strength of expectation alone, and industry veterans may sincerely believe \"what's good for the industry is good for the public\" (cognitive capture). Treating it as personal morality misses the real fix: redesigning incentives and separation rules."
+  },
+  {
+   "id": "03aeacdddf",
+   "question": "比较党中心型（党纪强）与候选人中心型（党纪弱）的政党，文章认为两者的取舍是什么？",
+   "options": [
+    "强党纪换来协调与清晰问责，代价是议员的个体独立性",
+    "弱党纪让问责最清晰，因为责任全落到执政党身上",
+    "弱党纪让政府更容易协调出稳定多数、顺利推动法案",
+    "强党纪让议员更独立，代价是政府更容易陷入僵局"
+   ],
+   "answer": 0,
+   "explanation": "党中心型靠党纪把议员投票协调成稳定多数、责任归于执政党，但压抑议员独立性；候选人中心型议员常各投各的，责任分散到个人，政府难协调、易僵局。",
+   "question_en": "Comparing party-centred systems (strong discipline) with candidate-centred systems (weak discipline), what trade-off does the article identify?",
+   "options_en": [
+    "Strong discipline buys coordination and clear accountability at the cost of individual legislators' independence",
+    "Weak discipline gives the clearest accountability, since responsibility falls entirely on the governing party",
+    "Weak discipline makes it easier for governments to build stable majorities and pass bills smoothly",
+    "Strong discipline makes legislators more independent at the cost of more frequent gridlock"
+   ],
+   "explanation_en": "Party-centred systems use discipline to turn members' votes into stable majorities with responsibility on the governing party, but suppress members' independence. In candidate-centred systems members often vote individually, responsibility diffuses to individuals, and governments struggle to coordinate."
+  }
+ ]
+}

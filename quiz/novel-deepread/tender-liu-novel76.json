@@ -1,0 +1,69 @@
+{
+ "page": "/novel-deepread/tender-liu-novel76.html",
+ "title": "温柔的刘慈欣 — 小说精读 No.76",
+ "page_en": "/novel-deepread/tender-liu-novel76.en.html",
+ "title_en": "The Tender Liu Cixin — Novels, Deep-Read No.76",
+ "src_hash": "9bfc6d891575",
+ "questions": [
+  {
+   "id": "59d20c567e",
+   "question": "《带上她的眼睛》开头，「我」注意到她那边有一支铅笔飘着，就以为她在太空里。按文章，这支铅笔真正说明了什么？",
+   "options": [
+    "她在绕地球轨道运行的飞船上，作者用它制造误导",
+    "她在地心：四面八方的地球质量把引力抵消干净，所以也是失重",
+    "她所在的舱室有人工磁场，把金属笔杆托了起来",
+    "这是作者的疏漏，地心的引力其实比地表更大"
+   ],
+   "answer": 1,
+   "explanation": "按牛顿的壳层定理，均匀球壳对壳内任一点的引力合起来为零，站在地心就是失重。文章称赞这条线索「不是骗你，是真物理」，只是读者和「我」都用最省事的解释（太空）把它打发掉了。",
+   "question_en": "At the start of \"With Her Eyes,\" the narrator notices a pencil floating on her end and assumes she is in space. According to the article, what does the pencil actually reveal?",
+   "options_en": [
+    "She is on a spacecraft orbiting Earth, and the author uses it to mislead",
+    "She is at Earth's center, where the planet's mass pulls equally from all sides and cancels out, so she is weightless",
+    "Her cabin has an artificial magnetic field holding the metal pencil up",
+    "It's an oversight by the author; gravity at Earth's center is actually stronger than at the surface"
+   ],
+   "explanation_en": "By Newton's shell theorem, a uniform spherical shell exerts zero net gravity anywhere inside, so at Earth's center you are weightless. The article praises the clue as \"not a trick but real physics\"; readers and the narrator simply dismissed it with the easiest explanation, space."
+  },
+  {
+   "id": "34de216b78",
+   "question": "文章对《圆圆的肥皂泡》的结局提出了什么批评？",
+   "options": [
+    "它把父亲写得太固执，到最后也没有理解女儿的梦想",
+    "它替好奇心作了弊：泡泡最后有用了，绕开了「它就是没用」的难题",
+    "它的调水设想在物理上完全不可能实现，破坏了整篇硬科幻小说的可信度",
+    "它让女儿最终放弃泡泡、回归父亲的事业，否定了好奇心"
+   ],
+   "answer": 1,
+   "explanation": "文章指出小说提出了「在快渴死的城里吹泡泡算不算罪过」这个难题，却用皆大欢喜的结局回避了好奇心最难回答的情况。至于泡泡调水，文章的判断是「方向对，量级难」，并非完全不可能；结尾父亲也拿起了吹管。",
+   "question_en": "What criticism does the article make of the ending of \"Yuanyuan's Bubbles\"?",
+   "options_en": [
+    "It makes the father too stubborn; he never comes to understand his daughter's dream",
+    "It cheats on curiosity's behalf: the bubble turns out useful, dodging the hard case where it's simply useless",
+    "Its water-transport idea is physically impossible, undermining the whole story's credibility as hard SF",
+    "It has the daughter give up bubbles and return to her father's work, rejecting curiosity"
+   ],
+   "explanation_en": "The article says the story raises a hard question (is blowing bubbles in a city dying of thirst a sin?) and then dodges curiosity's hardest case with a happy ending. On the bubble water scheme, the article's verdict is \"right direction, daunting scale,\" not impossible; and at the end the father picks up a bubble wand himself."
+  },
+  {
+   "id": "72d7dc44ee",
+   "question": "《带上她的眼睛》把视角放在一个迟钝、疲惫、嫌她矫情的「我」身上。文章认为这个选择的效果是什么？",
+   "options": [
+    "方便作者插入大量关于地航飞船的科学说明",
+    "表现「我」作为工程师的专业素养，突出科学献身精神",
+    "读者和「我」一起犯错、一起不耐烦，真相揭开时的羞愧是读者自己的",
+    "让读者一开始就知道她在地心，从而全程带着同情和悲伤去读"
+   ],
+   "answer": 2,
+   "explanation": "如果用她的视角写，读者立刻知道她在哪儿，故事就成了催泪独白。用他的视角，信息被压到最后才给，前面每个细节在揭晓前后各有一个意思，羞愧不是作者递过来的。文章还批评教材把它压平成「歌颂科学献身精神」。",
+   "question_en": "\"With Her Eyes\" is told through a dull, exhausted narrator who finds her overly sentimental. What effect does the article attribute to this choice?",
+   "options_en": [
+    "It lets the author insert lots of scientific explanation about the earth-ship",
+    "It showcases the narrator's engineering professionalism to highlight scientific self-sacrifice",
+    "Readers make the same mistakes and feel the same impatience as the narrator, so the shame at the reveal is their own",
+    "Readers know from the start that she is at Earth's center and read with sympathy and grief throughout"
+   ],
+   "explanation_en": "Told from her side, readers would know where she is immediately and the story would become a tearjerker monologue. From his side, information is held back to the end, every earlier detail means one thing before the reveal and another after, and the shame isn't handed over by the author. The article also faults textbooks for flattening it into \"praise for scientific sacrifice.\""
+  }
+ ]
+}

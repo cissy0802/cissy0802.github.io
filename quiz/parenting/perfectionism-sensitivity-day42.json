@@ -1,0 +1,69 @@
+{
+ "page": "/parenting/perfectionism-sensitivity-day42.html",
+ "title": "育儿与教育：完美主义与高敏感儿童 — Day 42",
+ "page_en": "/parenting/perfectionism-sensitivity-day42.en.html",
+ "title_en": "Parenting & Education: Perfectionism & the Highly Sensitive Child — Day 42",
+ "src_hash": "d0a3b40511b0",
+ "questions": [
+  {
+   "id": "b0a5dce4fd",
+   "question": "孩子做作业很焦虑，每次都要父母逐题检查、反复保证「全对了」才肯交。按文章介绍的 SPACE 项目思路，父母最该做的是什么？",
+   "options": [
+    "逐步减少代为检查和反复保证，让孩子走完「犯错、没塌天、修复」",
+    "送孩子去做认知行为治疗，父母自己的做法不必改变",
+    "多说几遍「没事没事」，帮孩子尽快消除当下的焦虑",
+    "每次都认真检查到零错误，先帮孩子建立起足够的安全感，再慢慢放手"
+   ],
+   "answer": 0,
+   "explanation": "SPACE 不直接改变孩子，只减少父母的「顺应行为」，效果不亚于让孩子做认知行为治疗。顺应给孩子短期解脱，却传递「这件事确实危险、你应付不了」；过度安慰同样在暗示焦虑需要马上消灭。",
+   "question_en": "A child is anxious about homework and won't hand it in until a parent checks every problem and repeatedly reassures them it's all correct. Following the SPACE program described in the article, what should the parent mainly do?",
+   "options_en": [
+    "Gradually stop checking and reassuring so the child completes the loop of mistake, nothing collapses, repair",
+    "Send the child to cognitive behavioral therapy; the parent's own behavior doesn't need to change",
+    "Keep saying \"it's fine, it's fine\" to help the child get rid of the anxiety quickly",
+    "Check thoroughly every time until there are zero errors, build up the child's security first, then slowly let go"
+   ],
+   "explanation_en": "SPACE doesn't target the child directly; it reduces parental accommodation, and works about as well as CBT for the child. Accommodation brings short-term relief but signals \"this really is dangerous and you can't cope\"; excessive reassurance likewise implies the anxiety must be stamped out immediately."
+  },
+  {
+   "id": "272c6fc0fc",
+   "question": "文章用「兰花与蒲公英」描述高敏感孩子。这个比喻的核心意思是什么？",
+   "options": [
+    "环境对敏感孩子影响不大，他们的发展主要由基因决定",
+    "敏感孩子在苛刻环境里最易受伤，在支持性环境里却比普通孩子长得更好",
+    "敏感孩子只要多加锻炼就能变成蒲公英，适应各种环境",
+    "敏感孩子在任何环境里都比普通孩子更脆弱，所以需要父母全面保护"
+   ],
+   "answer": 1,
+   "explanation": "差别易感性指敏感对环境「由坏到好双向放大」，不只是脆弱。所以养育的任务不是「修好」敏感，而是给它对的土壤；过度保护、替孩子挡掉所有刺激同样是文章列出的陷阱。",
+   "question_en": "The article describes highly sensitive children using the image of \"orchids and dandelions.\" What is the core point of this metaphor?",
+   "options_en": [
+    "Environment barely affects sensitive children; their development is mostly set by genes",
+    "Sensitive children are hurt most in harsh environments but do better than other children in supportive ones",
+    "With enough training, sensitive children can become dandelions able to cope anywhere",
+    "Sensitive children are more fragile than others in every environment, so parents must protect them from everything"
+   ],
+   "explanation_en": "Differential susceptibility means sensitivity amplifies environmental effects in both directions, not just fragility. So the task is not to \"fix\" sensitivity but to provide the right soil; overprotection that removes every stimulus is also listed as a trap."
+  },
+  {
+   "id": "93c9e5aea2",
+   "question": "按文章，健康的高标准与临床完美主义的分界线在哪里？",
+   "options": [
+    "成绩的好坏：表现长期优秀、从不失手的孩子就不算完美主义",
+    "失败后自我价值是否崩塌，动机是趋向成功还是逃避失败",
+    "设定的目标有多高，超过一定水平就属于临床完美主义",
+    "是否在意细节，对细节吹毛求疵就是临床完美主义"
+   ],
+   "answer": 1,
+   "explanation": "临床完美主义的核心不是「想做好」，而是「做不到就没价值」。健康的高标准者说「这次没做好，下次改进」，临床完美主义者说「我搞砸了，我就是个失败的人」。追求卓越、对细节负责本身可以是健康的。",
+   "question_en": "According to the article, where is the line between healthy high standards and clinical perfectionism?",
+   "options_en": [
+    "Grades: a child who performs well consistently and never slips isn't a perfectionist",
+    "Whether self-worth collapses after failure, and whether the drive is toward success or away from failure",
+    "How high the goals are; above a certain level it counts as clinical perfectionism",
+    "Whether one cares about details; fussing over details is clinical perfectionism"
+   ],
+   "explanation_en": "Clinical perfectionism is not about wanting to do well but about \"if I can't, I'm worthless.\" A healthy striver says \"I didn't do well this time; I'll improve\"; a clinical perfectionist says \"I messed up, so I'm a failure.\" Pursuing excellence and caring about details can be perfectly healthy."
+  }
+ ]
+}

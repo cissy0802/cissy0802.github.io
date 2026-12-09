@@ -1,0 +1,69 @@
+{
+ "page": "/neuroscience/ref-auditory-somatosensory-olfactory.html",
+ "title": "参考 · 听觉·体感·嗅觉 — 神经科学",
+ "page_en": "/neuroscience/ref-auditory-somatosensory-olfactory.en.html",
+ "title_en": "Reference · Hearing, Touch & Smell — Neuroscience",
+ "src_hash": "385131092d7a",
+ "questions": [
+  {
+   "id": "3236192a57",
+   "question": "闻到某种气味会一瞬间把人拉回多年前，往往先被情绪击中、几秒后才认出是什么味。文章用什么解释这一点？",
+   "options": [
+    "嗅觉在梨状皮层里按气味相似度排成了一张有序的地图",
+    "嗅觉信号先在丘脑被优先放行，比视觉和听觉更快到达皮层",
+    "嗅觉主路不经丘脑，从嗅球只隔一两个突触就到杏仁核和内嗅皮层",
+    "嗅觉的受体种类比其他感觉多得多，所以携带的信息最丰富"
+   ],
+   "answer": 2,
+   "explanation": "别的感觉要先经丘脑、各自初级皮层层层加工再辗转到杏仁核和海马；嗅觉主路绕开丘脑，几乎同时抵达情绪和记忆的门口，而有意识辨认的那一路反而更慢。梨状皮层里也没有有序地图。",
+   "question_en": "A smell can instantly pull you back years, often hitting you emotionally a few seconds before you recognize what it is. How does the article explain this?",
+   "options_en": [
+    "In piriform cortex, smells are laid out in an orderly map by similarity",
+    "Olfactory signals get priority passage through the thalamus, reaching cortex faster than sight or sound",
+    "The main olfactory route skips the thalamus, reaching the amygdala and entorhinal cortex within one or two synapses of the olfactory bulb",
+    "Smell has far more receptor types than other senses, so it carries the richest information"
+   ],
+   "explanation_en": "Other senses go through the thalamus and layers of primary-cortex processing before reaching the amygdala and hippocampus; the main olfactory route bypasses the thalamus and reaches the doors of emotion and memory almost at once, while the conscious-identification route is actually slower. Piriform cortex has no orderly map either."
+  },
+  {
+   "id": "67fc465b5d",
+   "question": "脊髓一侧受损的病人，会出现「同侧摸不出质地，对侧感觉不到痛和冷热」的组合。文章怎么解释？",
+   "options": [
+    "精细触觉不经过丘脑，痛温觉则必须在丘脑中转后才能感知",
+    "痛温觉和精细触觉其实走同一条通路，只是在脊髓里排列的位置有所不同",
+    "精细触觉在延髓才交叉，痛温觉一进脊髓就交叉，两者换边的地点不同",
+    "受损一侧的丘脑被切断，只剩对侧丘脑还在接收痛觉信号"
+   ],
+   "answer": 2,
+   "explanation": "背柱—内侧丘系（精细触觉、本体感觉）先在同侧笔直上行到延髓才换边；脊髓丘脑束（痛、温度）一进脊髓立刻换到对侧。一刀切在一侧，两类症状就分到了身体两边。两路最后都汇进丘脑。",
+   "question_en": "A patient with damage to one side of the spinal cord loses fine touch on the same side but pain and temperature on the opposite side. How does the article explain this?",
+   "options_en": [
+    "Fine touch bypasses the thalamus, while pain and temperature must relay through it to be felt",
+    "Pain, temperature and fine touch actually share one pathway, just arranged at different positions in the cord",
+    "Fine touch crosses only at the medulla, while pain and temperature cross on entering the cord, so they switch sides in different places",
+    "The thalamus on the injured side is cut off, so only the other thalamus still receives pain signals"
+   ],
+   "explanation_en": "The dorsal column–medial lemniscus (fine touch, proprioception) climbs on the same side to the medulla before crossing; the spinothalamic tract (pain, temperature) crosses immediately on entering the cord. A lesion on one side thus splits the symptoms across the body. Both routes eventually pass through the thalamus."
+  },
+  {
+   "id": "1e53190aaf",
+   "question": "听觉按频率、体感按身体部位、视觉按空间位置在皮层上铺成地图，嗅觉却没有这样的地图。文章给出的原因是什么？",
+   "options": [
+    "嗅觉信号直接进杏仁核，在皮层里来不及排列成任何有序结构",
+    "气味没有天然的顺序，无法摊在一条线上，只能编码成受体的组合",
+    "嗅觉皮层太小，容纳不下按位置排列的神经元",
+    "嗅觉受体只有约 400 种，数量太少，铺不满一张地图"
+   ],
+   "answer": 1,
+   "explanation": "有顺序的东西才能铺成地图；柠檬和汽油之间没有「中间气味」。所以一种气味激活的是梨状皮层里散落各处的一片神经元，靠「哪一组受体以什么强度一起亮」来编码，就像用有限字母拼无限的词。",
+   "question_en": "Hearing maps frequency, touch maps body parts, and vision maps space onto the cortex, but smell has no such map. What reason does the article give?",
+   "options_en": [
+    "Olfactory signals go straight to the amygdala, leaving no time to arrange them into any ordered structure in cortex",
+    "Smells have no natural ordering and can't be laid out along a line, so they are encoded as receptor combinations",
+    "Olfactory cortex is too small to hold neurons arranged by position",
+    "With only about 400 receptor types, there are too few to fill a map"
+   ],
+   "explanation_en": "Only things with an order can be mapped; there is no \"in-between smell\" between lemon and gasoline. So a smell activates a scattered set of neurons in piriform cortex, encoded by which receptors fire together and how strongly, like spelling infinite words from a finite alphabet."
+  }
+ ]
+}

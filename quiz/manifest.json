@@ -4349,6 +4349,141 @@
     "9c4a594da5",
     "7fddf2050c"
    ]
+  },
+  "/thinker-arena/debate.html?d=why-we-need-stories": {
+   "t": "辩论：人为什么离不开故事？",
+   "f": "thinker-arena/debate-why-we-need-stories.json",
+   "q": [
+    "91dd436923",
+    "fbc10f5b5c",
+    "00f454e189"
+   ]
+  },
+  "/cs-papers-deepread/time-clocks-ordering-paper31.html": {
+   "t": "Time, Clocks, and the Ordering of Events（逻辑时钟）— IT 论文精读 Paper 31",
+   "f": "cs-papers-deepread/time-clocks-ordering-paper31.json",
+   "q": [
+    "8e3e5bff08",
+    "6637c9d341",
+    "935b662468"
+   ]
+  },
+  "/talk-deepread/greene-multiverse-talk50.html": {
+   "t": "Brian Greene ·《Is our universe the only universe?》— 一个小得离谱的数，和一整锅宇宙泡泡",
+   "f": "talk-deepread/greene-multiverse-talk50.json",
+   "q": [
+    "67efc5f305",
+    "13ec7140ff",
+    "9ee88233ef"
+   ]
+  },
+  "/deep-reading/book-of-secrets-read1012.html": {
+   "t": "《秘密之书》",
+   "f": "deep-reading/book-of-secrets-read1012.json",
+   "q": [
+    "cd8bb9a8bf",
+    "8c84d17c1f",
+    "30ba149132"
+   ]
+  },
+  "/leadership/stoic-survival-day11.html": {
+   "t": "领导力 Day 11：斯多葛工作生存术",
+   "f": "leadership/stoic-survival-day11.json",
+   "q": [
+    "c8a53b5ee7",
+    "9bdf948064",
+    "41d1b26078"
+   ]
+  },
+  "/civics-geopolitics/parties-interest-groups-day16.html": {
+   "t": "政治·法律·地缘：政党与利益集团",
+   "f": "civics-geopolitics/parties-interest-groups-day16.json",
+   "q": [
+    "c154b69a2f",
+    "28ae25af2f",
+    "03aeacdddf"
+   ]
+  },
+  "/super-individual/brand-guidelines-skill15.html": {
+   "t": "Skill 15 · 品牌与风格类 Skill 怎么把规范变成约束 — Super Individual",
+   "f": "super-individual/brand-guidelines-skill15.json",
+   "q": [
+    "007a162a3f",
+    "b3080c961e",
+    "d7ead32f54"
+   ]
+  },
+  "/health-longevity/extreme-environments-day55.html": {
+   "t": "健康长寿 Day 55 — 极端环境医学",
+   "f": "health-longevity/extreme-environments-day55.json",
+   "q": [
+    "ba4d6a0bbf",
+    "ca274e20cc",
+    "228075be77"
+   ]
+  },
+  "/super-individual/streaming-eng-day41.html": {
+   "t": "Day 41 · 流式与中断工程 — Super Individual",
+   "f": "super-individual/streaming-eng-day41.json",
+   "q": [
+    "0ba63a1a80",
+    "7553e24777",
+    "9dad956d13"
+   ]
+  },
+  "/parenting/perfectionism-sensitivity-day42.html": {
+   "t": "育儿与教育：完美主义与高敏感儿童 — Day 42",
+   "f": "parenting/perfectionism-sensitivity-day42.json",
+   "q": [
+    "b0a5dce4fd",
+    "272c6fc0fc",
+    "93c9e5aea2"
+   ]
+  },
+  "/world-religions/sunni-shia-day7.html": {
+   "t": "世界宗教 Day 7：逊尼与什叶",
+   "f": "world-religions/sunni-shia-day7.json",
+   "q": [
+    "aefda83ec6",
+    "a9b0d6fe3f",
+    "c194ebdef9"
+   ]
+  },
+  "/system-design/chaos-correctness-oracle-day52.html": {
+   "t": "Day 52 · 给混沌工程装一个正确性 oracle — System Design",
+   "f": "system-design/chaos-correctness-oracle-day52.json",
+   "q": [
+    "26a753fc85",
+    "bfe2f5d116",
+    "5a69b156b9"
+   ]
+  },
+  "/neuroscience/ref-auditory-somatosensory-olfactory.html": {
+   "t": "参考 · 听觉·体感·嗅觉 — 神经科学",
+   "f": "neuroscience/ref-auditory-somatosensory-olfactory.json",
+   "q": [
+    "3236192a57",
+    "67fc465b5d",
+    "1e53190aaf"
+   ]
+  },
+  "/mathematics/music-day26.html": {
+   "t": "数学与音乐 · Day 26 — Mathematics",
+   "f": "mathematics/music-day26.json",
+   "q": [
+    "5c42022b78",
+    "7def4c2620",
+    "376b7794c3"
+   ]
+  },
+  "/novel-deepread/tender-liu-novel76.html": {
+   "t": "温柔的刘慈欣 — 小说精读 No.76",
+   "f": "novel-deepread/tender-liu-novel76.json",
+   "q": [
+    "59d20c567e",
+    "34de216b78",
+    "72d7dc44ee"
+   ]
   }
  },
  "aliases": {

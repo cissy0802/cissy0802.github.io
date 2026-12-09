@@ -1,0 +1,69 @@
+{
+ "page": "/thinker-arena/debate.html?d=why-we-need-stories",
+ "title": "辩论：人为什么离不开故事？",
+ "page_en": "/thinker-arena/debate.en.html?d=why-we-need-stories",
+ "title_en": "Why can't we live without stories?",
+ "src_hash": "3d54d62ce4cf",
+ "questions": [
+  {
+   "id": "91dd436923",
+   "question": "有人读了五年博士，明知不适合仍不肯转行，理由是「不然前五年就白费了」。按「人为什么离不开故事」这场辩论的结论，这里最该警惕的是什么？",
+   "options": [
+    "记忆出了错，把过去五年读博的经历回忆得比实际更美好",
+    "为了让自己的人生故事前后连贯、有个配得上前情的结局而做选择",
+    "缺少一个足够动人的故事来激励自己继续坚持",
+    "别人讲给他的故事在替他做决定，判断被权力操控"
+   ],
+   "answer": 1,
+   "explanation": "结论指出故事不只解释过去，还会绑架未来：人常为让故事前后一致而做选择，这不是记错了过去，而是想要一个配得上前情的结局。「记忆出错」恰是结论明确排除的解释。",
+   "question_en": "Someone has spent five years on a PhD they know doesn't suit them but won't switch fields, because otherwise \"those five years were wasted.\" According to the conclusion of the debate on why humans need stories, what is the main thing to watch out for here?",
+   "options_en": [
+    "A faulty memory that makes the past five years of the PhD seem better than they really were",
+    "Making choices so one's life story stays coherent and earns an ending worthy of what came before",
+    "Lacking a compelling enough story to motivate oneself to keep going",
+    "Stories told by others making the decision, so the judgment is hijacked by power"
+   ],
+   "explanation_en": "The conclusion says stories don't just explain the past, they can hold the future hostage: people choose so their story stays consistent. That isn't misremembering the past; it's wanting an ending that lives up to the earlier chapters. \"Faulty memory\" is exactly the explanation the conclusion rules out."
+  },
+  {
+   "id": "fbc10f5b5c",
+   "question": "关于「坏故事」（例如把癌症讲成压抑者的报应）该怎么办，这场辩论最终落在哪里？",
+   "options": [
+    "共识是离不开故事，分歧在怎么约束：换好故事、问谁获益，或停止赋义",
+    "真正的分歧在于人类到底需不需要故事，多数认为可以逐步放弃",
+    "共识是解药只有一种：用更合乎真实因果的好故事去替换坏故事",
+    "共识是应尽量摆脱叙事思维，让事实只是事实，因为故事归根到底都是编造"
+   ],
+   "answer": 0,
+   "explanation": "各方都确认故事是认知与协作的基础设施，分歧不在「要不要故事」，而在如何理解和约束它：校验因果、追问权力、或在苦难面前停止阐释。「只有一种解药」把其中一方的立场误当成了共识。",
+   "question_en": "On what to do about \"bad stories\" (such as framing cancer as punishment for repressed people), where did the debate end up?",
+   "options_en": [
+    "Consensus that we can't do without stories; disagreement over how to constrain them: better stories, asking who benefits, or stopping to assign meaning",
+    "The real disagreement was whether humans need stories at all, and most concluded we can gradually give them up",
+    "Consensus that there is only one remedy: replacing bad stories with good ones that follow real causation",
+    "Consensus that we should abandon narrative thinking as far as possible and let facts be facts, since stories are ultimately fabrications"
+   ],
+   "explanation_en": "Everyone agreed stories are infrastructure for cognition and cooperation; the split was not over whether to have stories but how to constrain them: check the causation, interrogate power, or stop interpreting in the face of suffering. \"Only one remedy\" mistakes one side's position for the consensus."
+  },
+  {
+   "id": "00f454e189",
+   "question": "按这场辩论的结论，评价一个团队内部流传的「我们正在复苏」的叙事时，除了它是否真实，还必须检查什么？",
+   "options": [
+    "它的情节是否完整连贯，因为连贯的故事更容易被记住",
+    "讲述者的动机是否纯粹，因为故事的效果只取决于讲的人",
+    "它是否足够鼓舞人心，因为凡是能促成团队协作的故事就值得维护",
+    "它进入传播和行动后形成什么反馈回路，是否允许坏消息和反例修改它"
+   ],
+   "answer": 3,
+   "explanation": "结论指出故事会反过来改造它描述的现实，所以评价故事要问它会制造什么反馈回路；一个压制坏消息、把反例视为背叛的鼓舞性故事长期风险更高。「鼓舞人心就值得维护」正是结论警告的做法。",
+   "question_en": "According to the debate's conclusion, when assessing a \"we're recovering\" narrative circulating inside a team, what must you check besides whether it is true?",
+   "options_en": [
+    "Whether its plot is complete and coherent, since coherent stories are easier to remember",
+    "Whether the teller's motives are pure, since a story's effects depend only on who tells it",
+    "Whether it is inspiring enough, since any story that fosters team cooperation is worth defending",
+    "What feedback loop it creates once it spreads and drives action, and whether bad news and counterexamples can revise it"
+   ],
+   "explanation_en": "The conclusion notes that stories reshape the reality they describe, so you must ask what feedback loop a story creates. An uplifting story that suppresses bad news and treats counterexamples as betrayal carries higher long-term risk. \"Inspiring means worth defending\" is precisely what it warns against."
+  }
+ ]
+}

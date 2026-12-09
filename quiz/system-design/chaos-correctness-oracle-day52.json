@@ -1,0 +1,69 @@
+{
+ "page": "/system-design/chaos-correctness-oracle-day52.html",
+ "title": "Day 52 · 给混沌工程装一个正确性 oracle — System Design",
+ "page_en": "/system-design/chaos-correctness-oracle-day52.en.html",
+ "title_en": "Day 52 · Adding a Correctness Oracle to Chaos Engineering — System Design",
+ "src_hash": "1a55a3c2ba9b",
+ "questions": [
+  {
+   "id": "26a753fc85",
+   "question": "给 GMV 聚合服务注入「某个 shard 超时」后，错误率仍为 0，p99 反而更快了。按文章，这说明什么？",
+   "options": [
+    "可能是危险信号：服务悄悄跳过了该 shard，把部分和当完整答案",
+    "说明超时阈值设得太宽，应调紧以加快故障检测",
+    "说明该 shard 本来就是冗余的，可以安全下线",
+    "说明系统的容错设计良好，这次故障注入实验顺利通过了稳态验证"
+   ],
+   "answer": 0,
+   "explanation": "错误率为 0、p99 正常完全兼容「静默返回错结果」：跳过 shard 后返回更快，GMV 却少了一块且零告警。这正是只装可用性 oracle、没装正确性 oracle 的盲区。",
+   "question_en": "After injecting a \"shard timeout\" into a GMV aggregation service, the error rate stays at zero and p99 actually gets faster. According to the article, what does this suggest?",
+   "options_en": [
+    "Possibly a red flag: the service silently skipped that shard and returned a partial sum as complete",
+    "The timeout threshold is too loose and should be tightened to detect failures faster",
+    "That shard was redundant all along and can safely be decommissioned",
+    "The system's fault tolerance is well designed and the chaos experiment passed its steady-state check"
+   ],
+   "explanation_en": "Zero errors and a healthy p99 are fully compatible with silently returning wrong results: skipping the shard makes responses faster while GMV is missing a chunk, with no alert. This is the blind spot of having an availability oracle but no correctness oracle."
+  },
+  {
+   "id": "bfe2f5d116",
+   "question": "在文章的三态裁决里，shard 超时后服务返回了缺一部分数据的结果。什么情况下它算「可接受降级」而不是「正确性 bug」？",
+   "options": [
+    "缺失的数据在总量中占比很小，比如低于总量的 1%，对业务影响可以忽略",
+    "服务的错误率和延迟都仍在 SLO 范围之内",
+    "结果如实标注了 partial，且差异落在预先声明的降级契约内",
+    "故障是人为注入的，而不是生产环境中真实发生的"
+   ],
+   "answer": 2,
+   "explanation": "关键区别：漏掉数据且如实声明 partial、落在契约内是 🟡 可接受降级；声称完整却缺数据就是 🔴 bug，哪怕只差 0.4%。错误率和延迟正常恰恰是 gray failure 的表现。",
+   "question_en": "Under the article's three-state verdict, a service returns results missing some data after a shard timeout. When does this count as \"acceptable degradation\" rather than a \"correctness bug\"?",
+   "options_en": [
+    "The missing data is a small share, say under 1% of the total, with negligible business impact",
+    "When the service's error rate and latency are both still within SLO",
+    "When the result is honestly flagged as partial and the difference falls within a pre-declared degradation contract",
+    "When the fault was injected deliberately rather than occurring in production"
+   ],
+   "explanation_en": "The key distinction: missing data that is honestly flagged partial and within contract is acceptable (yellow); claiming completeness while missing data is a bug (red), even if only 0.4% is off. Normal error rate and latency are exactly what gray failure looks like."
+  },
+  {
+   "id": "5a69b156b9",
+   "question": "差分 oracle 里，参照路径和实验路径都调用了同一个算错的聚合函数。会发生什么？文章建议怎么防？",
+   "options": [
+    "让 LLM 担任裁判比对两路结果，就能发现共同的错误",
+    "两路一起算错、checksum 相等，给出假 PASS；参照路径应走独立实现",
+    "两路 checksum 不相等，oracle 会立刻把这种情况判为正确性 bug 并中止实验",
+    "归一化层会把这个错误抹平，所以无需额外处理"
+   ],
+   "answer": 1,
+   "explanation": "这是错误趋同（共模失败）：共享 bug 代码的两路一起算错，差分发现不了。防法是让参照路径走独立实现或离线重算，并叠加不变式 oracle；文章明确反对让 LLM 当正确性裁判，它只适合当场景生成器。",
+   "question_en": "In a differential oracle, both the reference path and the experiment path call the same buggy aggregation function. What happens, and how does the article suggest guarding against it?",
+   "options_en": [
+    "Have an LLM act as judge comparing the two paths, and it will catch the shared error",
+    "Both compute the same wrong answer and checksums match, giving a false PASS; the reference path should be an independent implementation",
+    "The checksums differ, so the oracle immediately flags a correctness bug and aborts the experiment",
+    "The normalization layer smooths the error away, so nothing extra is needed"
+   ],
+   "explanation_en": "This is correlated (common-mode) failure: two paths sharing buggy code are wrong together, and the diff can't see it. The fix is an independent implementation or offline recomputation for the reference path, plus invariant checks. The article explicitly rejects using an LLM as correctness judge; it belongs only in the scenario-generator seat."
+  }
+ ]
+}

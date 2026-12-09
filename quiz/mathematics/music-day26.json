@@ -1,0 +1,69 @@
+{
+ "page": "/mathematics/music-day26.html",
+ "title": "数学与音乐 · Day 26 — Mathematics",
+ "page_en": "/mathematics/music-day26.en.html",
+ "title_en": "Mathematics & Music · Day 26 — Mathematics",
+ "src_hash": "ea235acb6d3f",
+ "questions": [
+  {
+   "id": "5c42022b78",
+   "question": "小提琴和长笛演奏同一个 A，人一听就能分辨。按文章，靠的是什么？",
+   "options": [
+    "振动方式不同：长笛的泛音不是整数倍",
+    "基频不同：两种乐器的 A 实际音高略有差别",
+    "泛音的配方不同：哪几个泛音强、哪几个弱",
+    "音量不同：两种乐器发出的声音响度不一样"
+   ],
+   "answer": 2,
+   "explanation": "音高来自基频，音色来自泛音的比例。同一个 A 基频相同，但各次泛音的强弱配方不同，所以听起来是两张不同的「脸」。",
+   "question_en": "A violin and a flute play the same A, and listeners can instantly tell them apart. According to the article, what makes the difference?",
+   "options_en": [
+    "Their vibration differs: a flute's overtones are not whole-number multiples",
+    "Their fundamentals differ: the two instruments' A is actually slightly different in pitch",
+    "Their overtone recipes differ: which overtones are strong and which are weak",
+    "Their loudness differs: the two instruments produce different volumes"
+   ],
+   "explanation_en": "Pitch comes from the fundamental; timbre comes from the proportions of the overtones. The same A shares a fundamental, but the strength recipe of its overtones differs, giving each instrument a different \"face.\""
+  },
+  {
+   "id": "7def4c2620",
+   "question": "为什么不能让十二个五度全都是纯五度（3:2）、同时又让八度严格闭合？",
+   "options": [
+    "十二个音的键盘太少，必须用 53 个音才能放下所有纯五度和八度",
+    "纯五度只在弦乐器上成立，键盘乐器无法发出 3:2",
+    "纯五度听起来不够协和，人耳更偏好平均律的五度",
+    "叠 12 个纯五度得 (3/2)^12≈129.75，不等于 2^7=128，合不拢"
+   ],
+   "answer": 3,
+   "explanation": "这道缝叫毕达哥拉斯逗号：纯五度之美与八度闭合在逻辑上不能共存。平均律把误差平摊到十二个半音上，五度变成 2^(7/12) ≈ 1.4983，换来任意转调听起来都一样。",
+   "question_en": "Why can't all twelve fifths be pure (3:2) while the octave also closes exactly?",
+   "options_en": [
+    "Twelve keys are too few; you need 53 notes to fit all the pure fifths and octaves",
+    "Pure fifths only exist on string instruments; keyboards can't produce a 3:2 ratio",
+    "Pure fifths don't sound consonant enough; the ear prefers equal-tempered fifths",
+    "Stacking 12 pure fifths gives (3/2)^12 ≈ 129.75, not 2^7 = 128, so the circle never closes"
+   ],
+   "explanation_en": "The gap is the Pythagorean comma: pure fifths and a closed octave are logically incompatible. Equal temperament spreads the error over twelve semitones, making each fifth 2^(7/12) ≈ 1.4983, in exchange for every key sounding the same."
+  },
+  {
+   "id": "376b7794c3",
+   "question": "一根弦能发出的频率恰好是基频的整数倍（2 倍、3 倍……）。按文章，这个「整数」是从哪里来的？",
+   "options": [
+    "这是一种经验规律，毕达哥拉斯通过测量弦长发现，但至今无法从原理上解释",
+    "弦的材料决定了它只能以整数倍频率振动",
+    "人耳只能分辨整数倍的频率，其他频率被大脑过滤掉了",
+    "两端固定的边界条件只允许驻波存在，把连续可能筛成离散的整数列"
+   ],
+   "answer": 3,
+   "explanation": "两端必须不动，于是波长只能是 2L/n，频率只能是 f₁ 的 n 倍。文章称之为「离散源于约束」，与氢原子能级为何离散是同一套数学：波动方程加边界条件等于本征值问题。",
+   "question_en": "A string produces frequencies that are exact whole-number multiples of its fundamental (2×, 3×, ...). According to the article, where do these whole numbers come from?",
+   "options_en": [
+    "It's an empirical rule Pythagoras found by measuring strings, still unexplained in principle",
+    "The string's material makes it vibrate only at integer-multiple frequencies",
+    "The ear can only distinguish whole-number multiples; the brain filters out the rest",
+    "The fixed-ends boundary condition allows only standing waves, filtering a continuum down to a discrete integer series"
+   ],
+   "explanation_en": "Both ends must stay still, so wavelengths can only be 2L/n and frequencies n times f1. The article calls this \"discreteness from constraint,\" the same mathematics that makes hydrogen energy levels discrete: wave equation plus boundary conditions gives an eigenvalue problem."
+  }
+ ]
+}

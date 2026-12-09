@@ -1,0 +1,69 @@
+{
+ "page": "/health-longevity/extreme-environments-day55.html",
+ "title": "健康长寿 Day 55 — 极端环境医学",
+ "page_en": "/health-longevity/extreme-environments-day55.en.html",
+ "title_en": "Health & Longevity Day 55 — Extreme Environment Medicine",
+ "src_hash": "3d3fe3aab40e",
+ "questions": [
+  {
+   "id": "ba4d6a0bbf",
+   "question": "一位体能很好、VO₂max 很高的年轻人计划去高原徒步。按文章，决定他是否患急性高原病的关键是什么？",
+   "options": [
+    "心肺耐力，体能越好越不容易出现高原反应",
+    "出现头痛时能否咬牙扛住，扛过去身体就会适应",
+    "上升速度和每晚过夜的海拔，与体能高低无关",
+    "白天登顶到达的最高海拔，而不是在哪里过夜"
+   ],
+   "answer": 2,
+   "explanation": "高原病不看你多能跑，只看你上得多快；关键变量是过夜海拔，所以要「爬高、睡低」。体能好的人反而常因上升过快中招，而 HACE/HAPE 不会自愈，硬扛是最常见的致死原因。",
+   "question_en": "A young, very fit person with a high VO2max plans a high-altitude trek. According to the article, what mainly determines whether they get acute mountain sickness?",
+   "options_en": [
+    "Cardiorespiratory fitness: the fitter you are, the less likely altitude sickness becomes",
+    "Whether they can tough out a headache, since pushing through lets the body adapt",
+    "How fast they ascend and the altitude where they sleep each night, regardless of fitness",
+    "The highest altitude reached during the day, rather than where they sleep"
+   ],
+   "explanation_en": "Altitude sickness depends not on how well you run but on how fast you climb; the key variable is sleeping altitude, hence \"climb high, sleep low.\" Fit people often get hit because they ascend too fast, and HACE/HAPE do not resolve on their own; pushing through is the most common cause of death."
+  },
+  {
+   "id": "ca274e20cc",
+   "question": "高温下运动时，同伴突然言语混乱、步态不稳。按文章，第一动作应该是什么？",
+   "options": [
+    "立刻打车送医院，路上让他小口补水",
+    "用酒精擦拭全身皮肤帮助快速退热",
+    "扶到阴凉处平卧休息，观察是否自行好转",
+    "就地整体冷水浸泡降温，同时呼叫急救"
+   ],
+   "answer": 3,
+   "explanation": "神志改变加高温暴露应按热射病处理，其损伤随「温度×时间」累积，所以先降温、再送医，目标 30 分钟内把核心温度降到 39 ℃ 以下。转运途中不降温等于让高温继续毁器官；酒精擦浴不推荐。",
+   "question_en": "While exercising in the heat, a companion suddenly becomes confused and unsteady on their feet. According to the article, what should you do first?",
+   "options_en": [
+    "Get a taxi to the hospital immediately and have them sip water on the way",
+    "Rub alcohol over their skin to bring the temperature down quickly",
+    "Lay them down in the shade and watch whether they recover on their own",
+    "Immerse them in cold water on the spot to cool them, while calling emergency services"
+   ],
+   "explanation_en": "Altered mental state plus heat exposure should be treated as heat stroke, whose damage accumulates as temperature × time. So cool first, transport second, aiming to get core temperature below 39 °C within 30 minutes. Transporting without cooling lets the heat keep destroying organs; alcohol rubs are not recommended."
+  },
+  {
+   "id": "228075be77",
+   "question": "野外有人手指冻伤，但接下来还要在严寒中走很长一段路、无法保证不再受冻。按文章，应该怎么处理？",
+   "options": [
+    "尽快凑近火堆烤热手指，让组织迅速解冻",
+    "立即用雪揉搓冻伤部位，促进局部血液循环",
+    "宁可暂不复温，带冻行走好过先复温再冻回去",
+    "先用温水把它复温，之后即便再冻伤也比一直冻着要好"
+   ],
+   "answer": 2,
+   "explanation": "冻伤是结冰加复温再灌注损伤，反复冻融比一次冻伤破坏更大，所以无法保证不再受冻时宁可不复温。用雪搓会让冰晶撕裂细胞，干烤容易烫伤已经麻木的组织。",
+   "question_en": "Someone in the wilderness has frostbitten fingers but must still walk a long way in severe cold with no guarantee of avoiding refreezing. According to the article, what should be done?",
+   "options_en": [
+    "Hold the fingers close to a fire to thaw the tissue quickly",
+    "Rub the frostbitten area with snow right away to stimulate circulation",
+    "Hold off on rewarming; walking on frozen tissue beats thawing it and letting it refreeze",
+    "Rewarm in warm water first; even refreezing later beats staying frozen"
+   ],
+   "explanation_en": "Frostbite is freezing plus rewarming-reperfusion injury, and freeze-thaw cycles do more damage than a single freeze, so if refreezing can't be prevented it's better not to rewarm. Rubbing with snow lets ice crystals tear cells, and dry heat easily burns numb tissue."
+  }
+ ]
+}

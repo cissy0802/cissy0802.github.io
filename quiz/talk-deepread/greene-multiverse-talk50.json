@@ -1,0 +1,69 @@
+{
+ "page": "/talk-deepread/greene-multiverse-talk50.html",
+ "title": "Brian Greene ·《Is our universe the only universe?》— 一个小得离谱的数，和一整锅宇宙泡泡",
+ "page_en": "/talk-deepread/greene-multiverse-talk50.en.html",
+ "title_en": "Brian Greene · \"Is our universe the only universe?\" — one absurdly small number, and a whole bubble bath of universes",
+ "src_hash": "fea3dc739363",
+ "questions": [
+  {
+   "id": "67efc5f305",
+   "question": "在 Brian Greene 介绍的多重宇宙方案里，「暗能量为什么是这个小得惊人的值」这个问题被如何处理？",
+   "options": [
+    "通过找到正确的额外维度形状，从弦论方程推出唯一的暗能量值",
+    "用暴胀理论的燃料方程直接算出暗能量的精确数值",
+    "证明暗能量其实并不小，过去的观测存在系统误差",
+    "换成「我们为什么身处暗能量恰好允许星系形成的这个宇宙」"
+   ],
+   "answer": 3,
+   "explanation": "当候选宇宙多达约 10 的 500 次方个、各有不同暗能量时，物理定律不再需要解释「一个数」；该问的是我们为何在这一个——暗能量太多或太少都形不成星系，也就没有我们。",
+   "question_en": "In the multiverse proposal Brian Greene presents, how is the question \"why does dark energy have this spectacularly small value\" handled?",
+   "options_en": [
+    "Find the right shape for the extra dimensions and derive a unique dark energy value from string theory's equations",
+    "Use the equations for inflation's fuel to calculate the exact value of dark energy",
+    "Show that dark energy isn't actually small and past observations had systematic errors",
+    "It is replaced by \"why are we in a universe whose dark energy happens to allow galaxies to form\""
+   ],
+   "explanation_en": "With roughly 10^500 candidate universes each having different dark energy, the laws of physics no longer need to explain one number; the right question is why we are in this one, since much more or much less dark energy would prevent galaxies, and thus us."
+  },
+  {
+   "id": "13ec7140ff",
+   "question": "文章认为，Greene 台上那句「谜题解开」背后最大的未付账单是什么？",
+   "options": [
+    "Greene 没有给出任何可以检验多重宇宙是否存在的观测途径",
+    "暗能量观测值误差太大，无法确定它是否真的那么小",
+    "人择解释要各类宇宙的概率，而永恒暴胀让这种概率难以定义",
+    "弦论的额外维度至今没有在对撞机里被直接观测到"
+   ],
+   "answer": 2,
+   "explanation": "人择推理不只是「否则我们不在这里」，它需要宇宙之间的概率分布；Guth 承认永恒暴胀里一切发生无穷多次，占比取决于怎么截断，这就是测度问题。Greene 其实提过检验（找泡泡碰撞痕迹），只是 2010 年的搜索没找到信号。",
+   "question_en": "According to the article, what is the biggest unpaid bill behind Greene's on-stage \"mystery solved\"?",
+   "options_en": [
+    "Greene offered no observational route at all for testing whether the multiverse exists",
+    "The observed value of dark energy is too uncertain to know whether it is really that small",
+    "Anthropic reasoning needs probabilities across universes, but eternal inflation makes them hard to define",
+    "String theory's extra dimensions have still not been directly observed at a collider"
+   ],
+   "explanation_en": "Anthropic reasoning is more than \"otherwise we wouldn't be here\"; it needs a probability distribution over universes. Guth admits everything happens infinitely often in eternal inflation, so frequencies depend on the cutoff: the measure problem. Greene did propose a test (bubble-collision signatures); the 2010 search simply found nothing."
+  },
+  {
+   "id": "9ee88233ef",
+   "question": "文章把人择推理比作 Wald 的轰炸机弹孔分析，又指出两者有一处关键不同。是什么？",
+   "options": [
+    "轰炸机只有一种失败方式，宇宙不适合生命的方式有无数种",
+    "返航飞机的弹孔可以直接测量，暗能量的数值无法被观测",
+    "Wald 知道没飞回来的飞机存在、能清点，没人能清点没有观察者的宇宙",
+    "Wald 的分析依靠真实的统计数据，而人择推理则完全不涉及任何选择效应"
+   ],
+   "answer": 2,
+   "explanation": "两者都是幸存者选择效应：我们看到的暗能量值是被「能有观察者」筛过的样本。但 Wald 的类比成立是因为他知道其他飞机存在；对宇宙来说，其他宇宙的存在正是多重宇宙需要证明的东西。",
+   "question_en": "The article compares anthropic reasoning to Abraham Wald's bomber bullet-hole analysis, then points out one key difference. What is it?",
+   "options_en": [
+    "Bombers fail in only one way, while universes can be unfit for life in countless ways",
+    "Returning planes' bullet holes can be measured directly, but dark energy cannot be observed",
+    "Wald knew the lost planes existed and could count them; no one can count universes without observers",
+    "Wald relied on real statistical data, whereas anthropic reasoning involves no selection effect whatsoever"
+   ],
+   "explanation_en": "Both are survivorship selection effects: the dark energy value we see is a sample filtered by \"observers can exist.\" But Wald's reasoning worked because he knew the other planes existed; for the cosmos, the existence of other universes is exactly what the multiverse needs to prove."
+  }
+ ]
+}

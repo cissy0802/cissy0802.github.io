@@ -1,0 +1,69 @@
+{
+ "page": "/world-religions/sunni-shia-day7.html",
+ "title": "世界宗教 Day 7：逊尼与什叶",
+ "page_en": "/world-religions/sunni-shia-day7.en.html",
+ "title_en": "World Religions Day 7: Sunni & Shia",
+ "src_hash": "8b60dde16c36",
+ "questions": [
+  {
+   "id": "aefda83ec6",
+   "question": "逊尼派与什叶派分野的起点是什么？",
+   "options": [
+    "穆罕默德去世后，谁有资格领导信仰社群",
+    "两派对《古兰经》文本的收录各执一词",
+    "两派对五功中礼拜和斋戒的规定不同",
+    "阿拉伯人与波斯人之间由来已久的族裔对立"
+   ],
+   "answer": 0,
+   "explanation": "两派共享同一部《古兰经》、同一位先知、同一句清真言与五功；分歧起于 632 年先知去世后的领导权归属，属于伊斯兰内部的继承之争。什叶也不等于波斯人，族裔与教派并不重合。",
+   "question_en": "What was the starting point of the split between Sunni and Shia Islam?",
+   "options_en": [
+    "Who was entitled to lead the community of believers after Muhammad's death",
+    "A dispute over which texts belong in the Quran",
+    "Different rules on prayer and fasting among the Five Pillars",
+    "Long-standing ethnic rivalry between Arabs and Persians"
+   ],
+   "explanation_en": "Both share the same Quran, Prophet, declaration of faith and Five Pillars; the split began over leadership after the Prophet died in 632, a succession dispute within Islam. Shia does not mean Persian either; ethnicity and sect do not line up."
+  },
+  {
+   "id": "a9b0d6fe3f",
+   "question": "先知之后的宗教权威从哪里来？按文章，逊尼与什叶的回答分别是什么？",
+   "options": [
+    "逊尼有教皇式的中央神职等级，什叶则完全没有宗教权威结构",
+    "逊尼靠哈里发作为无误的宗教中介，什叶靠学者共识和四大法学派来解释经文",
+    "两派都把权威交给世袭的哈里发，只在具体人选上意见不同",
+    "逊尼靠学者的学识与社群共识，什叶系于神所拣选、出自圣裔的伊玛目"
+   ],
+   "answer": 3,
+   "explanation": "逊尼原则上没有神职等级，哈里发是政治与社群领袖而非无误中介，权威来自学者（ulama）与共识（ijma）。什叶相信伊玛目受神护佑、是经文的权威阐释者，并发展出层级化的学者体系（marja'）。",
+   "question_en": "Where does religious authority come from after the Prophet? According to the article, how do Sunni and Shia answer?",
+   "options_en": [
+    "Sunnis have a papal-style clerical hierarchy, while Shia have no religious authority structure at all",
+    "Sunnis rely on the caliph as an infallible religious intermediary; Shia rely on scholarly consensus and four legal schools to interpret scripture",
+    "Both vest authority in hereditary caliphs and differ only over which individuals qualify",
+    "Sunnis rely on scholarly learning and community consensus; Shia tie it to divinely chosen Imams from the Prophet's family"
+   ],
+   "explanation_en": "Sunni Islam has in principle no clerical hierarchy; the caliph was a political and communal leader, not an infallible intermediary, and authority rests with scholars (ulama) and consensus (ijma). Shia believe the Imams are divinely protected authoritative interpreters, and developed a hierarchy of scholars (marja')."
+  },
+  {
+   "id": "c194ebdef9",
+   "question": "按文章，什么事件把最初的政治继承分歧铸成了不可逆的宗教认同？",
+   "options": [
+    "680 年卡尔巴拉之役，先知外孙侯赛因被倭马亚军队围杀",
+    "632 年艾布·伯克尔被社群公议推举为第一任哈里发",
+    "九世纪第十二位伊玛目「隐遁」，什叶从此等待马赫迪",
+    "661 年阿里遇刺身亡，什叶从此失去了哈里发之位"
+   ],
+   "answer": 0,
+   "explanation": "侯赛因拒绝承认世袭的倭马亚哈里发而殉难，被什叶视为对不义强权的最高见证，每年阿舒拉哀悼至今。文章认为正是卡尔巴拉为这套神学注入了殉道与正义的情感内核。",
+   "question_en": "According to the article, which event turned the original political succession dispute into an irreversible religious identity?",
+   "options_en": [
+    "The Battle of Karbala in 680, where the Prophet's grandson Husayn was surrounded and killed by Umayyad forces",
+    "Abu Bakr's selection by community consensus as the first caliph in 632",
+    "The occultation of the twelfth Imam in the ninth century, after which Shia awaited the Mahdi",
+    "Ali's assassination in 661, after which the Shia lost the caliphate"
+   ],
+   "explanation_en": "Husayn died refusing to recognize the hereditary Umayyad caliphate, which Shia see as the supreme witness against unjust power, mourned every year at Ashura. The article argues Karbala gave the theology its emotional core of martyrdom and justice."
+  }
+ ]
+}

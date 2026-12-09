@@ -1,0 +1,69 @@
+{
+ "page": "/super-individual/brand-guidelines-skill15.html",
+ "title": "Skill 15 · 品牌与风格类 Skill 怎么把规范变成约束 — Super Individual",
+ "page_en": "/super-individual/brand-guidelines-skill15.en.html",
+ "title_en": "Skill 15 · Turning a Style Guide Into Executable Constraints — Super Individual",
+ "src_hash": "9b5ca67426ae",
+ "questions": [
+  {
+   "id": "007a162a3f",
+   "question": "frontend-design 这类「否定清单」型风格 skill 不给任何色号，只点名几簇 AI 默认长相。文章认为它为什么有效？",
+   "options": [
+    "否定清单让模型跳过设计方案阶段，直接开始写代码",
+    "否定清单比数值常量更精确，可以直接被 grep 自动校验产物是否合规",
+    "模型对否定指令的服从度天然高于对正面指令的服从度",
+    "模型不会随机地丑，而是系统性滑向同一组默认长相，堵住出口就够"
+   ],
+   "answer": 3,
+   "explanation": "模型的失败模式高度集中，会反复滑向紫渐变、全圆角、Inter、过度居中这类默认长相，堵住这些出口剩下的空间就不像模板。可被 grep 的是数值型 skill 的特点；frontend-design 的流程反而是先出 design plan 再写代码。",
+   "question_en": "Negation-list style skills like frontend-design give no hex codes, only naming a few clusters of default AI looks. Why does the article say this works?",
+   "options_en": [
+    "A negation list lets the model skip the design-plan stage and go straight to code",
+    "A negation list is more precise than numeric constants and can be grepped automatically to verify output compliance",
+    "Models inherently obey negative instructions more reliably than positive ones",
+    "Models don't fail randomly; they slide systematically toward the same default looks, so blocking those exits is enough"
+   ],
+   "explanation_en": "Model failure modes are highly concentrated: they keep drifting to purple gradients, uniform rounded corners, Inter, over-centering. Block those exits and what remains stops looking like a template. Being grep-able is a trait of the numeric type, and frontend-design actually requires a design plan before code."
+  },
+  {
+   "id": "b3080c961e",
+   "question": "风格类 skill 没有像 XSD 那样的客观 oracle。文章说其中唯一接近「退出码」的验收手段是什么？",
+   "options": [
+    "让模型自己给成品的美观程度打分，低于阈值就重做",
+    "把同一个需求生成多版，让用户投票选出最好的一版",
+    "在产物里搜 hex 色号与字体名，看是否混进规范外的值",
+    "用 python-pptx 打开文件，能正常打开就算通过"
+   ],
+   "answer": 2,
+   "explanation": "规范里的 hex、字体名、字号阈值都是字面量，能直接 grep。文章也强调这些手段只能验「有没有违反已写下的约束」，验不了方案好不好，审美判断仍在人这边。",
+   "question_en": "Style skills have no objective oracle like an XSD. What does the article say is the only acceptance check that comes close to an exit code?",
+   "options_en": [
+    "Having the model score the output's attractiveness and redo it below a threshold",
+    "Generating several versions of the same request and having the user vote for the best",
+    "Searching the output for hex codes and font names to see whether any off-spec values crept in",
+    "Opening the file with python-pptx and counting it as passing if it opens"
+   ],
+   "explanation_en": "Hex codes, font names and size thresholds in the spec are literals that can be grepped. The article stresses these checks only verify whether written constraints were broken, not whether the design is good; aesthetic judgment stays with humans."
+  },
+  {
+   "id": "d7ead32f54",
+   "question": "如果你的风格规则只有三条（主色、字体、别用渐变），文章建议怎么做？",
+   "options": [
+    "写成带脚本、reference 目录和模板文件的完整 skill，方便日后继续扩展",
+    "写进 CLAUDE.md 这类仓库约定，不必装 skill，省下持续的上下文开销",
+    "直接装官方 brand-guidelines 原样使用，省去自己整理的成本",
+    "装 theme-factory，每次生成前让用户从十个主题里挑一个"
+   ],
+   "answer": 1,
+   "explanation": "文章认为规则少于三条时 skill 是过度工程：skill 正文被调用后每轮都计费，挤占工作上下文。官方 brand-guidelines 的色号属于 Anthropic，不 fork 就用等于给自家产物打别人的标。",
+   "question_en": "If your style rules amount to just three (primary color, font, no gradients), what does the article recommend?",
+   "options_en": [
+    "Build a full skill with scripts, a reference directory and template files so it can keep growing later",
+    "Put them in a repo convention like CLAUDE.md instead of a skill, saving ongoing context cost",
+    "Install the official brand-guidelines skill as-is to save the effort of compiling your own",
+    "Install theme-factory and have the user pick from ten themes before each generation"
+   ],
+   "explanation_en": "The article calls a skill over-engineering for fewer than three rules: once invoked, a skill's body is billed every turn and crowds out working context. The official brand-guidelines colors belong to Anthropic; using them unforked puts someone else's brand on your work."
+  }
+ ]
+}

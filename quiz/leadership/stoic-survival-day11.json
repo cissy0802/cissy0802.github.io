@@ -1,0 +1,69 @@
+{
+ "page": "/leadership/stoic-survival-day11.html",
+ "title": "领导力 Day 11：斯多葛工作生存术",
+ "page_en": "/leadership/stoic-survival-day11.en.html",
+ "title_en": "Leadership Day 11: Stoic Work Survival",
+ "src_hash": "8b32b63f745a",
+ "questions": [
+  {
+   "id": "c8a53b5ee7",
+   "question": "项目被砍后，你希望 VP 改变对你下一步发展的看法。按斯多葛「三格分流」，这件事该怎么归类、怎么投入？",
+   "options": [
+    "归「完全不可控」：他怎么想与你无关，应彻底放下不管",
+    "归「完全可控」：只要表现得足够好，他的看法一定会改",
+    "归「可影响」：你改变不了他怎么想，只能改变他看到的输入",
+    "归「完全可控」：约一次 skip-level 就能翻案，应全力投入"
+   ],
+   "answer": 2,
+   "explanation": "文章强调「可影响」不等于「可控」：你能影响的是 VP 看到的输入，比如约 skip-level 谈下一步，而不是翻案。把它误归为可控会带来过度承诺和挫败。",
+   "question_en": "After your project is cancelled, you want the VP to change how they see your next step. Under the Stoic three-bucket sort, how should this be classified and handled?",
+   "options_en": [
+    "\"Fully uncontrollable\": what they think has nothing to do with you; drop it entirely",
+    "\"Fully controllable\": perform well enough and their view will definitely change",
+    "\"Can influence\": you can't change what they think, only the inputs they see",
+    "\"Fully controllable\": one skip-level meeting can reverse the decision, so go all in"
+   ],
+   "explanation_en": "The article stresses that \"can influence\" is not \"can control\": you can shape the inputs the VP sees (e.g. a skip-level about your next step), not overturn the decision. Misfiling it as controllable leads to overcommitment and frustration."
+  },
+  {
+   "id": "9bdf948064",
+   "question": "按文章的说法，会前「提前预演不幸」与焦虑反刍的根本区别是什么？",
+   "options": [
+    "预演安排在会议之前，反刍则发生在会议结束之后",
+    "预演为每个场景准备了具体的回应原话，反刍只有担心没有出口",
+    "预演只设想最好的情况来给自己打气，反刍则反复设想最坏的情况",
+    "预演要尽量穷举所有场景，反刍只盯着一个场景打转"
+   ],
+   "answer": 1,
+   "explanation": "「如果他说 X 我就说 Y」是有出口的预演；「如果 X 怎么办怎么办」是没有出口的反刍。文章还建议场景以 3 个为上限，多了等于没准备。",
+   "question_en": "According to the article, what is the fundamental difference between pre-rehearsing misfortune before a meeting and anxious rumination?",
+   "options_en": [
+    "Rehearsal happens before the meeting, while rumination happens after it",
+    "Rehearsal prepares a concrete reply line for each scenario; rumination is worry with no exit",
+    "Rehearsal imagines only the best case to boost confidence, while rumination dwells on the worst case",
+    "Rehearsal tries to cover every possible scenario, while rumination circles on just one"
+   ],
+   "explanation_en": "\"If he says X, I'll say Y\" is rehearsal with an exit; \"what if X, what if X\" is rumination with none. The article also caps scenarios at three; more is as good as not preparing."
+  },
+  {
+   "id": "41d1b26078",
+   "question": "按文章的「障碍即材料」，项目被砍后正确的心态是什么？",
+   "options": [
+    "它只是暂时的干扰，应尽快忽略它回到原来的计划",
+    "换个角度看它其实是好事，应立刻积极起来不再难过",
+    "对制度性的不公也一样 reframe 成机会，不必再 push back",
+    "它仍是坏事，先承认损失，再主动从中提取副产品"
+   ],
+   "answer": 3,
+   "explanation": "文章明确说 reframe 不是把坏事说成好事：它仍是坏事，只是你也从中提取了东西，两个判断可以共存；真实的损失先给 24–48 小时哀悼。个人层面的 reframe 也不等于对制度不公让步。",
+   "question_en": "Under the article's \"the obstacle is material\" principle, what is the right mindset after your project is cancelled?",
+   "options_en": [
+    "It's just a temporary distraction; ignore it as fast as possible and return to the original plan",
+    "Seen from another angle it's actually good, so get positive right away and stop grieving",
+    "Reframe systemic unfairness the same way as an opportunity, with no need to push back",
+    "It's still a bad thing; acknowledge the loss first, then actively extract by-products from it"
+   ],
+   "explanation_en": "The article says reframing doesn't mean calling a bad thing good: it remains bad, you simply also extract something from it, and both judgments can coexist. Real losses deserve 24 to 48 hours of grief first. An inner reframe also doesn't mean conceding to institutional unfairness."
+  }
+ ]
+}
