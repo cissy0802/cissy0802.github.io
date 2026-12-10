@@ -1,0 +1,69 @@
+{
+ "page": "/psychology/conformity-obedience-day22.html",
+ "title": "心理学 Day 22：群体心理学经典 — 从众、服从，与被高估的\"情境神话\"",
+ "page_en": "/psychology/conformity-obedience-day22.en.html",
+ "title_en": "Psychology Day 22: Classic Group Psychology — Conformity, Obedience, and an Overrated \"Situation Myth\"",
+ "src_hash": "c5b960c3927d",
+ "questions": [
+  {
+   "id": "aacae92eac",
+   "question": "在 Asch 的线段判断实验中，答案明摆着，被试却常跟着群体说错。驱动这种从众的主要是什么，什么能大幅降低它？",
+   "options": [
+    "怕当异类的规范性影响；一个同伴说真话就大降",
+    "不确定时的信息性影响；给更多时间判断就能消除",
+    "被试视力不佳；换用更易分辨的线段就能消除",
+    "对实验者权威的服从；实验者离场从众就会消失"
+   ],
+   "answer": 0,
+   "explanation": "信息性影响发生在不确定时，而 Asch 任务答案显而易见，所以驱动从众的主要是规范性影响：不是真信了，是不想当异类。只要有一个同伴也敢说真话，从众率就从 37% 降到 5% 左右。",
+   "question_en": "In Asch's line-judgement study the answer is obvious, yet participants often go along with the group's wrong answer. What mainly drives this conformity, and what sharply reduces it?",
+   "options_en": [
+    "Normative fear of standing out; one honest ally cuts it sharply",
+    "Informational influence under uncertainty; more time eliminates it",
+    "Poor eyesight; easier-to-tell lines eliminate it",
+    "Obedience to the experimenter; it vanishes when he leaves"
+   ],
+   "explanation_en": "Informational influence operates under uncertainty, but Asch's task was unambiguous, so conformity was driven mainly by normative pressure: not belief, just not wanting to stand out. With one other person giving the true answer, conformity drops from about 37% to around 5%."
+  },
+  {
+   "id": "27eab79a5e",
+   "question": "Haslam 与 Reicher 对 Milgram 服从实验的现代再解读认为，被试持续施加电击的原因是什么？",
+   "options": [
+    "代理状态下的盲目服从，把自己完全当成没有判断的工具",
+    "被试事先知道电击是假的，所以没有心理负担",
+    "投入的追随：越认同实验者代表的事业越服从",
+    "被试本身攻击性较强，享受施加惩罚的过程"
+   ],
+   "answer": 2,
+   "explanation": "Milgram 原本用代理状态解释，现代再解读更锋利：这不是盲目服从，而是投入的追随，认同越强越服从。这也恢复了道德责任——既然其中有认同与选择，就有可问责的余地。多数被试全程痛苦抗议，并非享受，也不知道电击是假的。",
+   "question_en": "How does Haslam and Reicher's modern reinterpretation explain why Milgram's participants kept delivering shocks?",
+   "options_en": [
+    "Blind obedience in an agentic state, seeing themselves as tools without judgement",
+    "Participants knew the shocks were fake, so felt no strain",
+    "Engaged followership: the more they identified with the enterprise, the more they obeyed",
+    "Participants were aggressive and enjoyed punishing"
+   ],
+   "explanation_en": "Milgram's own account was the agentic state; the modern reading is sharper: not blind obedience but engaged followership, with obedience rising with identification. This restores moral responsibility — where there is identification and choice, there is accountability. Most participants were distressed and protesting, not enjoying it, and believed the shocks were real."
+  },
+  {
+   "id": "6f41aaccd3",
+   "question": "斯坦福监狱实验常被用来证明「好人一穿上狱警制服就会自发变得残忍」。档案与后续研究对此怎么看？",
+   "options": [
+    "完全是虚构的，这个实验根本没有真正进行过",
+    "基本可靠，只是样本量偏小，结论的方向没有问题",
+    "不可靠：狱警被指导施压，有对照的研究结论相反",
+    "基本可靠：后来多次复制都得到同样结果，证明情境决定一切"
+   ],
+   "answer": 2,
+   "explanation": "档案和录音显示狱警被教练去制造高压；报名者本就更具攻击性和支配性；著名的崩溃被试承认部分在表演；它也从未通过同行评审。BBC 监狱研究发现残忍需要被授权和鼓励。实验确实进行过，但更该被当作研究如何不做的反面教材。",
+   "question_en": "The Stanford Prison Experiment is often cited as proof that good people spontaneously turn cruel once given guard uniforms. What do the archives and later research say?",
+   "options_en": [
+    "Entirely fabricated; the experiment never actually took place",
+    "Sound, just a small sample; the direction of the finding holds",
+    "Unreliable: guards were coached, and a controlled study found the opposite",
+    "Sound: repeated replications got the same result, showing situations decide everything"
+   ],
+   "explanation_en": "Archives and recordings show guards were coached to create pressure; volunteers for a 'prison life' study skewed aggressive and dominant; the famous breakdown was partly acted; it was never peer-reviewed. The BBC study found cruelty needs authorization and encouragement. The study did happen, but it's better read as a lesson in how not to do research."
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "page": "/deep-research/scalable-oversight-deep.html",
+ "title": "验证真的比生成容易吗?——Scalable oversight 的地基体检(深入版) — BigCat Deep Research",
+ "page_en": "/deep-research/scalable-oversight-deep.en.html",
+ "title_en": "Is Verification Really Easier Than Generation? A Foundation Inspection of Scalable Oversight — BigCat Deep Research",
+ "src_hash": "69576e3f09ff",
+ "questions": [
+  {
+   "id": "c863f0b80a",
+   "question": "「验证比生成容易」这一假设在 AI 对齐文献中经历了怎样的变化？",
+   "options": [
+    "最初被创始文献否定，后来才被各大实验室重新采纳",
+    "起初带着「许多任务」等限定，后来在引用中成了公理",
+    "从一开始就是经过实证检验的结论，后续研究只补充数据",
+    "2018 年提出时被当作普遍定理，后来才逐步加上限定条件"
+   ],
+   "answer": 1,
+   "explanation": "Leike 等把它列为编号假设且只说 many tasks，debate 论文自己写明复杂性论证 analogies only；到 2022 年，限定语在引用链上脱落，工作假设被用成了公理。这是文献传播的常规损耗，但损耗掉的恰好是最重要的部分。",
+   "question_en": "How did the assumption that 'verification is easier than generation' change in the AI alignment literature?",
+   "options_en": [
+    "The founding papers rejected it, and labs later revived it",
+    "Born with qualifiers like 'many tasks', it later hardened into an axiom in citations",
+    "It was empirically tested from the start; later work just added data",
+    "Proposed in 2018 as a general theorem, it only later gained qualifications"
+   ],
+   "explanation_en": "Leike et al. listed it as a numbered assumption covering 'many tasks', and the debate paper itself called its complexity arguments 'analogies only'. By 2022 the qualifiers had dropped off the citation chain and a working assumption was being used as an axiom — ordinary citation drift, but it shed exactly the most important part."
+  },
+  {
+   "id": "1c0337c7a4",
+   "question": "debate（辩论式监督）实验中的正面结果，最依赖下列哪个条件？",
+   "options": [
+    "裁判有充足的时间逐步核查每个论点",
+    "辩手能读到原文而裁判读不到的信息不对称",
+    "任务本身属于数学或代码这类可形式化验证的领域",
+    "辩手与裁判来自同一个模型家族"
+   ],
+   "answer": 1,
+   "explanation": "Khan 等的正结果中，辩手能读原文、裁判读不到；Kenton 等扩展到数学、代码、逻辑等无信息不对称的任务后，debate 相对直接问答的优势只在抽取式 QA 上成立，其余 mixed。OpenAI 早年实验也显示聪明裁判花一小时仍不能可靠工作。",
+   "question_en": "Positive results for debate as an oversight method depend most heavily on which condition?",
+   "options_en": [
+    "The judge having ample time to check every argument step by step",
+    "Information asymmetry — debaters can read the source text but the judge cannot",
+    "Tasks in formally verifiable domains such as math or code",
+    "Debaters and judge coming from the same model family"
+   ],
+   "explanation_en": "In Khan et al.'s positive results, debaters read the passage and the judge doesn't. When Kenton et al. extended to math, code and logic with no asymmetry, debate's edge over direct QA held only on extractive QA and was mixed elsewhere. Early OpenAI experiments also found debates unreliable even with smart judges spending an hour."
+  },
+  {
+   "id": "7a7176c15a",
+   "question": "按文章的任务族分层，「验证比生成容易」在哪类场景最站得住？",
+   "options": [
+    "开放式论证，因为错误通常会在论证的某一步暴露出来",
+    "核查事实性文章，因为每一条陈述都能拿去单独查证",
+    "如 Lean 证明这类有独立裁判、无对抗的任务",
+    "验证者与生成者同源、彼此能读懂对方推理过程的场景"
+   ],
+   "answer": 2,
+   "explanation": "判据是 oracle 是否独立、是否有对抗压力、判决成本与时延。Lean 这类形式化验证独立、不可说服、错误零成本暴露，假设成立并被 AlphaProof 利用。事实核查可能比写作更费时；开放论证中错误可以藏在没写出来的地方；同源验证正是独立性最弱的情形。",
+   "question_en": "Under the article's task-family breakdown, where does 'verification is easier than generation' hold up best?",
+   "options_en": [
+    "Open-ended arguments, since an error usually surfaces at some step",
+    "Fact-checking articles, since each claim can be checked on its own",
+    "Tasks like Lean proofs, with an independent oracle and no adversary",
+    "Settings where verifier and generator share an origin and follow each other's reasoning"
+   ],
+   "explanation_en": "The axes are oracle independence, adversarial pressure, and the cost and latency of a verdict. Formal checkers like Lean are independent, unpersuadable and expose errors for free, so the assumption holds and AlphaProof exploits it. Fact-checking can take longer than writing; in open arguments errors hide in what's unsaid; same-family verification is where independence is weakest."
+  }
+ ]
+}

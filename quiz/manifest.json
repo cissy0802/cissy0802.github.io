@@ -4484,6 +4484,139 @@
     "34de216b78",
     "72d7dc44ee"
    ]
+  },
+  "/sales/pricing-science-day46.html": {
+   "t": "销售 Day 46：定价的科学",
+   "f": "sales/pricing-science-day46.json",
+   "q": [
+    "ae2637dca3",
+    "7843f91115",
+    "9223bc53e9"
+   ]
+  },
+  "/psychology/moral-psychology-day40.html": {
+   "t": "心理学 Day 40：道德心理学 — 对错不是想出来的，是感觉出来的",
+   "f": "psychology/moral-psychology-day40.json",
+   "q": [
+    "a67040e64a",
+    "5aee28b27a",
+    "f9674b0824"
+   ]
+  },
+  "/meta-knowledge/animal-cognition-day46.html": {
+   "t": "元知识详解：灵长类与动物认知 — Day 46",
+   "f": "meta-knowledge/animal-cognition-day46.json",
+   "q": [
+    "6a56210750",
+    "78dc954095",
+    "46ee805006"
+   ]
+  },
+  "/evolutionary-biology/evo-devo-day18.html": {
+   "t": "进化生物学 Day 18：演化发育生物学",
+   "f": "evolutionary-biology/evo-devo-day18.json",
+   "q": [
+    "614fab2457",
+    "0967bd6b55",
+    "fd2dd4526d"
+   ]
+  },
+  "/novel-deepread/clockwork-orange-novel123.html": {
+   "t": "发条橙 — 小说精读 No.123",
+   "f": "novel-deepread/clockwork-orange-novel123.json",
+   "q": [
+    "1171fad970",
+    "7bf0a72230",
+    "6e837e3adb"
+   ]
+  },
+  "/chapter-deepread/accelerate-ch11-leaders-and-managers-book45.html": {
+   "t": "Accelerate 第 11 章 · 领导者与管理者 — 专业书籍精读 Book 45",
+   "f": "chapter-deepread/accelerate-ch11-leaders-and-managers-book45.json",
+   "q": [
+    "9cb829581f",
+    "bc4ed9f7f3",
+    "2850151e5a"
+   ]
+  },
+  "/meta-knowledge/plant-fungi-intelligence-day47.html": {
+   "t": "元知识详解：植物与真菌智能 — Day 47",
+   "f": "meta-knowledge/plant-fungi-intelligence-day47.json",
+   "q": [
+    "189ca2b629",
+    "1e071cd8e0"
+   ]
+  },
+  "/mental-models/investment-wealth-day14.html": {
+   "t": "思维模型详解：投资与财富类 — 2026-05-13",
+   "f": "mental-models/investment-wealth-day14.json",
+   "q": [
+    "9f6fc3150a",
+    "76a2cea7c8",
+    "7eacec2627"
+   ]
+  },
+  "/deep-research/scalable-oversight-deep.html": {
+   "t": "验证真的比生成容易吗?——Scalable oversight 的地基体检(深入版) — BigCat Deep Research",
+   "f": "deep-research/scalable-oversight-deep.json",
+   "q": [
+    "c863f0b80a",
+    "1c0337c7a4",
+    "7a7176c15a"
+   ]
+  },
+  "/physics/entanglement-nonlocality-day21.html": {
+   "t": "物理：纠缠与非定域 · Day 21",
+   "f": "physics/entanglement-nonlocality-day21.json",
+   "q": [
+    "5c9aa6f1d3",
+    "8a44399978",
+    "3c70249c98"
+   ]
+  },
+  "/personal-finance/equity-comp-day10.html": {
+   "t": "个人理财 · Day 10 · 股权薪酬入门",
+   "f": "personal-finance/equity-comp-day10.json",
+   "q": [
+    "935d104202",
+    "c76118645e",
+    "dbbd6c734f"
+   ]
+  },
+  "/sociology-anthropology/risk-society-modernity-day33.html": {
+   "t": "社会学与人类学 Day 33：风险社会与现代性",
+   "f": "sociology-anthropology/risk-society-modernity-day33.json",
+   "q": [
+    "81ed63468c",
+    "0f4a545a9c",
+    "8896d4782e"
+   ]
+  },
+  "/psychology/conformity-obedience-day22.html": {
+   "t": "心理学 Day 22：群体心理学经典 — 从众、服从，与被高估的\"情境神话\"",
+   "f": "psychology/conformity-obedience-day22.json",
+   "q": [
+    "aacae92eac",
+    "27eab79a5e",
+    "6f41aaccd3"
+   ]
+  },
+  "/biographies/goodall-day43.html": {
+   "t": "人物传记 · Jane Goodall · Day 43",
+   "f": "biographies/goodall-day43.json",
+   "q": [
+    "799c3cd94d",
+    "d3adfcd953"
+   ]
+  },
+  "/chapter-deepread/dataeng-ch07-ingestion-book160.html": {
+   "t": "Fundamentals of Data Engineering 第 7 章 · 采集 — 专业书籍精读 Book 160",
+   "f": "chapter-deepread/dataeng-ch07-ingestion-book160.json",
+   "q": [
+    "95da5ef038",
+    "1b0ad705f4",
+    "f1ca8e6e74"
+   ]
   }
  },
  "aliases": {
@@ -4495,6 +4628,7 @@
   "/deep-research/spec-driven-development-plain.html": "/deep-research/spec-driven-development-deep.html",
   "/deep-research/longevity-evidence-plain.html": "/deep-research/longevity-evidence-deep.html",
   "/deep-research/learning-science-plain.html": "/deep-research/learning-science-deep.html",
-  "/deep-research/release-detection-plain.html": "/deep-research/release-detection-deep.html"
+  "/deep-research/release-detection-plain.html": "/deep-research/release-detection-deep.html",
+  "/deep-research/scalable-oversight-plain.html": "/deep-research/scalable-oversight-deep.html"
  }
 }

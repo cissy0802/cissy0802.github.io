@@ -1,0 +1,49 @@
+{
+ "page": "/biographies/goodall-day43.html",
+ "title": "人物传记 · Jane Goodall · Day 43",
+ "page_en": "/biographies/goodall-day43.en.html",
+ "title_en": "Biography · Jane Goodall · Day 43",
+ "src_hash": "ed4174914f16",
+ "questions": [
+  {
+   "id": "799c3cd94d",
+   "question": "古道尔 1960 年观察到白胡子戴维先把树枝上的叶子捋掉，再伸进白蚁丘钓白蚁。这一观察为什么震动了学界？",
+   "options": [
+    "它说明黑猩猩的工具技能是靠模仿人类学来的",
+    "它证明黑猩猩拥有语言，能互相传授觅食技巧",
+    "黑猩猩也会造工具，而这曾被当作人的定义",
+    "它首次证明了白蚁是黑猩猩最主要的食物来源"
+   ],
+   "answer": 2,
+   "explanation": "捋掉叶子是对材料的预先加工，意味着黑猩猩会制造工具，而「制造工具的动物」当时被当作人类的定义。利基因此说必须重新定义工具、重新定义人，否则就得承认黑猩猩也是人。",
+   "question_en": "In 1960 Goodall saw David Greybeard strip leaves off a twig before poking it into a termite mound to fish for termites. Why did this shake the scientific world?",
+   "options_en": [
+    "It showed chimps learned tool skills by imitating humans",
+    "It proved chimps have language and teach each other foraging skills",
+    "Chimps make tools too — then taken as the defining trait of humans",
+    "It first proved termites are chimps' main food source"
+   ],
+   "explanation_en": "Stripping the leaves is preparing material in advance — toolmaking — and 'Man the Toolmaker' was then taken as humanity's defining trait. Hence Leakey's line: redefine tool, redefine man, or accept chimpanzees as humans."
+  },
+  {
+   "id": "d3adfcd953",
+   "question": "古道尔在贡贝设立人工香蕉投喂站，后来受到什么批评？这个争议揭示了什么问题？",
+   "options": [
+    "违反了坦桑尼亚当局规定：研究需要正式审批",
+    "让黑猩猩营养过剩，寿命统计失真：需要更大的样本",
+    "让黑猩猩过于依赖人类：不该给研究对象起名字",
+    "加剧抢食暴力、可能助长疾病：观察本身就是干预"
+   ],
+   "answer": 3,
+   "explanation": "香蕉站让她看得更清楚，却让群体抢食更暴力，个体聚集也可能加速了疾病传播。这是生态学伦理的经典难题：观察者为看清而改变了被观察的对象，关键是如实说出看到的有多少是自己搅动出来的。",
+   "question_en": "Goodall set up an artificial banana-feeding station at Gombe. What criticism did it draw, and what problem does the controversy expose?",
+   "options_en": [
+    "It broke Tanzanian rules — research needs formal approval",
+    "It overfed the chimps and skewed lifespan data — larger samples were needed",
+    "It made the chimps depend on humans — subjects shouldn't be named",
+    "It fuelled feeding violence and maybe disease — observing is intervening"
+   ],
+   "explanation_en": "The station let her see more, but made competition for food more violent, and crowding may have spread disease. It's a classic research-ethics dilemma: the observer changed what she was observing, and the real question is whether you honestly report how much of what you saw you stirred up yourself."
+  }
+ ]
+}

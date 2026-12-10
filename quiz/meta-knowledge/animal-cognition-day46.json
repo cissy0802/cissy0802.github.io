@@ -1,0 +1,69 @@
+{
+ "page": "/meta-knowledge/animal-cognition-day46.html",
+ "title": "元知识详解：灵长类与动物认知 — Day 46",
+ "page_en": "/meta-knowledge/animal-cognition-day46.en.html",
+ "title_en": "Meta Knowledge Explained: Primate & Animal Cognition — Day 46",
+ "src_hash": "ad03ed028c08",
+ "questions": [
+  {
+   "id": "6a56210750",
+   "question": "同一个透明取物箱实验中，黑猩猩跳过示范里的多余动作，人类儿童却照抄。为什么说儿童的「过度模仿」反而是累积文化的引擎？",
+   "options": [
+    "过度模仿让儿童更快理解每一步背后的原理",
+    "照抄过程能保住原理不明但管用的诀窍",
+    "那些多余动作其实提高了取物成功率",
+    "儿童比黑猩猩更善于判断哪些步骤是必要的"
+   ],
+   "answer": 1,
+   "explanation": "Tomasello 的棘轮效应依赖模仿（复制过程）而非仿效（只复制结果）。只复制结果，每代都要重新摸索方法，改进攒不住；照抄不问为什么，才能把说不清原理的诀窍原样传下去。儿童照抄恰恰是因为不懂，而不是更懂。",
+   "question_en": "In the same puzzle-box study, chimpanzees skip the demonstrator's irrelevant actions while human children copy them. Why is children's over-imitation considered the engine of cumulative culture?",
+   "options_en": [
+    "Over-imitation helps children grasp the reason behind each step faster",
+    "Copying the process preserves know-how that works even when no one knows why",
+    "The extra actions actually raised the success rate",
+    "Children are better than chimps at judging which steps are needed"
+   ],
+   "explanation_en": "Tomasello's ratchet depends on imitation (copying process) rather than emulation (copying the result). Copy only outcomes and every generation must rediscover the method; copy without asking why, and opaque but effective tricks survive. Children copy precisely because they don't understand, not because they understand more."
+  },
+  {
+   "id": "78dc954095",
+   "question": "关于黑猩猩的心智理论，较准确的概括是什么？",
+   "options": [
+    "能通过显式错误信念测试，但在竞争情境里表现很差",
+    "能追踪对手看到、知道什么，错误信念仍存疑",
+    "在合作任务中最能展现读心能力，竞争中只靠本能",
+    "完全无法理解他者的目标或意图，只能读行为"
+   ],
+   "answer": 1,
+   "explanation": "黑猩猩在显式错误信念测试上普遍失败，但在竞争性抢食中清楚知道优势对手看得见哪块食物、专挑盲区。争论收窄为：能追踪别人看到、知道什么，却未必能表征与事实相反的信念。它们在竞争中精明、在合作中反而显得笨。",
+   "question_en": "Which best summarizes the evidence on chimpanzee theory of mind?",
+   "options_en": [
+    "They pass explicit false-belief tests but do poorly in competition",
+    "They track what a rival sees and knows; false belief remains doubtful",
+    "They mind-read best in cooperation and rely on instinct in competition",
+    "They can't grasp others' goals or intentions at all, only behavior"
+   ],
+   "explanation_en": "Chimps generally fail explicit false-belief tests, yet in competitive feeding they know which food a dominant rival can see and target its blind spots. The debate narrows to this: they track seeing and knowing, but may not represent a belief contrary to fact. They are sharp in competition and oddly clumsy in cooperation."
+  },
+  {
+   "id": "46ee805006",
+   "question": "新喀鸦能用短棍够出长棍再取食，还能把直铁丝弯成钩。这些观察最主要说明了什么？",
+   "options": [
+    "乌鸦是通过长期观察模仿人类才学会用铁丝的",
+    "鸟类的工具行为全是写死在基因里的本能反应",
+    "工具使用能力与脑容量大小严格成正比",
+    "脑结构迥异的物种也能趋同演化出因果推理"
+   ],
+   "answer": 3,
+   "explanation": "野外没有铁丝，弯钩说明它调用的是对「钩状」功能的理解而非本能；短棍取长棍是需要预先排好因果链的元工具推理。乌鸦与灵长类分道扬镳三亿年、脑结构不同，却独立演化出高阶智能，是趋同演化的证据。",
+   "question_en": "New Caledonian crows use a short stick to retrieve a long one, and bend straight wire into a hook. What do these observations mainly show?",
+   "options_en": [
+    "The crows learned to use wire by watching and imitating humans",
+    "Bird tool use is entirely hard-wired instinct",
+    "Tool-using ability scales strictly with brain size",
+    "Species with very different brains can convergently evolve causal reasoning"
+   ],
+   "explanation_en": "There is no wire in the wild, so bending a hook reflects grasp of the hook's function rather than instinct; short-stick-for-long-stick is meta-tool use requiring a planned causal chain. Crows and primates diverged some 300 million years ago with different brains, yet both evolved high-level intelligence — convergent evolution."
+  }
+ ]
+}

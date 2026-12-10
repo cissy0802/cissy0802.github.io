@@ -1,0 +1,69 @@
+{
+ "page": "/sociology-anthropology/risk-society-modernity-day33.html",
+ "title": "社会学与人类学 Day 33：风险社会与现代性",
+ "page_en": "/sociology-anthropology/risk-society-modernity-day33.en.html",
+ "title_en": "Sociology & Anthropology Day 33: Risk Society and Modernity",
+ "src_hash": "c01223bbb036",
+ "questions": [
+  {
+   "id": "81ed63468c",
+   "question": "1986 年英国坎布里亚的羊禁令从「三周」拖了二十六年。布赖恩·温的研究发现，当地农民不信任科学家，主要是因为什么？",
+   "options": [
+    "农民不懂辐射知识，低估了铯对羊和人的危害",
+    "农民认为禁令太严厉，严重损害了自己的经济利益",
+    "机构一再改口却不肯认错，还把农民经验当外行话",
+    "科学家公布的铯毒性数据，与农民自己测得的结果不符"
+   ],
+   "answer": 2,
+   "explanation": "温发现农民对铯的危害量级几乎没有异议，也照建议做。他们不接受的是机构的举止：确定的语气加反复改口、不肯说「我们可能弄错了」，以及无视他们的当地经验。公众判断的不是知识内容，而是提供知识的机构怎么做。",
+   "question_en": "The 1986 sheep ban in Cumbria, announced for three weeks, lasted twenty-six years. According to Brian Wynne, what mainly drove local farmers' distrust of the scientists?",
+   "options_en": [
+    "Farmers didn't understand radiation and underestimated caesium's harm",
+    "Farmers thought the ban too harsh and damaging to their income",
+    "The institution kept revising without admitting error and dismissed farmers' experience",
+    "The scientists' caesium toxicity data contradicted farmers' own measurements"
+   ],
+   "explanation_en": "Wynne found the farmers barely disputed the size of the caesium hazard and followed the advice. What they rejected was conduct: a confident tone plus repeated revisions, refusal to say 'we may be wrong', and dismissal of local knowledge. People judge not the content of knowledge but how the supplying institution behaves."
+  },
+  {
+   "id": "0f4a545a9c",
+   "question": "沃恩用「偏离的正常化」解释挑战者号失事。这个概念指的是什么？",
+   "options": [
+    "有人明知危险，却为了赶进度隐瞒问题并批准发射",
+    "管理层为了赶工期，故意绕过了安全评审程序",
+    "异常被一次次合规的判断收进「正常」，危险累加",
+    "工程师的能力不足，没能及时发现 O 形密封圈的侵蚀"
+   ],
+   "answer": 2,
+   "explanation": "O 形圈的侵蚀早已出现，每次都按程序评审、与以往比较、判定在经验范围内放行；下一次侵蚀更多，但基线已被上一次挪过。沃恩明确否定了「有人莽撞或隐瞒」的流行说法：每一步都有记录在案的理由，危险是累加出来的。",
+   "question_en": "Diane Vaughan explained the Challenger disaster through the 'normalization of deviance'. What does the concept mean?",
+   "options_en": [
+    "Someone knowingly hid the danger and approved launch to keep schedule",
+    "Managers deliberately bypassed safety review to meet deadlines",
+    "An anomaly is absorbed into 'normal' by one compliant judgement after another",
+    "Engineers lacked the skill to spot the O-ring erosion in time"
+   ],
+   "explanation_en": "O-ring erosion had appeared before; each time it was reviewed, compared with past cases, judged within experience and cleared. The next erosion was worse, but the baseline had already moved. Vaughan explicitly rejects the story of recklessness or concealment: every step had a documented reason, and the danger accumulated."
+  },
+  {
+   "id": "8896d4782e",
+   "question": "范德布勒斯、斯皮格哈尔特等人 2020 年的实验检验了「给出不确定性会不会损害信任」。结果是什么？",
+   "options": [
+    "数值区间会大幅降低信任，所以应只给确定数字",
+    "用含糊的词来表达不确定性，最能维持公众信任",
+    "数值区间只让信任略降，含糊措辞反而损失更多",
+    "无论以哪种方式表达不确定性，信任都完全不受影响"
+   ],
+   "answer": 2,
+   "explanation": "常见担心是说不准就会掉信任、所以别给区间。实验显示，数值区间确实让人觉得数字更不确定，但对来源的信任只掉一点；掉得相对多的是含糊措辞。效应量都不大，但方向稳定，这与坎布里亚的教训一致：信任看的是举止。",
+   "question_en": "In 2020, van der Bles, Spiegelhalter and colleagues tested whether communicating uncertainty damages trust. What did they find?",
+   "options_en": [
+    "Ranges sharply cut trust, so give only point estimates",
+    "Vague verbal uncertainty preserved public trust best",
+    "Ranges lowered trust only slightly; vague wording cost more",
+    "Trust was entirely unaffected however uncertainty was expressed"
+   ],
+   "explanation_en": "The usual worry is that hedging loses trust, so avoid ranges. In fact ranges made the number seem more uncertain, as they should, but trust in the source fell only a little; vague wording cost more. Effects were small but consistent in direction — in line with the Cumbria lesson that trust tracks conduct."
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "page": "/novel-deepread/clockwork-orange-novel123.html",
+ "title": "发条橙 — 小说精读 No.123",
+ "page_en": "/novel-deepread/clockwork-orange-novel123.en.html",
+ "title_en": "A Clockwork Orange — Novels, Deep-Read No.123",
+ "src_hash": "dc6ba8dbfd01",
+ "questions": [
+  {
+   "id": "1171fad970",
+   "question": "在《发条橙》中，监狱牧师和作者伯吉斯对卢多维科疗法的核心反对是什么？",
+   "options": [
+    "疗法效果太短暂，亚历克斯出狱后很快会再犯",
+    "疗法太残忍，会给亚历克斯的身体留下永久伤害",
+    "被剥夺选择的人不再是人，强加的善没有价值",
+    "疗法只能对付暴力，纠正不了亚历克斯的其他恶习"
+   ],
+   "answer": 2,
+   "explanation": "牧师说上帝要的善是人选出来的，一个不能选择的人就不再是人了；伯吉斯也一再说，选择了恶也比被强加了善更像人。被改造后的亚历克斯欲望没少，只是不能作恶，连自卫都不行。官方则表示只关心降低犯罪率，不关心动机。",
+   "question_en": "In A Clockwork Orange, what is the core objection that the prison chaplain — and Burgess himself — raise against the Ludovico Technique?",
+   "options_en": [
+    "Its effects are too brief, so Alex will soon reoffend",
+    "It's too cruel and will permanently damage Alex's body",
+    "A person who can't choose is no longer human; imposed good is worthless",
+    "It only handles violence and leaves Alex's other vices untouched"
+   ],
+   "explanation_en": "The chaplain says God wants goodness that is chosen, and a man who cannot choose ceases to be a man; Burgess repeatedly said choosing evil is more human than having good imposed. The conditioned Alex keeps all his desires but cannot act on them, not even in self-defence. The officials care only about crime figures."
+  },
+  {
+   "id": "7bf0a72230",
+   "question": "美国版和库布里克电影都删掉了原著第二十一章。补上这一章后，小说的结论有什么不同？",
+   "options": [
+    "他向受害者忏悔赎罪，说明惩罚终于起了作用",
+    "他被重新改造，最终当上了一名守法的警察",
+    "他的恶回来了且有国家撑腰，说明人性改不了",
+    "他没被治好，而是长大后对暴力失去了兴趣"
+   ],
+   "answer": 3,
+   "explanation": "没有第二十一章，故事停在冷冷的讽刺上：条件反射被拆除，恶回来了，国家站在他那边。第二十一章里十八岁的亚历克斯对暴力感到无聊、想要一个儿子——他不是被治好的，是长大了。这一章也几乎没有忏悔或面对受害者，这正是它受争议之处。",
+   "question_en": "The US edition and Kubrick's film both omit the novel's 21st chapter. How does restoring it change the book's conclusion?",
+   "options_en": [
+    "He repents to his victims, showing punishment finally worked",
+    "He's reconditioned and ends up a law-abiding policeman",
+    "His violence returns with state backing — people can't change",
+    "He isn't cured — he grows up and loses interest in violence"
+   ],
+   "explanation_en": "Without chapter 21 the story ends on a cold irony: the conditioning is removed, the violence returns, and the state is on his side. In chapter 21 the eighteen-year-old Alex is bored by violence and wants a son — not cured, just grown up. Notably it contains little remorse or reckoning with victims, which is part of the controversy."
+  },
+  {
+   "id": "6e837e3adb",
+   "question": "作家 F. 亚历山大收留了被改造后的亚历克斯，并想借他打击政府。小说怎样处理这位反对疗法的作家？",
+   "options": [
+    "他认出亚历克斯后选择原谅，体现了真正的自由",
+    "他揭露了疗法的真相，最终推翻了当时的政府",
+    "他是全书的道德标杆，代表伯吉斯本人的立场",
+    "他和部长一样把亚历克斯当成证明论点的工具"
+   ],
+   "answer": 3,
+   "explanation": "作家看清了疗法的危险，但他做的事与部长一样：部长要一个改造成功的展品，作家要一个被迫害的烈士。起疑后他用放大的交响乐逼亚历克斯跳楼，等于亲手开动了另一场卢多维科。伯吉斯在这里两边都不站。",
+   "question_en": "The writer F. Alexander takes in the conditioned Alex and plans to use him against the government. How does the novel treat this opponent of the treatment?",
+   "options_en": [
+    "He recognizes Alex and forgives him, an act of true freedom",
+    "He exposes the treatment and ultimately topples the government",
+    "He is the book's moral touchstone, voicing Burgess's own view",
+    "Like the minister, he uses Alex as a tool to prove a point"
+   ],
+   "explanation_en": "The writer sees the danger clearly, yet he does what the minister does: the minister wants a showcase, the writer a martyr. Once suspicious, he blasts symphonic music to drive Alex to jump — running his own Ludovico. Burgess sides with neither."
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "page": "/personal-finance/equity-comp-day10.html",
+ "title": "个人理财 · Day 10 · 股权薪酬入门",
+ "page_en": "/personal-finance/equity-comp-day10.en.html",
+ "title_en": "Personal Finance · Day 10 · Equity Compensation 101",
+ "src_hash": "dfff51be1814",
+ "questions": [
+  {
+   "id": "935d104202",
+   "question": "员工的 RSU 刚刚归属。按文章的分析，「立刻卖出」为什么应该是默认选项？",
+   "options": [
+    "公司规定 RSU 归属后必须在一定期限内全部卖出",
+    "当天卖出能让全部收益都按长期资本利得计税，更省税",
+    "归属当天的股价通常是全年最高点，此时卖收益最大",
+    "已按市价计过税，卖出几乎无额外税，持有等于再买入"
+   ],
+   "answer": 3,
+   "explanation": "RSU 在归属日已按市价计税，这个价格就是成本基差，当天卖出价差近零。归属等于公司发了奖金又替你全仓买了自家股票，持有就是默认同意了这次买入。「再拿一年按长期资本利得卖」省的税只作用于归属后的涨幅，承担的却是整笔头寸的单一股票风险。",
+   "question_en": "An employee's RSUs have just vested. According to the article, why should selling immediately be the default?",
+   "options_en": [
+    "Company rules require RSUs to be sold within a set period after vesting",
+    "Selling that day lets all the gain be taxed at long-term capital-gains rates",
+    "The vest-date price is usually the year's high, so selling then earns the most",
+    "It's already taxed at market value, so selling adds little tax; holding is a fresh buy"
+   ],
+   "explanation_en": "At vest the full market value is taxed and becomes the cost basis, so a same-day sale has near-zero gain. Vesting is equivalent to a cash bonus the company immediately spends on its own stock for you; holding is a purchase you never actively chose. Waiting a year for long-term rates only affects post-vest gains while you carry single-stock risk on the whole position."
+  },
+  {
+   "id": "c76118645e",
+   "question": "一位员工的工资、大部分股权都来自同一家公司，还在当地背了房贷。文章认为这种处境最危险的地方是什么？",
+   "options": [
+    "股票过于集中会让个人所得税适用的档位明显升高",
+    "员工掌握内部信息，持股容易触犯内幕交易规定",
+    "多次押注同一风险，且裁员常与股价下跌同时发生",
+    "自家股票的平均回报通常低于大盘，长期收益会偏低"
+   ],
+   "answer": 2,
+   "explanation": "人力资本、股权、房贷是对同一家公司的多次押注，而且坏事往往同时发生。单只股票的结果分布极度偏斜，大多数个股终身回报跑不赢短期国债，中位数远差于平均数。「我最了解自己公司」不是信息优势，真有优势反倒是内幕交易。",
+   "question_en": "An employee's salary and most of their equity come from the same company, and they hold a local mortgage too. What does the article see as the most dangerous part of this position?",
+   "options_en": [
+    "Concentration pushes them into a noticeably higher tax bracket",
+    "Insider knowledge makes holding the stock an insider-trading risk",
+    "The same risk is bet several times, and layoffs tend to coincide with price drops",
+    "Company stock usually lags the market, so long-run returns suffer"
+   ],
+   "explanation_en": "Human capital, equity and the mortgage are repeated bets on one company, and the bad outcomes arrive together. Single-stock outcomes are extremely skewed — most stocks underperform T-bills over their lifetimes, and the median is far worse than the mean. Feeling you 'know your company' isn't an edge; a real edge would be insider trading."
+  },
+  {
+   "id": "dbbd6c734f",
+   "question": "比较两份 offer 时，文章建议看什么，而不是招聘方给的总包数字？",
+   "options": [
+    "未来 12 个月真正到手的税后现金流",
+    "四年总包按当前股价折算后的全部价值",
+    "股权部分按公司下一轮融资估值算出的潜在价值",
+    "税前年薪加上第一年归属股权的面值"
+   ],
+   "answer": 0,
+   "explanation": "未归属股权是附条件的时间表，不能卖、不能抵押、离职就没有，还随股价浮动；未上市公司的双触发甚至可能让你干满四年仍一股没有。把总包摊到今天，默认了股价不跌、人不离职、公司按期上市，所以要看确定的税后现金流。",
+   "question_en": "When comparing two job offers, what does the article suggest looking at instead of the recruiter's total-compensation figure?",
+   "options_en": [
+    "After-tax cash actually received in the next 12 months",
+    "The full four-year package at today's share price",
+    "The equity's potential value at the next funding round's valuation",
+    "Pre-tax salary plus the face value of first-year vesting"
+   ],
+   "explanation_en": "Unvested equity is a conditional schedule: it can't be sold or pledged, vanishes if you leave, and moves with the stock; double-trigger private-company grants may leave you with nothing after four years. A total-comp number assumes no price drop, no departure and an on-time IPO, so compare certain after-tax cash instead."
+  }
+ ]
+}

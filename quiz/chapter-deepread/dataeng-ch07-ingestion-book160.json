@@ -1,0 +1,69 @@
+{
+ "page": "/chapter-deepread/dataeng-ch07-ingestion-book160.html",
+ "title": "Fundamentals of Data Engineering 第 7 章 · 采集 — 专业书籍精读 Book 160",
+ "page_en": "/chapter-deepread/dataeng-ch07-ingestion-book160.en.html",
+ "title_en": "Fundamentals of Data Engineering Ch 7 · Ingestion — Book Deep-Read 160",
+ "src_hash": "b0a0f9b3a486",
+ "questions": [
+  {
+   "id": "95da5ef038",
+   "question": "《Fundamentals of Data Engineering》认为批处理与流处理之间是什么关系？",
+   "options": [
+    "流处理是批处理的升级，条件允许时都应改用实时流",
+    "批处理适合结构化数据，流处理适合非结构化数据",
+    "数据天生无界，批只是人为划的边界",
+    "批处理和流处理处理的是两类本质不同的数据"
+   ],
+   "answer": 2,
+   "explanation": "业务事件本来就是一条不停的河，「每日一批」只是每隔 24 小时拦一道闸。频率是连续谱，每一段可以不同。作者主张多数场景批量就够，只有业务价值确实超过成本时才上真正的流式，因为流要处理迟到、乱序、重复，成本最高。",
+   "question_en": "How does Fundamentals of Data Engineering frame the relationship between batch and streaming?",
+   "options_en": [
+    "Streaming is an upgrade on batch and should replace it whenever feasible",
+    "Batch suits structured data, streaming suits unstructured data",
+    "Data is inherently unbounded; a batch is a boundary we impose",
+    "Batch and streaming handle two fundamentally different kinds of data"
+   ],
+   "explanation_en": "Business events are a continuous river; a daily batch just closes a gate every 24 hours. Frequency is a spectrum and can differ at each stage. The authors say most needs are met by batch, and true streaming is worth it only when the business value exceeds its cost — late, out-of-order and duplicate data make it the most expensive option."
+  },
+  {
+   "id": "1b0ad705f4",
+   "question": "用 updated_at 字段做增量抽取（批式 CDC），与读取数据库变更日志的日志式 CDC 相比，主要缺陷是什么？",
+   "options": [
+    "只拿到每行最新状态，漏掉中间修改和硬删除",
+    "每次都必须抽取全表，无法只取变化部分",
+    "无法与 Kafka 这类流平台对接，只能离线运行",
+    "会对源库造成比全量快照更大的查询压力"
+   ],
+   "answer": 0,
+   "explanation": "按时间戳查「上次以来改过的行」实现简单，但看不到两次抽取之间的中间态，也看不到已被删除的行，还依赖上游每次都正确更新时间戳。日志式 CDC 把每次增删改变成事件，不丢中间态，对源库查询压力更小，代价是要日志权限和额外组件。",
+   "question_en": "Compared with log-based CDC, what is the main flaw of incremental extraction using an updated_at column (batch CDC)?",
+   "options_en": [
+    "It sees only each row's latest state, missing intermediate edits and hard deletes",
+    "It must extract the whole table each time, not just changes",
+    "It can't feed platforms like Kafka and must run offline",
+    "It loads the source more heavily than a full snapshot"
+   ],
+   "explanation_en": "Querying rows changed since last time is simple, but it can't see intermediate states between runs or rows that were deleted, and it relies on upstream always updating the timestamp. Log-based CDC turns every insert, update and delete into an event, keeps intermediate states, and loads the source less — at the cost of log access and extra components."
+  },
+  {
+   "id": "f1ca8e6e74",
+   "question": "多数分布式消息系统只保证「至少一次」投递。按本章的建议，下游该怎样应对？",
+   "options": [
+    "把重复消息转进死信队列，等待人工处理",
+    "把保留期设得尽量长，保证每条消息都能重读",
+    "改用承诺恰好一次的消息系统，下游无需处理重复",
+    "做成幂等并按唯一 ID 去重"
+   ],
+   "answer": 3,
+   "explanation": "消息可能重复、乱序，下游必须幂等（执行一次与多次结果相同），并按唯一 ID 去重。死信队列用于隔离解析失败、反复处理不了的坏消息，不是去重机制；保留期太长反而会让积压的旧消息堵住管道。",
+   "question_en": "Most distributed messaging systems guarantee only at-least-once delivery. What does the chapter recommend downstream consumers do?",
+   "options_en": [
+    "Route duplicates to a dead-letter queue for manual handling",
+    "Set retention as long as possible so every message can be re-read",
+    "Switch to an exactly-once system so duplicates needn't be handled",
+    "Make processing idempotent and dedupe by unique ID"
+   ],
+   "explanation_en": "Messages may be duplicated or reordered, so consumers must be idempotent — same result whether applied once or many times — and dedupe by unique ID. Dead-letter queues isolate messages that fail to parse or process, not duplicates; overly long retention lets stale backlog clog the pipeline."
+  }
+ ]
+}

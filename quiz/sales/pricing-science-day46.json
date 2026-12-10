@@ -1,0 +1,69 @@
+{
+ "page": "/sales/pricing-science-day46.html",
+ "title": "销售 Day 46：定价的科学",
+ "page_en": "/sales/pricing-science-day46.en.html",
+ "title_en": "Sales Day 46: The Science of Pricing",
+ "src_hash": "eeecec6d1d06",
+ "questions": [
+  {
+   "id": "ae2637dca3",
+   "question": "按「三条线」定价框架，成本加成法报价的主要问题是什么？",
+   "options": [
+    "价格高过客户的参照价，成交率因此下降",
+    "忽视竞品报价，在比价中容易被压下来",
+    "成本常被算错，导致报价忽高忽低、难以自洽",
+    "只用到成本地板，报价必然贴着区间最低端"
+   ],
+   "answer": 3,
+   "explanation": "成本加成的毛病不是算错，而是只用了地板那一条线；客户心里的参照（现有替代方案的花费）和天花板（换你之后多赚少赔的部分）都没用上，中间那段他愿付的钱等于没开口要。客户真正比的往往也不是竞品，而是他现在凑合的做法。",
+   "question_en": "Under the three-line pricing frame, what is the main problem with cost-plus pricing?",
+   "options_en": [
+    "It pushes the price above the buyer's reference, hurting close rates",
+    "It ignores competitor quotes and gets beaten down on comparison",
+    "Costs get miscalculated, making quotes erratic and inconsistent",
+    "It uses only the cost floor, so quotes hug the bottom of the range"
+   ],
+   "explanation_en": "Cost-plus isn't wrong arithmetic; it just uses the floor and nothing else. The buyer's reference (what the current workaround costs) and ceiling (what switching gains him) go unused, so the money in between is never asked for. And the real comparison is usually his current makeshift approach, not a competitor."
+  },
+  {
+   "id": "7843f91115",
+   "question": "给出低、中、高三档报价时，最贵那一档最主要的作用通常是什么？",
+   "options": [
+    "当尺子，让中档变成「中间的」",
+    "作为诱饵档，本身并不打算真正交付",
+    "接住嫌贵的客户，让你降档不降价",
+    "从少数大客户身上赚取最高的利润"
+   ],
+   "answer": 0,
+   "explanation": "只报一个价，客户唯一的对照是不买；三档把问题换成买哪个，高档的作用往往是当尺子。文章明确反对摆不打算卖、不能交付的假档位，那是布景；接住「太贵了」的是低档的职责。",
+   "question_en": "When you offer low, middle and high tiers, what is the top tier usually there for?",
+   "options_en": [
+    "A ruler that makes the middle tier 'the middle one'",
+    "A decoy tier you never actually intend to deliver",
+    "A catch for 'too expensive' so you drop a tier, not the price",
+    "A way to extract top margin from a few big clients"
+   ],
+   "explanation_en": "With one price, the only comparison is not buying; three tiers change the question to which one, and the top tier mostly works as a ruler. The piece explicitly rejects tiers you don't intend to sell or can't deliver — that's a stage set. Absorbing 'too expensive' is the low tier's job."
+  },
+  {
+   "id": "9223bc53e9",
+   "question": "一家店因进货成本上涨提价 10%，另一家在顾客急需时提价 10%。按「双重权利」原则，顾客的反应会怎样？",
+   "options": [
+    "两者都会引起强烈反感，老客户的反应尤其大",
+    "后者更易被接受，因为急需时顾客对价格不敏感",
+    "前者多被视为公平，后者不公平，看的是理由",
+    "两者反应相近，顾客主要看的是涨价的幅度"
+   ],
+   "answer": 2,
+   "explanation": "Kahneman、Knetsch 与 Thaler 发现人们认为商家有权保住原有利润，但无权借买家的处境扩大利润；同样的幅度配不同理由，结果截然不同。急需时顾客也许买得下，但会判定不公并记恨。",
+   "question_en": "One store raises prices 10% because its supplier costs rose; another raises 10% because customers urgently need the item. Under the dual-entitlement principle, how do customers react?",
+   "options_en": [
+    "Both provoke strong resentment, especially among existing customers",
+    "The second goes down easier, since urgent buyers aren't price-sensitive",
+    "The first is mostly seen as fair, the second not — people judge the reason",
+    "About the same, since customers mainly react to the size of the rise"
+   ],
+   "explanation_en": "Kahneman, Knetsch and Thaler found people grant sellers the right to protect their existing profit but not to enlarge it by exploiting the buyer's situation. Same percentage, different reason, opposite verdict. An urgent buyer may still pay, but will judge it unfair and remember."
+  }
+ ]
+}

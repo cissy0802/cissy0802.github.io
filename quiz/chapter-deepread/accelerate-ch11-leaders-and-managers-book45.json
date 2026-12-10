@@ -1,0 +1,69 @@
+{
+ "page": "/chapter-deepread/accelerate-ch11-leaders-and-managers-book45.html",
+ "title": "Accelerate 第 11 章 · 领导者与管理者 — 专业书籍精读 Book 45",
+ "page_en": "/chapter-deepread/accelerate-ch11-leaders-and-managers-book45.en.html",
+ "title_en": "Accelerate Ch 11 · Leaders and Managers — Chapter Deep Read Book 45",
+ "src_hash": "0676a84effde",
+ "questions": [
+  {
+   "id": "9cb829581f",
+   "question": "《Accelerate》把变革型领导与交付效能放在一起分析，得出的核心结论是什么？",
+   "options": [
+    "领导力是效能最直接的驱动，换个好领导指标就会改善",
+    "两者呈直线关系，领导力分数越高效能必然越高",
+    "必要但不充分：领导力低难有高效能，高也不保证",
+    "自治团队不需要领导，领导力与交付效能基本无关"
+   ],
+   "answer": 2,
+   "explanation": "数据呈「左上角空、右下角不空」：领导力低而效能高的团队几乎没有，但领导力高、效能差的团队真实存在且不少。领导力经由技术实践、精益管理和文化起作用，不直接生产效能；只换个好领导，预计结果是士气改善、指标不动。",
+   "question_en": "What is Accelerate's core finding about transformational leadership and software delivery performance?",
+   "options_en": [
+    "Leadership drives performance directly; a better leader moves the metrics",
+    "It's linear: higher leadership scores always mean higher performance",
+    "Necessary but not sufficient: low leadership rarely yields high performance, high guarantees nothing",
+    "Autonomous teams don't need leaders; leadership barely relates to performance"
+   ],
+   "explanation_en": "The data look like an empty top-left and a populated bottom-right: almost no low-leadership/high-performance teams, but plenty of high-leadership/low-performance ones. Leadership works through technical practices, lean management and culture rather than producing performance directly. Swapping in a better leader alone predicts better morale and unchanged metrics."
+  },
+  {
+   "id": "bc4ed9f7f3",
+   "question": "一位管理者想推动 DevOps 转型。按本章的「三条杠杆」，下列哪种做法最可能真正改善交付指标？",
+   "options": [
+    "成立一个独立的 DevOps 平台部门来负责转型",
+    "统一采购一套昂贵的商业 CI/CD 工具供所有团队使用",
+    "把自动化覆盖率写进各级管理者的绩效考核",
+    "让团队自选工具、优先监控，并守住培训预算"
+   ],
+   "answer": 3,
+   "explanation": "三条杠杆是促成跨职能协作、营造并守住学习氛围、把工具用好（团队自选加监控优先），共同点是团队自己扳不动、只有管理者能松开。统一采购剥夺选型权，独立 DevOps 部门多了一堵墙，考核覆盖率把变革型领导换成交易型，只会换来刷出来的数字。",
+   "question_en": "A manager wants to drive a DevOps transformation. Under the chapter's three levers, which approach is most likely to actually improve delivery metrics?",
+   "options_en": [
+    "Set up a separate DevOps platform department to own the change",
+    "Buy one expensive commercial CI/CD suite for every team",
+    "Put automation coverage into every manager's performance review",
+    "Let teams pick their tools, prioritize monitoring, and protect the training budget"
+   ],
+   "explanation_en": "The levers are enabling cross-functional collaboration, building and protecting a learning climate, and using tools well (team choice plus monitoring) — all things teams can't unlock themselves. Central procurement removes tool choice, a separate DevOps team adds a wall, and a coverage KPI swaps transformational for transactional leadership, yielding gamed numbers."
+  },
+  {
+   "id": "2850151e5a",
+   "question": "本章采用 Rafferty 与 Griffin 的模型测量变革型领导。它的测法有什么关键特点？",
+   "options": [
+    "按领导者设计的奖惩与考核制度是否完善来打分",
+    "只看下属能观察到的具体行为，不评人格魅力",
+    "由领导者本人自评打分，再与四个交付指标做比对",
+    "主要考察领导者的个人魅力、格局与关键时刻的感染力"
+   ],
+   "answer": 1,
+   "explanation": "模型的设计思想是不描述领导者是什么样的人，只描述下属能观察到什么：愿景、激励式沟通、智识激发、支持型领导、个人认可，都是可教可练的行为。五条里没有一条是魅力，书中甚至认为靠魅力推动的组织会随此人离职而失去改进能力。奖惩交换属于交易型领导。",
+   "question_en": "The chapter measures transformational leadership with the Rafferty and Griffin model. What is the key feature of how it measures?",
+   "options_en": [
+    "How well the leader's reward-and-review system is designed",
+    "Only concrete behaviors subordinates can observe, not charisma",
+    "Leaders rate themselves, then scores are compared with the four delivery metrics",
+    "Mainly the leader's charisma, vision and presence under pressure"
+   ],
+   "explanation_en": "The model describes not what kind of person the leader is but what subordinates can observe: vision, inspirational communication, intellectual stimulation, supportive leadership, personal recognition — all teachable behaviors. None of the five is charisma; the book warns charisma-driven improvement vanishes when that person leaves. Reward-for-performance exchange is transactional leadership."
+  }
+ ]
+}

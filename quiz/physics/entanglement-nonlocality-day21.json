@@ -1,0 +1,69 @@
+{
+ "page": "/physics/entanglement-nonlocality-day21.html",
+ "title": "物理：纠缠与非定域 · Day 21",
+ "page_en": "/physics/entanglement-nonlocality-day21.en.html",
+ "title_en": "Physics: Entanglement & Nonlocality · Day 21",
+ "src_hash": "66726032557f",
+ "questions": [
+  {
+   "id": "5c9aa6f1d3",
+   "question": "常有人用「一双手套分装两盒寄往两地」来比喻量子纠缠。这个比喻错在哪里？",
+   "options": [
+    "它忽略了打开盒子这一观测动作会改变手套本身",
+    "它暗示两地之间存在超光速影响，而纠缠粒子并无关联",
+    "它假设两边出门就各带确定答案，这正是实验否定的",
+    "手套只有左右两种状态，而电子自旋有无数取值"
+   ],
+   "answer": 2,
+   "explanation": "手套的左右装箱时就定死，打开只是消除无知；纠缠则是整体确定、部分不确定，关系里有信息、部分里没有。单看一个测量方向两者分不出，但多个方向的关联强度超出了任何预装答案表能给的范围——贝尔不等式被违反正说明这一点。",
+   "question_en": "Quantum entanglement is often explained as 'a pair of gloves boxed separately and mailed to two cities'. What is wrong with this analogy?",
+   "options_en": [
+    "It ignores that opening the box changes the glove itself",
+    "It implies a faster-than-light influence, though entangled particles aren't correlated",
+    "It assumes each side leaves with a fixed answer — exactly what experiments rule out",
+    "Gloves have only two states, while spin can take infinitely many values"
+   ],
+   "explanation_en": "A glove's handedness is fixed at packing and opening just removes ignorance; entanglement means the whole is definite while the parts are not. Along one measurement direction you can't tell them apart, but correlations across several directions exceed what any pre-loaded answer sheet allows — which is what Bell violations show."
+  },
+  {
+   "id": "8a44399978",
+   "question": "实验测得 CHSH 不等式被违反（S 超过 2）。这一结果严格说来否定了什么？",
+   "options": [
+    "除多世界诠释以外的所有量子力学诠释",
+    "相对论中信号不能超过光速传播的那条限制",
+    "量子力学对纠缠关联的预言本身是否正确",
+    "局域实在论：自带答案加互不影响"
+   ],
+   "answer": 3,
+   "explanation": "贝尔实验检验的不是量子力学对不对，而是局域实在论对不对；任何满足「不超光速传信」和「自带答案」的理论都过不了这道墙。它否定的是一个合取，没有选中任何一家诠释，也不违反相对论。",
+   "question_en": "Experiments find the CHSH inequality violated (S above 2). Strictly speaking, what does this rule out?",
+   "options_en": [
+    "Every interpretation of quantum mechanics except many-worlds",
+    "Relativity's ban on signals faster than light",
+    "Whether quantum mechanics' own predictions for entanglement are right",
+    "Local realism: pre-set answers plus no mutual influence"
+   ],
+   "explanation_en": "A Bell test checks local realism, not quantum mechanics; any theory with both 'no faster-than-light influence' and 'pre-existing answers' hits the bound. It rejects a conjunction, singles out no interpretation, and doesn't violate relativity."
+  },
+  {
+   "id": "3c70249c98",
+   "question": "Alice 一测量，远处 Bob 那边的结果就「立刻」确定了。为什么这仍然不能用来超光速传递信息？",
+   "options": [
+    "纠缠在传输途中会迅速退相干，信号来不及读出",
+    "目前探测器效率还不够高，技术进步后就能实现",
+    "Bob 的测量会反过来干扰 Alice，使两边信息相互抵消",
+    "Alice 控制不了结果，Bob 单看自己永远一半一半"
+   ],
+   "answer": 3,
+   "explanation": "Alice 能选的只有旋钮方向，结果是随机的；无论她怎么测、甚至不测，Bob 自己统计的概率都是二分之一。关联只在两份记录被拿到一起比对时才现形，而送记录得走受光速限制的普通信道。量子隐形传态也必须额外发送 2 个经典比特。",
+   "question_en": "When Alice measures, Bob's distant outcome is 'instantly' fixed. Why still can't this be used to send information faster than light?",
+   "options_en": [
+    "Entanglement decoheres in transit before the signal can be read",
+    "Detectors aren't efficient enough yet; better technology will allow it",
+    "Bob's measurement disturbs Alice in turn, so the information cancels out",
+    "Alice can't control her result, and Bob alone always sees 50/50"
+   ],
+   "explanation_en": "Alice chooses only the setting; her result is random. Whatever she does — even not measuring — Bob's own statistics stay at one half. The correlation shows up only when both records are brought together, which requires an ordinary light-speed channel. Even teleportation needs two classical bits sent along."
+  }
+ ]
+}

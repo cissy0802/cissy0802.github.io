@@ -1,0 +1,49 @@
+{
+ "page": "/meta-knowledge/plant-fungi-intelligence-day47.html",
+ "title": "元知识详解：植物与真菌智能 — Day 47",
+ "page_en": "/meta-knowledge/plant-fungi-intelligence-day47.en.html",
+ "title_en": "Meta Knowledge: Plant & Fungal Intelligence — Day 47",
+ "src_hash": "1103136cb8dc",
+ "questions": [
+  {
+   "id": "189ca2b629",
+   "question": "植物向光弯曲时，并没有任何中枢在「决定弯哪边」。这种定向行为是怎样产生的？",
+   "options": [
+    "植物在体内形成光源位置的表征，据此调整方向",
+    "生长素在背光侧富集，背光侧伸长更快",
+    "茎尖感光后，向光一侧的细胞主动收缩把茎拉弯",
+    "向光一侧细胞分裂加快，把茎推向光源"
+   ],
+   "answer": 1,
+   "explanation": "光照让生长素往背光侧富集，背光侧伸长更快，茎自然弯向光源——只有一条局部规则，却涌现出精准的定向，这是没有表征的智能。达尔文父子还发现感光在茎尖、弯曲发生在下方，信号被传导了下去。",
+   "question_en": "When a plant bends toward light, no central controller 'decides' which way to bend. How does the directed growth arise?",
+   "options_en": [
+    "The plant forms an internal map of where the light is and steers by it",
+    "Auxin builds up on the shaded side, which then elongates faster",
+    "The tip senses light and lit-side cells contract to pull the stem over",
+    "Lit-side cells divide faster and push the stem toward the light"
+   ],
+   "explanation_en": "Light drives auxin to the shaded side, which elongates faster, so the stem curves toward the light — a single local rule yielding precise orientation, intelligence without representation. The Darwins also found that light is sensed at the tip while bending happens lower down, so the signal is transmitted."
+  },
+  {
+   "id": "1e071cd8e0",
+   "question": "按内共生理论，线粒体和叶绿体是怎么来的？它挑战了对演化的哪种默认理解？",
+   "options": [
+    "源自病毒感染带入的基因：演化主要靠水平基因转移",
+    "是入侵细菌被逐步消灭后的残余：演化靠淘汰弱者",
+    "源自被吞入却存活的细菌和蓝细菌：生命可以融合",
+    "由细胞内部的膜结构逐渐分化而来：复杂靠突变累积"
+   ],
+   "answer": 2,
+   "explanation": "线粒体源自被古菌吞入却没被消化的细菌，叶绿体源自被吞入的蓝细菌，两者的基因组从此协同演化、被焊成一个生命。我们默认演化引擎是竞争与突变，但生命史上最大的几次飞跃靠的是合并。",
+   "question_en": "According to endosymbiotic theory, where did mitochondria and chloroplasts come from, and what default view of evolution does this challenge?",
+   "options_en": [
+    "From genes delivered by viruses — evolution is driven by horizontal gene transfer",
+    "Remnants of invading bacteria the cell destroyed — evolution runs on culling the weak",
+    "From engulfed bacteria and cyanobacteria that survived — life can merge",
+    "From internal membranes that slowly differentiated — complexity builds by mutation"
+   ],
+   "explanation_en": "Mitochondria descend from a bacterium swallowed by an archaeon but not digested; chloroplasts from an engulfed cyanobacterium. Host and guest genomes then co-evolved into one organism. We tend to see evolution as competition plus mutation, but some of life's biggest leaps came from fusion."
+  }
+ ]
+}

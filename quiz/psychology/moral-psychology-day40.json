@@ -1,0 +1,69 @@
+{
+ "page": "/psychology/moral-psychology-day40.html",
+ "title": "心理学 Day 40：道德心理学 — 对错不是想出来的，是感觉出来的",
+ "page_en": "/psychology/moral-psychology-day40.en.html",
+ "title_en": "Psychology Day 40: Moral Psychology — Right and Wrong Are Felt, Not Reasoned",
+ "src_hash": "640eb1a23b58",
+ "questions": [
+  {
+   "id": "a67040e64a",
+   "question": "按道德基础理论，自由派和保守派在道德议题上常「鸡同鸭讲」，主要原因是什么？",
+   "options": [
+    "双方掌握的事实不同，补齐信息就能一致",
+    "左端主要靠关怀与公平，右端六条权重较均衡",
+    "保守派更依赖理性推理，自由派更依赖情绪直觉",
+    "一方有道德底线，另一方只在乎自己的利益"
+   ],
+   "answer": 1,
+   "explanation": "Haidt 认为道德建立在多个进化而来的直觉模块上，人们给它们的权重不同；研究发现左端主要用关怀和公平两条，右端六条较均衡。觉得对方「没道德」，往往只是道德矩阵不同，而不是对方没有底线。",
+   "question_en": "According to Moral Foundations Theory, why do liberals and conservatives so often talk past each other on moral issues?",
+   "options_en": [
+    "They hold different facts, and sharing them would produce agreement",
+    "The left leans on care and fairness; the right weights all six more evenly",
+    "Conservatives rely on reasoning, liberals on gut feeling",
+    "One side has moral limits, the other only cares about its own interests"
+   ],
+   "explanation_en": "Haidt argues morality rests on several evolved intuitive modules that people weight differently; studies find the left scores mainly on care and fairness, the right more evenly across all six. Thinking the other side 'has no morals' is usually a difference in moral matrix, not an absence of limits."
+  },
+  {
+   "id": "5aee28b27a",
+   "question": "扳道岔救五人多数人愿意，亲手把人推下天桥救五人多数人拒绝。按 Greene 的研究，差别主要来自什么？",
+   "options": [
+    "推人版本救人概率更低，期望收益更小",
+    "两个版本牺牲的人数不同，人们在做不同的算术",
+    "亲手施害触发强烈情绪，压过了功利计算",
+    "人们在推人版本中更担心自己被追究法律责任"
+   ],
+   "answer": 2,
+   "explanation": "两个版本的数字完全相同，差别在要不要亲手、用身体施害：这会激活情绪脑区，触发义务论式的「不行」；去人化的扳道岔更多调用认知控制做加减。vmPFC 受损、情绪信号缺失的患者在推人版本里明显更愿意推。",
+   "question_en": "Most people would flip the switch to save five, but refuse to push a man off a footbridge to save five. According to Greene's research, what mainly drives the difference?",
+   "options_en": [
+    "Pushing is less likely to save anyone, so the expected payoff is lower",
+    "The versions sacrifice different numbers, so people do different math",
+    "Up-close personal harm triggers emotion that overrides the utilitarian sum",
+    "People worry more about legal liability in the pushing version"
+   ],
+   "explanation_en": "The numbers are identical; what differs is personal, physical harm, which engages emotional regions and produces a deontological 'no'. The impersonal switch recruits cognitive control for the arithmetic. Patients with vmPFC damage, lacking that emotional signal, are markedly more willing to push."
+  },
+  {
+   "id": "f9674b0824",
+   "question": "两名员工做了信息同样充分、同样合理的决策，一个赶上好运成功，一个因意外失败。若只按结果奖惩，会带来什么问题？",
+   "options": [
+    "会鼓励员工冒更多的险，因为成功者会被奖励",
+    "只影响失败者的情绪，对团队长期决策并无影响",
+    "这是最客观的评价方式，因为结果本身不会说谎",
+    "误判决策质量，让人回避合理风险、奖励侥幸"
+   ],
+   "answer": 3,
+   "explanation": "这就是结果偏差（Annie Duke 称为 resulting）：按结果倒推决策对错。好决策也可能输、烂决策也可能赢，只看结果会让人不敢承担合理风险，并奖励侥幸。复盘应问当时这个决定合不合理。",
+   "question_en": "Two employees make equally well-informed, reasonable decisions; one gets lucky and succeeds, the other fails through an accident. What goes wrong if you reward and punish purely on outcomes?",
+   "options_en": [
+    "It encourages more risk-taking, because successes get rewarded",
+    "It only affects the loser's mood, with no effect on team decisions",
+    "Nothing — it's the most objective measure, since outcomes don't lie",
+    "It misjudges decision quality, deters sensible risk and rewards luck"
+   ],
+   "explanation_en": "This is outcome bias, which Annie Duke calls 'resulting': inferring decision quality from results. Good decisions can lose and bad ones can win; judging by outcomes makes people avoid sensible risks and rewards luck. Reviews should ask whether the decision was reasonable at the time."
+  }
+ ]
+}

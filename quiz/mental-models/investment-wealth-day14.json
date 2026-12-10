@@ -1,0 +1,69 @@
+{
+ "page": "/mental-models/investment-wealth-day14.html",
+ "title": "思维模型详解：投资与财富类 — 2026-05-13",
+ "page_en": "/mental-models/investment-wealth-day14.en.html",
+ "title_en": "Mental Models Deep Dive: Investing & Wealth — 2026-05-13",
+ "src_hash": "b3efb0fa3717",
+ "questions": [
+  {
+   "id": "9f6fc3150a",
+   "question": "一家公司的市盈率从行业平均 30 倍涨到 120 倍。按均值回归思维，判断它会不会回落之前，关键要先弄清什么？",
+   "options": [
+    "市场情绪是否已经到了最狂热、最难持续的顶点",
+    "基本面是否发生了支撑新水平的结构性变化",
+    "它过去几年的年均涨幅，以及涨势是否在放缓",
+    "同行业其他公司的市盈率是否也在同步上涨"
+   ],
+   "answer": 1,
+   "explanation": "均值回归只在系统的基本面不变时成立，所以必须先区分暂时偏离和结构性变化：除非基本面出现相应的质变，否则大概率回落。只看涨幅、情绪或同行，都没有回答这个前提问题。",
+   "question_en": "A company's P/E ratio jumps from the industry average of 30 to 120. Using mean-reversion thinking, what must you establish before predicting it will fall back?",
+   "options_en": [
+    "Whether market sentiment has hit its most euphoric, unsustainable peak",
+    "Whether fundamentals have changed structurally enough to justify the new level",
+    "Its average annual gain in recent years, and whether momentum is slowing",
+    "Whether peers' P/E ratios are rising in step"
+   ],
+   "explanation_en": "Mean reversion holds only when the underlying fundamentals are unchanged, so you must first separate a temporary deviation from a structural shift. Absent a matching change in fundamentals, a fall is likely. Price history, sentiment or peers don't answer that prerequisite question."
+  },
+  {
+   "id": "76a2cea7c8",
+   "question": "按复利效应的逻辑，长期积累的最大威胁是什么？",
+   "options": [
+    "每一期的增长率不够高，复利速度跟不上通货膨胀",
+    "起步时投入的本金太少，后期再努力也难以追上",
+    "链条被中断：大幅亏损、中途放弃或频繁换策略",
+    "前期增长太快，后期难以维持同样的速度"
+   ],
+   "answer": 2,
+   "explanation": "复利的关键不是单次增幅，而是持续的时间：前期慢得让人沮丧，后期快得惊人。所以最致命的是中断——大亏、放弃或频繁切换，都会让多年积累前功尽弃。大多数人正是在复利显现威力之前就放弃了。",
+   "question_en": "Following the logic of compounding, what is the biggest threat to long-term accumulation?",
+   "options_en": [
+    "A per-period growth rate too low to outpace inflation",
+    "Too little starting capital to ever catch up later",
+    "Breaking the chain — a big loss, quitting, or constant strategy switching",
+    "Growing so fast early that the pace can't be sustained"
+   ],
+   "explanation_en": "What drives compounding is duration, not the size of each gain: early progress is frustratingly slow and late growth is startling. So the deadliest thing is interruption — a big loss, giving up, or switching strategies erases years of accumulation. Most people quit before compounding kicks in."
+  },
+  {
+   "id": "7eacec2627",
+   "question": "按斯文森「耶鲁模型」体现的资产配置思想，什么才算真正的分散化？",
+   "options": [
+    "集中持有过去收益最高的那类资产",
+    "在相关性低的不同资产类别之间配置",
+    "在同一类资产里买入尽可能多的标的",
+    "按预测哪类资产未来表现最好来调整比例"
+   ],
+   "answer": 1,
+   "explanation": "斯文森把组合分散到六大类低相关资产，证明真正的分散化不是在同一类里选更多标的，而是在结构上不相关的类别之间配置。资产配置承认预测的局限，追求在多种情境下都能存活的稳健解，而不是押注预测。",
+   "question_en": "Following the asset-allocation idea behind Swensen's Yale model, what counts as genuine diversification?",
+   "options_en": [
+    "Concentrating in the class with the best past returns",
+    "Spreading across weakly correlated asset classes",
+    "Owning as many holdings as possible within one class",
+    "Shifting weights toward the class you forecast will do best"
+   ],
+   "explanation_en": "Swensen spread the endowment across six weakly correlated asset classes, showing that diversification means allocating across structurally uncorrelated categories, not buying more names in one. Allocation accepts the limits of forecasting and aims for a robust portfolio that survives many scenarios rather than a bet on predictions."
+  }
+ ]
+}

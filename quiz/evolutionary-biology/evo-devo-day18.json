@@ -1,0 +1,69 @@
+{
+ "page": "/evolutionary-biology/evo-devo-day18.html",
+ "title": "进化生物学 Day 18：演化发育生物学",
+ "page_en": "/evolutionary-biology/evo-devo-day18.en.html",
+ "title_en": "Evolutionary Biology Day 18: Evolutionary Developmental Biology",
+ "src_hash": "89cf9b0221d1",
+ "questions": [
+  {
+   "id": "614fab2457",
+   "question": "果蝇的某个 Hox 基因突变后，头上本该长触角的位置长出了一条完整、关节俱全的腿。这说明 Hox 基因是怎样工作的？",
+   "options": [
+    "像一张图纸，标出身体每一处的具体形状和位置",
+    "触角基因缺失后，腿是临时补上的残缺替代品",
+    "给一段身体指派身份，由它自己调出整套程序",
+    "直接编码造腿或造触角所需的全部结构蛋白"
+   ],
+   "answer": 2,
+   "explanation": "Hox 基因不亲手造腿，它们相当于对一段身体说「你是哪一节」，那一段再调出相应的整套程序。所以坏掉一个，出来的不是残件，而是整段换了身份。文章明确说基因组不是一张图纸，更像旅馆前台发房卡。",
+   "question_en": "After a mutation in a fruit-fly Hox gene, a complete, jointed leg grows where an antenna should be. What does this reveal about how Hox genes work?",
+   "options_en": [
+    "They act as a blueprint marking the shape and position of every part",
+    "The antenna genes are lost and the leg is a makeshift fragment",
+    "They assign a segment an identity, and it runs the whole program itself",
+    "They directly encode every structural protein for a leg or antenna"
+   ],
+   "explanation_en": "Hox genes don't build legs; they effectively tell a stretch of body which segment it is, and the segment runs the matching program. So a broken one produces not a fragment but a whole segment with the wrong identity. The genome is less a blueprint than a front desk handing out room keys."
+  },
+  {
+   "id": "0967bd6b55",
+   "question": "把小鼠的 Pax6 基因放进果蝇，能让果蝇在别处长出多余的眼睛。长出来的是什么，这又说明了什么？",
+   "options": [
+    "苍蝇的复眼；Pax6是开关，不是眼睛的图纸",
+    "小鼠的单眼；说明两个物种造眼睛的基因是共用的",
+    "两者的混合眼；说明两种眼睛来自同一个祖先眼",
+    "长不出完整的眼；小鼠基因在果蝇体内基本无效"
+   ],
+   "answer": 0,
+   "explanation": "长出来的仍是苍蝇的复眼：小鼠基因启动的是苍蝇自己那套造眼程序。共同祖先留下的是开关和下面挂的一批零件，不是眼睛本身，两种眼睛结构上多半各造各的——这叫深同源。把它听成「造眼睛的基因是共用的」恰好理解反了。",
+   "question_en": "Putting the mouse Pax6 gene into a fruit fly can make extra eyes grow elsewhere on the fly. What grows, and what does it show?",
+   "options_en": [
+    "A fly's compound eye — Pax6 is a switch, not an eye blueprint",
+    "A mouse's camera eye — the two species share their eye-building genes",
+    "A hybrid eye — both eyes descend from one ancestral eye",
+    "No complete eye — mouse genes are essentially inert in flies"
+   ],
+   "explanation_en": "What grows is still a fly's compound eye: the mouse gene launches the fly's own eye-building program. The common ancestor left a switch and the parts under it, not an eye; the two eyes were likely built separately. That's deep homology. Reading it as 'eye genes are shared' gets it backwards."
+  },
+  {
+   "id": "fd2dd4526d",
+   "question": "北美多个湖里的三刺鱼各自丢掉了腹部的硬刺。研究发现变化发生在哪里，为什么演化常走这条路？",
+   "options": [
+    "湖水环境直接抑制了硬刺生长，没有遗传变化",
+    "整个基因被删除，湖里不再需要它的任何功能",
+    "管刺基因编码的蛋白突变了，这是最直接的改法",
+    "删掉只在骨盆生效的开关，基因本身完好"
+   ],
+   "answer": 3,
+   "explanation": "一个基因往往在身体多处、多个时期被用到，改蛋白会让所有用途一起变，通常是灾难；而每处用法常由独立的调控序列管着，删一个只熄一处的灯。三刺鱼的基因完好，删掉的是骨盆专用的开关，装回去刺就长回来。",
+   "question_en": "Threespine sticklebacks in many separate North American lakes independently lost their pelvic spines. Where did the change occur, and why does evolution often take this route?",
+   "options_en": [
+    "The lake environment suppressed the spines directly, with no genetic change",
+    "The whole gene was deleted, as lake life needed none of its functions",
+    "The spine gene's protein mutated, the most direct route",
+    "A pelvis-only switch was deleted; the gene itself is intact"
+   ],
+   "explanation_en": "A gene is usually used in several places and stages; altering its protein changes all of them, usually disastrously. Each use tends to have its own regulatory sequence, so deleting one switches off only that light. In sticklebacks the gene is intact, the pelvis-specific switch is gone, and restoring it brings the spines back."
+  }
+ ]
+}
