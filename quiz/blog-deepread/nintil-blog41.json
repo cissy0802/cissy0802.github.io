@@ -1,0 +1,69 @@
+{
+ "page": "/blog-deepread/nintil-blog41.html",
+ "title": "José Luis Ricón · Nintil — 把每个大叙事追到一手出处，直到它散架；然后撞上一种写不下来的知识",
+ "page_en": "/blog-deepread/nintil-blog41.en.html",
+ "title_en": "José Luis Ricón · Nintil — Chase every grand narrative to its primary sources until it falls apart, then meet the knowledge that cannot be written down",
+ "src_hash": "209ee7c75f63",
+ "questions": [
+  {
+   "id": "6836ac3b35",
+   "question": "科学政策圈常引一项研究：拿到 HHMI 长期宽松资助的科学家，突破性成果多出 96%。José Luis Ricón 把论文拆开后得出什么判断？",
+   "options": [
+    "96% 准确，但只适用于理论物理，不适用于生物学",
+    "96% 是准确的，「资助人，而不是项目」这句口号完全成立",
+    "论文数据造假，长期资助的实际效果为零",
+    "稳健的方法只得出 43%，且钱和挑人的眼光分不开"
+   ],
+   "answer": 3,
+   "explanation": "他的判决是论文没兑现 96% 的承诺，但 43% 仍然可观，他并不是来拆台的。HHMI 挑中的人本来就更强，选择效应让钱的功劳和眼光的功劳无法分开；他也从没说过数据造假或效果为零。",
+   "question_en": "Science-policy circles often cite a study finding that scientists with long-term, flexible HHMI funding produce 96% more breakthroughs. What did José Luis Ricón conclude after taking the paper apart?",
+   "options_en": [
+    "The 96% is accurate but applies only to theoretical physics, not biology",
+    "The 96% is accurate, so 'fund people, not projects' fully holds",
+    "The data were fabricated and long-term funding has zero effect",
+    "A more robust method gives only 43%, and money can't be separated from selection"
+   ],
+   "explanation_en": "His verdict was that the paper doesn't deliver 96%, though 43% is still substantial; he wasn't trying to tear it down. HHMI picks people who were already stronger, so the money's effect and the selectors' eye can't be disentangled; he never claimed fraud or zero effect."
+  },
+  {
+   "id": "f9cf47660a",
+   "question": "面对经济学界流行的「大停滞」说法，Ricón 去看了一条条具体的技术进步曲线。他的结论是什么？",
+   "options": [
+    "技术全面停滞，各个领域都在 1970 年前后出现了拐点",
+    "停滞是真的，根源是一个共同原因：监管过度",
+    "各领域快慢不一，该逐领域找瓶颈而非找单一原因",
+    "根本没有经济放缓，全要素生产率的数据统计有误"
+   ],
+   "answer": 2,
+   "explanation": "飞机速度停了，基因编辑和光伏在加速，新药成本在变糟；经济停滞是真的，但不等于技术全面停滞。他说「大」字的毛病就是引诱人去找单一原因，所以给出的替代办法是逐领域做根因分析。",
+   "question_en": "Faced with economists' popular 'Great Stagnation' thesis, Ricón examined specific technology-progress curves one by one. What did he conclude?",
+   "options_en": [
+    "Technology stagnated across the board, with every field bending around 1970",
+    "Stagnation is real and has one shared root cause: overregulation",
+    "Fields vary in speed; find bottlenecks field by field instead of one cause",
+    "There was no economic slowdown; the productivity statistics are wrong"
+   ],
+   "explanation_en": "Aircraft speed stalled while gene editing and solar accelerated and drug-development costs worsened; economic slowdown is real but is not a general technological standstill. He argued the word 'Great' tempts people to seek a single cause, so his alternative is root-cause analysis field by field."
+  },
+  {
+   "id": "4a3d390390",
+   "question": "Ricón 一向主张「别信轶事，去查数据」。研究默会知识之后，他对故事、案例和商业书的看法发生了什么转变？",
+   "options": [
+    "认为只要请专家长时间讲解，默会知识就能被完整传递",
+    "仍认为轶事不可信，默会知识只能靠随机对照试验来验证",
+    "认为默会知识应当敬畏而不必攻克，所以没有必要去记录",
+    "从当作 N=1 的轶事，转为视其为传递默会知识的数据"
+   ],
+   "answer": 3,
+   "explanation": "他承认自己以前就看不起这类材料，后来说一堆轶事正是需要的那种数据，并主张把专家干活的过程录下来攒成库。他明确反对对默会知识心怀敬畏，主张把它当挑战攻克；也说过让卡尔森跟你聊一百小时也不够让你下好棋。",
+   "question_en": "Ricón long argued 'don't trust anecdotes, check the data.' After studying tacit knowledge, how did his view of stories, case studies and business books change?",
+   "options_en": [
+    "He concluded that long explanations from experts can fully transmit tacit knowledge",
+    "He still sees anecdotes as unreliable; tacit knowledge can only be validated by randomized trials",
+    "He decided tacit knowledge should be revered rather than conquered, so there's no need to record it",
+    "From dismissing them as N=1 anecdotes to seeing them as the data tacit knowledge needs"
+   ],
+   "explanation_en": "He admits he used to dismiss such material, then wrote that a collection of anecdotes is the kind of data tacit knowledge needs, proposing libraries of recorded expert work. He explicitly rejected awe toward tacit knowledge in favor of treating it as a challenge, and said a hundred hours of talking with Magnus Carlsen wouldn't make you play well."
+  }
+ ]
+}

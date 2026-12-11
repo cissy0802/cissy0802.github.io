@@ -1,0 +1,69 @@
+{
+ "page": "/thinker-arena/debate.html?d=does-time-exist",
+ "title": "辩论：时间真的存在吗，还是一种幻觉？",
+ "page_en": "/thinker-arena/debate.en.html?d=does-time-exist",
+ "title_en": "Does time really exist, or is it an illusion?",
+ "src_hash": "feed24dd7a8b",
+ "questions": [
+  {
+   "id": "f862a53b8c",
+   "question": "关于「时间真的存在吗」的辩论总结指出，人们常把两种「时间过得快」混为一谈。下面哪种描述符合总结的看法？",
+   "options": [
+    "想让此刻显得漫长，最好的办法就是多安排新鲜事",
+    "两者方向相反，多数建议只拉长了回忆里的时间",
+    "两种快方向一致：充实的日子当下和回想起来都显得漫长",
+    "回想起来一段时间有多长，只取决于钟表上过了多久"
+   ],
+   "answer": 1,
+   "explanation": "当下觉得漫长的往往是无聊与痛苦，回想觉得厚实的是塞满可分辨事件的日子，两者恰好反向。加刻度、做新鲜事改善的是回忆里的长度，不是此刻的体感，所以先问清自己要的是过得充实还是记得更多。",
+   "question_en": "The summary of the debate 'Does time really exist?' notes that people conflate two kinds of 'time flying'. Which description matches its view?",
+   "options_en": [
+    "The best way to make the present moment feel long is to pack in novel experiences",
+    "They run in opposite directions, and most advice only lengthens remembered time",
+    "Both kinds run the same way: full days feel long both at the time and in memory",
+    "How long a period feels in memory depends only on clock time elapsed"
+   ],
+   "explanation_en": "What feels long in the moment is usually boredom or pain, while what feels long in retrospect is time filled with distinguishable events; the two run in opposite directions. Adding novelty lengthens remembered time, not present experience, so first ask whether you want fuller days or more memories."
+  },
+  {
+   "id": "bcba2181a6",
+   "question": "辩论总结提出一条日常的实用分界：什么事交给钟表，什么事留给内在节奏。以下哪种做法符合？",
+   "options": [
+    "既然时间有心理建构的成分，所有安排都应跟着内在节奏走",
+    "一切都按钟表和效率表来排，内在节奏只是借口",
+    "影响协作或身体风险的交给钟，意义与关系留出整块时间",
+    "「我还没准备好」属于内在时间，总是值得尊重和等待"
+   ],
+   "answer": 2,
+   "explanation": "写论文、赶飞机、吃药必须服从外部可核对的时间；陪伴、哀悼、创作硬拿效率表去压会变形。总结也提醒，把「还没准备好」当作内在时间，可能只是拖延。",
+   "question_en": "The debate summary proposes a practical line between what to hand to the clock and what to leave to inner rhythm. Which approach fits it?",
+   "options_en": [
+    "Since time is partly mentally constructed, everything should follow inner rhythm",
+    "Schedule everything by clock and efficiency; inner rhythm is just an excuse",
+    "Clock for anything affecting coordination or bodily risk; protected time for meaning and relationships",
+    "'I'm not ready yet' is inner time and always deserves to be waited for"
+   ],
+   "explanation_en": "Deadlines, flights and medication must follow external, checkable time; companionship, grief and creative work get distorted if forced onto an efficiency chart. The summary also warns that calling 'I'm not ready' inner time can be mere procrastination."
+  },
+  {
+   "id": "273109f051",
+   "question": "物理学里找不到一个全宇宙共享的「现在」。按这场辩论的共识，由此能推出什么？",
+   "options": [
+    "时间是单一的对象，物理学已经对它给出了最终裁决",
+    "被经历的流逝感比钟表时间更真实，应当以它为准",
+    "既然没有普适的现在，时间就只是心造的一种错觉",
+    "推不出时间是幻觉：钟表秩序与流逝感是两笔账，各自有效"
+   ],
+   "answer": 3,
+   "explanation": "没有一位参与者主张时间不存在、所以怎么活都无所谓；固有时客观可测，衰老、约定、因果次序都取消不了。共识是时间不是单一对象，而是一组在不同层面都有效、不能互相替代的秩序。",
+   "question_en": "Physics finds no 'now' shared by the whole universe. According to the debate's consensus, what follows from this?",
+   "options_en": [
+    "Time is a single object, and physics has delivered the final verdict on it",
+    "Lived passage is more real than clock time and should take precedence",
+    "With no universal now, time is just a mental illusion",
+    "It doesn't follow that time is an illusion: clock order and lived passage are separate ledgers, each valid"
+   ],
+   "explanation_en": "No participant argued that time doesn't exist so anything goes; proper time is objective and measurable, and aging, appointments and causal order can't be wished away. The consensus is that time is not one thing but several orders valid at different levels, none replaceable by another."
+  }
+ ]
+}

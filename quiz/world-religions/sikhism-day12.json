@@ -1,0 +1,69 @@
+{
+ "page": "/world-religions/sikhism-day12.html",
+ "title": "世界宗教 Day 12：锡克教",
+ "page_en": "/world-religions/sikhism-day12.en.html",
+ "title_en": "World Religions Day 12: Sikhism",
+ "src_hash": "86f7655148f9",
+ "questions": [
+  {
+   "id": "f1c59c5270",
+   "question": "锡克教第十位古鲁戈宾德·辛格在 1708 年临终前做了什么安排，决定了此后的宗教权威归属？",
+   "options": [
+    "由他创立的卡尔萨团体推选长老，集体继承古鲁的权威",
+    "由金庙的祭司阶层世代掌管教义解释和礼仪",
+    "由古鲁家族的后人依序继承，延续在世古鲁的传承",
+    "不再立在世古鲁，经典本身成为永恒的古鲁"
+   ],
+   "answer": 3,
+   "explanation": "1708 年后权威由在世古鲁转交给经典本身，它被当作活着的古鲁恭奉，也让权威难以被个人或阶层篡夺。锡克教没有祭司阶层，任何有资格的信众都可主持礼拜，所以由祭司掌管不成立。",
+   "question_en": "Before his death in 1708, Guru Gobind Singh, the tenth Sikh Guru, made an arrangement that settled where religious authority would lie. What was it?",
+   "options_en": [
+    "Elders chosen by the Khalsa would collectively inherit the Guru's authority",
+    "A priestly class at the Golden Temple would hold interpretive authority",
+    "The Guru's descendants would succeed one another as living Gurus",
+    "No more living Gurus; the scripture itself became the eternal Guru"
+   ],
+   "explanation_en": "After 1708 authority passed from a living person to the scripture itself, which is treated as a living teacher and is hard for any individual or class to usurp. Sikhism has no priesthood and any qualified member can lead worship, so a priestly class is ruled out."
+  },
+  {
+   "id": "db1475594d",
+   "question": "锡克教借用了印度传统的业与轮回语汇，却坚持自己不是印度教的一支。精读认为关键理由是什么？",
+   "options": [
+    "把这套语汇装进一神、反偶像、反种姓的新框架",
+    "它承认吠陀为最终权威，只是在实践上取消了种姓",
+    "它在教义上把印度教与伊斯兰各取一半，调和成一个新整体",
+    "它彻底抛弃业与轮回，转而采用伊斯兰的末日审判观"
+   ],
+   "answer": 0,
+   "explanation": "共享词汇不等于共享框架：锡克教重新定义了神，否定偶像、祭司中介与种姓洁净，把解脱的枢纽换成凭恩典忆念唯一之神。把它看成两教的调和正是文中点名的常见误解，它也既不奉吠陀、也不奉古兰经为最终权威。",
+   "question_en": "Sikhism shares the vocabulary of karma and rebirth with Indian traditions, yet insists it is not a branch of Hinduism. What is the key reason, according to the article?",
+   "options_en": [
+    "It places that vocabulary in a new framework: one formless God, no idols, no caste",
+    "It accepts the Vedas as final authority and only abolishes caste in practice",
+    "It blends Hindu and Islamic doctrine half and half into a single synthesis",
+    "It drops karma and rebirth altogether in favor of Islamic final judgment"
+   ],
+   "explanation_en": "Shared words are not a shared framework: Sikhism redefines God, rejects idols, priestly mediation and caste purity, and makes liberation turn on grace and remembrance of the one God. Calling it a Hindu-Muslim blend is exactly the misconception the article corrects, and it accepts neither the Vedas nor the Quran as final authority."
+  },
+  {
+   "id": "4e74080b84",
+   "question": "锡克教每座古鲁德瓦拉都设免费食堂「朗格」。这一制度最直接要演示的是什么？",
+   "options": [
+    "向穷人施舍饭食，为施主积累功德，好换取更好的来世",
+    "不分宗教种姓贫富同坐同食，当众打破种姓洁净等级",
+    "为受洗入卡尔萨的信众提供仪式后的圣餐，以确认入教身份",
+    "以素食苦行表达出离之心，作为通向解脱的主要途径"
+   ],
+   "answer": 1,
+   "explanation": "朗格对任何人开放，同坐同食正是为了打破「谁和谁不能一起吃」的种姓洁净规矩，是平等的制度化。锡克教明确反对出家遁世和把苦行当作通往神的道路，所以「以素食苦行求解脱」与它的入世伦理相反。",
+   "question_en": "Every Sikh gurdwara runs a free kitchen, the langar. What is it most directly meant to demonstrate?",
+   "options_en": [
+    "Charity to the poor that earns merit and a better rebirth for the donor",
+    "Everyone sits and eats together regardless of religion, caste or wealth, publicly breaking caste purity rules",
+    "A ritual meal for those initiated into the Khalsa, confirming their membership",
+    "Renunciation through vegetarian austerity as the main road to liberation"
+   ],
+   "explanation_en": "The langar is open to all, and sitting together to eat the same food is a deliberate break with caste rules about who may eat with whom; it is equality made into an institution. Sikhism explicitly rejects renunciation and treats austerity as no path to God, so framing it as ascetic practice gets its worldly ethic backwards."
+  }
+ ]
+}

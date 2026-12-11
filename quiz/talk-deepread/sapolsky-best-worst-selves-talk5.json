@@ -1,0 +1,69 @@
+{
+ "page": "/talk-deepread/sapolsky-best-worst-selves-talk5.html",
+ "title": "Robert Sapolsky ·《我们最好和最坏的自己的生物学》— 从一秒前，一路问到一百万年前",
+ "page_en": "/talk-deepread/sapolsky-best-worst-selves-talk5.en.html",
+ "title_en": "Robert Sapolsky · The biology of our best and worst selves — Rewind from one second to a million years",
+ "src_hash": "e181e3dedf74",
+ "questions": [
+  {
+   "id": "a8a5724adc",
+   "question": "Robert Sapolsky 在 TED 演讲里从扣扳机那一秒，一路倒推到荷尔蒙、童年、基因、文化和演化。这些层次之间是什么关系？",
+   "options": [
+    "彼此并列：各是一种独立解释，选出最有解释力的那一层即可",
+    "层层咬合：每一层都是下一层的成因，如压力改变杏仁核",
+    "越往前越根本：演化那一层最终决定了一切行为",
+    "只有一秒前的神经活动直接导致行为，其余层次都是背景"
+   ],
+   "answer": 1,
+   "explanation": "演讲聪明在层与层之间不是并列而是咬合：长期压力改变脑结构，脑结构又决定当下的反应。认为演化层「最终决定一切」，等于又找了一个单一原因，这正是他说的「哪儿也去不了」。",
+   "question_en": "In his TED talk, Robert Sapolsky traces a trigger pull back through hormones, childhood, genes, culture and evolution. How do these layers relate to each other?",
+   "options_en": [
+    "They are parallel, independent explanations; pick whichever explains most",
+    "They interlock: each layer causes the next, e.g. stress reshaping the amygdala",
+    "The further back, the more fundamental; evolution ultimately determines behavior",
+    "Only the neural activity in the final second causes behavior; the rest is background"
+   ],
+   "explanation_en": "The talk's insight is that the layers are nested causes, not rival explanations: chronic stress reshapes the brain, which shapes the instant response. Declaring evolution the final determinant just picks another single cause, which he says gets you nowhere."
+  },
+  {
+   "id": "ce2adf3117",
+   "question": "Sapolsky 的「官方答案是：很复杂」后面紧跟着半句，那才是这场演讲的落点。是什么？",
+   "options": [
+    "断定一个行为的成因前要非常谨慎，尤其当你正在严厉评判它的时候",
+    "只要找对那个基因或脑区，就能预测谁会施暴",
+    "暴力是人类本性，只能靠严厉的惩罚来压制",
+    "既然行为由生物学决定，就不应追究任何人的责任"
+   ],
+   "answer": 0,
+   "explanation": "演讲的刀刃是对评判保持谨慎，而不是取消评判。「没有自由意志、不该追责」是他 2023 年《Determined》推到底的结论，不是这场演讲的主张；演讲本身还明确反对存在「那个基因」「那个脑区」能解释一切。",
+   "question_en": "Right after 'Officially, it's complicated,' Sapolsky adds the half-sentence that is the real point of the talk. What is it?",
+   "options_en": [
+    "Be very careful before concluding you know what causes a behavior, especially one you are judging harshly",
+    "Find the right gene or brain region and you can predict who will be violent",
+    "Violence is human nature and can only be held down by harsh punishment",
+    "Since biology determines behavior, no one should be held responsible"
+   ],
+   "explanation_en": "The point is caution in judgment, not abolishing it. The claim that there is no free will and no basis for blame comes from his 2023 book Determined, not this talk, and the talk explicitly rejects any single gene or brain region explaining everything."
+  },
+  {
+   "id": "ecab4e84d2",
+   "question": "Sapolsky 在台上说，带 MAO-A 某变体的人「当且仅当」童年受虐，才远更可能实施反社会暴力。精读如何评价这块证据？",
+   "options": [
+    "它已被多项大样本研究彻底证伪，MAO-A 与暴力毫无关联",
+    "交互效应，只在男性队列里确认，「当且仅当」说成了开关",
+    "它在男性和女性队列里都被一致地重复出来，证据十分扎实",
+    "它说明带这个变体的人即使没受虐也更容易施暴"
+   ],
+   "answer": 1,
+   "explanation": "原研究是 442 名白人男孩；2014 年元分析在 20 个男性队列里确认了交互，11 个女性队列则没有。最大一次独立检验没做出来，但元分析又支持它，所以「彻底证伪」说过头了；带变体但未受虐的人反社会指标并不高。",
+   "question_en": "On stage Sapolsky said that carriers of a MAO-A variant are far more likely to commit antisocial violence 'if, and only if' they were abused as children. How does the essay assess this evidence?",
+   "options_en": [
+    "Large studies have completely debunked it; MAO-A has no link to violence",
+    "An interaction effect confirmed only in male cohorts; 'if and only if' turns a slope into a switch",
+    "It replicates consistently in both male and female cohorts",
+    "It shows carriers are more violent even without abuse"
+   ],
+   "explanation_en": "The original study had 442 white boys; a 2014 meta-analysis confirmed the interaction in 20 male cohorts but not in 11 female ones. The largest independent test failed, yet the meta-analysis supports it, so 'completely debunked' overshoots; carriers who weren't abused show no elevated antisocial measures."
+  }
+ ]
+}

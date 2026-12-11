@@ -1,0 +1,69 @@
+{
+ "page": "/novel-deepread/slaughterhouse-five-novel92.html",
+ "title": "五号屠场 — 小说精读 No.92",
+ "page_en": "/novel-deepread/slaughterhouse-five-novel92.en.html",
+ "title_en": "Slaughterhouse-Five — Novels, Deep-Read No.92",
+ "src_hash": "ba426aeef43b",
+ "questions": [
+  {
+   "id": "ed669a70ed",
+   "question": "《五号屠场》第一章预告，全书高潮会是埃德加·德比因拿了一把茶壶被枪毙。正文真写到这里时是怎么处理的？",
+   "options": [
+    "只用几行平淡带过，夹在挖尸体和战争结束之间",
+    "挪到全书最后一幕，与那声鸟叫形成首尾呼应",
+    "用整章慢镜头渲染，突出个人在战争机器下的荒诞",
+    "干脆不写，只在第一章提过一次，留给读者想象"
+   ],
+   "answer": 0,
+   "explanation": "冯内古特预告了高潮，又拒绝把它写成高潮：写得慷慨激昂，就是在给战争一个好看的场面，正是玛丽·奥黑尔担心的事。用整章渲染听起来像在强调荒诞，却恰好违背了「不把战争写成冒险」的承诺。",
+   "question_en": "In Slaughterhouse-Five, the first chapter announces that the climax will be the execution of Edgar Derby for taking a teapot. How does the novel actually handle that scene when it arrives?",
+   "options_en": [
+    "It passes in a few flat lines, wedged between corpse-mining and the war's end",
+    "It is moved to the very last scene to echo the closing birdsong",
+    "It gets a full slow-motion chapter stressing the absurdity of the war machine",
+    "It is never written; the first-chapter mention is all the reader gets"
+   ],
+   "explanation_en": "Vonnegut promises a climax and then refuses to stage one: a stirring set piece would give the war exactly the handsome scene Mary O'Hare feared. A whole dramatic chapter might seem to sharpen the irony, but it would break the book's founding promise not to make war look like an adventure."
+  },
+  {
+   "id": "3cbcdd8074",
+   "question": "特拉法玛多人的道理是：一切时刻永远存在，所以死亡只是「那一刻处境不好」，最好只看好的时刻。按精读的分析，这条逻辑链的毛病出在哪？",
+   "options": [
+    "它否认了过去的真实性，让一切记忆都失去依据",
+    "它只对四维视角成立，人类根本无从体验这种时间",
+    "把「已发生的事改不了」悄悄换成了「还没发生的事也改不了」",
+    "它承认自由意志存在，却又说一切早已注定，自相矛盾"
+   ],
+   "answer": 2,
+   "explanation": "每一环都推得通，问题在起点：过去改不了是常识，把它扩展成未来也改不了就成了宿命论。它恰恰不否认过去，反而说过去永远存在；特拉法玛多人还说只有地球人谈自由意志。",
+   "question_en": "The Tralfamadorians reason that every moment exists forever, so death is just a bad moment and one should look only at the good ones. According to the essay, where does this chain of reasoning go wrong?",
+   "options_en": [
+    "It denies the reality of the past, leaving memory without any footing",
+    "It only works from a four-dimensional view that humans cannot experience",
+    "It quietly turns 'the past can't be changed' into 'the future can't be changed either'",
+    "It affirms free will while also claiming everything is fixed"
+   ],
+   "explanation_en": "Each step follows, but the premise smuggles something in: that the past is fixed is common sense; extending that to the future is fatalism. Far from denying the past, Tralfamadorian time says it exists forever, and the aliens explicitly say only Earthlings talk about free will."
+  },
+  {
+   "id": "c40545b17b",
+   "question": "德累斯顿大轰炸是《五号屠场》的中心，却始终没有正面出现在书里。精读认为这是为什么？",
+   "options": [
+    "比利那夜躲在地底肉库，什么也没看见",
+    "冯内古特当时不在德累斯顿，只能转述别人的见闻",
+    "作者认为火海场面会让读者麻木，所以改用数字代替",
+    "出版时轰炸细节仍属机密，作者被迫略去不写"
+   ],
+   "answer": 0,
+   "explanation": "轰炸始终在画面之外，因为比利在地下，冯内古特也在地下；这不是回避而是诚实。冯内古特本人就是那批战俘之一，所以「不在场只能转述」恰好说反了。",
+   "question_en": "The firebombing of Dresden is the center of Slaughterhouse-Five, yet it never appears directly on the page. Why, according to the essay?",
+   "options_en": [
+    "Billy spent that night in an underground meat locker and saw nothing",
+    "Vonnegut wasn't in Dresden and could only relay other people's accounts",
+    "Vonnegut thought a firestorm scene would numb readers, so he used statistics instead",
+    "The bombing details were still classified when the book came out"
+   ],
+   "explanation_en": "The bombing stays off-stage because Billy was underground, and so was Vonnegut; the essay calls this honesty, not evasion. Vonnegut was himself one of those prisoners, so the idea that he could only relay secondhand accounts gets it backwards."
+  }
+ ]
+}

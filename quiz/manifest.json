@@ -4617,6 +4617,141 @@
     "1b0ad705f4",
     "f1ca8e6e74"
    ]
+  },
+  "/novel-deepread/slaughterhouse-five-novel92.html": {
+   "t": "五号屠场 — 小说精读 No.92",
+   "f": "novel-deepread/slaughterhouse-five-novel92.json",
+   "q": [
+    "ed669a70ed",
+    "3cbcdd8074",
+    "c40545b17b"
+   ]
+  },
+  "/deep-reading/waking-up-read989.html": {
+   "t": "《觉醒》",
+   "f": "deep-reading/waking-up-read989.json",
+   "q": [
+    "7687e96b48",
+    "5d35ffab07",
+    "286caeb6d1"
+   ]
+  },
+  "/chapter-deepread/sre-ch03-embracing-risk-book25.html": {
+   "t": "SRE 第 3 章 · 拥抱风险 — 专业书籍精读 Book 25",
+   "f": "chapter-deepread/sre-ch03-embracing-risk-book25.json",
+   "q": [
+    "72440878f6",
+    "dd36f274ff",
+    "cc7b869d20"
+   ]
+  },
+  "/world-religions/sikhism-day12.html": {
+   "t": "世界宗教 Day 12：锡克教",
+   "f": "world-religions/sikhism-day12.json",
+   "q": [
+    "f1c59c5270",
+    "db1475594d",
+    "4e74080b84"
+   ]
+  },
+  "/deep-reading/what-we-owe-the-future-read993.html": {
+   "t": "《我们欠未来什么》",
+   "f": "deep-reading/what-we-owe-the-future-read993.json",
+   "q": [
+    "b502f64408",
+    "747384b630",
+    "628980f349"
+   ]
+  },
+  "/chapter-deepread/dbinternals-ch05-transaction-processing-and-recovery-book50.html": {
+   "t": "Database Internals 第 5 章 · 事务处理与恢复 — 专业书籍精读 Book 50",
+   "f": "chapter-deepread/dbinternals-ch05-transaction-processing-and-recovery-book50.json",
+   "q": [
+    "245b85ad97",
+    "cff3cabe63",
+    "7f7f032fd5"
+   ]
+  },
+  "/physics/what-is-light-day13.html": {
+   "t": "物理：光是什么 · Day 13",
+   "f": "physics/what-is-light-day13.json",
+   "q": [
+    "7af45c6d6f",
+    "737f6894db",
+    "43d2b2ba88"
+   ]
+  },
+  "/complexity-science/minimal-rules-topic4.html": {
+   "t": "极简规则的无限性 — 复杂的结果不需要复杂的原因 · 复杂性科学 T4",
+   "f": "complexity-science/minimal-rules-topic4.json",
+   "q": [
+    "c64ced17cd",
+    "07a739d041",
+    "c52613eb8d"
+   ]
+  },
+  "/thinker-arena/debate.html?d=shareholder-or-stakeholder": {
+   "t": "辩论：公司到底该对谁负责——只对股东，还是也对员工与社会？",
+   "f": "thinker-arena/debate-shareholder-or-stakeholder.json",
+   "q": [
+    "71e7dda25f",
+    "6a9fa2f0f6",
+    "cafbcaaadc"
+   ]
+  },
+  "/talk-deepread/sapolsky-best-worst-selves-talk5.html": {
+   "t": "Robert Sapolsky ·《我们最好和最坏的自己的生物学》— 从一秒前，一路问到一百万年前",
+   "f": "talk-deepread/sapolsky-best-worst-selves-talk5.json",
+   "q": [
+    "a8a5724adc",
+    "ce2adf3117",
+    "ecab4e84d2"
+   ]
+  },
+  "/ai-ml/model-versioning-day56.html": {
+   "t": "AI/ML 详解：同名不同物 — 模型版本学与评测可复现性 — Day 56",
+   "f": "ai-ml/model-versioning-day56.json",
+   "q": [
+    "bc17be5d37",
+    "fa550ce3b3",
+    "ba6fffbfe2"
+   ]
+  },
+  "/blog-deepread/nintil-blog41.html": {
+   "t": "José Luis Ricón · Nintil — 把每个大叙事追到一手出处，直到它散架；然后撞上一种写不下来的知识",
+   "f": "blog-deepread/nintil-blog41.json",
+   "q": [
+    "6836ac3b35",
+    "f9cf47660a",
+    "4a3d390390"
+   ]
+  },
+  "/deep-reading/team-topologies-read922.html": {
+   "t": "《Team Topologies》— 好书精读 Read 922",
+   "f": "deep-reading/team-topologies-read922.json",
+   "q": [
+    "69394df71a",
+    "7054d2c937",
+    "920c9030c2"
+   ]
+  },
+  "/buddhism/ethics-day35.html": {
+   "t": "佛经精讲：佛教伦理的当代议题 — Day 35",
+   "f": "buddhism/ethics-day35.json",
+   "q": [
+    "1f10dca5c5",
+    "b135bde205",
+    "048083554d"
+   ]
+  },
+  "/thinker-arena/debate.html?d=does-time-exist": {
+   "t": "辩论：时间真的存在吗，还是一种幻觉？",
+   "f": "thinker-arena/debate-does-time-exist.json",
+   "q": [
+    "f862a53b8c",
+    "bcba2181a6",
+    "273109f051"
+   ]
   }
  },
  "aliases": {

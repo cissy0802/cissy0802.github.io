@@ -1,0 +1,69 @@
+{
+ "page": "/physics/what-is-light-day13.html",
+ "title": "物理：光是什么 · Day 13",
+ "page_en": "/physics/what-is-light-day13.en.html",
+ "title_en": "Physics: What Is Light · Day 13",
+ "src_hash": "758ab8d86310",
+ "questions": [
+  {
+   "id": "7af45c6d6f",
+   "question": "按瑞利散射的 1/λ⁴ 规律，紫光比蓝光散射得更厉害。那天空为什么看起来是蓝的而不是紫的？",
+   "options": [
+    "紫光波长其实比蓝光更长，所以实际被空气分子散射得更弱",
+    "阳光里紫光较少、部分被高空吸收，人眼又对紫不敏感",
+    "空气分子只会散射蓝光，对波长更短的紫光几乎不起作用",
+    "紫光在穿过大气时被臭氧层完全吸收，根本到不了地面"
+   ],
+   "answer": 1,
+   "explanation": "三个因素叠加：光源里紫少、高空吸收一部分、锥细胞对紫不敏感，所以文章说天蓝一半是大气物理、一半是视觉生理。紫光波长其实比蓝光短，说它更长是把关系搞反了。",
+   "question_en": "By Rayleigh's 1/λ⁴ law, violet light scatters even more strongly than blue. So why does the sky look blue rather than violet?",
+   "options_en": [
+    "Violet actually has a longer wavelength than blue, so air molecules scatter it less",
+    "Sunlight has less violet, some is absorbed high up, and our eyes barely see violet",
+    "Air molecules scatter only blue light and barely affect shorter-wavelength violet",
+    "Ozone absorbs all violet on its way through the atmosphere, so none reaches the ground"
+   ],
+   "explanation_en": "Three effects combine: less violet in the source, partial absorption in the upper atmosphere, and cones that barely respond to violet, so the blue sky is half atmospheric physics and half visual physiology. Violet's wavelength is shorter than blue's, so claiming it is longer reverses the relationship."
+  },
+  {
+   "id": "737f6894db",
+   "question": "把激光笔往夜空一扫，光斑扫过月面的「速度」可以远超光速 c。为什么这不违反相对论？",
+   "options": [
+    "月球太远，相对论效应让这个速度无法被真正测到",
+    "光斑没有质量，而无质量的东西本来就可以超过 c",
+    "c 只限制介质中的运动，光斑是在真空里扫过的",
+    "c 限制的是信息与因果，光斑带不了任何信号"
+   ],
+   "answer": 3,
+   "explanation": "没有东西在移动，只是不同光子先后到达不同位置，被脑补成一个在动的点，它传不了话。无质量的东西恰好只能以 c 运动，既不能更慢也不能更快，所以「没质量就能超光速」是错的。",
+   "question_en": "Sweep a laser pointer across the night sky and the spot can cross the Moon's face 'faster' than light. Why doesn't this violate relativity?",
+   "options_en": [
+    "The Moon is too far for the speed to be measured meaningfully",
+    "The spot is massless, and massless things are allowed to exceed c",
+    "c only limits motion through a medium, and the spot moves through vacuum",
+    "c limits information and causation, and the spot carries no signal"
+   ],
+   "explanation_en": "Nothing actually travels across the Moon; separate photons land in sequence and we perceive a moving dot that can carry no message. Massless things must move at exactly c, neither slower nor faster, so masslessness is no loophole."
+  },
+  {
+   "id": "43d2b2ba88",
+   "question": "光在玻璃里会「变慢」，可光子本身只能以 c 运动。下面哪种说法是对这一现象更准确的图像？",
+   "options": [
+    "电子被驱动振荡发出次级波，叠加后合成波的波峰后移",
+    "光子在原子之间反复碰撞，走了一条比直线更长的折线路径",
+    "光子在玻璃里获得了微小的有效质量，因而速度下降",
+    "光子被原子吸收后再发射出来，每次中转都会耽误一点时间"
+   ],
+   "answer": 0,
+   "explanation": "变慢的是光波整体推进的节奏，不是光子本身。常见的「吸收再发射」说法不对：那样出射方向会被打乱，玻璃就不透明了；同理，反复碰撞走折线也会让光散乱。",
+   "question_en": "Light 'slows down' in glass, yet photons can only travel at c. Which is the more accurate picture of what is happening?",
+   "options_en": [
+    "Driven electrons emit secondary waves that combine with the light and shift the crests back",
+    "Photons bounce between atoms and follow a zigzag path longer than a straight line",
+    "Photons acquire a small effective mass in glass and so move slower",
+    "Photons are absorbed and then re-emitted by atoms, losing a little time at each stop"
+   ],
+   "explanation_en": "What slows is the advance of the overall wave pattern, not the photons. The popular absorb-and-re-emit story fails because re-emission would scramble the direction and glass would be opaque; the zigzag-collision picture fails for the same reason."
+  }
+ ]
+}

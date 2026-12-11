@@ -1,0 +1,69 @@
+{
+ "page": "/deep-reading/team-topologies-read922.html",
+ "title": "《Team Topologies》— 好书精读 Read 922",
+ "page_en": "/deep-reading/team-topologies-read922.en.html",
+ "title_en": "Team Topologies — Deep Reading 922",
+ "src_hash": "1267400042b1",
+ "questions": [
+  {
+   "id": "69394df71a",
+   "question": "两个团队之间的「协作」一直结束不了，每个需求都得凑在一起才推得动。按《Team Topologies》，这说明什么、该怎么办？",
+   "options": [
+    "说明应设一个赋能团队，长期充当两队之间的审批关卡",
+    "边界划错了，摸清后应从协作切换成 X 即服务",
+    "说明协作还不够努力，应增加两队之间的同步会议频率",
+    "说明两队应合并成一个团队，团队规模不必设上限"
+   ],
+   "answer": 1,
+   "explanation": "本书的用法是用协作去发现边界、用 X 即服务固化边界；协作长期结束不了是边界错了的信号，不是不够努力。赋能团队的成功标志是让自己不再被需要，变成常驻审批关卡正是它最典型的走样。",
+   "question_en": "Two teams' 'collaboration' never ends; every feature requires both of them in the room. According to Team Topologies, what does this signal and what should you do?",
+   "options_en": [
+    "Put an enabling team between them as a permanent approval gate",
+    "The boundary is wrong; once it's clear, switch from collaboration to X-as-a-Service",
+    "They aren't collaborating hard enough; add more sync meetings",
+    "Merge them into one team, with no cap on team size"
+   ],
+   "explanation_en": "The book uses collaboration to discover a boundary and X-as-a-Service to lock it in; endless collaboration signals a misdrawn boundary, not a lack of effort. An enabling team succeeds by making itself unnecessary, and turning into a standing approval gate is its classic failure mode."
+  },
+  {
+   "id": "7054d2c937",
+   "question": "按《Team Topologies》，怎样判断一个平台团队是真是假？",
+   "options": [
+    "它覆盖的底层能力越全越好，尽量把所有东西都纳入平台",
+    "有吸引力：若流对齐团队宁可绕开它，说明它没减负",
+    "它应由行政命令强制所有团队使用，以统一整个技术栈",
+    "把原来的运维组改名为平台团队，就完成了转型"
+   ],
+   "answer": 1,
+   "explanation": "平台是产品，要自助、可被绕开，并以「最小可行平台」为限，够用就好。靠命令把人赶上来只会把痛苦变成说不出口；只改名不改交互方式，是书里点名的「拓扑表演」。",
+   "question_en": "According to Team Topologies, how do you tell a real platform team from a fake one?",
+   "options_en": [
+    "The more underlying capabilities it covers, the better",
+    "It's compelling; if stream-aligned teams route around it, it isn't reducing load",
+    "It should be mandated for every team to standardize the stack",
+    "Renaming the ops group 'platform team' completes the transformation"
+   ],
+   "explanation_en": "The platform is a product: self-service, optional, and kept to a thinnest viable platform. Mandating adoption just hides the pain, and renaming without changing how teams interact is the 'topology theater' the book warns about."
+  },
+  {
+   "id": "920c9030c2",
+   "question": "《Team Topologies》把认知负荷分为三类。平台团队存在的全部理由，是要把哪一类压到接近零？",
+   "options": [
+    "相关负荷：真正产生价值的部分，如这块业务领域到底怎么回事",
+    "三类一起压到零，让团队把全部精力留给新功能",
+    "外在负荷：与问题无关的环境负担，如申请机器、提工单",
+    "内在负荷：任务本身固有的难度，如一门语言或框架怎么用"
+   ],
+   "answer": 2,
+   "explanation": "外在负荷每多压一份，就等量挤掉团队理解业务的相关负荷，所以平台要消灭它。内在负荷靠培训、结对和工具来降；相关负荷正是你希望团队把脑子花在上面的东西，压到零就本末倒置了。",
+   "question_en": "Team Topologies splits cognitive load into three kinds. The entire reason a platform team exists is to push which one toward zero?",
+   "options_en": [
+    "Germane load: the valuable part, like understanding the business domain",
+    "All three at once, freeing teams to focus purely on new features",
+    "Extraneous load: hassle unrelated to the problem, like requesting machines or filing tickets",
+    "Intrinsic load: the inherent difficulty of the task, like learning a language or framework"
+   ],
+   "explanation_en": "Every bit of extraneous load crowds out germane load, the team's grasp of the domain, so the platform exists to remove it. Intrinsic load is reduced by training, pairing and tools; germane load is where you want teams' attention, so eliminating it would defeat the purpose."
+  }
+ ]
+}

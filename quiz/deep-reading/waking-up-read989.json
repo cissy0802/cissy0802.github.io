@@ -1,0 +1,69 @@
+{
+ "page": "/deep-reading/waking-up-read989.html",
+ "title": "《觉醒》",
+ "page_en": "/deep-reading/waking-up-read989.en.html",
+ "title_en": "Waking Up",
+ "src_hash": "d22003fa406e",
+ "questions": [
+  {
+   "id": "7687e96b48",
+   "question": "萨姆·哈里斯注意到，基督教神秘主义者、苏菲派、佛教僧人都报告过相似的自我消融体验。他从中得出什么结论？",
+   "options": [
+    "佛教对这类体验解释得最精细，因此佛教教义得到了印证",
+    "体验是真的，但不能为任何一个宗教的教义作证",
+    "这类体验只是大脑制造的幻觉，应当与宗教一起抛弃",
+    "这些传统指向同一个神，只是各自起了不同的名字"
+   ],
+   "answer": 1,
+   "explanation": "既然互不相容的宗教都报告同样的体验，它就不能支持任何一方的教义：体验真实，贴上去的形而上学标签才多余。哈里斯确实认为佛教描述心智更精细，但他借的是方法，明确拒绝把轮回等教义当信条。",
+   "question_en": "Sam Harris notes that Christian mystics, Sufis and Buddhist monks all report similar experiences of self-transcendence. What does he conclude from this?",
+   "options_en": [
+    "Buddhism explains them best, so its doctrines are vindicated",
+    "The experiences are real but can't vouch for any religion's doctrines",
+    "They are brain-made illusions and should be discarded along with religion",
+    "All these traditions point to the same God under different names"
+   ],
+   "explanation_en": "Because mutually incompatible religions report the same experience, it cannot certify any of their doctrines: the experience is real, the metaphysical label is surplus. Harris does think Buddhism describes the mind with more precision, but he borrows its methods and explicitly rejects doctrines like rebirth as articles of faith."
+  },
+  {
+   "id": "5d35ffab07",
+   "question": "哈里斯推荐从内观式正念入门，却对渐进式修行有一个核心保留。是什么？",
+   "options": [
+    "渐进练习太慢，不如借助迷幻药直接抵达觉醒",
+    "把冥想当成通向未来觉醒的工程，会加固那个「正在修行的我」",
+    "正念只能让人放松，并不能训练出持续的专注力",
+    "渐进式正念必须先接受佛教教义，才可能真正起效"
+   ],
+   "answer": 1,
+   "explanation": "他的批评是结构性的：一个努力走向未来成果的修行者，正是他想看穿的那个自我，所以他更看重直接指认此刻已在的觉知。迷幻药在书里只用来证明「心可以不同」，他明确说它不能替你走完这条路。",
+   "question_en": "Harris recommends starting with vipassana-style mindfulness, but he has one core reservation about gradual practice. What is it?",
+   "options_en": [
+    "Gradual practice is too slow; psychedelics get you there directly",
+    "Treating meditation as a project toward future awakening reinforces the self doing the practicing",
+    "Mindfulness merely relaxes you and cannot train sustained attention",
+    "Gradual mindfulness only works once you accept Buddhist doctrine"
+   ],
+   "explanation_en": "His objection is structural: a practitioner striving toward a future result is exactly the self he wants to see through, which is why he favors pointing-out instructions toward awareness already present. Psychedelics, in his account, only prove the mind can be different; they cannot walk the path for you."
+  },
+  {
+   "id": "286caeb6d1",
+   "question": "按哈里斯的「寻找看者」练习，把注意力翻转去找那个正在看的人，却怎么也找不到。他怎么解读这个结果？",
+   "options": [
+    "说明连意识本身也是错觉，其实并没有经验在发生",
+    "找不到本身就是答案：从来没有看者，只有看见",
+    "说明看者藏得很深，必须有上师当面指点才能找到",
+    "说明专注力还不够，需要先长期修习正念再回来试"
+   ],
+   "answer": 1,
+   "explanation": "哈里斯强调这时「找不到」不是失败，看者不是藏得太深，而是从来不在。但他拆掉自我的同时保留意识：有经验在发生是唯一不可怀疑的事，所以说连意识也是错觉恰好和他相反。",
+   "question_en": "In Harris's 'look for the looker' exercise, you turn attention around to find whoever is seeing, and find no one. How does he interpret that result?",
+   "options_en": [
+    "Consciousness itself is an illusion and no experience is occurring",
+    "Not finding is the answer: there is no looker, only seeing",
+    "The looker is hidden deep and can only be found with a guru's direct guidance",
+    "Your concentration is too weak; train mindfulness for years and try again"
+   ],
+   "explanation_en": "Harris insists that failing to find the looker is not a failure; it was never there. But he dismantles the self while keeping consciousness, the one thing that cannot be an illusion, so the claim that experience itself isn't happening is the opposite of his view."
+  }
+ ]
+}

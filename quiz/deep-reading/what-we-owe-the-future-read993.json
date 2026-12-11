@@ -1,0 +1,69 @@
+{
+ "page": "/deep-reading/what-we-owe-the-future-read993.html",
+ "title": "《我们欠未来什么》",
+ "page_en": "/deep-reading/what-we-owe-the-future-read993.en.html",
+ "title_en": "What We Owe the Future",
+ "src_hash": "47ae2d76de1f",
+ "questions": [
+  {
+   "id": "b502f64408",
+   "question": "长期主义者讨论要不要给未来人的福利「打折扣」。按《我们欠未来什么》的区分，哪种打折是合理的？",
+   "options": [
+    "按每年约 1% 打折合理，因为这是经济学里的通行做法",
+    "因不确定而打折合理，仅因「晚」而打折不合理",
+    "任何打折都不合理，未来福利应视为确定且与当下等价",
+    "只有一百年以后的福利才需要打折，更近的都应等价对待"
+   ],
+   "answer": 1,
+   "explanation": "要分清两种理由：不确定性是合理的折扣理由，纯时间偏好不是，拉姆齐称之为想象力的软弱。每年 1% 的纯时间折扣正是书里批评的对象：五百年后一个人的价值会只剩不到百分之一。",
+   "question_en": "Longtermists debate whether to 'discount' the welfare of future people. On the distinction drawn in What We Owe the Future, which kind of discounting is legitimate?",
+   "options_en": [
+    "Discounting about 1% a year is fine, since that is standard practice in economics",
+    "Discounting for uncertainty is fine; discounting merely for lateness is not",
+    "No discounting at all; future welfare should be treated as certain and equal to present welfare",
+    "Only welfare more than a century away should be discounted"
+   ],
+   "explanation_en": "The two reasons must be separated: uncertainty justifies a discount, pure time preference does not; Ramsey called the latter a failure of imagination. A flat 1% yearly pure discount is exactly what the book attacks, since it leaves a life 500 years out worth under a hundredth of one today."
+  },
+  {
+   "id": "747384b630",
+   "question": "麦卡斯基尔用「意义 × 持久 × 偶然」衡量一件事对长远未来的价值。为什么一项早晚会被发明出来的技术，长期价值未必大？",
+   "options": [
+    "它缺乏意义：技术对人类福祉的影响普遍有限",
+    "它缺乏偶然性：没有你它也会出现，你的贡献只是让它早到一点",
+    "它缺乏持久性：任何技术都会很快被下一代淘汰",
+    "技术进步会抬高存在性风险，期望价值往往为负"
+   ],
+   "answer": 1,
+   "explanation": "偶然性问的是「没有你的努力它会不会本来就发生」，注定会发生的事你只是让它提前。这不等于技术没有意义或不持久，书里反而举例说一件看似不起眼、却靠偶然又持续千年的事价值可能惊人。",
+   "question_en": "MacAskill scores an action's long-term value by significance × persistence × contingency. Why might a technology that was bound to be invented anyway have little long-term value?",
+   "options_en": [
+    "It lacks significance: technologies rarely matter much to human welfare",
+    "It lacks contingency: it would arrive without you, so you only make it come a bit sooner",
+    "It lacks persistence: every technology is soon replaced by the next",
+    "Technological progress raises existential risk, so its expected value is negative"
+   ],
+   "explanation_en": "Contingency asks whether the change would have happened without your effort; if it was inevitable, you only sped it up. That doesn't mean the technology is insignificant or short-lived; the book's point is that something small but contingent and lasting can be worth far more."
+  },
+  {
+   "id": "628980f349",
+   "question": "《我们欠未来什么》担心通用人工智能会成为「价值锁定」的机制。为什么偏偏是 AGI？",
+   "options": [
+    "AGI 会比人类更快找到正确的道德，从而终结道德探索的必要",
+    "AGI 耗能巨大，会用光化石燃料，让文明崩溃后无法重启",
+    "AGI 会让各种价值观激烈竞争，使文化永远无法冷却定形",
+    "领袖会死、思想会淡，AGI 却能让一套目标被永久执行"
+   ],
+   "answer": 3,
+   "explanation": "领袖会死、思想会被代际更替冲淡，这是价值观以往无法永久固定的天然原因，AGI 可能拆掉这道保险。化石燃料那条是书里另一个关于文明崩溃后重启的论点，和锁定无关；让文化保持多元竞争正是作者想要的。",
+   "question_en": "What We Owe the Future worries that artificial general intelligence could become a mechanism of 'value lock-in'. Why AGI in particular?",
+   "options_en": [
+    "AGI will find the correct morality faster than humans, ending the need for moral exploration",
+    "AGI consumes so much energy that it would exhaust the fossil fuels needed to restart civilization",
+    "AGI will make values compete so fiercely that culture never settles",
+    "Leaders die and ideas fade, but AGI could enforce one set of goals forever"
+   ],
+   "explanation_en": "Mortality and generational turnover are why values have never been frozen permanently; AGI could remove that safeguard. The fossil-fuel point is a separate argument about recovering from collapse, and keeping values competing is what the author wants, not what he fears."
+  }
+ ]
+}

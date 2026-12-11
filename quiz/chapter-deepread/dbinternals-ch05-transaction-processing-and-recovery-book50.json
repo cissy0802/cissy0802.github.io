@@ -1,0 +1,69 @@
+{
+ "page": "/chapter-deepread/dbinternals-ch05-transaction-processing-and-recovery-book50.html",
+ "title": "Database Internals 第 5 章 · 事务处理与恢复 — 专业书籍精读 Book 50",
+ "page_en": "/chapter-deepread/dbinternals-ch05-transaction-processing-and-recovery-book50.en.html",
+ "title_en": "Database Internals Ch 5 · Transaction Processing and Recovery — Book Deep Read 50",
+ "src_hash": "3618f782826a",
+ "questions": [
+  {
+   "id": "245b85ad97",
+   "question": "ARIES 崩溃恢复的重做阶段，连那些注定要被撤销的未提交事务的改动也照样重做一遍。为什么不聪明一点跳过它们？",
+   "options": [
+    "先原样还原到崩溃前一刻再统一撤销，更简单也更不易错",
+    "重做能顺便重新生成撤销所需的 undo 日志",
+    "重做时可能发现其中有些事务其实已经提交，需要重新判定输赢",
+    "分析阶段还没识别出哪些事务未提交，重做时只能全部照做"
+   ],
+   "answer": 0,
+   "explanation": "ARIES 称之为「重演历史」：跳过意味着重做逻辑要判断哪些该做，而这个判断依赖一个尚未还原的状态。未提交事务（输家）恰恰是分析阶段就已列出来的，所以「还没识别出来」不成立。",
+   "question_en": "During the redo phase of ARIES crash recovery, even changes from uncommitted transactions that will be undone are redone. Why not skip them?",
+   "options_en": [
+    "Restoring the exact pre-crash state and then undoing is simpler and less error-prone than deciding what to redo",
+    "Redoing them regenerates the undo records needed later",
+    "Redo may reveal that some of them had actually committed, requiring re-judgment",
+    "The analysis phase hasn't yet identified which transactions were uncommitted"
+   ],
+   "explanation_en": "ARIES calls this 'repeating history': skipping would require redo to judge what matters, and that judgment depends on a state not yet restored. The uncommitted 'loser' transactions are already identified in the analysis phase, so that distractor has the order wrong."
+  },
+  {
+   "id": "cff3cabe63",
+   "question": "B-Tree 查找时，要防止另一个线程正在分裂的节点被读成半成品。这里用的是哪种互斥，它有什么特点？",
+   "options": [
+    "锁：只持有微秒级，崩溃后随内存一起消失，不需要恢复",
+    "闩：守内存里的物理页，只持有微秒级，靠固定顺序避免死锁",
+    "锁：守逻辑上的行和键区间，持有整个事务，由锁管理器检测死锁",
+    "闩：守逻辑上的键区间，一直持有到事务提交以保证隔离性"
+   ],
+   "answer": 1,
+   "explanation": "保护内存结构不被读到一半的是闩，本质是互斥量，持有极短、不做死锁检测。锁守的是逻辑对象、为隔离性服务、持续整个事务；把两者的特征混搭，正是本章说的面试最高频失分点。",
+   "question_en": "While searching a B-tree, you must stop other threads from reading a node mid-split. Which kind of mutual exclusion is this, and what characterizes it?",
+   "options_en": [
+    "A lock: it lasts microseconds and vanishes with memory on a crash, needing no recovery",
+    "A latch: it guards an in-memory page for microseconds, avoiding deadlock by fixed ordering",
+    "A lock: it guards rows and key ranges for the whole transaction, with deadlock detection by the lock manager",
+    "A latch: it guards a logical key range until commit to provide isolation"
+   ],
+   "explanation_en": "Protecting in-memory structures from half-written reads is the job of a latch, essentially a mutex: held briefly, no deadlock detection. Locks guard logical objects for isolation and last the whole transaction; mixing their traits is the chapter's classic interview trap."
+  },
+  {
+   "id": "7f7f032fd5",
+   "question": "在 steal/force 四象限里，ARIES、InnoDB、PostgreSQL 都选了「偷 + 不强制」（steal / no-force）。这笔交易换来了什么？",
+   "options": [
+    "未提交事务的脏页不会落盘，因此恢复时根本无需撤销",
+    "提交时所有脏页都已在磁盘上，因此崩溃后恢复最快",
+    "既不需要 redo 也不需要 undo，是四种组合里实现最简单的",
+    "提交只需一次顺序写日志，复杂度挪进很少运行的恢复代码"
+   ],
+   "answer": 3,
+   "explanation": "steal/no-force 运行时最快，代价是恢复时 redo 和 undo 都得有、实现最复杂。「最简单」的是对角的 no-steal/force，但它提交慢、缓存会被未提交事务占死；把复杂度从每天几十亿次的路径挪进一年跑不了几次的路径才划算。",
+   "question_en": "Of the four steal/force combinations, ARIES, InnoDB and PostgreSQL all chose steal/no-force. What does that trade buy?",
+   "options_en": [
+    "Uncommitted dirty pages never reach disk, so recovery never needs undo",
+    "All dirty pages are on disk at commit, so recovery after a crash is fastest",
+    "No redo and no undo are needed, making it the simplest of the four",
+    "Commit costs one sequential log write, with complexity moved into rarely-run recovery code"
+   ],
+   "explanation_en": "Steal/no-force is fastest at runtime but needs both redo and undo, the most complex recovery. The simplest corner is no-steal/force, which commits slowly and lets uncommitted work clog the cache; moving complexity off the hot path into code that runs a few times a year is the winning trade."
+  }
+ ]
+}

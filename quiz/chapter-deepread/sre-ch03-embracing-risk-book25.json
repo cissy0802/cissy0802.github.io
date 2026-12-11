@@ -1,0 +1,69 @@
+{
+ "page": "/chapter-deepread/sre-ch03-embracing-risk-book25.html",
+ "title": "SRE 第 3 章 · 拥抱风险 — 专业书籍精读 Book 25",
+ "page_en": "/chapter-deepread/sre-ch03-embracing-risk-book25.en.html",
+ "title_en": "SRE Ch 3 · Embracing Risk — Book Deep Read Book 25",
+ "src_hash": "1db7df2032c7",
+ "questions": [
+  {
+   "id": "72440878f6",
+   "question": "一个服务年收入 100 万美元、当前可用性 99.9%。按《SRE》第 3 章的算法，要不要把它提升到 99.99%？",
+   "options": [
+    "改造成本低于约 900 美元才值得做",
+    "应该做，带收入的服务都至少要做到四个 9",
+    "改造成本低于约 9 万美元就值得做",
+    "只要用户有投诉就该做，可靠性越高越好"
+   ],
+   "answer": 0,
+   "explanation": "多出的 0.09% 在线时间对应 100 万 × 0.0009 = 900 美元的收入，这就是改造成本的上限。把 0.09% 错算成 9% 就会得到 9 万；本章的核心正是可靠性有价格，过了某个点再高就是亏。",
+   "question_en": "A service earns $1M a year at 99.9% availability. Using the arithmetic in Chapter 3 of Google's SRE book, should you push it to 99.99%?",
+   "options_en": [
+    "Only if the upgrade costs less than about $900",
+    "Yes; any revenue-bearing service should reach at least four nines",
+    "Only if the upgrade costs less than about $90,000",
+    "Yes if users complain at all; more reliability is always better"
+   ],
+   "explanation_en": "The extra 0.09% uptime is worth $1M × 0.0009 = $900 in revenue, so that caps what the upgrade is worth. Misreading 0.09% as 9% gives $90,000; the chapter's whole point is that reliability has a price and past some point more of it is a net loss."
+  },
+  {
+   "id": "dd36f274ff",
+   "question": "Bigtable 同时服务两类内部客户：实时伺候用户请求、最在意延迟的，和跑离线分析、只看吞吐的。《SRE》给出的做法是什么？",
+   "options": [
+    "分档建不同集群，挂不同 SLO、不同价格，让客户自选",
+    "全部按高吞吐标准建设，延迟敏感的客户自己加缓存",
+    "取两类需求的折中值，统一定一个 SLO 让所有客户共用",
+    "全部按低延迟标准建设，保证任何一类客户都不吃亏"
+   ],
+   "answer": 0,
+   "explanation": "一个 SLO 同时满足两类必然双输，所以分层供给、明码标价。按最严标准建全部集群看似谁都不吃亏，实际是让离线客户为用不上的东西付钱；而当「更可靠」有了价格，客户才会诚实说出自己需要多可靠。",
+   "question_en": "Bigtable serves two kinds of internal clients: latency-sensitive ones serving live user requests, and offline-analysis ones that care only about throughput. What does the SRE book recommend?",
+   "options_en": [
+    "Build separate tiers with different SLOs and prices, and let clients choose",
+    "Build everything for throughput and let latency-sensitive clients add caches",
+    "Pick a compromise between the two and set one shared SLO for everyone",
+    "Build everything to the low-latency standard so no client loses out"
+   ],
+   "explanation_en": "One SLO for both is a lose-lose, so the answer is tiered supply with explicit prices. Building everything to the strictest standard seems safe but makes offline clients pay for what they don't use; only when extra reliability has a price will internal clients say honestly how much they need."
+  },
+  {
+   "id": "cc7b869d20",
+   "question": "一个团队的错误预算本季度已经烧光。以下哪种反应会让错误预算退化成仪表盘上的装饰？",
+   "options": [
+    "与产品方重新谈判，公开记录并放宽这个服务的 SLO",
+    "以「这个功能特别重要」为由，逐次豁免照常发布",
+    "冻结新功能，只放紧急修复与安全补丁，直到回到 SLO 之上",
+    "把工程资源转向可靠性，承认这段时间功能产出会下降"
+   ],
+   "answer": 1,
+   "explanation": "冻结、显式放宽 SLO、加大可靠性投入都是合法路径，放宽 SLO 甚至被本章明确鼓励。只有豁免一旦成惯例，规则就不再有约束力：错误预算只在「真敢停」时才成立。",
+   "question_en": "A team has burned through its error budget for the quarter. Which response turns the error budget into mere dashboard decoration?",
+   "options_en": [
+    "Renegotiating with product and publicly recording a looser SLO for the service",
+    "Granting case-by-case exceptions because 'this feature is really important'",
+    "Freezing features, shipping only urgent fixes and security patches until back within SLO",
+    "Shifting engineers to reliability work and accepting slower feature output"
+   ],
+   "explanation_en": "Freezing, explicitly loosening the SLO, and investing in reliability are all legitimate; the chapter even encourages loosening an over-ambitious SLO. Only habitual exceptions destroy the mechanism: an error budget works only if the team will actually stop."
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "page": "/thinker-arena/debate.html?d=shareholder-or-stakeholder",
+ "title": "辩论：公司到底该对谁负责——只对股东，还是也对员工与社会？",
+ "page_en": "/thinker-arena/debate.en.html?d=shareholder-or-stakeholder",
+ "title_en": "Whom does a company answer to — only its shareholders, or also its workers and society?",
+ "src_hash": "d8f87d7c1f8c",
+ "questions": [
+  {
+   "id": "71e7dda25f",
+   "question": "「公司到底该对谁负责」的辩论里，两拨人常常擦肩而过。按辩论的总结，原因是哪两个问题被揉成了一个？",
+   "options": [
+    "「短期回报」的问题，和「长期回报」的问题",
+    "「股东和员工谁更重要」与「政府该不该管市场」",
+    "治理上「对谁负责」与伦理上「怎样才算好」",
+    "「利润该不该分配」与「利润该怎样核算」的会计问题"
+   ],
+   "answer": 2,
+   "explanation": "「代理人对委托人负责」答的是治理层，在那一层大体没错；「公司该服务更广的善」答的是伦理层，在那一层也大体没错，于是双方各说各话。短期与长期确实是辩论的重要线索，但它是纠偏的杠杆，不是被混淆的那两个问题。",
+   "question_en": "In the debate over whom a corporation should answer to, the two camps often talk past each other. According to the debate's summary, which two questions were merged into one?",
+   "options_en": [
+    "Short-term returns versus long-term returns",
+    "Whether shareholders or employees matter more, and whether government should regulate markets",
+    "'Accountable to whom?' (governance) and 'what makes a company good?' (ethics)",
+    "Whether profits should be distributed, and how profits should be measured"
+   ],
+   "explanation_en": "'Agents answer to principals' addresses governance and is largely right at that level; 'companies should serve a wider good' addresses ethics and is largely right there too, so the sides miss each other. Time horizon matters in the debate, but as the lever for fixing things, not as the conflated pair."
+  },
+  {
+   "id": "6a9fa2f0f6",
+   "question": "有人建议把「公司该对谁负责」换成「谁承担了不可轻易退出的风险」来看。按这个思路，哪种安排最符合？",
+   "options": [
+    "难以退出的员工、社区应有信息、申诉或代表权",
+    "谁对公司感情最深、投入最久，谁就该拿到最多话语权",
+    "股东承担了资本风险，所以决策权只应属于股东一方",
+    "责任应在所有相关方之间平均分配，人人拥有同等的表决权"
+   ],
+   "answer": 0,
+   "explanation": "股东承担资本风险，但多数时候能分散投资、随时卖出；员工、社区和环境更难退出。责任按风险、控制权和退出能力配置，而不是按情感平均分配，这样「利益相关者」才不至于变成空话。",
+   "question_en": "One proposal reframes 'whom should a company answer to?' as 'who bears risks they cannot easily exit?' Which arrangement fits that reframing best?",
+   "options_en": [
+    "Hard-to-exit employees and communities should get information, grievance or representation rights",
+    "Whoever is most emotionally invested or longest-serving should get the most say",
+    "Shareholders bear capital risk, so only shareholders should hold decision power",
+    "Responsibility should be split equally, with every stakeholder getting an equal vote"
+   ],
+   "explanation_en": "Shareholders bear capital risk but can usually diversify and sell; workers, communities and the environment cannot easily leave. Allocating responsibility by risk, control and ability to exit, rather than equally or by sentiment, keeps 'stakeholder' from becoming an empty slogan."
+  },
+  {
+   "id": "cafbcaaadc",
+   "question": "辩论总结认为，纠正公司恶行「最锋利的现实杠杆」在哪里？",
+   "options": [
+    "依靠经营者的品格和良心，让好人来做决策",
+    "让公司直接承担再分配职责，以替代税收与转移支付",
+    "在「股东至上」与「利益相关者」之间选定后者，并写进公司章程",
+    "掰正时间尺度与游戏规则，因多数恶源于坏规则下的短视"
+   ],
+   "answer": 3,
+   "explanation": "总结明确说杠杆不在两种模式之间二选一，而在时间尺度与规则：长期股东利益与善待各方多数时候同路。只靠经营者良心是辩论中被反复质疑的路线；让公司替代税收做再分配，也被批评为让没人选出来的经理去定分配。",
+   "question_en": "According to the debate's summary, where is the sharpest practical lever for curbing corporate wrongdoing?",
+   "options_en": [
+    "Relying on executives' character and conscience to make good decisions",
+    "Having companies take over redistribution in place of taxes and transfers",
+    "Choosing the stakeholder model over shareholder primacy and writing it into the charter",
+    "Fixing time horizons and the rules of the game, since most harm comes from short-termism under bad rules rather than from respecting shareholders"
+   ],
+   "explanation_en": "The summary says the lever is not choosing between the two models but correcting time horizons and rules; long-run shareholder interest and decent treatment of others usually coincide. Relying on executives' conscience is repeatedly challenged in the debate, and corporate redistribution is criticized as letting unelected managers decide who gets what."
+  }
+ ]
+}

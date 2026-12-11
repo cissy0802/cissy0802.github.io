@@ -1,0 +1,69 @@
+{
+ "page": "/buddhism/ethics-day35.html",
+ "title": "佛经精讲：佛教伦理的当代议题 — Day 35",
+ "page_en": "/buddhism/ethics-day35.en.html",
+ "title_en": "Sutra Deep Dive: Contemporary Issues in Buddhist Ethics — Day 35",
+ "src_hash": "bb7cfeda973e",
+ "questions": [
+  {
+   "id": "1f10dca5c5",
+   "question": "关于汉传佛教的素食传统，下面哪种说法最准确？",
+   "options": [
+    "南传、藏传和汉传至今都一律禁止食肉",
+    "它源于《无常经》对临终者的教导，后来推广到日常",
+    "非佛陀原制，南传藏传许三净肉，汉地铁律源于梁武帝推行",
+    "它是佛陀亲制的戒律，南传和藏传后来因环境所迫才逐渐放宽"
+   ],
+   "answer": 2,
+   "explanation": "汉传素食是大乘的一项发展，依《梵网》《楞伽》而由梁武帝推行，提醒人戒律是历史地生成的。把它说成佛陀原制、别的传统后来放宽，正好把历史顺序弄反了。",
+   "question_en": "Which statement about the vegetarian tradition in Chinese Buddhism is most accurate?",
+   "options_en": [
+    "Theravada, Tibetan and Chinese Buddhism all forbid meat to this day",
+    "It grew out of the Sutra on Impermanence's guidance for the dying",
+    "Not the Buddha's rule; other traditions allow pure meat, and Emperor Wu of Liang enforced it in China",
+    "The Buddha himself instituted it, and Theravada and Tibetan traditions later relaxed it"
+   ],
+   "explanation_en": "Chinese vegetarianism is a Mahayana development, grounded in the Brahmajala and Lankavatara sutras and enforced by Emperor Wu, a reminder that precepts have histories. Calling it the Buddha's rule that others later relaxed reverses the actual sequence."
+  },
+  {
+   "id": "b135bde205",
+   "question": "《转轮圣王修行经》讲了一条暴力的发生学。按这部经，社会动乱和暴力最初从哪里来？",
+   "options": [
+    "人心本恶，所以必须以严刑峻法加以压制才能止乱",
+    "外敌入侵打破了原有秩序，进而引发连锁内乱",
+    "分配失败：贫穷生盗劫，盗劫招刀杖，暴力层层升级",
+    "各宗教之间的教义分歧不断激化，最终演成冲突"
+   ],
+   "answer": 2,
+   "explanation": "经中先王本应给孤济贫，后王废此政、专用刑罚，反而让恶性循环加速；动乱不始于人心本恶。所以「严刑压制」恰好是经文描述的那条错误路线，它主张的是消除结构性匮乏、以法治化。",
+   "question_en": "The Cakkavatti-Sihanada Sutta offers an account of how violence arises. According to it, where do social disorder and violence originate?",
+   "options_en": [
+    "Innate human evil, which only harsh law can suppress",
+    "Foreign invasion disrupting order and triggering chain-reaction unrest",
+    "Distributive failure: poverty breeds theft, theft brings punishment, violence escalates",
+    "Escalating doctrinal disputes between religions"
+   ],
+   "explanation_en": "The earlier king provided for the poor; his successor dropped that and relied on punishment, which fed the spiral, so disorder does not begin with innate evil. Harsh punishment is precisely the failed path the sutta describes; its answer is removing structural deprivation and ruling by Dharma."
+  },
+  {
+   "id": "048083554d",
+   "question": "当代生态佛教常引《八大人觉经》的「多欲为苦」「心无厌足」。它切入生态危机的角度有什么独特之处？",
+   "options": [
+    "推崇苦行禁欲，认为越贫穷越接近正道",
+    "质疑欲望本身的无限性，从「更多」转向「够了」",
+    "把生态问题归结为技术不足，主张发展更清洁的生产方式",
+    "以自然中心主义取代人类中心主义，主张自然的价值高于人"
+   ],
+   "answer": 1,
+   "explanation": "它釜底抽薪：可持续的外部世界须以少欲知足的内部转向为前提。「安贫守道」不是苦行崇拜，文中还提醒对尚在匮乏中的人谈少欲是残忍的，知足须先满足基本需求。",
+   "question_en": "Contemporary eco-Buddhism often cites the Sutra on the Eight Realizations: 'much desire is suffering', 'the insatiable mind'. What is distinctive about how it approaches the ecological crisis?",
+   "options_en": [
+    "It praises austerity, holding that the poorer one is, the closer to the path",
+    "It questions the limitlessness of desire itself, shifting from 'more' to 'enough'",
+    "It treats the crisis as a technology gap and calls for cleaner production",
+    "It replaces anthropocentrism with ecocentrism, ranking nature above humans"
+   ],
+   "explanation_en": "It goes to the root: a sustainable outer world requires an inner turn to contentment. 'Content in simplicity' is not a cult of austerity; the article even warns that preaching fewer desires to people still in want is cruel, so basic needs come first."
+  }
+ ]
+}

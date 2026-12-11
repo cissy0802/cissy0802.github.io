@@ -1,0 +1,69 @@
+{
+ "page": "/ai-ml/model-versioning-day56.html",
+ "title": "AI/ML 详解：同名不同物 — 模型版本学与评测可复现性 — Day 56",
+ "page_en": "/ai-ml/model-versioning-day56.en.html",
+ "title_en": "AI/ML Explained: Same Name, Different Thing — Model Versioning & Eval Reproducibility — Day 56",
+ "src_hash": "64fd0bb5a0cf",
+ "questions": [
+  {
+   "id": "bc17be5d37",
+   "question": "你的评测脚本固定请求同一个模型名，但几个月后分数莫名掉了几个点。按「模型版本学」这一期，根本原因和对策是什么？",
+   "options": [
+    "基准数据集被悄悄更新过，只要锁定数据集版本就行",
+    "模型名对闭源和开源模型都指向唯一权重，问题一定出在本地代码",
+    "名字是可变指针，应记录响应返回的实际 model id",
+    "温度不为零时输出天然随机，把 temperature 设为 0 即可复现"
+   ],
+   "answer": 2,
+   "explanation": "名字底下的权重、system prompt、推理预算和路由都可能变，名字不变而行为变，这就是指称漂移。随机性和数据集也会影响结果，但都解释不了「同一个名字指向不同系统」；开源权重能靠 checkpoint hash 唯一确定，闭源名字不能。",
+   "question_en": "Your eval script always requests the same model name, yet months later the score drops a few points for no clear reason. According to the model-versioning article, what is the root cause and the fix?",
+   "options_en": [
+    "The benchmark dataset was silently updated; just pin the dataset version",
+    "Model names map to unique weights for both closed and open models, so the bug must be in your code",
+    "The name is a mutable pointer; log the model id actually returned in the response",
+    "Outputs are random unless temperature is 0; set it to 0 and results will reproduce"
+   ],
+   "explanation_en": "Weights, hidden system prompts, inference budget and routing can all change under a fixed name; that is referential drift. Randomness and dataset changes matter too but don't explain one name pointing to different systems; open weights can be pinned by checkpoint hash, closed-model names cannot."
+  },
+  {
+   "id": "fa550ce3b3",
+   "question": "一份 agent 排行榜只报了分数，没报每题允许尝试几次（k）。为什么说这等于藏起了一个可以随便调的自变量？",
+   "options": [
+    "k 只影响推理成本，对分数本身没有影响",
+    "k 越大分数反而越低，因为错误答案会层层累积",
+    "只要 p > 0，pass@k 就随 k 单调上升",
+    "只要 k 相同，不同 scaffold 下的分数就可以直接比较"
+   ],
+   "answer": 2,
+   "explanation": "单次成功率 30% 时，pass@1 约 0.30，pass@10 约 0.97，模型能力一个比特没变。即使 k 一致，scaffold 和评分协议不同也照样不可比，分数属于模型、scaffold、k 和协议的联合系统。",
+   "question_en": "An agent leaderboard reports scores but not how many attempts (k) were allowed per task. Why does that amount to hiding a freely tunable variable?",
+   "options_en": [
+    "k affects only inference cost, not the score",
+    "Larger k lowers scores because wrong answers accumulate",
+    "As long as p > 0, pass@k rises monotonically with k",
+    "With the same k, scores from different scaffolds are directly comparable"
+   ],
+   "explanation_en": "With p = 0.3, pass@1 is about 0.30 and pass@10 about 0.97, with no change in the model at all. Even at equal k, different scaffolds and scoring protocols still break comparability, since the score belongs to the joint system of model, scaffold, k and protocol."
+  },
+  {
+   "id": "ba6fffbfe2",
+   "question": "在一个 500 道题的基准上，模型 A 得 70.3%，模型 B 得 68.9%。按这一期的分析，应该怎么读这个差距？",
+   "options": [
+    "95% 置信区间约 ±4 个点，差距通常不显著",
+    "把题目扩到 5000 道，就能同时解决方差和效度两个问题",
+    "差 1.4 个点已经足以说明 A 更强",
+    "改用按 token 数归一的打分，就能消除这个差距"
+   ],
+   "answer": 0,
+   "explanation": "n=500、p≈0.7 时标准误约 2%，两个区间几乎完全重叠；配对比较能消掉题目难易这个共同噪声。加大 n 只压方差，对效度毫无帮助，测错东西测一万遍只是错得更精确。",
+   "question_en": "On a 500-question benchmark, model A scores 70.3% and model B 68.9%. How should you read the gap, per the article?",
+   "options_en": [
+    "The 95% interval is about ±4 points, so the gap usually isn't significant",
+    "Expanding to 5,000 questions would fix both variance and validity",
+    "A 1.4-point gap is enough to show A is stronger",
+    "Switching to length-normalized scoring would erase the gap"
+   ],
+   "explanation_en": "With n = 500 and p ≈ 0.7 the standard error is about 2%, so the intervals overlap almost entirely; pairing removes shared question difficulty as noise. Adding questions shrinks variance but does nothing for validity: measuring the wrong thing ten thousand times just makes the error more precise."
+  }
+ ]
+}

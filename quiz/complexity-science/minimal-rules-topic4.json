@@ -1,0 +1,69 @@
+{
+ "page": "/complexity-science/minimal-rules-topic4.html",
+ "title": "极简规则的无限性 — 复杂的结果不需要复杂的原因 · 复杂性科学 T4",
+ "page_en": "/complexity-science/minimal-rules-topic4.en.html",
+ "title_en": "The Infinity of Minimal Rules — A Complex Result Needs No Complex Cause · Complexity Science T4",
+ "src_hash": "cff195439045",
+ "questions": [
+  {
+   "id": "c64ced17cd",
+   "question": "混沌与「计算不可约性」都意味着难以预测。两者的关键区别是什么？",
+   "options": [
+    "混沌是初值精度问题；不可约性在初值精确时也无捷径",
+    "只要把初值测得足够精确，不可约系统就能被一步算出结局",
+    "两者是同一种现象，一个用于连续系统，一个用于离散系统",
+    "混沌系统原理上没有捷径，而不可约系统只是对初值敏感"
+   ],
+   "answer": 0,
+   "explanation": "混沌理论上靠更精确的初值还能算；不可约性更绝，确定、无噪声也只能原速跑完，确定从来不等于可预测。把两者的定义对调，正是这里最容易犯的混淆。",
+   "question_en": "Chaos and computational irreducibility both make systems hard to predict. What is the key difference?",
+   "options_en": [
+    "Chaos is a precision problem; irreducibility allows no shortcut even with exact initial data",
+    "With precise enough initial data, an irreducible system's outcome can be computed in one step",
+    "They are the same phenomenon, one in continuous systems and one in discrete ones",
+    "Chaotic systems have no shortcut in principle, while irreducible ones are merely sensitive to initial conditions"
+   ],
+   "explanation_en": "Chaos could in principle be beaten with more precise initial conditions; irreducibility holds even for a perfectly known deterministic system, which must be run step by step. Swapping the two definitions is the classic confusion."
+  },
+  {
+   "id": "07a739d041",
+   "question": "排查一次诡异的线上故障时，有人说：「那段脚本只有几行，太简单了，不可能造成这么复杂的后果。」按复杂性科学这一期的观点，该怎么看？",
+   "options": [
+    "合理推理：复杂的结果通常需要同样复杂、足够精巧的成因",
+    "这是合理推理，除非能先证明这段脚本是图灵完备的",
+    "无效推理，因为复杂故障通常来自外部攻击而非内部代码",
+    "无效推理：极简的局部规则就能长出任意复杂行为"
+   ],
+   "answer": 3,
+   "explanation": "生命游戏四条规则、规则 110 一行规则都图灵完备，所以「它太简单」不能当排除理由，应低成本地把它跑出来看。「复杂结果需要复杂成因」正是本期开头要拆掉的那个本能。",
+   "question_en": "While debugging a bizarre production incident, someone says: 'That script is only a few lines; it's too simple to cause something this complex.' What does the complexity-science article say about this?",
+   "options_en": [
+    "Sound: complex outcomes usually need equally complex, intricate causes",
+    "It's sound unless you first prove the script is Turing complete",
+    "It's invalid because complex failures usually come from outside attackers, not internal code",
+    "Invalid: tiny local rules can generate arbitrarily complex behavior"
+   ],
+   "explanation_en": "The Game of Life's four rules and the one-line Rule 110 are Turing complete, so 'too simple' is no grounds for ruling something out; run it cheaply and watch. The belief that complex results need complex causes is exactly the instinct the article sets out to dismantle."
+  },
+  {
+   "id": "c52613eb8d",
+   "question": "「混沌边缘是复杂、生命和计算的最佳地带」这一说法，在复杂性科学这一期里的地位如何？",
+   "options": [
+    "复查发现那多半是实验设置的产物，当比喻可以、当定律不行",
+    "它已被证明是复杂系统普遍遵循的定律，组织应主动维持在边缘",
+    "第 IV 类规则都已被证明在做有用的计算，所以边缘就是计算最优点",
+    "它指的是第 III 类持续噪声的规则，那里最有创造力"
+   ],
+   "answer": 0,
+   "explanation": "Mitchell 等人用遗传算法复查后，这个结论被大幅降温，文章提醒别拿它当挡箭牌。图灵完备只是潜力，大多数第 IV 类格局什么有用的都没算；混沌边缘也是夹在 II、III 类之间，而不是第 III 类本身。",
+   "question_en": "How does the complexity-science article treat the claim that 'the edge of chaos is the sweet spot for complexity, life and computation'?",
+   "options_en": [
+    "A re-examination found it largely an artifact of the setup; fine as metaphor, not as law",
+    "It is a proven general law, so organizations should deliberately stay at the edge",
+    "All Class IV rules are proven to do useful computation, so the edge is optimal for computing",
+    "It refers to Class III noisy rules, which are the most creative"
+   ],
+   "explanation_en": "Mitchell, Crutchfield and Hraber's genetic-algorithm study deflated the claim, and the article warns against using it as a slogan. Turing completeness is potential, not achievement, and most Class IV patterns compute nothing useful; the edge sits between Classes II and III, not in Class III."
+  }
+ ]
+}
