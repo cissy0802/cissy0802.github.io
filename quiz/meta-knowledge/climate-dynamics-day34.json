@@ -1,0 +1,69 @@
+{
+ "page": "/meta-knowledge/climate-dynamics-day34.html",
+ "title": "元知识详解：大气与气候动力学 — Day 34",
+ "page_en": "/meta-knowledge/climate-dynamics-day34.en.html",
+ "title_en": "Meta Knowledge: Atmosphere & Climate Dynamics — Day 34",
+ "src_hash": "3a4c20b91199",
+ "questions": [
+  {
+   "id": "a196e006ff",
+   "question": "撒哈拉、阿拉伯、卡拉哈里、澳洲内陆等大沙漠都集中在南北纬 30 度附近。按大气环流的解释，原因是什么？",
+   "options": [
+    "信风从海洋带来的湿气被沿途山脉阻挡，到不了这一纬度带",
+    "那里离太阳直射点较远，全年接收的太阳热量最少，因此空气中难以形成降雨",
+    "哈德里环流的下沉支落在那里，下沉空气被压缩增温，变得极其干燥",
+    "地球自转在那里产生最强的科里奥利力，直接把云层吹散"
+   ],
+   "answer": 2,
+   "explanation": "赤道受热上升成雨，高空气流到约 30 度冷却下沉，下沉中被压缩增温变干，形成副热带高压和沙漠带。科里奥利力的作用是把回流赤道的地表气流偏转成信风，并不是吹散云层。",
+   "question_en": "The Sahara, Arabian, Kalahari and Australian deserts all cluster around 30° north or south. What is the explanation from atmospheric circulation?",
+   "options_en": [
+    "Moisture carried in from the ocean by the trade winds is blocked by mountains before reaching those latitudes",
+    "Those latitudes are far from where the sun is overhead, so they get too little heat to produce rain",
+    "The sinking branch of the Hadley cell descends there, and the descending air is compressed, warmed and dried",
+    "Earth's rotation produces its strongest Coriolis force there, which scatters the clouds directly"
+   ],
+   "explanation_en": "Air heated at the equator rises and rains out, flows poleward aloft, cools and sinks near 30°, warming and drying as it is compressed — creating subtropical highs and deserts. The Coriolis force deflects the surface return flow into the trade winds; it doesn't scatter clouds."
+  },
+  {
+   "id": "e083befb33",
+   "question": "文章认为人类排放造成的碳扰动本质上难以逆转。它给出的核心理由是什么？",
+   "options": [
+    "化石碳以快循环的速度倒回大气，最终清账却要靠百万年尺度的岩石风化",
+    "植树与碳捕集的速度暂时还不够快，只要持续扩大规模，就能在百年之内清偿",
+    "二氧化碳分子化学性质极其稳定，任何自然过程都无法将它吸收",
+    "大气中的碳总量其实没变，问题只是碳在海洋与陆地之间的分布失衡"
+   ],
+   "answer": 0,
+   "explanation": "化石碳本属慢循环，燃烧它等于把封存的碳在两百年内灌进快循环，而慢循环的吸收要数万到数十万年。植树、碳捕集只是在快循环里腾挪，治标而非清账。",
+   "question_en": "The article argues that the carbon disturbance from human emissions is essentially irreversible. What is its core reason?",
+   "options_en": [
+    "Fossil carbon is dumped into the fast cycle quickly, but the final cleanup relies on rock weathering over millions of years",
+    "Tree-planting and carbon capture are just too slow for now; scaled up, they could clear it within a century",
+    "CO₂ molecules are so chemically stable that no natural process can absorb them",
+    "The total carbon in the atmosphere hasn't changed; it's only unevenly distributed between ocean and land"
+   ],
+   "explanation_en": "Fossil carbon belongs to the slow cycle; burning it pours stored carbon into the fast cycle within two centuries, while slow-cycle removal takes tens to hundreds of thousands of years. Planting trees and carbon capture only shuffle carbon within the fast cycle — they treat symptoms rather than settle the account."
+  },
+  {
+   "id": "138a141334",
+   "question": "一个含强正反馈的系统被外力推过临界点、跳到了新的稳态。如果此时把外力撤回到原来的水平，按「迟滞」的概念会发生什么？",
+   "options": [
+    "会立即恢复原状，只是恢复过程存在一段时间延迟",
+    "会在两个稳态之间来回振荡，最终仍回到原来状态",
+    "回不到原状：退回去所需的条件比当初触发时严苛得多",
+    "会沿原来的路径平滑地退回，恢复到原先的稳定状态"
+   ],
+   "answer": 2,
+   "explanation": "迟滞意味着来回路径不重合：恢复阈值远比触发阈值严苛，所以撤回外力也回不去。文章由此建议，对带迟滞的风险，安全裕度要按恢复阈值而不是触发阈值来算。",
+   "question_en": "A system with strong positive feedback is pushed past a tipping point into a new stable state. If the forcing is then returned to its original level, what happens, given hysteresis?",
+   "options_en": [
+    "It reverts immediately; the recovery just shows some time lag",
+    "It oscillates between the two states and eventually returns to the original",
+    "It doesn't return: getting back requires conditions far stricter than those that tipped it",
+    "It retraces its path smoothly and settles back into the original state"
+   ],
+   "explanation_en": "Hysteresis means the outbound and return paths don't coincide: the recovery threshold is far stricter than the tipping threshold, so removing the forcing isn't enough. Hence the article's advice to set safety margins against the recovery threshold, not the trigger threshold."
+  }
+ ]
+}

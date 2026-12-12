@@ -1,0 +1,69 @@
+{
+ "page": "/history/sound-history-day44.html",
+ "title": "历史：声音的历史 — Day 44",
+ "page_en": "/history/sound-history-day44.en.html",
+ "title_en": "History: A History of Sound — Day 44",
+ "src_hash": "bb16e23f8933",
+ "questions": [
+  {
+   "id": "c9b9f99cce",
+   "question": "朱载堉 1584 年就精确算出了十二平均律，却没有带来音乐上的变化。文章认为根本原因是什么？",
+   "options": [
+    "平均律会破坏律管作为度量衡标准的地位，朝廷因此视之为动摇国本、不予采纳",
+    "中国主奏乐器可逐曲调音，没有人每天被转调走音弄疼；欧洲键盘的硬件逼出了采纳",
+    "算法经传教士传到欧洲后，在国内反而失传，后人无从使用",
+    "他的计算精度不足，礼部复核时发现了误差，于是否决了这套新法"
+   ],
+   "answer": 1,
+   "explanation": "羽管键琴只有十二个键，转调必然走音，调律师每天都得面对；琴、笛、笙逐曲调音即可，没有这个痛点。文章的教训是「正确性不产生采纳，约束才产生采纳」。西传之说本身就缺乏直接证据。",
+   "question_en": "Zhu Zaiyu calculated twelve-tone equal temperament precisely in 1584, yet it changed nothing in Chinese music. What does the article see as the root cause?",
+   "options_en": [
+    "Equal temperament would undermine the pitch-pipe as the standard of weights and measures, which the court saw as a threat to the state",
+    "Chinese lead instruments were retuned piece by piece, so no one felt daily pain from out-of-tune modulation; Europe's keyboards forced adoption",
+    "The method reached Europe through missionaries and was then lost in China, leaving no one able to use it",
+    "His figures weren't precise enough, and the Ministry of Rites rejected the method after finding errors"
+   ],
+   "explanation_en": "A harpsichord has only twelve keys per octave, so modulating inevitably sounds off and tuners faced it daily; the qin, flute and sheng could simply be retuned per piece. The lesson: correctness doesn't produce adoption, constraints do. The westward-transmission story itself lacks direct evidence."
+  },
+  {
+   "id": "9e00ed14b7",
+   "question": "1930 年纽约噪音防治委员会第一次用声级计给城市噪音一个数字。文章认为这种量化带来的代价是什么？",
+   "options": [
+    "测量太昂贵，委员会在大萧条中解散，噪音治理从此彻底宣告失败",
+    "法院拒绝采信声级计读数，噪音立法依旧因为标准不明而屡被推翻",
+    "只有能用分贝描述的困扰进入了法律，低频、断续与心理烦扰长期被挡在门外",
+    "测出来工厂最吵，政策随之错误地把矛头对准了工业，反而忽略了街上的汽车交通"
+   ],
+   "answer": 2,
+   "explanation": "测量是治理的前提——此前十年立法正是因「太吵」无法判定而失败；但没进指标的痛苦就等于没有语言申报。报告的结论其实是交通最吵而非工厂，这是它出乎意料的发现。",
+   "question_en": "In 1930 New York's Noise Abatement Commission used sound-level meters to put a number on city noise for the first time. What cost of quantification does the article identify?",
+   "options_en": [
+    "Measuring was so expensive that the commission folded in the Depression and noise control failed for good",
+    "Courts refused to accept meter readings, so noise laws kept being struck down for vague standards",
+    "Only nuisances describable in decibels entered law; low-frequency, intermittent and psychological annoyance stayed out",
+    "The measurements showed factories were loudest, so policy wrongly targeted industry and ignored traffic"
+   ],
+   "explanation_en": "Measurement made governance possible — a decade of laws had failed because \"too loud\" couldn't be adjudicated — but suffering left out of the metric had no language in which to be reported. The report actually found traffic, not factories, was loudest; that was its surprise."
+  },
+  {
+   "id": "7effd40d30",
+   "question": "1902 年 Gauhar Jaan 在加尔各答录唱片，必须把通常一两个小时的演唱压进约三分钟。文章用这件事说明什么？",
+   "options": [
+    "载体的物理上限会变成内容的美学规范，现场演法也被这些录音反向塑形",
+    "古典乐演唱的时长在 LP 唱片出现后，依然普遍保持在三分钟左右",
+    "早期录音忠实保存了印度古典乐的完整形态，使它得以原样流传后世",
+    "三分钟是唱片公司依据听众注意力研究、为了迎合大众市场而刻意选定的时长"
+   ],
+   "answer": 0,
+   "explanation": "十英寸 78 转约三分钟，是谁都没投票决定过的规格，却让学生照着被裁剪的版本学，反过来改了现场。LP 一出、完整录音立刻恢复，说明形态随约束松动而变，并非注意力研究的产物。",
+   "question_en": "Recording in Calcutta in 1902, Gauhar Jaan had to compress performances that usually ran an hour or two into about three minutes. What does the article use this to show?",
+   "options_en": [
+    "A medium's physical limit becomes an aesthetic norm, and the recordings reshaped live performance in turn",
+    "Classical performances generally stayed around three minutes long even after the LP arrived",
+    "Early recordings faithfully preserved the full form of Hindustani classical music for later generations",
+    "Three minutes was a length the record company chose deliberately after studying listeners' attention spans"
+   ],
+   "explanation_en": "The ten-inch 78's roughly three minutes was a format nobody voted for, yet students learned from the trimmed versions and live practice shifted accordingly. When the LP arrived, complete recordings returned at once — form follows the constraint, not an attention-span study."
+  }
+ ]
+}

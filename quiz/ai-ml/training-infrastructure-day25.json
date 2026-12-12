@@ -1,0 +1,69 @@
+{
+ "page": "/ai-ml/training-infrastructure-day25.html",
+ "title": "AI/ML 详解：训练基础设施 — Day 25",
+ "page_en": "/ai-ml/training-infrastructure-day25.en.html",
+ "title_en": "AI/ML Explained: Training Infrastructure — Day 25",
+ "src_hash": "8bb00ec1bda4",
+ "questions": [
+  {
+   "id": "79889f3013",
+   "question": "混合精度训练加 Adam 时，每个参数约占 16 字节显存。其中占大头的是哪部分，这对 ZeRO 意味着什么？",
+   "options": [
+    "梯度占了大头，所以 ZeRO-1 最先做的就是把梯度 reduce-scatter 到各自负责的卡上",
+    "fp16 参数和梯度共占约 12 字节，所以 ZeRO-1 最先切分的是参数本身",
+    "Adam 优化器状态（fp32 参数副本、动量、方差）共约 12 字节，所以 ZeRO-1 先切它",
+    "激活值占了绝大部分，所以 ZeRO 的第一步是做激活重计算来省显存"
+   ],
+   "answer": 2,
+   "explanation": "16 字节里 fp16 参数、梯度各 2 字节，其余 12 字节是 Adam 的 fp32 副本、动量和方差。ZeRO-1 先切这块最肥的、几乎不增加通信，性价比最高；切梯度是 ZeRO-2，切参数是 ZeRO-3。",
+   "question_en": "With mixed-precision training and Adam, each parameter takes about 16 bytes of GPU memory. Which part dominates, and what does that mean for ZeRO?",
+   "options_en": [
+    "Gradients dominate, so the first thing ZeRO-1 does is reduce-scatter them to the GPUs that own each shard",
+    "The fp16 parameters and gradients take about 12 bytes, so ZeRO-1 shards the parameters first",
+    "Adam's optimizer state — fp32 master weights, momentum, variance — is about 12 bytes, so ZeRO-1 shards it first",
+    "Activations take most of it, so ZeRO's first step is activation recomputation to save memory"
+   ],
+   "explanation_en": "Of the 16 bytes, fp16 weights and gradients take 2 each; the other 12 are Adam's fp32 copy, momentum and variance. ZeRO-1 shards that fattest part first with almost no extra communication — the best trade; sharding gradients is ZeRO-2, and parameters ZeRO-3."
+  },
+  {
+   "id": "0168c5b900",
+   "question": "你的模型在用 ZeRO-1 时已经能装进显存，但训练速度不理想。有人建议直接开 ZeRO-3「最省显存」。按文章，这样做对吗？",
+   "options": [
+    "不对：stage 越高每步都要 all-gather 参数，瓶颈在速度时 ZeRO-3 反而更慢",
+    "对：ZeRO 的 stage 只影响显存占用，不会改变每步的通信量",
+    "不对：ZeRO-3 只适用于张量并行，不能和数据并行组合使用",
+    "对：ZeRO-3 分片后每张卡计算量也随之减少，训练速度会跟着提升"
+   ],
+   "answer": 0,
+   "explanation": "规则是「用能装下的最低 stage」。ZeRO-3 在每层前向、反向都要 all-gather 参数，通信量暴涨；瓶颈本来是显存才值得，瓶颈在速度时只会拖慢。ZeRO 本身就运行在数据并行的编程模型下。",
+   "question_en": "Your model already fits in memory with ZeRO-1, but training is slow. Someone suggests switching to ZeRO-3 because it \"saves the most memory\". According to the article, is that right?",
+   "options_en": [
+    "No: higher stages all-gather parameters every step, so when speed is the bottleneck ZeRO-3 is slower",
+    "Yes: the ZeRO stage only affects memory use and doesn't change per-step communication",
+    "No: ZeRO-3 works only with tensor parallelism and can't be combined with data parallelism",
+    "Yes: sharding with ZeRO-3 also cuts each GPU's compute, so training speeds up"
+   ],
+   "explanation_en": "The rule is to use the lowest stage that fits. ZeRO-3 all-gathers parameters in every layer's forward and backward pass, so communication balloons; that's worth it only when memory is the bottleneck. ZeRO itself runs inside the data-parallel programming model."
+  },
+  {
+   "id": "191e01a48c",
+   "question": "为什么张量并行几乎只在一台机器的 8 张卡内做，而数据并行可以跨集群扩展？",
+   "options": [
+    "跨机做张量并行会破坏 GeLU 的逐元素特性，导致计算结果出错",
+    "张量并行要求所有卡共享同一块物理显存，而这只有在同一台机器之内才能做到",
+    "张量并行每层都要 all-reduce 且与计算紧耦合，必须放在 NVLink 这种最高带宽的层级",
+    "张量并行只在每个训练步结束后同步一次，跨机反而会浪费掉带宽"
+   ],
+   "answer": 2,
+   "explanation": "3D 并行的放置原则是通信越重放在带宽越高的层级：张量并行每层同步、跨节点走 InfiniBand 会慢约一个量级；数据并行每步只同步一次梯度，还能和反向重叠，所以能扛低带宽。",
+   "question_en": "Why is tensor parallelism almost always confined to the 8 GPUs inside one machine, while data parallelism can scale across clusters?",
+   "options_en": [
+    "Running tensor parallelism across machines breaks GeLU's element-wise property and corrupts the results",
+    "Tensor parallelism requires all GPUs to share one physical memory, which only works within a single machine",
+    "Tensor parallelism all-reduces in every layer, tightly coupled to compute, so it needs the highest-bandwidth tier like NVLink",
+    "Tensor parallelism syncs only once at the end of each step, so going cross-machine would waste bandwidth"
+   ],
+   "explanation_en": "The 3D-parallel placement rule is: the heavier the communication, the higher the bandwidth tier. Tensor parallelism syncs every layer and slows by an order of magnitude over InfiniBand; data parallelism syncs gradients once per step and can overlap with the backward pass, so it tolerates lower bandwidth."
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "page": "/chapter-deepread/sdi1-ch02-back-of-envelope-estimation-book54.html",
+ "title": "System Design Interview 卷一 第 2 章 · 粗略估算 — 专业书籍精读 Book 54",
+ "page_en": "/chapter-deepread/sdi1-ch02-back-of-envelope-estimation-book54.en.html",
+ "title_en": "System Design Interview Vol 1 · Ch 2 · Back-of-the-Envelope Estimation — Book Deep Read 54",
+ "src_hash": "f348ad6abe58",
+ "questions": [
+  {
+   "id": "a10fe9a59e",
+   "question": "按《System Design Interview》第 2 章，一次粗略估算真正的产出是什么？",
+   "options": [
+    "一串明说出来、能被别人当场推翻和复算的假设",
+    "精确到个位的 QPS 与存储数字，越准越有说服力",
+    "按理论值算出的机器台数与最终的采购清单",
+    "一份能证明系统扛得住峰值流量的容量保证"
+   ],
+   "answer": 0,
+   "explanation": "估算的价值在于把开放问题压成量级，并让讨论从「你猜我猜」变成「改这条假设再算一遍」。它求的是量级不是精度，也永远回答不了「能不能扛住」——那得靠压测。",
+   "question_en": "According to chapter 2 of System Design Interview, what is the real output of a back-of-the-envelope estimate?",
+   "options_en": [
+    "A chain of stated assumptions that others can challenge and recompute on the spot",
+    "Exact QPS and storage figures, which persuade better the more precise they are",
+    "A machine count from theoretical figures and a final purchase list",
+    "A capacity guarantee proving the system will survive peak traffic"
+   ],
+   "explanation_en": "Its value is compressing an open question to an order of magnitude and turning \"my guess versus yours\" into \"change this assumption and redo it\". It aims for magnitude, not precision, and can never tell you whether the system will hold up — that takes load testing."
+  },
+  {
+   "id": "71f1e6c9b4",
+   "question": "原书估算峰值 QPS 时取「平均值 × 2」。文章认为这一步该怎么处理？",
+   "options": [
+    "沿用 2 倍即可，它是行业经验值，对大多数业务都够准",
+    "统一改用更保守的 25 倍，这样就永远不会低估峰值",
+    "峰值根本无法预估，容量直接按平均值的 10 倍来配",
+    "把峰值倍数列为明确的假设，并按自家业务的历史曲线定"
+   ],
+   "answer": 3,
+   "explanation": "Twitter 2013 年的记录峰值约为稳态的 25 倍，说明倍数由业务形态决定。正确做法不是换一个更大的常数，而是写明依据——有依据的 6 倍比没依据的 2 倍或 25 倍都可靠。",
+   "question_en": "The book estimates peak QPS as \"average × 2\". How does the article say this step should be handled?",
+   "options_en": [
+    "Keep 2×; it's an industry rule of thumb that's accurate enough for most services",
+    "Switch to a more conservative 25× everywhere so the peak is never underestimated",
+    "Peaks can't be predicted, so simply provision at ten times the average",
+    "State the peak multiplier as an explicit assumption, grounded in your own traffic history"
+   ],
+   "explanation_en": "Twitter's 2013 record peak was about 25 times its steady state, showing the multiplier depends on the business. The fix isn't a bigger constant but a stated basis — a justified 6× beats an unjustified 2× or 25×."
+  },
+  {
+   "id": "ec60266a62",
+   "question": "把可用性目标从 99.9% 提到 99.99%，工程上意味着什么？",
+   "options": [
+    "这只是对外承诺口径的差别，工程上几乎不需要任何额外投入",
+    "每月多出的停机余量足够做一次人工重启，所以主要靠加强值班与人工响应即可",
+    "每月只允许约 4 分钟停机，来不及人工介入，必须依赖自动故障转移",
+    "每年只多允许几秒钟停机，只有电信和支付行业才需要考虑"
+   ],
+   "answer": 2,
+   "explanation": "99.9% 每月约 43.8 分钟，99.99% 只剩约 4.4 分钟，争取的这 39 分钟连一次人工重启都来不及，只能靠冗余、健康检查和演练支撑的自动故障转移。所以多一个 9 的成本是指数级上升的。",
+   "question_en": "What does raising an availability target from 99.9% to 99.99% mean in engineering terms?",
+   "options_en": [
+    "It's only a difference in how the promise is worded, needing almost no extra engineering",
+    "The extra monthly allowance is enough for a manual restart, so stronger on-call coverage suffices",
+    "Only about four minutes of downtime a month, too little for human intervention, so automatic failover is required",
+    "It allows just a few extra seconds a year, which matters only to telecom and payments"
+   ],
+   "explanation_en": "99.9% allows about 43.8 minutes a month; 99.99% leaves about 4.4. Those 39 minutes are too short even for one manual restart, so you need automatic failover backed by redundancy, health checks and drills — which is why each extra nine costs exponentially more."
+  }
+ ]
+}

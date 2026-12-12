@@ -1,0 +1,69 @@
+{
+ "page": "/deep-reading/analects-read32.html",
+ "title": "《论语》",
+ "page_en": "/deep-reading/analects-read32.en.html",
+ "title_en": "The Analects",
+ "src_hash": "96de974b42df",
+ "questions": [
+  {
+   "id": "e2a867fbdf",
+   "question": "孔子的「己所不欲，勿施于人」是否定式的黄金律。与「自己想要什么，就给别人什么」的正面版本相比，它的分寸好在哪里？",
+   "options": [
+    "要求人主动付出更多，因而在道德境界上比正面版本更高一层",
+    "只适用于亲人之间，避免对陌生人做出过度的干涉",
+    "只立一条不去伤害的底线，给和自己想要不同的人留出空间",
+    "以神授诫命为依据，因此比正面版本更有约束力"
+   ],
+   "answer": 2,
+   "explanation": "正面版本预设别人和你想要的一样，一旦不同，好心就成了冒犯；否定式只叫人「先别伤害」，立的是底线并保留差异。它恰恰不需要任何宗教前提，任何人当场就能用。",
+   "question_en": "Confucius's \"Do not impose on others what you would not want for yourself\" is the Golden Rule in negative form. Compared with the positive version (\"give others what you would want\"), what does the negative form get right?",
+   "options_en": [
+    "It demands more active giving, so it stands on a higher moral plane than the positive form",
+    "It applies only within the family, which keeps people from meddling in strangers' lives",
+    "It sets only a floor of not doing harm, leaving room for people who want different things",
+    "It rests on a divinely given commandment, which makes it more binding than the positive form"
+   ],
+   "explanation_en": "The positive version assumes others want what you want; when they don't, kindness turns into imposition. The negative form only says \"first, do no harm\", drawing a floor while respecting difference. It needs no religious premise at all — anyone can apply it on the spot."
+  },
+  {
+   "id": "b3189854b3",
+   "question": "季氏在家庙里用了只有天子才能用的「八佾之舞」，孔子怒言「是可忍也，孰不可忍也」。按《论语》对礼的理解，他真正愤怒的是什么？",
+   "options": [
+    "季氏为排场动用国库，铺张浪费加重了百姓的负担",
+    "礼背后的敬与名分被架空，礼沦为炫耀权势的道具",
+    "舞队的行列与人数出了差错，违背了周礼的精确规定",
+    "季氏用了外来的乐舞，背离了鲁国自身的礼乐传统"
+   ],
+   "answer": 1,
+   "explanation": "孔子气的不是舞跳错了，而是礼失去了里子——「人而不仁，如礼何」，没有仁与敬的礼只是空架子。把它理解为对形式细节的较真，正好是文章批评的「礼 = 繁琐形式主义」的误读。",
+   "question_en": "When the Ji family staged the eight-rows dance reserved for the Son of Heaven, Confucius said, \"If this can be tolerated, what cannot?\" On the Analects' view of ritual, what was he actually angry about?",
+   "options_en": [
+    "The Ji family drained the treasury for show, and the extravagance burdened the people",
+    "The reverence and rank behind the rite had been hollowed out, turning ritual into a display of power",
+    "The dancers' rows and numbers were wrong, breaking the precise rules of Zhou ritual",
+    "The Ji family used foreign music and dance, abandoning Lu's own ritual tradition"
+   ],
+   "explanation_en": "His complaint was not that the dance was performed incorrectly but that ritual had lost its substance — \"a man without ren, what has he to do with ritual?\" Reading it as fussiness about form is exactly the misreading (ritual as empty formalism) the article rejects."
+  },
+  {
+   "id": "e96b5948f2",
+   "question": "「君子」一词在孔子手里发生了什么关键变化？",
+   "options": [
+    "从指乐于经商的富人，变成专指淡泊名利的山林隐士",
+    "从指出身高贵的血统概念，变成指修成德行的人格概念",
+    "从泛指天下所有读书人，收窄为专指追随孔子的门下弟子",
+    "从泛指修德之人，收窄为专指在朝为官、握有权柄的人"
+   ],
+   "answer": 1,
+   "explanation": "「君子」本义是「君之子」，是出身概念；孔子把它换成德行概念，小人也从平民变成人格卑下者。这等于向所有人敞开成为「君子」的门，是「有教无类」的思想根子。",
+   "question_en": "What crucial shift did the word junzi (\"gentleman\") undergo in Confucius's hands?",
+   "options_en": [
+    "It went from denoting wealthy merchants to denoting hermits indifferent to fame",
+    "It went from denoting noble birth to denoting a person who has cultivated virtue",
+    "It narrowed from all educated men to the disciples who followed Confucius",
+    "It narrowed from any virtuous person to officials holding power at court"
+   ],
+   "explanation_en": "Junzi originally meant \"son of a ruler\", a matter of lineage; Confucius redefined it as a matter of character, and xiaoren shifted from \"commoner\" to \"petty person\". That opened the status to anyone willing to cultivate themselves — the root of his teaching without regard to class."
+  }
+ ]
+}

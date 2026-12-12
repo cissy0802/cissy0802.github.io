@@ -1,0 +1,69 @@
+{
+ "page": "/ai-ml/adversarial-robustness-day50.html",
+ "title": "AI/ML 详解：对抗样本与鲁棒性 — Day 50",
+ "page_en": "/ai-ml/adversarial-robustness-day50.en.html",
+ "title_en": "AI/ML Explained: Adversarial Examples & Robustness — Day 50",
+ "src_hash": "adb87c0fea09",
+ "questions": [
+  {
+   "id": "d6563ac544",
+   "question": "Goodfellow 的线性假说如何解释：每个像素只改动人眼看不见的 0.007，却能让图像分类器高置信度分错？",
+   "options": [
+    "网络高度非线性，输入端的微小扰动会被逐层地指数级放大，最后在输出端彻底压垮分类结果",
+    "网络训练不足、过拟合了训练集，只要训练得更久，这种脆弱性就会自然消失",
+    "这些扰动本质上是随机噪声，而神经网络对任何随机噪声都天生格外敏感",
+    "网络局部近似线性，沿权重符号的微小扰动在十几万维上累加，输出变化随维度线性增长"
+   ],
+   "answer": 3,
+   "explanation": "logit 的变化是 ε·‖w‖₁，权重绝对值之和随维度 n 线性增长，十几万个小量累起来足以越过决策边界。所以文章强调这是高维线性的结构性代价，不是训练不足；而扰动是精心定向的，不是随机噪声。",
+   "question_en": "How does Goodfellow's linear hypothesis explain why changing each pixel by an invisible 0.007 can make an image classifier confidently wrong?",
+   "options_en": [
+    "Networks are highly nonlinear, so a tiny input change gets amplified exponentially layer by layer",
+    "The network is undertrained and overfit; training it longer would make this fragility disappear",
+    "The perturbations are essentially random noise, and neural networks are inherently sensitive to any noise",
+    "Networks are locally near-linear, so tiny perturbations along the sign of the weights add up across ~150,000 dimensions, growing linearly with dimension"
+   ],
+   "explanation_en": "The logit shifts by ε·‖w‖₁, and the sum of absolute weights grows linearly with dimension n, so a hundred thousand tiny nudges add up to crossing the decision boundary. Hence the article's point: this is a structural cost of high-dimensional linearity, not undertraining — and the perturbation is carefully aimed, not random."
+  },
+  {
+   "id": "9ca6e791f0",
+   "question": "攻击者拿不到你的模型，只在自己训练的替身模型上造对抗样本，却常常也能骗过你的模型。按文章，这为什么能成立？",
+   "options": [
+    "对抗样本本质是随机噪声，任何模型都会被干扰",
+    "不同模型从同一份数据学到了相同的非鲁棒特征",
+    "攻击者可以通过公开接口直接读取你的模型梯度",
+    "不同模型普遍采用相同的网络结构，所以漏洞相通"
+   ],
+   "answer": 1,
+   "explanation": "Ilyas 2019 的解释是：对抗方向对应数据里真实存在但脆弱的统计规律，不同模型都会学到它们，所以攻击能跨实现迁移，黑盒攻击由此成立。迁移性恰恰发生在结构完全不同的模型之间。",
+   "question_en": "An attacker with no access to your model crafts adversarial examples on a substitute model of their own, and they often fool your model too. According to the article, why does this work?",
+   "options_en": [
+    "Adversarial examples are just random noise that disrupts any model",
+    "Different models learn the same non-robust features from the same data",
+    "Attackers can read your model's gradients directly through a public API",
+    "Different models usually share the same architecture, so they share flaws"
+   ],
+   "explanation_en": "Ilyas et al. (2019) explain that adversarial directions correspond to real but brittle statistical patterns in the data, which different models all pick up — so attacks transfer across implementations and black-box attacks become possible. Transfer happens even between models with entirely different architectures."
+  },
+  {
+   "id": "074f93be24",
+   "question": "一篇防御论文报告：模型在 FGSM 攻击下仍保持很高准确率。按文章的标准，应该怎么看这个结论？",
+   "options": [
+    "应改用随机噪声去测试，因为真实世界里遇到的扰动大多是随机的",
+    "还要用 PGD 等更强的攻击（多步、随机重启）检验，弱攻击测出的鲁棒可能是假鲁棒",
+    "只要把扰动预算 ε 再调小一点重测，就能确认模型是不是真的安全",
+    "可以认定模型已经足够鲁棒，因为 FGSM 本身就是 L∞ 约束下最优的一步攻击方法"
+   ],
+   "answer": 1,
+   "explanation": "PGD 是评估鲁棒性的事实标准，扛不住 PGD 的防御基本是假鲁棒；很多防御论文就是用弱攻击测、事后被强攻击推翻。ε 只是预算的定义，不是安全阀，调小它并不能证明安全。",
+   "question_en": "A defence paper reports that its model keeps high accuracy under FGSM attacks. By the article's standard, how should you read that result?",
+   "options_en": [
+    "It should be tested with random noise instead, because real-world perturbations are mostly random",
+    "It still needs testing against stronger attacks like PGD with many steps and restarts; robustness against a weak attack may be fake",
+    "Re-running the test with a slightly smaller ε would confirm whether the model is truly safe",
+    "The model can be considered robust, since FGSM is the optimal one-step attack under an L∞ budget"
+   ],
+   "explanation_en": "PGD is the de facto standard for evaluating robustness; a defence that fails against PGD is essentially false robustness, and many published defences were measured with weak attacks and later broken. ε merely defines the budget — it isn't a safety valve, and shrinking it proves nothing."
+  }
+ ]
+}

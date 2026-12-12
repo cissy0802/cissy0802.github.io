@@ -1,0 +1,69 @@
+{
+ "page": "/sociology-anthropology/seeing-like-a-state-day24.html",
+ "title": "社会学与人类学 Day 24：国家的视角",
+ "page_en": "/sociology-anthropology/seeing-like-a-state-day24.en.html",
+ "title_en": "Sociology & Anthropology Day 24: Seeing Like a State",
+ "src_hash": "6e4984246c9f",
+ "questions": [
+  {
+   "id": "8c7fc42e89",
+   "question": "18 世纪普鲁士与萨克森把森林改造成同树种、同树龄的人工林，约百年后第二茬减产两到三成。按《国家的视角》的分析，原因是什么？",
+   "options": [
+    "林务官当年的测量方法很不准确，导致对整片森林材积的预估从一开始就系统性地严重偏高",
+    "第一茬吃光了老林子攒下的土壤本钱，而这些东西不出木料，台账里根本没有它们的格子",
+    "云杉与赤松的生长周期过长，第二茬到统计时根本还没来得及长成",
+    "主要是工业酸沉降损害了单一树种的人工林，与改造森林本身关系不大"
+   ],
+   "answer": 1,
+   "explanation": "腐殖质、菌根、昆虫、倒木都没进台账，因为它们不出木料——台账不是漏记，是没有装它们的格子。文章特别提醒，1980 年代 Waldsterben 主要指酸沉降损害，和单一栽培是两回事，不能混讲。",
+   "question_en": "In the 18th century Prussia and Saxony replaced forests with single-species, same-age plantations; about a century later the second rotation yielded 20–30% less. According to Seeing Like a State, why?",
+   "options_en": [
+    "The foresters' measurements were inaccurate, so their timber estimates were systematically too high from the start",
+    "The first crop consumed soil capital the old forest had built up, which produced no timber and so had no column in the ledger",
+    "Spruce and pine grow so slowly that the second rotation simply hadn't matured when it was counted",
+    "Industrial acid deposition damaged the monocultures; it had little to do with remaking the forest"
+   ],
+   "explanation_en": "Humus, mycorrhizae, insects and fallen wood never entered the ledger because none of them yields timber — the ledger didn't omit them, it had no column for them. The article warns that Waldsterben in the 1980s referred mainly to acid deposition, a separate matter not to be conflated with this."
+  },
+  {
+   "id": "f745c54d2a",
+   "question": "工人不停工，只是把所有规章一条不落地照做，生产就垮了（热心罢工）。斯科特用这件事说明什么？",
+   "options": [
+    "工人在借规章消极怠工，管理者需要更严密的监督与考核手段",
+    "规章制度过于繁琐，必须大幅删减条文才能真正提高生产效率",
+    "只要规程写得足够细致周全，最终就能完全取代经验判断",
+    "写下来的规程从不自足，它一直靠大量没写下来的在地判断撑着"
+   ],
+   "answer": 3,
+   "explanation": "热心罢工直接证明规程背后跑着一大堆未成文的判断，斯科特称之为米提斯：在地、随情境、只能靠做来学。它一写成手册就掉一半，所以手册写得再细也替代不了它。",
+   "question_en": "Workers don't stop work; they simply follow every rule to the letter, and production collapses (a \"zeal strike\"). What does Scott use this to show?",
+   "options_en": [
+    "Workers are shirking behind the rulebook, so managers need tighter supervision and metrics",
+    "The rules are too cumbersome and must be heavily cut to make production efficient",
+    "If procedures were written in enough detail, they could fully replace experienced judgement",
+    "Written procedure is never self-sufficient; it always runs on a mass of unwritten, local judgement"
+   ],
+   "explanation_en": "The zeal strike shows directly that procedures depend on a mass of unwritten judgement, which Scott calls mētis: local, situational, learned only by doing. Half of it is lost when written into a manual, so no manual, however detailed, can replace it."
+  },
+  {
+   "id": "abd4c66bd4",
+   "question": "一个团队的进度看板开始用于打分后，卡片填得整整齐齐，真正棘手的事却挪去了私聊和临时文档。按文章的机制，该怎么理解？",
+   "options": [
+    "被用来考核的东西会朝难以计量的方向变形，工作被搬到了征收成本更高的地方",
+    "看板工具本身设计不佳，换一套功能更完善的工具就能解决",
+    "团队成员在偷懒应付考核，所以应增加必填字段、提高催促更新的频率并加强检查",
+    "团队缺乏共享的在地经验，需要写一份更详细的操作手册"
+   ],
+   "answer": 0,
+   "explanation": "这是 Zomia 那节的冷规律：东西一旦被用来征收或考核，被计量的一方就会动，而且往往动得更快。加字段、催更新只会加剧变形；文章建议把看板从考核用途里摘出来。",
+   "question_en": "Once a team's progress board starts being used for performance scoring, the cards look immaculate while the genuinely hard work moves to private chats and ad-hoc docs. By the article's mechanism, how should this be read?",
+   "options_en": [
+    "Whatever is used for assessment deforms towards what is hard to measure; the work moved where extraction costs more",
+    "The board tool is poorly designed; switching to a more capable tool would fix it",
+    "Team members are slacking, so add mandatory fields and chase updates more often",
+    "The team lacks shared local know-how and needs a more detailed operating manual"
+   ],
+   "explanation_en": "This is the cold rule from the Zomia section: once something is used for extraction or assessment, the measured party moves — often faster than the measurers. Adding fields and chasing updates only worsens the distortion; the article suggests taking the board out of the scoring role."
+  }
+ ]
+}

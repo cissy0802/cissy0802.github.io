@@ -1,0 +1,69 @@
+{
+ "page": "/thinker-arena/debate.html?d=interfere-or-let-be",
+ "title": "辩论：爱一个人，该介入他的人生多深？",
+ "page_en": "/thinker-arena/debate.en.html?d=interfere-or-let-be",
+ "title_en": "How far should love intervene in another's life?",
+ "src_hash": "852b1ba26012",
+ "questions": [
+  {
+   "id": "5ec313dbc4",
+   "question": "关于「爱一个人该介入他的人生多深」，这场辩论最终的共识是什么？",
+   "options": [
+    "该守的不是不干涉而是不接管：介入落在过程上，不落在后果上",
+    "家人后果从不独受，所以爱就意味着必要时替对方承担后果",
+    "只在对方明确请求时才帮，其余时候都保持礼貌的距离最好",
+    "该守的是不干涉：各人有各人的因果，对方没开口就不该出手"
+   ],
+   "answer": 0,
+   "explanation": "全场没人为「别管」辩护：给信息、陪伴、说一次真话、跌倒时接住都是过程；替他决定、替他还债、逼他走你的剧本是接管后果。「他没开口」也不能单独当作不出手的理由。",
+   "question_en": "On how far love should intervene in another person's life, what did the debate finally agree on?",
+   "options_en": [
+    "What to guard against is not interference but takeover: intervene in the process, not the consequences",
+    "Family never bears consequences alone, so love means shouldering them for the other when needed",
+    "Help only when explicitly asked, and otherwise keep a polite distance",
+    "What to guard is non-interference: each person has their own karma, so don't act unless asked"
+   ],
+   "explanation_en": "No one defended simply staying out. Giving information, keeping company, saying the hard truth once and catching someone who falls are process; deciding for them, paying their debts or forcing your script on them is taking over the consequences. \"They didn't ask\" is never enough on its own to justify standing back."
+  },
+  {
+   "id": "a1c9b13b16",
+   "question": "成年子女辞掉稳定工作去做你不看好的行业，和你不喜欢的人在一起，但不涉及安全风险。按这场辩论的共识，你该怎么做？",
+   "options": [
+    "这多半是看不惯而非危险：把担心说一次、提供信息与陪伴，决定权留给他",
+    "应当完全不提，任何表达担心的话都是对他人生选择的侵犯",
+    "应当持续劝说直到他回心转意，因为真正的爱就是永不放弃",
+    "应当坚决介入，因为家人之间的后果从来分不开，他的失败就是你的失败"
+   ],
+   "answer": 0,
+   "explanation": "婚恋、职业、生活方式属于只说一次的「绿色」区：判断介入正当性看的是决策能力还在不在，而不是结果合不合你意。把「我看不惯」当成「他有危险」，是家庭里最常见的一次偷换。",
+   "question_en": "Your adult child quits a stable job for a field you doubt and is with a partner you dislike, with no safety risk involved. Under the debate's consensus, what should you do?",
+   "options_en": [
+    "This is mostly disapproval, not danger: voice your worry once, offer information and company, and leave the decision to them",
+    "Say nothing at all, because any expression of worry intrudes on their life choices",
+    "Keep persuading until they change course, because real love never gives up",
+    "Intervene firmly, since family consequences can never be separated and their failure is yours"
+   ],
+   "explanation_en": "Relationships, careers and lifestyles fall in the \"green\" zone where you speak once. Whether intervening is legitimate depends on whether their capacity to decide is intact, not on whether the outcome suits you. Mistaking \"I disapprove\" for \"they're in danger\" is the most common sleight of hand in families."
+  },
+  {
+   "id": "845193b90c",
+   "question": "家人重度酒精成瘾，有过酒后开车。按这场辩论的共识，此时该怎么做？",
+   "options": [
+    "应替他偿还酒债、向雇主圆谎，免得他的处境进一步恶化而失去工作",
+    "已触及安全与不可逆的硬线，应先挡下不可逆的一步（如收走车钥匙），决定权日后归还",
+    "应耐心等待他主动开口求助，否则贸然介入会伤害他的自尊与自主",
+    "仍应尊重他的选择，他是有完全行为能力的成年人，酒后驾车的一切后果理应由他自己承受"
+   ],
+   "answer": 1,
+   "explanation": "安全、失能、不可逆三条线到了就动手，不必等同意；门槛不是为了夺权，而是把决定权保存到他能重新使用的那天。替他还账、圆谎是 enabling，剪断了大脑唯一能用来学习的反馈线。",
+   "question_en": "A family member has a severe alcohol addiction and has driven drunk. Under the debate's consensus, what should you do?",
+   "options_en": [
+    "Pay off their drinking debts and cover for them with their employer so their situation doesn't worsen",
+    "The safety and irreversibility lines are crossed: block the irreversible step first, such as taking the car keys, and return the decision later",
+    "Wait patiently for them to ask for help, since stepping in uninvited would hurt their dignity and autonomy",
+    "Still respect their choice; they're a fully competent adult, and the consequences of drunk driving are theirs to bear"
+   ],
+   "explanation_en": "Once safety, incapacity or irreversibility is at stake, act without waiting for consent; the threshold isn't about seizing power but about preserving their decision-making until they can use it again. Paying debts and covering for them is enabling — it cuts the one feedback line the brain can learn from."
+  }
+ ]
+}

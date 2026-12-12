@@ -1,0 +1,69 @@
+{
+ "page": "/chapter-deepread/fosa-ch16-orchestration-driven-soa-book223.html",
+ "title": "FoSA 第 16 章 · 编排驱动的 SOA：复用至上，怎么换来了耦合至上 — 专业书籍精读 Book 223",
+ "page_en": "/chapter-deepread/fosa-ch16-orchestration-driven-soa-book223.en.html",
+ "title_en": "FoSA Chapter 16 · Orchestration-Driven SOA: How Reuse-Above-All Became Coupling-Above-All — Book Deep Read 223",
+ "src_hash": "79589c101f4e",
+ "questions": [
+  {
+   "id": "e7a4159009",
+   "question": "一家保险公司把各事业部的「客户」抽成一个全公司共享的 Customer 企业服务。按 FoSA 第 16 章，后来出了什么问题？",
+   "options": [
+    "全公司的调用量压垮了它的性能，最终只能拆成多份只读副本",
+    "驾照字段本该放进车辆服务里，问题只在于这次数据建模把它放错了位置",
+    "它没有专门团队负责维护，所以长年积累了大量无人认领的技术债",
+    "它变成所有部门需求的并集，改任何一处都要全体调用方一起测试上线"
+   ],
+   "answer": 3,
+   "explanation": "车险的驾照、寿险的体检都只能塞进同一个服务，它对谁都太复杂，任何改动牵动所有部门。本章的核心教训正在这里：领域层面的复用，另一面就是耦合，而不是某个字段放错地方。",
+   "question_en": "An insurer merged every division's notion of \"customer\" into one shared Customer enterprise service. According to FoSA chapter 16, what went wrong?",
+   "options_en": [
+    "Company-wide traffic overwhelmed it, and it eventually had to be split into read-only replicas",
+    "The licence field belonged in a vehicle service; the problem was just a modelling mistake",
+    "No dedicated team owned it, so it piled up technical debt nobody would claim",
+    "It became the union of every division's needs, so any change required all callers to test and release together"
+   ],
+   "explanation_en": "Auto's driver licences and life insurance's medical data all had to go into the same service, making it too complex for everyone and coupling every change to every division. That is the chapter's central lesson — domain-level reuse is coupling by another name — not a misplaced field."
+  },
+  {
+   "id": "e53a1d8a3a",
+   "question": "FoSA 认为编排驱动的 SOA 当年是理性选择、今天却不合理。它给出的根本理由是什么？",
+   "options": [
+    "ESB 技术本身有缺陷，今天的消息队列已经在功能上全面取代了它",
+    "当年企业规模小、复用收益大；如今企业更大，复用的收益也就消失了",
+    "当年的架构师普遍缺乏分布式经验，而今天的工程师对系统设计理解得要深得多",
+    "约束变了：当年最贵的是许可与机器，如今最贵的是协调与变更的人力时间"
+   ],
+   "answer": 3,
+   "explanation": "90 年代末许可按机器收费、硬件昂贵，最大化复用合情合理；云和开源让资源变便宜，最贵的变成人的协调成本，于是优化方向翻转为最小化耦合。书明确反对「当年的架构师笨」这种以今非古。",
+   "question_en": "FoSA treats orchestration-driven SOA as a rational choice in its day but a poor one now. What is the fundamental reason it gives?",
+   "options_en": [
+    "ESB technology was inherently flawed, and modern message queues have fully replaced its functions",
+    "Companies were small then, so reuse paid off; today they are larger and the benefit of reuse is gone",
+    "Architects then lacked distributed-systems experience; engineers today understand design far better",
+    "The constraints changed: licences and machines were the costly thing then; coordination and change are now"
+   ],
+   "explanation_en": "In the late 1990s licences were priced per machine and hardware was expensive, so maximising reuse made sense; cloud and open source made resources cheap and human coordination the scarce thing, flipping the goal to minimising coupling. The book explicitly rejects the idea that those architects were simply foolish."
+  },
+  {
+   "id": "f485e20d30",
+   "question": "从 SOA 的失败里得出「复用就是坏事」并不准确。按本章的区分，下面哪种复用至今仍被认为是好主意？",
+   "options": [
+    "「客户」「订单」这类领域概念的全公司共享服务",
+    "日志、监控、认证这类基础设施层面的共享",
+    "把各部门通用的业务规则集中写进服务总线",
+    "由一个中心引擎统一编排所有跨服务的调用"
+   ],
+   "answer": 1,
+   "explanation": "出问题的是领域层面的共享，因为领域概念在不同上下文里本来就不一样；基础设施关切在各处含义一致，复用至今是好主意。把业务规则塞进总线、让中心引擎编排一切，正是本章批评的做法。",
+   "question_en": "\"Reuse is bad\" is the wrong lesson to draw from SOA. By the chapter's distinction, which kind of reuse is still considered a good idea?",
+   "options_en": [
+    "Company-wide shared services for domain concepts like Customer or Order",
+    "Sharing infrastructure concerns such as logging, monitoring and authentication",
+    "Centralising common business rules for every division inside the service bus",
+    "Having one central engine orchestrate every call between services"
+   ],
+   "explanation_en": "The trouble lies in sharing at the domain level, because domain concepts genuinely differ across contexts; infrastructure concerns mean the same thing everywhere, so reusing them remains sound. Putting business rules in the bus and routing everything through a central orchestrator are exactly what the chapter criticises."
+  }
+ ]
+}

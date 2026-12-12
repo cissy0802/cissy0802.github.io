@@ -1,0 +1,49 @@
+{
+ "page": "/history/finance-day14.html",
+ "title": "历史：金融体系变革 — Day 14",
+ "page_en": "/history/finance-day14.en.html",
+ "title_en": "History: The Transformation of Finance — Day 14",
+ "src_hash": "7a729c3763a7",
+ "questions": [
+  {
+   "id": "d6508785a0",
+   "question": "通俗说法常把希特勒上台归因于 1923 年魏玛恶性通胀。Adam Tooze 的修正观点是什么？",
+   "options": [
+    "地租马克改革过于激进，随之而来的通缩让纳粹在 1924 年上台",
+    "凡尔赛条约的赔款本身，而非任何货币政策，才是唯一原因",
+    "真正把他送上台的是 1929 年后紧缩通缩造成的大失业",
+    "恶性通胀洗劫了中产，使纳粹当年就借危机夺取了政权"
+   ],
+   "answer": 2,
+   "explanation": "Tooze 指出把希特勒送上台的是 1929 年后的通缩与大失业，而非 1923 年的通胀；两场灾难方向相反。文章由此得出：摧毁社会的不是某个方向的极端，而是当局对稳定的失守。",
+   "question_en": "Popular accounts often blame Hitler's rise on the 1923 Weimar hyperinflation. What is Adam Tooze's correction?",
+   "options_en": [
+    "The Rentenmark reform was too abrupt, and the deflation it caused put the Nazis in office in 1924",
+    "Reparations under Versailles, not any monetary policy, were the sole cause",
+    "What actually brought him to power was mass unemployment from deflationary austerity after 1929",
+    "Hyperinflation wiped out the middle class, letting the Nazis seize power that same year"
+   ],
+   "explanation_en": "Tooze argues it was post-1929 deflation and mass unemployment, not the 1923 inflation, that carried Hitler to power — two disasters running in opposite directions. The article's lesson: what wrecks a society is not one particular extreme but the authorities losing their grip on stability."
+  },
+  {
+   "id": "37710b14ef",
+   "question": "1997 年亚洲金融风暴中，泰国等国企业的处境为何如此脆弱？",
+   "options": [
+    "汇率长期自由浮动且波动剧烈，企业根本无法做长期规划",
+    "政府财政赤字过高，国家主权债务违约直接引发了恐慌",
+    "资本管制过于严格，外资想撤也撤不出去，整个金融体系的流动性因此枯竭",
+    "本币钉住美元，企业大举借入美元债务，一旦汇率守不住债务就成倍放大"
+   ],
+   "answer": 3,
+   "explanation": "钉住汇率让企业敢借低息美元，本币一贬，美元债务瞬间翻倍——借别人的钱、用固定的价、赌未来的稳定叠在一起。资本管制恰恰相反：管制更严的中国大陆受创更轻。",
+   "question_en": "Why were firms in Thailand and its neighbours so fragile going into the 1997 Asian financial crisis?",
+   "options_en": [
+    "Exchange rates had floated freely and wildly for years, making long-term planning impossible",
+    "Government deficits were so large that a sovereign default triggered the panic",
+    "Capital controls were so strict that foreign money couldn't leave, draining the financial system of liquidity",
+    "Currencies were pegged to the dollar and firms borrowed heavily in dollars, so a broken peg multiplied their debts"
+   ],
+   "explanation_en": "The peg encouraged cheap dollar borrowing; when the currency fell, dollar debts doubled overnight — borrowed money, a fixed price and a bet on stability stacked together. Capital controls point the other way: mainland China, with tighter controls, was hit far less."
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "page": "/investing/market-efficiency-day45.html",
+ "title": "投资经典：市场有效性辩论 — Day 45",
+ "page_en": "/investing/market-efficiency-day45.en.html",
+ "title_en": "Investing Classics: The Efficient-Market Debate — Day 45",
+ "src_hash": "09f03631c48a",
+ "questions": [
+  {
+   "id": "6bf5ea5cde",
+   "question": "一项研究发现某选股策略几十年来持续获得超额收益。按 Fama 提出的「联合假设问题」，这一发现最多能说明什么？",
+   "options": [
+    "只要样本期足够长，就能单独判定市场是否有效",
+    "市场在半强式层面已被证伪，主动管理值得付出管理费",
+    "无法区分是市场定价出错，还是所用的定价模型漏算了某种风险",
+    "这份超额收益只是对承担更高风险的补偿，所以市场依然完全有效"
+   ],
+   "answer": 2,
+   "explanation": "任何「市场无效」的检验都同时在检验你用的资产定价模型，异常收益可以归咎于任何一方，所以 EMH 几乎不可证伪。断定它就是风险补偿，和断定市场错了一样，都超出了证据。",
+   "question_en": "A study finds a stock-picking strategy has earned excess returns for decades. Under Fama's joint-hypothesis problem, what is the most this finding can show?",
+   "options_en": [
+    "With a long enough sample, market efficiency can be tested on its own",
+    "Semi-strong efficiency has been refuted, so active management earns its fees",
+    "You can't tell whether the market mispriced or the pricing model missed some risk",
+    "The returns are simply compensation for extra risk, so markets remain fully efficient"
+   ],
+   "explanation_en": "Every test of inefficiency is also a test of the asset-pricing model used, so an anomaly can be blamed on either — which makes the EMH nearly unfalsifiable. Declaring it a risk premium overreaches just as much as declaring the market wrong."
+  },
+  {
+   "id": "6548e2d0fb",
+   "question": "Grossman–Stiglitz 悖论指出信息搜集有成本。它对「市场有多有效」得出的结论是什么？",
+   "options": [
+    "信息成本只会让价格反应变慢，市场最终仍会达到完美有效",
+    "信息昂贵使市场长期处于严重无效状态，多数主动基金因此能战胜指数",
+    "完美有效不可能存在，市场必须留下恰好足够的无效来奖励研究者",
+    "只要参与的散户足够多，市场就能免费地达到完美有效"
+   ],
+   "answer": 2,
+   "explanation": "若价格已含一切信息，就没人愿意花钱研究；没人研究，价格又无从含信息。所以市场停在「恰好足够的无效」上。这为主动管理留了门缝，但并不意味着多数主动基金能赢——平均而言它们仍跑输。",
+   "question_en": "The Grossman–Stiglitz paradox notes that gathering information is costly. What does it conclude about how efficient markets can be?",
+   "options_en": [
+    "Information costs only slow prices down; markets still end up perfectly efficient",
+    "Costly information keeps markets badly inefficient, so most active funds can beat the index",
+    "Perfect efficiency is impossible; markets must keep just enough inefficiency to reward researchers",
+    "With enough retail investors taking part, markets reach perfect efficiency for free"
+   ],
+   "explanation_en": "If prices already contained all information, nobody would pay to research; with no research, prices couldn't contain information. So markets settle at \"just enough\" inefficiency. That leaves a crack for active management, but it doesn't mean most active funds win — on average they still lag."
+  },
+  {
+   "id": "ec9a1154f9",
+   "question": "McLean 与 Pontiff 发现，一个因子在学术论文发表后，超额收益平均衰减约 58%。文章把这一现象看作什么的旁证？",
+   "options": [
+    "因子本质上是风险补偿，相关风险随时间下降之后，溢价自然也随之变小",
+    "半强式有效：免费午餐一旦公开上桌，就会被套利和拥挤交易吃掉",
+    "投资者行为偏差在加剧，市场正变得越来越不理性",
+    "因子纯属数据挖掘的产物，原本就不存在任何真实溢价"
+   ],
+   "answer": 1,
+   "explanation": "衰减发生在「发表之后」，说明是公开信息被定价、被套利抹平，正是半强式有效的表现。如果因子纯属数据挖掘，发表后应接近归零而非平均剩下四成多。",
+   "question_en": "McLean and Pontiff found that a factor's excess return falls by about 58% on average after the academic paper is published. What does the article take this as evidence of?",
+   "options_en": [
+    "Factors are risk premia that shrink naturally as the underlying risk declines",
+    "Semi-strong efficiency: once a free lunch is public, arbitrage and crowding eat it",
+    "Investor biases are worsening and markets are becoming less rational",
+    "Factors are pure data mining and never carried any real premium"
+   ],
+   "explanation_en": "The decay happens after publication — public information gets priced and arbitraged away, which is semi-strong efficiency at work. If factors were pure data mining, they would drop to near zero after publication rather than keep roughly 40% of the premium."
+  }
+ ]
+}

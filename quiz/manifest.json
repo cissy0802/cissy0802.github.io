@@ -4752,6 +4752,138 @@
     "bcba2181a6",
     "273109f051"
    ]
+  },
+  "/deep-reading/analects-read32.html": {
+   "t": "《论语》",
+   "f": "deep-reading/analects-read32.json",
+   "q": [
+    "e2a867fbdf",
+    "b3189854b3",
+    "e96b5948f2"
+   ]
+  },
+  "/investing/market-efficiency-day45.html": {
+   "t": "投资经典：市场有效性辩论 — Day 45",
+   "f": "investing/market-efficiency-day45.json",
+   "q": [
+    "6bf5ea5cde",
+    "6548e2d0fb",
+    "ec9a1154f9"
+   ]
+  },
+  "/history/finance-day14.html": {
+   "t": "历史：金融体系变革 — Day 14",
+   "f": "history/finance-day14.json",
+   "q": [
+    "d6508785a0",
+    "37710b14ef"
+   ]
+  },
+  "/chapter-deepread/fosa-ch16-orchestration-driven-soa-book223.html": {
+   "t": "FoSA 第 16 章 · 编排驱动的 SOA：复用至上，怎么换来了耦合至上 — 专业书籍精读 Book 223",
+   "f": "chapter-deepread/fosa-ch16-orchestration-driven-soa-book223.json",
+   "q": [
+    "e7a4159009",
+    "e53a1d8a3a",
+    "f485e20d30"
+   ]
+  },
+  "/history/sound-history-day44.html": {
+   "t": "历史：声音的历史 — Day 44",
+   "f": "history/sound-history-day44.json",
+   "q": [
+    "c9b9f99cce",
+    "9e00ed14b7",
+    "7effd40d30"
+   ]
+  },
+  "/ai-ml/adversarial-robustness-day50.html": {
+   "t": "AI/ML 详解：对抗样本与鲁棒性 — Day 50",
+   "f": "ai-ml/adversarial-robustness-day50.json",
+   "q": [
+    "d6563ac544",
+    "9ca6e791f0",
+    "074f93be24"
+   ]
+  },
+  "/linguistics/languages-are-disappearing-day26.html": {
+   "t": "语言正在消失 — 语言学 Day 26",
+   "f": "linguistics/languages-are-disappearing-day26.json",
+   "q": [
+    "b64f1dcc50",
+    "5f92656038",
+    "138ef8911e"
+   ]
+  },
+  "/meta-knowledge/climate-dynamics-day34.html": {
+   "t": "元知识详解：大气与气候动力学 — Day 34",
+   "f": "meta-knowledge/climate-dynamics-day34.json",
+   "q": [
+    "a196e006ff",
+    "e083befb33",
+    "138a141334"
+   ]
+  },
+  "/chapter-deepread/sdi1-ch02-back-of-envelope-estimation-book54.html": {
+   "t": "System Design Interview 卷一 第 2 章 · 粗略估算 — 专业书籍精读 Book 54",
+   "f": "chapter-deepread/sdi1-ch02-back-of-envelope-estimation-book54.json",
+   "q": [
+    "a10fe9a59e",
+    "71f1e6c9b4",
+    "ec60266a62"
+   ]
+  },
+  "/sociology-anthropology/seeing-like-a-state-day24.html": {
+   "t": "社会学与人类学 Day 24：国家的视角",
+   "f": "sociology-anthropology/seeing-like-a-state-day24.json",
+   "q": [
+    "8c7fc42e89",
+    "f745c54d2a",
+    "abd4c66bd4"
+   ]
+  },
+  "/family-craft/kitchen-science-day1.html": {
+   "t": "一起做：厨房里的科学",
+   "f": "family-craft/kitchen-science-day1.json",
+   "q": [
+    "99ef493cb7"
+   ]
+  },
+  "/ai-ml/training-infrastructure-day25.html": {
+   "t": "AI/ML 详解：训练基础设施 — Day 25",
+   "f": "ai-ml/training-infrastructure-day25.json",
+   "q": [
+    "79889f3013",
+    "0168c5b900",
+    "191e01a48c"
+   ]
+  },
+  "/world-religions/islam-day6.html": {
+   "t": "世界宗教 Day 6：伊斯兰教的诞生",
+   "f": "world-religions/islam-day6.json",
+   "q": [
+    "37b25b829b",
+    "b27b3a7413",
+    "ad6a8c8757"
+   ]
+  },
+  "/thinker-arena/debate.html?d=interfere-or-let-be": {
+   "t": "辩论：爱一个人，该介入他的人生多深？",
+   "f": "thinker-arena/debate-interfere-or-let-be.json",
+   "q": [
+    "5ec313dbc4",
+    "a1c9b13b16",
+    "845193b90c"
+   ]
+  },
+  "/chapter-deepread/contdelivery-ch04-testing-strategy-book16.html": {
+   "t": "持续交付 第 4 章 · 实施测试策略 — 专业书籍精读 Book 16",
+   "f": "chapter-deepread/contdelivery-ch04-testing-strategy-book16.json",
+   "q": [
+    "97a604565e",
+    "c4166ef9ef",
+    "2df35ac3aa"
+   ]
   }
  },
  "aliases": {

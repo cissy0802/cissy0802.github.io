@@ -1,0 +1,69 @@
+{
+ "page": "/linguistics/languages-are-disappearing-day26.html",
+ "title": "语言正在消失 — 语言学 Day 26",
+ "page_en": "/linguistics/languages-are-disappearing-day26.en.html",
+ "title_en": "Languages Are Disappearing — Linguistics Day 26",
+ "src_hash": "a7363d5b1422",
+ "questions": [
+  {
+   "id": "b64f1dcc50",
+   "question": "一门语言有五万名成年说话人但没有孩子在学，另一门只有五百人但孩子还在家里学。按文章，哪种判断更准确？",
+   "options": [
+    "前者更接近终点：说话人数是滞后指标，关键看代际传递",
+    "前者更安全：说话人越多，语言越能抵御主导语言的冲击",
+    "后者更危险：人数少于一千就意味着语言已经无法挽回",
+    "两者同样危险：只要没有官方地位，人数多少都无关紧要"
+   ],
+   "answer": 0,
+   "explanation": "Fishman 认为家庭与社区的日常代际传递是决定性的一级，它一失守其余都只是拖延；说话人曲线还能平着走四十年再一起掉下去。通行的「濒危」定义也正是按育龄一代是否传给孩子下的。",
+   "question_en": "One language has 50,000 adult speakers but no children learning it; another has 500 speakers whose children still learn it at home. According to the article, which judgement is right?",
+   "options_en": [
+    "The first is closer to the end: speaker counts lag, and transmission to children is what matters",
+    "The first is safer: more speakers make a language better able to withstand a dominant one",
+    "The second is in more danger: fewer than a thousand speakers means a language can't be saved",
+    "Both are equally at risk: without official status, the number of speakers is irrelevant"
+   ],
+   "explanation_en": "Fishman held that everyday intergenerational transmission in home and community is the decisive level — if it fails, everything else just buys time — and a speaker curve can stay flat for forty years and then fall all at once. The standard definition of \"endangered\" is likewise based on whether the child-bearing generation passes it on."
+  },
+  {
+   "id": "5f92656038",
+   "question": "2022 年一项覆盖 6511 门语言的研究发现，受教育年限越长的地方，语言濒危程度反而越高。文章怎么解释？",
+   "options": [
+    "学校通常只用一门主导语言授课，在孩子这一代抢走了一个关键使用场合",
+    "受教育者更倾向外出迁移，造成本地语言社区的人口持续流失",
+    "受教育者接触其他语言更多，而语言接触本身就会加速本族语言被主导语言替代",
+    "教育让人认为本族语言落后，于是受过教育的人主动选择放弃它"
+   ],
+   "answer": 0,
+   "explanation": "问题不在教育本身，而在授课语言——学校占走了孩子每天的一个关键场合。同一研究还发现与其他语言接触本身不是驱动因素，多语共存能稳定很久。证据强度是大样本相关，不是因果实验。",
+   "question_en": "A 2022 study of 6,511 languages found that more years of schooling went with greater language endangerment. How does the article explain this?",
+   "options_en": [
+    "Schools usually teach in one dominant language, taking over a key setting in the children's generation",
+    "Educated people tend to migrate away, steadily draining the local speech community",
+    "Educated people meet more languages, and contact itself speeds the replacement of their own",
+    "Education teaches people their language is backward, so the educated choose to drop it"
+   ],
+   "explanation_en": "The issue isn't education as such but the language of instruction — school claims a key daily setting in children's lives. The same study found that contact with other languages is not itself a driver; multilingualism can be stable for a long time. The evidence is large-sample correlation, not a causal experiment."
+  },
+  {
+   "id": "138ef8911e",
+   "question": "毛利人的语言巢、夏威夷的 Pūnana Leo 等语言复兴项目取得了成效。按文章，成功的项目共同做对了什么？",
+   "options": [
+    "投入大量经费编写教材、增加课时、统一拼写",
+    "依靠完整的文献记录，让语言原样重新活过来",
+    "严格恢复语言的原貌，确保语法与过去一致",
+    "把语言塞回照看小孩这类每天必然发生的场合"
+   ],
+   "answer": 3,
+   "explanation": "成功的项目把语言放回一个每天躲不开的场合，通常就是照看学龄前孩子的那几个小时。钱只投在课时、教材和拼写规范上，够不到家里那一级；而复活出来的语言从不是原样，也不该以此为标准。",
+   "question_en": "Language revival efforts such as Māori language nests and Hawaiʻi's Pūnana Leo have worked. According to the article, what did the successful projects get right?",
+   "options_en": [
+    "They funded textbooks, added class hours and standardised the spelling",
+    "They relied on complete documentation to bring the language back intact",
+    "They restored the language exactly, keeping its grammar as it used to be",
+    "They put the language back into daily, unavoidable settings like childcare"
+   ],
+   "explanation_en": "Successful projects return the language to an occasion that happens every day without fail — usually the hours spent looking after preschoolers. Money spent only on class hours, textbooks and orthography never reaches the home level, and a revived language is never identical to the old one, nor should that be the test."
+  }
+ ]
+}

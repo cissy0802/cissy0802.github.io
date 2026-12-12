@@ -1,0 +1,69 @@
+{
+ "page": "/world-religions/islam-day6.html",
+ "title": "世界宗教 Day 6：伊斯兰教的诞生",
+ "page_en": "/world-religions/islam-day6.en.html",
+ "title_en": "World Religions Day 6: The Birth of Islam",
+ "src_hash": "ce01fe213e3b",
+ "questions": [
+  {
+   "id": "37b25b829b",
+   "question": "在穆斯林的自我理解中，伊斯兰教与此前的一神信仰是什么关系？",
+   "options": [
+    "是基督教的一个支派，承认耶稣为神之子与救赎者",
+    "不是新宗教，而是对亚当以来同一一神讯息的最后校正与封印",
+    "是穆罕默德开创的全新信仰，与犹太教、基督教并无渊源",
+    "始于 622 年的希吉拉，此前的先知均不被它承认"
+   ],
+   "answer": 1,
+   "explanation": "穆斯林不认为伊斯兰始于穆罕默德：他是最后一位「封印的先知」，把被遗忘、篡改的旧讯息最后一次讲清。伊斯兰承认亚伯拉罕、摩西、耶稣等先知，并把犹太教徒、基督徒称为「有经者」。",
+   "question_en": "In Muslims' own understanding, how does Islam relate to the monotheisms that came before it?",
+   "options_en": [
+    "A branch of Christianity that accepts Jesus as Son of God and redeemer",
+    "Not a new religion but the final correction and seal of the one monotheist message since Adam",
+    "An entirely new faith founded by Muhammad, unrelated to Judaism or Christianity",
+    "A faith that began with the Hijra in 622 and rejects all earlier prophets"
+   ],
+   "explanation_en": "Muslims don't see Islam as starting with Muhammad: he is the last, \"seal\" of the prophets, restating for the final time a message that had been forgotten or altered. Islam honours Abraham, Moses and Jesus as prophets and calls Jews and Christians \"People of the Book\"."
+  },
+  {
+   "id": "b27b3a7413",
+   "question": "关于全球穆斯林人口的分布，下面哪种说法符合文章？",
+   "options": [
+    "重心在撒哈拉以南非洲，这一地区已占全球穆斯林的一半以上",
+    "重心在中东与北非，阿拉伯国家的穆斯林人口占到了全球穆斯林总数的绝大多数",
+    "重心在伊朗与中亚，其中穆斯林人数最多的国家是伊朗",
+    "重心在南亚与东南亚，阿拉伯世界只占约两成，人数最多的国家是印度尼西亚"
+   ],
+   "answer": 3,
+   "explanation": "印尼约 2.4 亿、巴基斯坦约 2.3 亿、印度约 2 亿、孟加拉国约 1.5 亿，而中东北非合计只占约两成。撒哈拉以南非洲是增长最快的区域之一，但并未占到一半。",
+   "question_en": "Which statement about the global distribution of Muslims matches the article?",
+   "options_en": [
+    "The centre of gravity is sub-Saharan Africa, which already holds over half of all Muslims",
+    "The centre of gravity is the Middle East and North Africa, where most of the world's Muslims live",
+    "The centre of gravity is Iran and Central Asia, and Iran has the largest Muslim population",
+    "The centre of gravity is South and Southeast Asia; Arabs are about a fifth, and Indonesia has the most Muslims"
+   ],
+   "explanation_en": "Indonesia has about 240 million Muslims, Pakistan about 230 million, India about 200 million and Bangladesh about 150 million, while the Middle East and North Africa together account for only around a fifth. Sub-Saharan Africa is among the fastest-growing regions but is nowhere near half."
+  },
+  {
+   "id": "ad6a8c8757",
+   "question": "伊斯兰教如何看待耶稣（尔萨）？",
+   "options": [
+    "尊为伟大先知、由童贞女所生，但不是神，也未被钉死复活来救赎世人",
+    "视为普通的道德导师，不承认他由童贞女所生或行过神迹",
+    "承认他的神性，但认为穆罕默德的地位要比他更高一些",
+    "不承认他的存在，认为他只是基督教后来虚构出来的人物"
+   ],
+   "answer": 0,
+   "explanation": "古兰经尊耶稣为伟大的先知、由童贞女所生、行神迹者；分歧只在他的神性和「被钉十字架救赎」。这源于认主独一：把任何存在与神并列（举伴）是最根本的错误，所以伊斯兰不接受三位一体。",
+   "question_en": "How does Islam regard Jesus (ʿĪsā)?",
+   "options_en": [
+    "As a great prophet born of a virgin, but not divine and not crucified and resurrected to redeem humanity",
+    "As an ordinary moral teacher, denying the virgin birth and his miracles",
+    "It accepts his divinity but ranks Muhammad somewhat above him",
+    "It denies he existed, treating him as a figure later invented by Christians"
+   ],
+   "explanation_en": "The Qur'an honours Jesus as a great prophet, virgin-born and a worker of miracles; the disagreement is only over his divinity and redemptive crucifixion. That follows from tawhid: associating anything with God (shirk) is the gravest error, so Islam rejects the Trinity."
+  }
+ ]
+}

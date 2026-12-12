@@ -1,0 +1,69 @@
+{
+ "page": "/chapter-deepread/contdelivery-ch04-testing-strategy-book16.html",
+ "title": "持续交付 第 4 章 · 实施测试策略 — 专业书籍精读 Book 16",
+ "page_en": "/chapter-deepread/contdelivery-ch04-testing-strategy-book16.en.html",
+ "title_en": "Continuous Delivery Ch 4 · Implementing a Testing Strategy — Books Deep-Read Book 16",
+ "src_hash": "1022e06c7750",
+ "questions": [
+  {
+   "id": "97a604565e",
+   "question": "《持续交付》第 4 章在机器与人之间划的那条最关键的分工线是什么？",
+   "options": [
+    "重复、答案只有对错的检查交给机器；靠好奇心去撞未知问题的留给人",
+    "所有测试最终都应该实现自动化，测试人员这个角色迟早会被机器完全取代掉",
+    "越重要的功能越要人工把关，越次要的功能才交给机器自动测试",
+    "面向业务的测试交给人来做，面向技术的测试则交给机器自动跑"
+   ],
+   "answer": 0,
+   "explanation": "能重复、二值的检查让机器每天跑几千遍；探索性、易用性这类找「你没想到的问题」的活留给人。业务/技术只是象限的一条轴——面向业务的验收测试同样必须自动化，不能按这条轴分人机。",
+   "question_en": "What is the key division of labour between machines and people drawn in chapter 4 of Continuous Delivery?",
+   "options_en": [
+    "Repeatable checks with yes-or-no answers go to machines; curiosity-driven hunting for the unforeseen stays with people",
+    "Every test should eventually be automated, and the tester's role will in time disappear",
+    "The more important the feature, the more it needs manual testing; only minor features get automated",
+    "Business-facing tests go to people, while technology-facing tests are run automatically by machines"
+   ],
+   "explanation_en": "Repeatable, binary checks are for machines to run thousands of times a day; exploratory and usability work — finding problems nobody thought of — stays with people. Business versus technology is just one axis of the quadrants: business-facing acceptance tests must be automated too, so that axis doesn't split human from machine."
+  },
+  {
+   "id": "c4166ef9ef",
+   "question": "一个团队的测试大部分是端到端测试，单元测试很少（「冰淇淋甜筒」）。按本章，这种形状最致命的问题是什么？",
+   "options": [
+    "端到端测试需要专人维护，团队负担不起这么多测试人员",
+    "端到端测试运行较慢，只是让每次流水线多花一些等待时间",
+    "单元测试太少，代码覆盖率因此无法达到 100% 的合规要求",
+    "片状失败叠加，整套测试很少全绿，红灯失去可信度，全队学会无视它"
+   ],
+   "answer": 3,
+   "explanation": "200 个端到端测试各有 0.5% 随机失败，全绿概率只剩约 37%，三次有两次红且多半不是真 bug。它的死法不是慢，而是红灯常态化后「红了就停线」的纪律当场作废。",
+   "question_en": "A team's tests are mostly end-to-end with very few unit tests (the \"ice-cream cone\"). According to the chapter, what is the deadliest problem with this shape?",
+   "options_en": [
+    "End-to-end tests need dedicated maintainers, and the team can't afford that many testers",
+    "End-to-end tests are slow, so each pipeline run just takes a bit longer to finish",
+    "With few unit tests, code coverage can't reach the 100% the rules require",
+    "Flaky failures compound, the suite is rarely green, red loses meaning and the team learns to ignore it"
+   ],
+   "explanation_en": "With 200 end-to-end tests each failing randomly 0.5% of the time, the whole suite passes only about 37% of runs — two in three go red, mostly not real bugs. The killer isn't slowness; once red is normal, the stop-the-line discipline is dead."
+  },
+  {
+   "id": "2df35ac3aa",
+   "question": "你接手一个几乎没有测试的遗留系统，下周要改其中一个模块。按本章，起步顺序应该是？",
+   "options": [
+    "直接整体重写，用带完整测试的新代码一次性替换掉旧系统",
+    "先自动化构建与部署，再给要改的那块写表征测试，然后才动手改",
+    "先给所有模块写端到端测试，把整个系统的行为全部锁定住",
+    "先暂停开发，把全局覆盖率补到 80% 以上，再开始改这个模块"
+   ],
+   "answer": 1,
+   "explanation": "Feathers 说没有测试的代码就是遗留代码。表征测试把现有行为原样记录下来，不管它对不对，让你改动时有网。测试跟着改动走、动到哪织到哪，全局覆盖率是陷阱，大爆炸式重写也被明确反对。",
+   "question_en": "You inherit a legacy system with almost no tests and must change one module next week. According to the chapter, what's the right order?",
+   "options_en": [
+    "Rewrite it wholesale, replacing the old system in one go with new, fully tested code",
+    "Automate build and deployment, write characterisation tests for the part you'll change, then change it",
+    "Write end-to-end tests for every module first to lock down the whole system's behaviour",
+    "Pause development and raise overall coverage above 80% before touching the module"
+   ],
+   "explanation_en": "Feathers defines legacy code as code without tests. Characterisation tests record existing behaviour as-is, right or wrong, so you have a safety net while changing it. Tests follow the change — net where you touch; global coverage is a trap, and big-bang rewrites are explicitly advised against."
+  }
+ ]
+}

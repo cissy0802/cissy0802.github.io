@@ -1,0 +1,29 @@
+{
+ "page": "/family-craft/kitchen-science-day1.html",
+ "title": "一起做：厨房里的科学",
+ "page_en": "/family-craft/kitchen-science-day1.en.html",
+ "title_en": "Doing Together: Kitchen Science",
+ "src_hash": "84c83f03c970",
+ "questions": [
+  {
+   "id": "99ef493cb7",
+   "question": "做「牛奶彩虹」时，棉签蘸洗洁精一碰，牛奶表面的颜色就四散奔跑。按文章的解释，为什么推荐用全脂牛奶？",
+   "options": [
+    "全脂牛奶更稠，能托住色素不下沉，与洗洁精发生的变化无关",
+    "洗洁精会和牛奶里的糖分起泡反应，脂肪越多，冒出的泡越多",
+    "颜色是被洗洁精破坏牛奶表面脂肪和蛋白那层「皮」时扯着跑的",
+    "全脂牛奶的颜色更白，只是让色素在视觉上显得更鲜艳一些"
+   ],
+   "answer": 2,
+   "explanation": "洗洁精破坏牛奶表面由脂肪和蛋白构成的一层「皮」，颜色随之被扯动，直到牛奶被「洗匀」才停；脂肪少，这层「皮」弱，效果就差。所以文章说脱脂奶效果不好。",
+   "question_en": "In the \"milk rainbow\" experiment, touching the milk with a detergent-dipped cotton swab sends the food colouring racing across the surface. Per the article, why use whole milk?",
+   "options_en": [
+    "Whole milk is thicker and keeps the colours from sinking, unrelated to the detergent",
+    "Detergent foams with the milk sugars, and more fat means more bubbles",
+    "The colours are dragged along as detergent breaks the surface \"skin\" of fat and protein",
+    "Whole milk is whiter, so it just makes the colours look more vivid"
+   ],
+   "explanation_en": "Detergent breaks the surface skin of fat and protein, pulling the colours around until the milk is evenly \"washed\"; with little fat the skin is weak and the effect is poor — which is why skim milk works badly."
+  }
+ ]
+}
