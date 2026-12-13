@@ -1,0 +1,69 @@
+{
+ "page": "/psychology/dreams-sleep-day45.html",
+ "title": "心理学 Day 45：梦与睡眠心理 — 大脑在你睡着时做什么",
+ "page_en": "/psychology/dreams-sleep-day45.en.html",
+ "title_en": "Psychology Day 45: Dreams & Sleep — What Your Brain Does While You Sleep",
+ "src_hash": "8aba983b562b",
+ "questions": [
+  {
+   "id": "a45dcf24c2",
+   "question": "想通过记梦境日记了解自己，最值得追踪的是什么？",
+   "options": [
+    "反复出现的情绪基调，它往往指向白天没处理完的事",
+    "梦里的人物，他们代表被压抑的欲望",
+    "反复出现的符号，比如掉牙、飞行，再查它们的固定含义",
+    "梦境剧情的荒诞程度，越荒诞说明潜意识的信息越多"
+   ],
+   "answer": 0,
+   "explanation": "没有可靠的「梦的字典」，流行解梦书靠的是巴纳姆效应；把每个梦都当成精确编码的隐藏信息，更像清醒大脑事后强加的叙事。更稳的做法是只找反复出现的情绪。「代表被压抑的欲望」是弗洛伊德的说法，因缺乏可证伪性，当代已不作科学讲。",
+   "question_en": "If you keep a dream journal to learn about yourself, what is most worth tracking?",
+   "options_en": [
+    "Recurring emotional tones, which often point to things left unresolved during the day",
+    "The people in the dreams, since they stand for your repressed true desires",
+    "Recurring symbols, like losing teeth or flying, looked up for their fixed meanings",
+    "How bizarre the plot is, since stranger dreams carry more unconscious information"
+   ],
+   "explanation_en": "There is no reliable dream dictionary; popular dream books run on the Barnum effect, and reading every dream as a precisely encoded message looks more like a story the waking brain imposes afterward. The sturdier approach is to look for emotions that keep coming back. \"Repressed desires\" is Freud's view, which is no longer treated as science because it can't be falsified."
+  },
+  {
+   "id": "ca564e4f0c",
+   "question": "一位朋友说：「我连续几个月每晚只睡五六个小时，早就习惯了，现在完全不觉得困。」研究对这种说法的结论是什么？",
+   "options": [
+    "主观困意会适应，客观损害并未消失，只是感觉不到",
+    "只要不觉得困，就说明他属于天生只需要短睡眠、不受影响的人",
+    "长期少睡会让大脑重新校准，几周后情绪与认知功能就会恢复正常",
+    "缺觉只影响体力和反应速度，对情绪调节和人际判断并没有影响"
+   ],
+   "answer": 0,
+   "explanation": "主观疲劳会适应，客观损害却不会，你只是感觉不到。缺觉时杏仁核对负面刺激反应更猛，前额叶的刹车连接变弱，连正面情绪也会变钝。天生短睡眠的基因携带者不到人口的 1%，「不觉得困」并不能说明自己就是。",
+   "question_en": "A friend says: \"I've slept five or six hours a night for months. I'm used to it and don't feel tired at all.\" What does the research say about this claim?",
+   "options_en": [
+    "Subjective sleepiness adapts, but the objective emotional and cognitive impairment persists; the person just can't feel it",
+    "Not feeling sleepy shows the person is a natural short sleeper who is unaffected",
+    "Long-term short sleep recalibrates the brain, and mood and cognition return to normal within weeks",
+    "Sleep loss affects only energy and reaction time, not emotion regulation or social judgment"
+   ],
+   "explanation_en": "Feeling tired adapts; the objective damage does not, you just stop noticing it. With too little sleep the amygdala overreacts to negative stimuli, the prefrontal brake weakens, and even positive emotions get blunted. Genetic short sleepers are under 1% of people, so not feeling sleepy proves nothing about being one."
+  },
+  {
+   "id": "09fe4a75db",
+   "question": "清醒梦研究中，Stephen LaBerge 是如何证明人在睡眠中可以拥有清醒自我意识的？",
+   "options": [
+    "醒后让受试者描述梦，越清晰越清醒",
+    "受试者一清醒就做约定眼动，记录仪在 REM 期捕捉到",
+    "通过脑电图发现受试者在梦中的脑电波与完全清醒时毫无差别",
+    "让受试者在梦中说出约定的暗号，由旁边的研究人员当场听到记录"
+   ],
+   "answer": 1,
+   "explanation": "REM 期肌肉麻痹、只有眼球能动，所以 LaBerge 约定一旦意识到在做梦就用特定眼动报告，记录仪果然在 REM 期捕捉到信号。这是在睡眠中实时向外发信号，而醒后回忆只是事后自述，无法排除记错或编造。说梦话的办法行不通，因为身体此时是麻痹的。",
+   "question_en": "How did Stephen LaBerge show that people can be consciously self-aware while asleep?",
+   "options_en": [
+    "Subjects described their dreams in detail after waking, with clearer accounts proving greater lucidity",
+    "Subjects made a pre-agreed eye-movement signal once they became lucid, and recordings caught it during REM sleep",
+    "EEG showed subjects' brain waves during dreams were identical to full wakefulness",
+    "Subjects spoke a code word in the dream, which researchers heard and logged on the spot"
+   ],
+   "explanation_en": "In REM sleep the body's muscles are paralyzed except the eyes, so LaBerge had subjects signal with a set eye-movement pattern as soon as they realized they were dreaming, and the recordings picked it up during REM. That is a real-time signal sent out from sleep, whereas recall after waking is a self-report that can't rule out misremembering. Speaking a code word wouldn't work because the body is paralyzed."
+  }
+ ]
+}

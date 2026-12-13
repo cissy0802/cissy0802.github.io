@@ -1,0 +1,69 @@
+{
+ "page": "/ai-ml/cnn-vision-day18.html",
+ "title": "AI/ML 详解：CNN 与视觉 — Day 18",
+ "page_en": "/ai-ml/cnn-vision-day18.en.html",
+ "title_en": "AI/ML Explained: CNN & Vision — Day 18",
+ "src_hash": "bcea89be06e3",
+ "questions": [
+  {
+   "id": "03401cde61",
+   "question": "一个 30 层的普通深度网络，训练集误差反而比 20 层的版本更高。按 ResNet 论文的诊断，这是什么问题？",
+   "options": [
+    "退化：多出的层难以学成恒等映射，连训练集都拟合不好",
+    "数据泄漏：训练集与测试集混在了一起",
+    "欠参数化：网络容量不够，需要继续增加宽度和层数才能解决",
+    "过拟合：模型参数太多，记住了训练集的噪声，导致泛化变差"
+   ],
+   "answer": 0,
+   "explanation": "过拟合是训练好、测试差；这里连训练误差都上升，叫退化。残差连接让层只学 F(x)=H(x)−x，最优是恒等时把 F 压到 0 即可。文章还特别指出，「残差是为了解决梯度消失」也不准确，梯度通畅只是副作用之一。",
+   "question_en": "A plain 30-layer network ends up with higher training error than its 20-layer counterpart. According to the ResNet paper's diagnosis, what is going on?",
+   "options_en": [
+    "Degradation: the optimizer struggles to make the extra nonlinear layers approximate an identity, so even the training set fits worse",
+    "Data leakage: training and test data got mixed, distorting the error curves",
+    "Under-parameterization: the network lacks capacity and needs more width and depth",
+    "Overfitting: too many parameters let the model memorize noise, hurting generalization"
+   ],
+   "explanation_en": "Overfitting means good training error and poor test error; here training error itself rises, which is degradation. Residual connections let layers learn F(x)=H(x)−x, so if identity is optimal the optimizer just drives F to zero. The piece also notes that \"residuals exist to fix vanishing gradients\" is imprecise: better gradient flow is a side benefit."
+  },
+  {
+   "id": "b6f598231f",
+   "question": "同一个 ViT 和同级 CNN，在中等规模数据集上 ViT 输给 CNN，在上亿张图预训练后 ViT 反超。最贴切的解释是什么？",
+   "options": [
+    "ViT 的参数更多，需要更多数据才能避免梯度消失，与先验无关",
+    "CNN 的卷积核是手工设计的滤镜，数据再多也无法继续学习改进",
+    "大数据集里图片分辨率更高，而 CNN 无法处理高分辨率的输入",
+    "CNN 的局部性先验在数据少时补信息，数据多时成上限"
+   ],
+   "answer": 3,
+   "explanation": "归纳偏置是双刃剑：数据少时，CNN 不必从头学「邻近像素相关」，省样本；数据多时，这个预设反而限制了对全局关系的建模，弱先验的 ViT 不受束缚而反超。「卷积核是手工设计的」正是文章点名的误区，权重都由反向传播学出。",
+   "question_en": "A ViT loses to a comparable CNN on a mid-sized dataset but overtakes it after pretraining on hundreds of millions of images. What best explains this?",
+   "options_en": [
+    "ViT has more parameters and needs more data to avoid vanishing gradients; priors have nothing to do with it",
+    "CNN kernels are hand-designed filters that cannot keep improving no matter how much data they see",
+    "Large datasets contain higher-resolution images that CNNs cannot process",
+    "The CNN's locality prior fills in for missing data when data is scarce, but becomes a ceiling when data is abundant"
+   ],
+   "explanation_en": "Inductive bias cuts both ways. With little data, a CNN doesn't have to learn from scratch that nearby pixels are related, so it is sample-efficient; with lots of data, that same assumption limits how well it models global relationships, and the weakly biased ViT pulls ahead. \"Hand-designed kernels\" is a misconception the piece calls out directly: the weights are learned by backpropagation."
+  },
+  {
+   "id": "b3c9969ee9",
+   "question": "用 CLIP 做分类时，想新增一个训练里从没单独标注过的类别，比如「咖啡拉花」，该怎么做？",
+   "options": [
+    "把类别名写进文本模板，与图像向量比相似度即可",
+    "在模型输出层加一个新神经元，冻结其余权重后单独训练",
+    "无法实现，CLIP 只能输出预训练时固定的那一千个类别",
+    "收集带标签的拉花图片，对图像编码器重新做一轮监督微调"
+   ],
+   "answer": 0,
+   "explanation": "CLIP 把分类转成了图文检索：候选类别写成文本、编码后和图像向量比相似度，最高者即预测，类别随时可加、无需重训。它强在匹配，但文章也提醒，它学的是图文统计关联，遇到数数、空间推理会翻车。",
+   "question_en": "You're using CLIP as a classifier and want to add a category it was never explicitly labeled with, such as \"latte art.\" What do you do?",
+   "options_en": [
+    "Put the category name into a \"a photo of a …\" prompt and compare its embedding with the image's",
+    "Add a new output neuron, freeze the other weights, and train just that neuron",
+    "You can't; CLIP can only output the thousand classes fixed during pretraining",
+    "Collect labeled latte-art images and run another round of supervised fine-tuning on the image encoder"
+   ],
+   "explanation_en": "CLIP turns classification into image–text retrieval: write the candidate classes as text, embed them, and pick the one most similar to the image embedding. New classes can be added any time without retraining. The piece also cautions that CLIP learns statistical image–text associations, so it fails at counting and spatial reasoning."
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "page": "/civics-geopolitics/regulation-markets-day19.html",
+ "title": "政治·法律·地缘：监管与市场",
+ "page_en": "/civics-geopolitics/regulation-markets-day19.en.html",
+ "title_en": "Civics · Law · Geopolitics: Regulation and Markets",
+ "src_hash": "b280a3e0de4d",
+ "questions": [
+  {
+   "id": "b489974bf4",
+   "question": "按监管俘获理论，监管机构为什么常常最终偏向被监管的行业？",
+   "options": [
+    "收益集中、成本分散，清廉官员也会被激励带偏",
+    "企业比政府更懂技术，所以监管者偏向企业通常更符合公众利益",
+    "法律明文要求监管机构必须优先保护本国行业的利益",
+    "监管官员普遍收受贿赂，只要换一批清廉的人就能纠正这种偏向"
+   ],
+   "answer": 0,
+   "explanation": "Stigler 指出的机制是激励不对称：一项监管的好处集中在少数企业，它们有动力有资源天天游说；成本摊到千万人头上，没人盯着抗衡。这是结构问题，不是道德问题，只换人不改结构，新人会被同一套激励重新俘获。",
+   "question_en": "According to the theory of regulatory capture, why do regulators so often end up favoring the industries they oversee?",
+   "options_en": [
+    "Benefits are concentrated in a few firms while costs are spread across a dispersed public, so incentives bend even honest officials",
+    "Firms understand the technology better, so siding with them usually serves the public interest",
+    "The law explicitly requires regulators to put domestic industry first",
+    "Regulators are routinely bribed, and replacing them with honest people would fix the bias"
+   ],
+   "explanation_en": "Stigler's mechanism is an asymmetry of incentives: a rule's benefits are concentrated in a few firms with the motive and money to lobby constantly, while its costs are spread so thinly across millions that nobody pushes back. It's a structural problem, not a moral one; swap the people without changing the structure and the same incentives capture the newcomers."
+  },
+  {
+   "id": "b8159eb1a7",
+   "question": "一家搜索巨头对用户完全免费，市场份额极高，同时掌握海量数据和对商家的议价权。为什么「消费者福利」标准难以处理这种情况？",
+   "options": [
+    "它主要靠价格衡量损害，价格为零时权力集中量不出来",
+    "它只适用于实体商品，法律上不能用于任何互联网企业",
+    "它规定市场份额超过一半的企业必须被拆分，对免费产品过于严苛",
+    "它只看企业规模大小，不考虑企业是否提升了效率"
+   ],
+   "answer": 0,
+   "explanation": "消费者福利标准把竞争的好处压缩成价格和产出，免费产品价格为零，这把尺子直接失灵，数据、创新、议价权和政治影响力的集中都量不出来。它恰恰不惩罚做大本身，「只看规模」更接近结构派的关切，这是把两套判准混淆了。",
+   "question_en": "A search giant is completely free to users, holds a dominant market share, and controls vast data and bargaining power over merchants. Why does the \"consumer welfare\" standard struggle with this case?",
+   "options_en": [
+    "It measures harm mainly through price and output, so when the price is zero, concentrated data and power don't register",
+    "It applies only to physical goods and legally cannot reach internet companies",
+    "It mandates breaking up any firm above half the market, which is too harsh for free products",
+    "It looks only at company size and ignores whether the firm improved efficiency"
+   ],
+   "explanation_en": "The consumer welfare standard boils competition down to price and output. With a free product the price is zero, the yardstick breaks, and concentration of data, innovation, bargaining power and political influence goes unmeasured. It specifically does not punish bigness as such; \"only looks at size\" is closer to the structuralist concern, so that option confuses the two standards."
+  },
+  {
+   "id": "819129cb73",
+   "question": "一套面向大型平台的复杂数据合规规则出台后，市场反而更集中于原有巨头。最可能的原因是什么？",
+   "options": [
+    "严格规则让消费者更信任巨头，于是主动放弃了小公司的产品",
+    "合规有固定成本，巨头能轻松消化，新创公司却可能被拖垮",
+    "巨头因违反规则被罚款后，把罚款转嫁给小公司承担",
+    "规则本身就是巨头起草的，监管机构对此毫不知情"
+   ],
+   "answer": 1,
+   "explanation": "合规成本大头是固定的：法务、工程、报告披露，大企业有团队消化，小公司可能被压垮，于是本想套住巨头的规则抬高了门槛、削弱了挑战者，在位者甚至可能乐见严监管。文章因此建议规则设计要考虑合规负担的分布，比如按规模分级。",
+   "question_en": "After complex data-compliance rules aimed at big platforms take effect, the market becomes even more concentrated among the incumbents. What is the most likely reason?",
+   "options_en": [
+    "Strict rules make consumers trust the giants more, so they abandon smaller firms' products",
+    "Compliance carries fixed costs that giants absorb easily but that can sink startups",
+    "Fined giants pass their penalties on to smaller firms",
+    "The giants wrote the rules themselves without regulators noticing"
+   ],
+   "explanation_en": "Much of the cost of compliance is fixed: legal teams, engineering, reporting. Large firms absorb it; small ones can be crushed. A rule meant to rein in the giants ends up raising barriers to entry and weakening challengers, and incumbents may even welcome tougher regulation. Hence the piece's advice to consider how the compliance burden is distributed, for example by tiering rules by size."
+  }
+ ]
+}

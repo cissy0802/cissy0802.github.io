@@ -1,0 +1,69 @@
+{
+ "page": "/health-longevity/breathing-training-plan.html",
+ "title": "呼吸训练计划 — 4 周 · 每天 8 分钟",
+ "page_en": "/health-longevity/breathing-training-plan.en.html",
+ "title_en": "Breathing Training Plan — 4 Weeks · 8 Minutes a Day",
+ "src_hash": "4fb79933afa1",
+ "questions": [
+  {
+   "id": "23453e19d1",
+   "question": "做呼吸练习时感到头晕、手脚发麻。这最可能说明什么？下次该怎么调整？",
+   "options": [
+    "吸得太深太快造成过度换气，应减小吸气、放慢并让呼气长于吸气",
+    "说明练习时间太短，身体还没适应，应把每次练习延长到半小时",
+    "说明血氧还不够高，应该更用力地深吸气来提高血氧饱和度",
+    "这是身体在排出毒素的正常反应，坚持练下去症状就会自然消失"
+   ],
+   "answer": 0,
+   "explanation": "头晕手麻是过度换气：吸得太多太快，血中二氧化碳被冲低、脑血管收缩。这也是文章劝人别说「深呼吸」的原因，有效的方向是慢和呼气长于吸气，而不是大。健康人静息血氧本来就在 97–99%，没有可提升空间；呼吸也不能「排毒」。",
+   "question_en": "You feel dizzy and tingly in your hands and feet during a breathing exercise. What does this most likely mean, and how should you adjust next time?",
+   "options_en": [
+    "You breathed in too deep and fast and overbreathed; take smaller breaths, slow down, and make the exhale longer than the inhale",
+    "The session was too short for your body to adapt, so extend it to half an hour",
+    "Your blood oxygen isn't high enough yet, so breathe in harder to raise saturation",
+    "It's the body flushing toxins, and it will fade if you keep practicing"
+   ],
+   "explanation_en": "Dizziness and tingling come from overbreathing: inhaling too much too fast lowers blood CO2 and constricts blood vessels in the brain. That's why the piece avoids the phrase \"deep breathing\"; the useful direction is slow, with exhales longer than inhales, not big. Healthy people already sit at 97–99% oxygen saturation at rest, so there's nothing to raise, and breathing doesn't \"detox.\""
+  },
+  {
+   "id": "aaadb28542",
+   "question": "每天 8 分钟的呼吸练习最后一段，是站起来、睁眼、在正常呼吸里做 3 次当周技术。为什么这一段被称为最关键的？",
+   "options": [
+    "闭眼躺着练容易睡着，站起来是为了让练习者保持清醒、不偷懒",
+    "这一段用来测量当天的练习成绩，以便逐周提高憋气时间等指标",
+    "价值在于需要时调得出来，只在垫子上会的，紧张时用不出",
+    "站立时肺活量更大，同样的技术站着做能吸入更多氧气、效果更强"
+   ],
+   "answer": 2,
+   "explanation": "「锚定」就是为了把躺着会的技术搬到会议室里：只在垫子上练的人，真到心跳加速时一样用不出来。所以四周计划不叠加难度、只叠加场景。文章还特意提醒，别把憋气时间当成绩练，那样反而会推高基线。",
+   "question_en": "The last part of the daily 8-minute breathing routine is to stand up, open your eyes, and do the week's technique three times within normal breathing. Why is this called the most important part?",
+   "options_en": [
+    "Lying down with eyes closed makes people doze off, so standing keeps them awake and honest",
+    "It's for scoring the day's practice, so you can raise numbers like breath-hold time week by week",
+    "Breathing training is only worth something if you can call on it when needed; what works on the mat often fails when you're stressed",
+    "Standing gives more lung capacity, so the same technique draws in more oxygen and works better"
+   ],
+   "explanation_en": "This \"anchoring\" step moves the technique from lying on a mat into a meeting room: people who only practice lying down can't summon it when their heart starts racing. That's why the four-week plan adds settings rather than difficulty. The piece also warns against treating breath-hold time as a score, since chasing it tends to push your baseline up."
+  },
+  {
+   "id": "ed42525e13",
+   "question": "规律做慢呼吸和延长呼气练习几周后，以下哪项最准确地描述了它真正改变的东西？",
+   "options": [
+    "静息血氧饱和度，从普通水平提升到接近百分之百",
+    "肺活量和肺功能，憋气时间延长就是肺功能变好的证据",
+    "体内代谢废物的排出效率，让身体通过呼气更快排毒",
+    "自主神经状态和对二氧化碳的耐受，而不是血氧水平"
+   ],
+   "answer": 3,
+   "explanation": "健康人静息血氧本就在 97–99%，没有提升空间；呼气排出的是二氧化碳，代谢废物由肝肾处理。舒适憋气时间反映的是对二氧化碳的耐受与紧张程度，不是肺功能，只宜和自己上周比。呼吸训练改变的是自主神经状态和二氧化碳耐受。",
+   "question_en": "After a few weeks of regular slow breathing and extended exhales, which best describes what has actually changed?",
+   "options_en": [
+    "Resting blood oxygen saturation, raised from ordinary levels to nearly 100%",
+    "Lung capacity and function, with longer breath-holds proving the lungs improved",
+    "How efficiently the body expels metabolic waste, detoxing faster through the breath",
+    "Autonomic nervous system state and tolerance of carbon dioxide, not blood oxygen"
+   ],
+   "explanation_en": "Healthy people already rest at 97–99% oxygen saturation, so there's no room to raise it, and exhaling removes CO2 while the liver and kidneys handle metabolic waste. Comfortable breath-hold time reflects CO2 tolerance and tension, not lung function, and should only be compared with your own previous week. What training changes is autonomic state and CO2 tolerance."
+  }
+ ]
+}

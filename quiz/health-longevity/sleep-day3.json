@@ -1,0 +1,69 @@
+{
+ "page": "/health-longevity/sleep-day3.html",
+ "title": "健康长寿 Day 3 — 睡眠科学",
+ "page_en": "/health-longevity/sleep-day3.en.html",
+ "title_en": "Health & Longevity Day 3 — Sleep Science",
+ "src_hash": "5438d28ffc93",
+ "questions": [
+  {
+   "id": "8ef8bac72b",
+   "question": "同样少睡两个小时，「晚睡两小时」和「早起两小时」损失的睡眠有什么不同？",
+   "options": [
+    "两者损失完全一样，因为只要总时长相同，睡眠结构就没有区别",
+    "晚睡主要损失深睡，早起主要损失 REM，因为深睡集中在后半夜",
+    "晚睡主要损失后半夜集中的 REM，早起主要损失前半夜集中的深睡",
+    "晚睡损失的睡眠可以在第二天午睡中完整补回，早起的则不能"
+   ],
+   "answer": 2,
+   "explanation": "睡眠由 4–6 个约 90 分钟的周期组成，深睡集中在前半夜，REM 集中在后半夜，最后一个周期的 REM 可达 30–40 分钟。所以截掉哪一端就损失哪种功能，两者功能不同、不能互换。把两种睡眠的位置搞反，是最常见的混淆。",
+   "question_en": "Losing two hours of sleep by going to bed late versus by getting up early: how do the losses differ?",
+   "options_en": [
+    "They're identical, since the same total duration means the same sleep structure",
+    "Going to bed late mainly cuts deep sleep and getting up early mainly cuts REM, since deep sleep comes late in the night",
+    "Going to bed late mainly cuts REM, concentrated late in the night; getting up early mainly cuts deep sleep, concentrated early",
+    "Sleep lost by going to bed late can be fully recovered with a nap the next day, but early waking cannot"
+   ],
+   "explanation_en": "A night is 4–6 cycles of about 90 minutes. Deep slow-wave sleep dominates the first half and REM the second, with the final cycle's REM lasting 30–40 minutes. So whichever end you cut determines which function you lose, and the two aren't interchangeable. Swapping where each kind of sleep falls is the most common mix-up."
+  },
+  {
+   "id": "857acfd0b7",
+   "question": "一周工作日每晚都少睡了一些，累计欠下约五个小时的睡眠债。哪种偿还方式更有效？",
+   "options": [
+    "下一个工作日提早下班睡一整个下午，把差额集中补齐",
+    "不必补，靠咖啡因屏蔽困意，身体会自然消化掉这些睡眠债",
+    "周末两天各睡十二小时，一次性把欠下的睡眠全部补回来",
+    "每晚多睡 30–60 分钟、持续数周，周末补觉不超一小时"
+   ],
+   "answer": 3,
+   "explanation": "周末补觉只能部分恢复警觉，胰岛素敏感性等代谢指标仍会异常，大补还会打乱节律造成「社交时差」。咖啡因只是暂时竞争腺苷受体、屏蔽信号，并不消除腺苷本身。文章建议每晚多睡 30–60 分钟、连续 2–4 周，周末补觉控制在 +1 小时内。",
+   "question_en": "After a week of slightly short nights, you've built up about five hours of sleep debt. Which way of paying it back works better?",
+   "options_en": [
+    "Leave work early one weekday and sleep the whole afternoon to close the gap",
+    "Don't repay it; caffeine masks the sleepiness and the body absorbs the debt naturally",
+    "Sleep twelve hours on both weekend days to repay the whole debt at once",
+    "Sleep an extra 30–60 minutes each night for several weeks, and keep weekend lie-ins under an hour"
+   ],
+   "explanation_en": "Weekend catch-up only partly restores alertness, metabolic markers like insulin sensitivity stay off, and big lie-ins disrupt the body clock, causing \"social jet lag.\" Caffeine just competes for adenosine receptors to mask the signal; it doesn't clear the adenosine. The piece recommends 30–60 extra minutes a night for 2–4 weeks, with weekend lie-ins capped at about an hour."
+  },
+  {
+   "id": "61b825665d",
+   "question": "一位五十多岁、不怎么打鼾的女性长期失眠、晨起头痛、情绪低落，还有高血压。关于睡眠呼吸暂停，哪种判断最恰当？",
+   "options": [
+    "应纳入筛查，女性呼吸暂停常表现为失眠、头痛和抑郁，而非大声打鼾",
+    "先试试睡觉时贴住嘴改用鼻呼吸，若症状改善就说明不是呼吸暂停",
+    "她不打鼾，基本可以排除睡眠呼吸暂停，应专注于治疗失眠和情绪",
+    "只要体重正常，就不必考虑睡眠呼吸暂停，它几乎只见于肥胖男性"
+   ],
+   "answer": 0,
+   "explanation": "女性睡眠呼吸暂停长期被漏诊，症状常是失眠、晨间头痛、抑郁、疲劳，而非典型的大声打鼾；围绝经期后雌激素下降，患病率显著上升。颌面结构也能独立致病，BMI 正常的人仍有一成多患病。用口贴自试对未经筛查的患者可能有害。",
+   "question_en": "A woman in her fifties who rarely snores has long-standing insomnia, morning headaches, low mood and high blood pressure. What is the best judgment about sleep apnea?",
+   "options_en": [
+    "She should be screened, since sleep apnea in women often shows up as insomnia, headaches and depression rather than loud snoring",
+    "Try taping her mouth shut at night; if symptoms improve, it isn't apnea",
+    "Since she doesn't snore, sleep apnea is essentially ruled out, so focus on treating the insomnia and mood",
+    "If her weight is normal, sleep apnea isn't worth considering, since it occurs almost only in obese men"
+   ],
+   "explanation_en": "Sleep apnea in women has long been underdiagnosed because it often presents as insomnia, morning headaches, depression and fatigue instead of classic loud snoring, and prevalence rises sharply after menopause as estrogen falls. Jaw and airway anatomy can cause it independently, so even people with a normal BMI are affected at meaningful rates. Mouth taping can be harmful for someone with unscreened apnea."
+  }
+ ]
+}

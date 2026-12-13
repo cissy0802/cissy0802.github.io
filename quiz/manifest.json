@@ -4884,6 +4884,132 @@
     "c4166ef9ef",
     "2df35ac3aa"
    ]
+  },
+  "/neuroscience/ref-brain-atlas.html": {
+   "t": "参考 · 大脑地图与分区 — 神经科学",
+   "f": "neuroscience/ref-brain-atlas.json",
+   "q": [
+    "298f0a0d69",
+    "4bc1acc564",
+    "0b1c102eaa"
+   ]
+  },
+  "/ai-ml/cnn-vision-day18.html": {
+   "t": "AI/ML 详解：CNN 与视觉 — Day 18",
+   "f": "ai-ml/cnn-vision-day18.json",
+   "q": [
+    "03401cde61",
+    "b6f598231f",
+    "b3c9969ee9"
+   ]
+  },
+  "/novel-deepread/higher-civilizations-novel67.html": {
+   "t": "更高的文明来了 — 小说精读 No.67",
+   "f": "novel-deepread/higher-civilizations-novel67.json",
+   "q": [
+    "a23b24dc86",
+    "cee12a1e99",
+    "a7eb4f4268"
+   ]
+  },
+  "/mental-models/causal-inference-day57.html": {
+   "t": "思维模型详解：因果推断 · 2026-06-17",
+   "f": "mental-models/causal-inference-day57.json",
+   "q": [
+    "20919057e4",
+    "24301f7b2f",
+    "a1ea7fc254"
+   ]
+  },
+  "/civics-geopolitics/regulation-markets-day19.html": {
+   "t": "政治·法律·地缘：监管与市场",
+   "f": "civics-geopolitics/regulation-markets-day19.json",
+   "q": [
+    "b489974bf4",
+    "b8159eb1a7",
+    "819129cb73"
+   ]
+  },
+  "/art-aesthetics/looking-at-paintings-day1.html": {
+   "t": "艺术与审美：怎么看一幅画",
+   "f": "art-aesthetics/looking-at-paintings-day1.json",
+   "q": [
+    "c6105aa7db",
+    "b8d2766733",
+    "540814a9c0"
+   ]
+  },
+  "/writing/feedback-day24.html": {
+   "t": "写作与表达：获取反馈 — Day 24",
+   "f": "writing/feedback-day24.json",
+   "q": [
+    "74e7e07178",
+    "1b7303925b",
+    "66546a8867"
+   ]
+  },
+  "/world-religions/scripture-day23.html": {
+   "t": "世界宗教 Day 23：圣典与诠释",
+   "f": "world-religions/scripture-day23.json",
+   "q": [
+    "196108d183",
+    "92a68ab8f3",
+    "9449c71d6a"
+   ]
+  },
+  "/thinker-arena/debate.html?d=when-to-change-a-rule": {
+   "t": "辩论：一条老规矩，什么时候该改？",
+   "f": "thinker-arena/debate-when-to-change-a-rule.json",
+   "q": [
+    "5ce4440ad4",
+    "266e20f336",
+    "a9d53d10c1"
+   ]
+  },
+  "/novel-deepread/scholars-novel112.html": {
+   "t": "儒林外史 — 小说精读 No.112",
+   "f": "novel-deepread/scholars-novel112.json",
+   "q": [
+    "b47464271e",
+    "1d32d907a7",
+    "74d0f50713"
+   ]
+  },
+  "/deep-reading/outline-national-history-read147.html": {
+   "t": "《国史大纲》",
+   "f": "deep-reading/outline-national-history-read147.json",
+   "q": [
+    "efb4678f6d",
+    "839d17e3db",
+    "e2955409f0"
+   ]
+  },
+  "/psychology/dreams-sleep-day45.html": {
+   "t": "心理学 Day 45：梦与睡眠心理 — 大脑在你睡着时做什么",
+   "f": "psychology/dreams-sleep-day45.json",
+   "q": [
+    "a45dcf24c2",
+    "ca564e4f0c",
+    "09fe4a75db"
+   ]
+  },
+  "/health-longevity/sleep-day3.html": {
+   "t": "健康长寿 Day 3 — 睡眠科学",
+   "f": "health-longevity/sleep-day3.json",
+   "q": [
+    "8ef8bac72b",
+    "857acfd0b7",
+    "61b825665d"
+   ]
+  },
+  "/health-longevity/breathing-training-plan.html": {
+   "t": "呼吸训练计划 — 4 周 · 每天 8 分钟",
+   "f": "health-longevity/breathing-training-plan.json",
+   "q": [
+    "23453e19d1",
+    "aaadb28542",
+    "ed42525e13"
+   ]
   }
  },
  "aliases": {

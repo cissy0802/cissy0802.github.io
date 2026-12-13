@@ -1,0 +1,69 @@
+{
+ "page": "/writing/feedback-day24.html",
+ "title": "写作与表达：获取反馈 — Day 24",
+ "page_en": "/writing/feedback-day24.en.html",
+ "title_en": "Writing & Expression: Getting Feedback — Day 24",
+ "src_hash": "f5b697a31ff7",
+ "questions": [
+  {
+   "id": "74e7e07178",
+   "question": "一位读者看完你的稿子说：「第二段读着很别扭，你应该在那里加一个例子。」按 Gaiman 法则，最合适的处理是什么？",
+   "options": [
+    "一位读者的感受不具代表性，等有更多人提出时再处理",
+    "信第二段确有问题，「加例子」只当线索，自己决定改法",
+    "既然对方指出了具体改法，就照着加一个例子，这样最尊重读者",
+    "先向对方解释第二段的写作意图，消除误解后再决定改不改"
+   ],
+   "answer": 1,
+   "explanation": "Gaiman 法则把反馈拆成两半：读者说哪里不对几乎总对，说具体怎么改几乎总错。「别扭」是可靠的症状，「加例子」是读者开的药，他不掌握你的全局。当场解释意图就是辩护，会让你忙着捍卫旧稿，也让对方下次不再说真话。",
+   "question_en": "A reader tells you: \"The second paragraph feels awkward. You should add an example there.\" Under Gaiman's rule, what's the best response?",
+   "options_en": [
+    "One reader's reaction isn't representative; wait until more people raise it",
+    "Trust that the second paragraph has a problem, but treat \"add an example\" as a clue and decide the fix yourself",
+    "Since they offered a concrete fix, add the example; that's the most respectful thing to do",
+    "First explain what you were going for, clear up the misunderstanding, then decide whether to change it"
+   ],
+   "explanation_en": "Gaiman's rule splits feedback in two: when readers say something's wrong they're almost always right; when they say exactly how to fix it they're almost always wrong. \"Awkward\" is a reliable symptom; \"add an example\" is the reader's prescription, written without your view of the whole. Explaining your intent on the spot is defending, which keeps you busy guarding the old draft and teaches the reader not to be honest next time."
+  },
+  {
+   "id": "1b7303925b",
+   "question": "你写完一份方案的初稿，论点还没完全立稳。请同事看稿时，怎么开口最好？",
+   "options": [
+    "只问对方「整体感觉怎么样」，免得问题太具体限制了对方",
+    "说明是初稿，这轮只看论点是否站得住，字句先别管",
+    "请对方有问题随便说，从错别字到结构都指出来，越全面越好",
+    "先把字句全部润色好再给对方看"
+   ],
+   "answer": 1,
+   "explanation": "反馈有层级：立意、结构、段落、句子、错别字。不声明要哪一层，读者会本能地从最省力的标点挑起，而那句话很可能整段要删。先润色再给人看，是把精力花在可能被删掉的句子上；问「怎么样」只会换来「挺好」这种客气。",
+   "question_en": "You've finished a rough draft of a proposal and the argument isn't solid yet. How should you ask a colleague to read it?",
+   "options_en": [
+    "Just ask how it feels overall, so specific questions don't box them in",
+    "Say it's a rough draft and that this round you only want to know whether the core argument holds; ignore wording for now",
+    "Ask them to flag anything at all, from typos to structure, the more thorough the better",
+    "Polish all the sentences yourself first so they aren't distracted when they read it"
+   ],
+   "explanation_en": "Feedback comes in layers: idea, structure, paragraph, sentence, typo. If you don't say which layer you want, readers instinctively start with the easiest one, punctuation, on sentences that may get cut entirely. Polishing first spends effort on sentences that might disappear, and \"how does it feel?\" just gets you a polite \"looks good.\""
+  },
+  {
+   "id": "66546a8867",
+   "question": "请 AI 帮忙看稿时，哪种用法最能发挥它的长处、又避开它的短处？",
+   "options": [
+    "让它直接润色全文，再逐句对照原稿，挑出改得好的地方保留",
+    "把它的认可当作稿子没有大问题的证据，节省找真人读者的时间",
+    "让它只当挑剔读者，指出困惑处和原因、不改写，判断权留给自己",
+    "请它给全文打分，分数够高就说明可以定稿，不必再找真人看"
+   ],
+   "answer": 2,
+   "explanation": "AI 是随叫随到的读者，适合诊断哪里不清楚、哪里逻辑断裂；一旦让它润色，你的声音会被磨成平均腔。它还倾向附和、很少真反对你的核心观点，所以它的认可不等于真认可，盲点仍要靠真人补。",
+   "question_en": "When asking an AI to look at a draft, which approach best uses its strengths while avoiding its weaknesses?",
+   "options_en": [
+    "Have it polish the whole piece, then compare line by line and keep the improvements",
+    "Treat its approval as evidence the draft has no major problems, saving the time of finding human readers",
+    "Have it act only as a picky reader that flags confusing spots and why, without rewriting, and keep the judgment yourself",
+    "Ask it to score the draft and consider it final if the score is high, with no need for human readers"
+   ],
+   "explanation_en": "AI is an always-available reader, well suited to diagnosing what's unclear or where the logic breaks. Ask it to polish and your voice gets sanded into an average tone. It also tends to agree with you and rarely pushes back on your core argument, so its approval isn't real endorsement, and human readers are still needed for the blind spots."
+  }
+ ]
+}

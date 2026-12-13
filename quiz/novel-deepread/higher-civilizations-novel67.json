@@ -1,0 +1,69 @@
+{
+ "page": "/novel-deepread/higher-civilizations-novel67.html",
+ "title": "更高的文明来了 — 小说精读 No.67",
+ "page_en": "/novel-deepread/higher-civilizations-novel67.en.html",
+ "title_en": "When a Higher Civilization Arrives — Novels, Deep-Read No.67",
+ "src_hash": "3575a06ceb4b",
+ "questions": [
+  {
+   "id": "a23b24dc86",
+   "question": "刘慈欣《赡养上帝》中，赡养协议最终崩塌的根本原因是什么？",
+   "options": [
+    "换来的资料要一百年才能消化，账单却是每天三顿饭",
+    "人类道德忽然败坏，开始普遍忘恩负义",
+    "哥哥文明的舰队已经抵达，要求上帝立即离开地球交出领地",
+    "上帝们暗中策划夺取地球，被人类识破后遭到了集体驱逐"
+   ],
+   "answer": 0,
+   "explanation": "协议里真正被交换的那样东西交付不了：技术成了要等一百年才能兑付的期票，而养老是当下的开支。崩塌不需要恶人，是被烧糊的牛奶、送掉的面条这类小账目一点点磨断的，并不是人类忽然变坏了。",
+   "question_en": "In Liu Cixin's \"Taking Care of God,\" what fundamentally causes the care agreement to collapse?",
+   "options_en": [
+    "The science it bought would take a century to absorb, while the bills came due three meals a day",
+    "Humanity's morals suddenly decayed, and people turned ungrateful across the board",
+    "The elder civilization's fleet arrived and demanded the gods leave and surrender their territory",
+    "The gods were secretly plotting to seize Earth, and humans expelled them once they found out"
+   ],
+   "explanation_en": "The one thing the deal actually traded couldn't be delivered: the technology was an IOU payable in a hundred years, while elder care was a cost paid today. The collapse needed no villain; it was worn down by small ledgers like scorched milk and noodles given away, not by humans suddenly turning wicked."
+  },
+  {
+   "id": "cee12a1e99",
+   "question": "《赡养人类》里，地球富豪一边沿街给穷人发钱，一边雇杀手去杀不肯收钱的穷人。这两件事为什么是同一回事？",
+   "options": [
+    "第一地球按捐款多少分配移民名额，富豪必须同时清除竞争对手",
+    "标准按最穷者定，人人多分；不收钱的人拖住地板",
+    "杀手组织以发钱为掩护物色目标，富豪对此其实毫不知情",
+    "富豪们想靠慈善洗白名声，再暗中除掉可能揭发他们的知情者"
+   ],
+   "answer": 1,
+   "explanation": "哥哥文明要按地球上最穷那个人的生活水平赡养全人类，液化之后富豪和乞丐拿同一份。所以抬高最底层就是在给自己加码，而只要还有人留在原来的水平，地板就抬不起来。慷慨和谋杀是同一道算式的两端。",
+   "question_en": "In \"For the Benefit of Mankind,\" Earth's tycoons hand out cash to the poor in the streets while hiring a hitman to kill poor people who refuse it. Why are these the same move?",
+   "options_en": [
+    "The First Earth allots migration slots by donations, so the tycoons must also eliminate rivals",
+    "Rations will be set at the poorest person's living standard, so raising the floor helps everyone, and anyone refusing money holds the floor down",
+    "The hit squad uses the giveaways as cover to find targets, and the tycoons know nothing about it",
+    "The tycoons want charity to launder their image while quietly eliminating witnesses who could expose them"
+   ],
+   "explanation_en": "The elder civilization will provide for all humans at the level of the poorest person on Earth, and after \"liquefaction\" tycoons and beggars get the same share. Lifting the bottom is therefore lifting their own future allotment, and as long as anyone stays at the old level the floor can't rise. Generosity and murder are two ends of the same equation."
+  },
+  {
+   "id": "a7eb4f4268",
+   "question": "小说里第一地球走向「一人拥有整颗行星」的结局。按书评的分析，这套推演最让人不安、也最该被认真对待的地方是什么？",
+   "options": [
+    "每步都合法自愿，说明产权不可侵犯不能当唯一公理",
+    "它是对资本主义必然走向财富 99% 集中于一人的科学预测",
+    "它证明私有产权本身是坏制度，应当被取消而改为绝对平均",
+    "它显示了暴君圈地、军队封锁这类违法掠夺最终会导致的后果"
+   ],
+   "answer": 0,
+   "explanation": "恐怖感来自合法性：每笔交易自愿、每份产权登记、执法机器一丝不苟，你指不出哪一步该被禁止。书评说它不是经济学预测（那样读不合格），而是一次极限测试：把一条原则设为唯一公理、关掉其他变量，证明它不能是唯一的那一条，而不是证明产权坏。",
+   "question_en": "In the novella, the First Earth ends with one person owning the entire planet. According to the essay, what is most disturbing about this extrapolation and most worth taking seriously?",
+   "options_en": [
+    "Every step was legal and voluntary, showing that \"private property is inviolable\" is incoherent as the sole axiom",
+    "It is a scientific forecast that capitalism must end with 99% of wealth held by one person",
+    "It proves private property is a bad institution that should be abolished in favor of strict equality",
+    "It shows where illegal plunder, like a tyrant seizing land under armed blockade, ultimately leads"
+   ],
+   "explanation_en": "The horror comes from legality: every trade voluntary, every title registered, enforcement flawless, and you can't point to the step that should have been forbidden. The essay says it fails as an economic forecast but works as a stress test: make one principle the only axiom, switch off everything else, and it shows that principle can't stand alone. It doesn't show property is bad."
+  }
+ ]
+}

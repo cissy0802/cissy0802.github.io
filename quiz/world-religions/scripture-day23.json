@@ -1,0 +1,69 @@
+{
+ "page": "/world-religions/scripture-day23.html",
+ "title": "世界宗教 Day 23：圣典与诠释",
+ "page_en": "/world-religions/scripture-day23.en.html",
+ "title_en": "World Religions Day 23: Scripture & Interpretation",
+ "src_hash": "888e3d22bcf4",
+ "questions": [
+  {
+   "id": "196108d183",
+   "question": "关于「按字面读经」，比较宗教史的哪种说法最准确？",
+   "options": [
+    "字面读法是最古老的正统读法，寓意解经是中世纪以后才出现的变通",
+    "寓意读法同样古老，严格无误论主要是对现代学术的回应",
+    "宗教改革以前从无字面读法，它完全是印刷术普及之后才产生的发明",
+    "各大宗教传统都只承认字面读法，多层读法仅见于少数神秘主义边缘派别"
+   ],
+   "answer": 1,
+   "explanation": "奥利金主张经文有身体、魂、灵三层意义，奥古斯丁说字面读法若与已知自然知识冲突应改读法；严格无误论是对底本假说、演化论等现代学术的回应，1978 年才有芝加哥宣言。把字面主义当作最古老的读法是一种时间错觉；但说它是印刷时代才发明的，也反过来走过了头。",
+   "question_en": "Which statement about \"reading scripture literally\" best fits the history of religions?",
+   "options_en": [
+    "Literal reading is the oldest orthodox approach; allegorical interpretation was a medieval-era workaround",
+    "Allegorical reading is just as old; strict inerrancy is largely a response to modern scholarship",
+    "There was no literal reading before the Reformation; it was invented entirely after printing spread",
+    "Every major tradition accepts only literal reading; layered readings appear only in fringe mystical sects"
+   ],
+   "explanation_en": "Origen held that scripture has bodily, psychic and spiritual senses, and Augustine said that if a literal reading clashes with established knowledge of nature, the reading should change. Strict inerrancy responded to modern scholarship such as the documentary hypothesis and evolution; the Chicago Statement dates only to 1978. Treating literalism as the oldest reading is a chronological illusion, but calling it a print-era invention overshoots in the other direction."
+  },
+  {
+   "id": "92a68ab8f3",
+   "question": "吠陀等经典长期坚持口传而非抄写。从保真角度看，这种做法的道理是什么？",
+   "options": [
+    "多种重排诵读法像校验码，脱落一字就会当场暴露",
+    "古代印度没有书写系统，口传只是在技术条件不足时的无奈选择",
+    "口传的错误率与抄写相同，坚持口传纯粹出于对经典的敬畏",
+    "口传比文字更容易随时代修改，便于传统灵活适应新的社会处境"
+   ],
+   "answer": 0,
+   "explanation": "吠陀诵读法把同一段经文按十余种顺序反复重排，等于给记忆装了冗余校验，脱漏立刻显形；而没有印刷的年代，抄写会持续累积笔误。所以「口传不可靠、写下来才靠得住」并不成立，两种媒介各有各的失真方式。",
+   "question_en": "The Vedas and other scriptures were long transmitted orally rather than copied in writing. From the standpoint of preserving the text, what is the logic?",
+   "options_en": [
+    "Recitation in word-by-word and interwoven orders acts like a checksum, so any dropped syllable is exposed at once",
+    "Ancient India had no writing system, so oral transmission was simply a technological necessity",
+    "Oral transmission has the same error rate as copying; the choice was purely about reverence",
+    "Oral transmission lets the text be revised more easily, helping the tradition adapt to new circumstances"
+   ],
+   "explanation_en": "Vedic recitation reshuffles the same passage in a dozen or so orders, building redundant error-checking into memory so omissions surface immediately, whereas hand-copying before print kept accumulating scribal errors. So \"oral is unreliable, writing is safe\" doesn't hold; each medium has its own way of going wrong."
+  },
+  {
+   "id": "9449c71d6a",
+   "question": "主流伊斯兰立场把古兰经的译本称为「意义的解释」，而非古兰经本身。这背后的神学逻辑是什么？",
+   "options": [
+    "古兰经被视为非受造的神言，阿拉伯语不可替换",
+    "古兰经是对神在历史中行动的见证记录，作者是人，权威来自记录的事件",
+    "阿拉伯语以外的语言词汇太少，无法准确表达古兰经中的全部概念",
+    "伊斯兰历史上从未有人尝试翻译古兰经，所以现有译本的质量普遍不可靠"
+   ],
+   "answer": 0,
+   "explanation": "各传统说「神圣」说的不是一回事：托拉和福音书是启示的记录，作者是人，可以广泛翻译；古兰经在主流逊尼派神学里是非受造的神的话语，穆罕默德是传达者，语言本身就是启示的一部分。不翻译本身就是一种神学立场，不是语言能力或翻译水平的问题。",
+   "question_en": "Mainstream Islamic teaching calls translations of the Qur'an \"interpretations of its meanings\" rather than the Qur'an itself. What theological logic lies behind this?",
+   "options_en": [
+    "The Qur'an is held to be God's uncreated speech, so its Arabic cannot be replaced",
+    "The Qur'an is a human-authored record bearing witness to God's acts in history, with authority derived from those events",
+    "Other languages lack the vocabulary to express all of the Qur'an's concepts accurately",
+    "No one in Islamic history has tried to translate it, so existing translations are generally unreliable"
+   ],
+   "explanation_en": "Traditions mean different things by \"sacred.\" The Torah and Gospels are records of revelation, written by humans, and can be translated widely. In mainstream Sunni theology the Qur'an is God's uncreated speech, Muhammad its transmitter, and the language itself is part of the revelation. Declining to translate is a theological position, not a matter of linguistic capacity or translation quality."
+  }
+ ]
+}

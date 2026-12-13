@@ -1,0 +1,69 @@
+{
+ "page": "/neuroscience/ref-brain-atlas.html",
+ "title": "参考 · 大脑地图与分区 — 神经科学",
+ "page_en": "/neuroscience/ref-brain-atlas.en.html",
+ "title_en": "Reference · Brain Maps & Parcellation — Neuroscience",
+ "src_hash": "08ed6a356ba6",
+ "questions": [
+  {
+   "id": "298f0a0d69",
+   "question": "一篇论文报告「激活位于 BA10」。按照把脑分区图看作「会计制度」的观点，这句话最准确的含义是什么？",
+   "options": [
+    "激活被定位到每个人脑中完全相同的一点",
+    "脑里存在一个边界天然清晰、编号为 10 的独立功能器官",
+    "这块皮层只负责一种功能，且与相邻区域在功能上完全无关",
+    "激活落在按细胞染色划定的编号格子里，便于各研究对账"
+   ],
+   "answer": 3,
+   "explanation": "分区是人按某种可测性质画的线，不是脑本来的样子；BA10 只是一百多年前按细胞构筑划的第 10 格，作用是让不同实验室的结果能对上账。把它当成一个天然存在的器官，正是作者说最容易搞反的那一点。",
+   "question_en": "A paper reports that \"activation was located in BA10.\" If brain parcellations are understood as an accounting system, what does that statement most accurately mean?",
+   "options_en": [
+    "The activation was pinned to the identical spot in every individual's brain",
+    "The brain contains a discrete organ, numbered 10, with naturally sharp borders",
+    "That patch of cortex does exactly one job, functionally unrelated to its neighbors",
+    "The activation fell in one cell of a numbered grid drawn from cell-staining patterns, which lets labs reconcile their findings"
+   ],
+   "explanation_en": "Parcellations are lines people draw wherever some measurable property changes; they are not the brain's own seams. BA10 is simply cell 10 in a century-old grid based on staining, and its value is letting different labs speak the same language. Treating it as a naturally existing organ is exactly the mistake the piece warns about."
+  },
+  {
+   "id": "4bc1acc564",
+   "question": "脑分区的数目从布罗德曼的 52 个增加到 2016 年 HCP 分区的 360 个，最恰当的解释是什么？",
+   "options": [
+    "现代人的大脑皮层比一百年前进化出了更多的功能分区",
+    "可测性质变多了，几种性质一起变化处才算边界",
+    "早期染色技术有误差，后来的研究纠正了布罗德曼画错的边界",
+    "fMRI 的空间分辨率提高后，终于看清了脑本来就有的真实边界"
+   ],
+   "answer": 1,
+   "explanation": "作者强调分区改版不是前人测错了，而是多了能测的维度：HCP 同时看厚度与髓鞘、任务激活、静息连接和梯度，多种性质共同变化处才画线。「终于看清真实边界」恰恰预设了存在唯一的天然分区，而这正是文章否定的。",
+   "question_en": "Why did the number of cortical areas grow from Brodmann's 52 to the 360 of the 2016 HCP parcellation?",
+   "options_en": [
+    "The modern human cortex has evolved more functional areas over the past century",
+    "More properties could be measured at once, and a border counts only where several of them change together",
+    "Early staining methods were flawed, and later work corrected the borders Brodmann got wrong",
+    "Better fMRI resolution finally revealed the true borders the brain had all along"
+   ],
+   "explanation_en": "The piece stresses that revisions don't mean earlier work was wrong; they mean new dimensions became measurable. HCP combined cortical thickness and myelin, task activation, resting-state connectivity and their gradients, drawing a line only where several shift together. \"Finally seeing the true borders\" assumes a single natural parcellation, which is exactly what the piece rejects."
+  },
+  {
+   "id": "0b1c102eaa",
+   "question": "在群体平均的脑图上，语言网络常显得模糊弥散。对此最合理的解读是什么？",
+   "options": [
+    "语言只由布罗卡区一块皮层负责，弥散是扫描设备误差造成的",
+    "语言功能本来就均匀分布在整个皮层，没有相对集中的区域",
+    "每人的语言网络都很集中，只是位置因人而异被平均抹开",
+    "平均消除了个体噪声，弥散图才是真实形态"
+   ],
+   "answer": 2,
+   "explanation": "同一功能区在两个人脑上能差出一两厘米，群体平均会把各自集中但位置不同的网络糊成一片。把平均图当成真实形态，忽略了个体差异正是分区难画的原因之一。",
+   "question_en": "On group-averaged brain maps, the language network often looks diffuse. What is the most reasonable interpretation?",
+   "options_en": [
+    "Language lives only in Broca's area, and the diffuseness is scanner error",
+    "Language is spread evenly across the whole cortex with no concentrated regions",
+    "Each person's language network is focal, but its location varies, so averaging smears it out",
+    "Averaging removes individual noise, so the diffuse map shows the network's true shape"
+   ],
+   "explanation_en": "The same functional area can sit a centimeter or two apart in two people, so averaging blurs networks that are focal in each individual but located differently. Treating the average as the true shape ignores the individual variability that makes parcellation hard in the first place."
+  }
+ ]
+}

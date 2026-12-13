@@ -1,0 +1,69 @@
+{
+ "page": "/novel-deepread/scholars-novel112.html",
+ "title": "儒林外史 — 小说精读 No.112",
+ "page_en": "/novel-deepread/scholars-novel112.en.html",
+ "title_en": "The Scholars — Novels, Deep-Read No.112",
+ "src_hash": "737b22f9ea94",
+ "questions": [
+  {
+   "id": "b47464271e",
+   "question": "《儒林外史》没有贯穿始终的主角，人物一个带出下一个就退场。按这篇精读的读法，这种接力结构本身在表达什么？",
+   "options": [
+    "接力结构是为了方便说书人分场讲述，与小说的主题并无关系",
+    "人人都在同一条梯子上，真正的主角是那条梯子",
+    "作者晚年精力不济，只能写成互不相关的短篇，再勉强连缀成长篇",
+    "作者想证明每个读书人的命运都独一无二，彼此之间并无共同之处"
+   ],
+   "answer": 1,
+   "explanation": "精读认为这个结构本身就是论点：如果一个社会里人人都在同一条梯子上，谁当主角都一样，主角是那条梯子；评点者说「功名富贵」四字是全书第一着眼处，人走马灯似的换，这四个字一直在场。胡适等人批评它结构松散，文章也承认中后段拖沓，但没有把这种结构当成单纯的力不从心。",
+   "question_en": "The Scholars has no protagonist; each character leads into the next and then exits. According to this close reading, what does the relay structure itself express?",
+   "options_en": [
+    "The relay suited storytellers performing in episodes and has nothing to do with the novel's themes",
+    "Everyone is on the same ladder of exam success, so any of them could be the hero; the real protagonist is the ladder",
+    "The author ran out of energy late in life and could only write unrelated stories stitched into a novel",
+    "The author wanted to show that each scholar's fate is unique and shares nothing with the others"
+   ],
+   "explanation_en": "The essay reads the structure as the argument: if everyone in a society climbs the same ladder, it hardly matters who is the protagonist; the ladder is. A traditional commentator called \"rank, fame and fortune\" the novel's central concern: the cast keeps changing while those words stay on stage. Critics like Hu Shi called it loose, and the essay concedes the middle drags, but it doesn't treat the form as mere lack of control."
+  },
+  {
+   "id": "1d32d907a7",
+   "question": "范进居丧时连换三副筷子都不肯用，转眼却从燕窝碗里夹起一个大虾元子。这一段代表了《儒林外史》怎样的讽刺手法？",
+   "options": [
+    "作者不加评语，只摆动作和对话，判决由读者笑着做出",
+    "作者借说书人口吻「看官听说」，直接点明范进的虚伪并加以痛斥",
+    "作者让书中正面人物当场揭穿范进，借他们之口完成对虚伪的批判",
+    "作者用夸张的超自然情节，比如天降惩罚，来揭示人物的道德缺陷"
+   ],
+   "answer": 0,
+   "explanation": "鲁迅说这段「无一贬词，而情伪毕露」。此前的小说多有说书人腔，替读者评一句；吴敬梓几乎不评，只把动作和对话摆出来。效果是你笑出声的那一刻就已经做出了判决，而且没法赖给作者。",
+   "question_en": "While in mourning, Fan Jin refuses three different pairs of chopsticks as too fine, then plucks a big shrimp ball from the bird's-nest soup. What satirical method does this scene represent?",
+   "options_en": [
+    "The author adds no comment, just sets out actions and dialogue, so by the time readers laugh they've passed judgment themselves",
+    "The author uses a storyteller's aside to the audience to name Fan Jin's hypocrisy and denounce it",
+    "The author has a virtuous character expose Fan Jin on the spot and voice the critique",
+    "The author uses exaggerated supernatural events, like heavenly punishment, to expose moral flaws"
+   ],
+   "explanation_en": "Lu Xun said this passage has \"not one word of censure, yet the hypocrisy is laid bare.\" Earlier fiction often had a storyteller's voice commenting for the reader; Wu Jingzi almost never does. He presents action and dialogue, and the moment you laugh you've delivered the verdict yourself, with no way to pin it on the author."
+  },
+  {
+   "id": "74d0f50713",
+   "question": "《儒林外史》末回把琴棋书画交给写字、下棋、卖茶、裁缝的四个市井人。对这个结尾，精读给出的判断是什么？",
+   "options": [
+    "它指出出路在功名梯子之外，但这是文学姿态，不是可行的社会方案",
+    "它是后人补写的续貂之笔，与第一回王冕的楔子并无呼应关系",
+    "它说明作者最终认可科举，认为手艺人只是读书人失败后的替补",
+    "它是对明朝市井生活的写实记录，证明手艺人普遍比读书人更有修养"
+   ],
+   "answer": 0,
+   "explanation": "首回不肯考试的王冕和末回四个手艺人一起把全书首尾一扣：出路不在梯子的高处，在梯子之外。但精读也坦白说，四人是作者理想化的人物，不是明朝市井的社会学样本，他们能那样自在，是因为只出现在一回里。被疑为后人所补的是第五十六回「幽榜」，不是第五十五回。",
+   "question_en": "In its last chapter, The Scholars hands the four arts of the cultivated man to four townsmen: a calligrapher, a chess player, a tea seller and a tailor. How does the essay judge this ending?",
+   "options_en": [
+    "It points to a way out beyond the ladder of exam success, but as a literary gesture, not a workable social program",
+    "It is a later addition by another hand with no link to the opening prologue about Wang Mian",
+    "It shows the author ultimately endorsed the exams and saw craftsmen as stand-ins for failed scholars",
+    "It is a realistic record of Ming street life, showing that craftsmen were generally more cultivated than scholars"
+   ],
+   "explanation_en": "Wang Mian, who refused the exams in the first chapter, and the four craftsmen at the end frame the whole book: the way out lies not at the top of the ladder but off it. Yet the essay frankly notes that the four are idealized, not a sociological sample of Ming townspeople, and that they can be so carefree because they appear in only one chapter. The chapter suspected of being a later addition is the 56th, not the 55th."
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "page": "/thinker-arena/debate.html?d=when-to-change-a-rule",
+ "title": "辩论：一条老规矩，什么时候该改？",
+ "page_en": "/thinker-arena/debate.en.html?d=when-to-change-a-rule",
+ "title_en": "When should an old rule be changed?",
+ "src_hash": "c760914a6aa6",
+ "questions": [
+  {
+   "id": "5ce4440ad4",
+   "question": "一个团队想废掉一条看似毫无用处的老规矩。按「何时该改老规矩」这场辩论的结论，动手前还最该补问什么？",
+   "options": [
+    "它还暗中承担什么功能，拆掉后谁吃亏、由什么接住",
+    "它已经实行了多少年，实行得越久越说明它经过了时间考验",
+    "当初是谁定的，那人是否还在团队里",
+    "团队里多数人是否喜欢它，只要多数人不喜欢就可以直接废掉"
+   ],
+   "answer": 0,
+   "explanation": "结论的核心检验是：规矩的年纪不是理由，它今天守护的东西才是。但还有一问常被漏掉：很多老规矩顺手承担着没人写下来的功能，比如年夜饭让散居的亲戚一年碰一次面。拆掉不难，难的是把这份功能接住；想不清时可以先停用一个月，来抱怨的人就是它一直在照顾的人。",
+   "question_en": "A team wants to scrap an old rule that seems pointless. According to the conclusion of the debate on when to change an old rule, what should they still ask before acting?",
+   "options_en": [
+    "What hidden job the rule does beyond its stated reason, who would quietly lose out without it, and what will take that job over",
+    "How many years it has been in force, since longevity shows it has passed the test of time",
+    "Who originally made the rule and whether that person is still on the team",
+    "Whether most of the team likes it, since majority dislike is enough to drop it"
+   ],
+   "explanation_en": "The debate's core test is that a rule's age is no reason to keep it; what it protects today is. But one question usually gets skipped: many old rules quietly do work nobody wrote down, the way a mandatory New Year's Eve dinner lets scattered relatives see each other once a year. Removing a rule is easy; catching the job it did is hard. If you can't tell, suspend it for a month and see who complains: they are the people it was looking after."
+  },
+  {
+   "id": "266e20f336",
+   "question": "按这场辩论的综合判断，下面哪种做法最恰当？",
+   "options": [
+    "普通低效的规则应立即废除，涉及基本权利的规则才需要长期试验",
+    "侵害基本权利的规则立即止损，普通低效规则才试改",
+    "所有规则一律先小范围试行一个月再决定去留，以免改错后无法回退",
+    "涉及基本权利的规则影响面大，更应放慢节奏，等各方完全达成共识再改"
+   ],
+   "answer": 1,
+   "explanation": "综合判断是先分流：歧视、安全、基本权利类的规则，不要用试验拖延止损，先暂停伤害，再限期听取意见、落实替代；普通低效规则才适合小步试改、定期复盘。「一律先试」和「等完全共识」听起来稳妥，却正是被否定的那种「再等等」，它常常意味着「永不」。",
+   "question_en": "According to the debate's synthesis, which approach is most appropriate?",
+   "options_en": [
+    "Scrap ordinary inefficient rules immediately, and reserve long trials for rules involving basic rights",
+    "Stop rules that clearly violate equality or basic rights at once and replace them on a deadline; pilot changes only for ordinary inefficient rules",
+    "Pilot every rule change on a small scale for a month before deciding, so mistakes can be rolled back",
+    "Rules touching basic rights affect many people, so move more slowly and wait for full consensus"
+   ],
+   "explanation_en": "The synthesis is to triage first. For rules involving discrimination, safety or basic rights, don't use experiments to delay; halt the harm, then gather input and put a replacement in place by a set date. Small, reversible trials with regular review are for ordinary inefficient rules. \"Pilot everything\" and \"wait for consensus\" sound prudent, but they are the \"just wait\" the debate rejects, which so often means \"never.\""
+  },
+  {
+   "id": "a9d53d10c1",
+   "question": "很多死规矩明明大家都觉得没用，却迟迟没人去拆。按这场辩论的结论，什么设计最能打破这种僵局？",
+   "options": [
+    "把所有规矩的修改权集中给一个负责人，由其凭判断随时调整",
+    "召开全体大会集中讨论，让每个人都充分表达意见后投票决定",
+    "给规矩设到期自动失效的复查条款，让想保留它的一方来举证",
+    "只要求提议改动的人提交详尽论证，证明新规矩不会出任何问题"
+   ],
+   "answer": 2,
+   "explanation": "规矩会单向堆积，原因是免责不对称：守着老规矩出事怪前人，拆掉后出一点意外全怪改动者，而且人几乎不会自己回头复查。所以要把复查写进流程，比如日落条款或「暂停两周、无事故即作废」，把举证责任倒给维持现状的一方，并事先约定试改出岔子不追责提议者。要求提议者证明「不会出任何问题」恰恰加重了那份不对称。",
+   "question_en": "Many dead rules linger even though everyone thinks they're useless. According to the debate's conclusion, what design best breaks this deadlock?",
+   "options_en": [
+    "Give one person sole authority to revise any rule at their discretion",
+    "Hold an all-hands meeting where everyone speaks fully before a vote",
+    "Give rules review clauses that make them lapse automatically, so whoever wants to keep one must make the case",
+    "Require whoever proposes a change to prove in detail that the new rule won't cause any problems"
+   ],
+   "explanation_en": "Rules pile up in one direction because blame is asymmetric: if an old rule causes trouble, its makers are blamed; if removing it causes even a small mishap, the person who changed it takes all the blame. And people almost never go back to review on their own. So build review into the process, such as sunset clauses or \"suspend for two weeks and it lapses if nothing goes wrong,\" shifting the burden of proof to those defending the status quo, and agree in advance not to blame proposers for small trial mishaps. Demanding proof that nothing will go wrong makes the asymmetry worse."
+  }
+ ]
+}

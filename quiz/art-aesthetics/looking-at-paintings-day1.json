@@ -1,0 +1,69 @@
+{
+ "page": "/art-aesthetics/looking-at-paintings-day1.html",
+ "title": "艺术与审美：怎么看一幅画",
+ "page_en": "/art-aesthetics/looking-at-paintings-day1.en.html",
+ "title_en": "Art & Aesthetics: How to Look at a Painting",
+ "src_hash": "c1b7be5b16c8",
+ "questions": [
+  {
+   "id": "c6105aa7db",
+   "question": "看一幅画的构图时，最该问自己的是什么？",
+   "options": [
+    "画面里的物体是否摆得对称平衡，平衡的构图就是好构图",
+    "画面是否严格符合黄金分割比例，符合得越精确越高明",
+    "画面内容越丰富，构图就越成功",
+    "光、线和重心如何安排我先看哪、再看哪、情绪节奏"
+   ],
+   "answer": 3,
+   "explanation": "构图更像导演的分镜：视觉重心、人物视线、汇聚的透视线这些「箭头」规定了你看的先后和情绪节奏。把构图理解成「摆得平衡好看」是文章点名的误区，故意失衡有时才有张力；黄金分割这类公式很多是后人追认的，是经验捷径而非铁律。",
+   "question_en": "When you look at a painting's composition, what is the most useful question to ask yourself?",
+   "options_en": [
+    "Whether the objects are arranged symmetrically, since a balanced composition is a good one",
+    "Whether the picture follows the golden ratio, the more exactly the better",
+    "How many objects the painter fit in, since a fuller picture is a more successful one",
+    "How the painter used light, lines and focal points to set what I look at first, what next, and the emotional rhythm"
+   ],
+   "explanation_en": "Composition works like a director's storyboard: the focal point, a figure's gaze, converging perspective lines act as arrows that set the order and emotional pacing of your looking. Reading composition as \"arranging things in pleasing balance\" is the misconception the piece calls out; deliberate imbalance can create tension. Formulas like the golden ratio are largely retrofitted rules of thumb, not laws."
+  },
+  {
+   "id": "b8d2766733",
+   "question": "站在一幅「久仰大名」的名画前，你一眼就认出了它。按「怎么看画」的建议，接下来最好怎么做？",
+   "options": [
+    "以专家和公众的评价为准，自己没感觉多半说明欣赏水平不够",
+    "既然已经熟悉这幅画，就把时间留给那些还没见过的作品",
+    "先读完展签和讲解，弄懂流派与背景之后，才算真正看懂了它",
+    "先不读说明，假装初次见面，诚实注视三十秒并记下第一感受"
+   ],
+   "answer": 3,
+   "explanation": "名作光环会让你只是在「认出它」而不是「看见它」。文章主张观看先于语言：在读标签之前让眼睛诚实地待三十秒、记下第一感受，那个感受是真的；之后再读背景，对比前后两种看见。「看不懂等于没文化」恰是文章否定的说法，「我不喜欢」也是有效的审美判断。",
+   "question_en": "You stand in front of a world-famous painting and recognize it instantly. What does the guide suggest you do next?",
+   "options_en": [
+    "Defer to experts and the public; feeling nothing probably means your taste isn't developed enough",
+    "Since you already know it, save your time for works you haven't seen",
+    "Read the wall text and audio guide first, since you haven't really seen it until you know its school and context",
+    "Skip the label, pretend it's your first encounter, look honestly for thirty seconds, and note your first reaction"
+   ],
+   "explanation_en": "A masterpiece's fame can leave you recognizing it rather than seeing it. The piece puts seeing before words: give your eyes thirty honest seconds before reading anything and note your first response, which is real; then read the background and compare the two kinds of seeing. \"Not getting it means you're uncultured\" is exactly the view it rejects; \"I don't like this\" is a valid aesthetic judgment."
+  },
+  {
+   "id": "540814a9c0",
+   "question": "西方绘画的焦点透视与中国山水长卷的散点透视，背后的观看方式有何不同？",
+   "options": [
+    "焦点透视更科学准确，散点透视则是因为古代画家不懂透视原理",
+    "焦点透视锁定站定的瞬间，散点透视随游历移动视点",
+    "两者只是技法上的差别，并不反映对观看与世界关系的不同理解",
+    "散点透视有一个固定的灭点，焦点透视则有许多个分散的视点"
+   ],
+   "answer": 1,
+   "explanation": "焦点透视假设一个固定、瞬间的观看者，世界向你的眼睛汇聚，强调「我此刻看到的真实」；散点透视像一边走一边看，把时间和游历铺展在同一幅长卷里，强调身心游历。把它说成「古人不懂透视」，是用一种观看方式去裁判另一种。",
+   "question_en": "How do the ways of seeing behind Western single-point perspective and the shifting perspective of Chinese landscape scrolls differ?",
+   "options_en": [
+    "Single-point perspective is more scientifically accurate; shifting perspective arose because ancient painters didn't understand perspective",
+    "Single-point perspective locks onto one standing moment; shifting perspective moves the viewpoint along a journey, folding time into the picture",
+    "They differ only in technique and reflect no different understanding of seeing or the world",
+    "Shifting perspective has one fixed vanishing point, while single-point perspective has many scattered viewpoints"
+   ],
+   "explanation_en": "Single-point perspective assumes one fixed, instantaneous viewer toward whose eye the world converges, stressing \"what I see right now.\" Shifting perspective is like looking while walking, unrolling time and travel across one long scroll, stressing a journey of body and mind. Calling it \"not understanding perspective\" judges one way of seeing by the rules of the other."
+  }
+ ]
+}

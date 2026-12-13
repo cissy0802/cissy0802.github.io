@@ -1,0 +1,69 @@
+{
+ "page": "/deep-reading/outline-national-history-read147.html",
+ "title": "《国史大纲》",
+ "page_en": "/deep-reading/outline-national-history-read147.en.html",
+ "title_en": "An Outline of the National History",
+ "src_hash": "eca3d7357107",
+ "questions": [
+  {
+   "id": "efb4678f6d",
+   "question": "钱穆在《国史大纲》中对「中国两千年专制」的核心修正是什么？由此推出的药方又是什么？",
+   "options": [
+    "专制是中国文化的根本特征，所以只有全盘西化才能根除病因",
+    "中国历史上从未有过专制，所以近代的落后完全是西方侵略造成的",
+    "专制与否不重要，史学只该考证史料，不应为现实开任何药方",
+    "专制是明清的病变而非本质，故应接续传统再学西方"
+   ],
+   "answer": 3,
+   "explanation": "钱穆不否认专制，而是把它从「传统的本质」挪成「晚期的败坏」：1380 年废丞相、八股取士、文字狱掏空了士人精神。病在本质就只能连根拔掉，病在晚近就可以回到更健康的传统里找药。「从未有过专制」把他的论点说过了头，书里批评明清君权膨胀毫不客气。",
+   "question_en": "What is Qian Mu's central correction, in An Outline of the National History, to the idea of \"two thousand years of Chinese despotism,\" and what remedy follows from it?",
+   "options_en": [
+    "Despotism is the defining trait of Chinese culture, so only wholesale Westernization can remove the cause",
+    "China never had despotism, so its modern weakness was caused entirely by Western aggression",
+    "Whether it was despotic doesn't matter; history should verify sources and prescribe nothing for the present",
+    "Despotism was a Ming–Qing pathology, not the tradition's essence, so China should revive the tradition's healthy parts and then learn from the West"
+   ],
+   "explanation_en": "Qian doesn't deny despotism; he relocates it from the tradition's essence to a late decay: abolishing the chancellorship in 1380, the eight-legged exams, and literary inquisitions hollowed out the scholar-officials' spirit. If the disease is in the essence, you must uproot it; if it's recent, you can look for the cure in the healthier tradition. \"China never had despotism\" overstates his argument; he criticizes the swelling of Ming–Qing imperial power bluntly."
+  },
+  {
+   "id": "839d17e3db",
+   "question": "钱穆说西洋史像一本分幕的剧，中国史像一首诗。这个比喻主要是在反驳什么？",
+   "options": [
+    "中国历史比西洋史更富有艺术性和文学价值，因而更值得后人学习",
+    "西方史学注重戏剧性冲突，而中国史学只记载诗歌与文学的发展",
+    "用只量断裂的西方阶段论去套中国史，从而得出中国停滞了两千年的结论",
+    "中国历史上存在过任何剧烈的冲突与革命，比如王朝更替和大规模战乱"
+   ],
+   "answer": 2,
+   "explanation": "比喻背后的主张是：中国的巨大变革常常渐进完成，比如从贵族到门第再到平民社会，持续几百年却没有一个「大革命之日」。拿只会量断裂的尺子，当然在一首诗里量不出进步。它并不否认中国有剧烈断点，文章也提醒「诗」更像一个强调重点的比喻，而非可测的模式。",
+   "question_en": "Qian Mu likens Western history to a play in acts and Chinese history to a poem. What is this metaphor mainly arguing against?",
+   "options_en": [
+    "The view that Western history is more artistic and literary than Chinese history",
+    "The claim that Western historiography stresses dramatic conflict while Chinese historiography records only poetry",
+    "Applying Western stage theories that only register ruptures, and concluding that China stagnated for two thousand years",
+    "The idea that Chinese history ever had violent conflicts or revolutions, such as dynastic change or mass warfare"
+   ],
+   "explanation_en": "The claim beneath the metaphor is that China's great transformations were often gradual: the move from aristocracy to great clans to a commoner society took centuries without a single \"day of revolution.\" A ruler that only measures breaks will find no progress in a poem. It doesn't deny that China had violent ruptures, and the essay notes that \"poem\" is a metaphor for emphasis, not a testable pattern."
+  },
+  {
+   "id": "e2955409f0",
+   "question": "钱穆要求读本国史带着「温情与敬意」。下面哪种理解最贴近他的本意？",
+   "options": [
+    "照样看缺点，但先问制度当年要解决什么，不先定罪",
+    "以今天的民主标准逐条审判古代制度，判定其优劣后再决定取舍",
+    "对本国历史上的衰乱与弊病有所避讳，以保护民族自信心不受打击",
+    "只研究历史上辉煌的盛世，把衰败时期留给其他学者去处理"
+   ],
+   "answer": 0,
+   "explanation": "像为父亲写传记：检察官式的写法列罪状、把今天的不顺都怪给他；儿子式的写法同样看见缺点，但追问他当年的处境。钱穆书中写宦官、党争、明清君权膨胀都不客气，他反对的是「先判死刑再审案」，不是反对批评。拿今天的标准直接审判，正是他说的只听「历史意见」、不先听「时代意见」。",
+   "question_en": "Qian Mu asks readers to approach their nation's history with \"warmth and respect.\" Which interpretation is closest to what he meant?",
+   "options_en": [
+    "Still see the past's flaws, but first ask what an institution was meant to solve, rather than convicting it and then hunting for evidence",
+    "Judge each ancient institution against today's democratic standards, then decide what to keep",
+    "Gloss over periods of decline and abuse to protect national self-confidence",
+    "Study only the glorious golden ages and leave the periods of decay to other scholars"
+   ],
+   "explanation_en": "Think of writing your father's biography: the prosecutor lists his failures and blames him for everything wrong today; the son sees the same flaws but asks what situation he faced. Qian is blunt about eunuchs, factionalism and Ming–Qing autocracy. What he opposes is \"sentence first, trial later,\" not criticism. Judging directly by today's standards is what he calls hearing only the \"historical view\" without first hearing the view of the institution's own time."
+  }
+ ]
+}

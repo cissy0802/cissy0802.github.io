@@ -1,0 +1,69 @@
+{
+ "page": "/mental-models/causal-inference-day57.html",
+ "title": "思维模型详解：因果推断 · 2026-06-17",
+ "page_en": "/mental-models/causal-inference-day57.en.html",
+ "title_en": "Mental Models: Causal Inference · 2026-06-17",
+ "src_hash": "c9340870d4b0",
+ "questions": [
+  {
+   "id": "20919057e4",
+   "question": "一份数据按某个分组变量拆开后，结论和合并看时正好相反。该采用分组结论还是合并结论，应由什么决定？",
+   "options": [
+    "样本量：哪种看法的样本更大、置信区间更窄就采用哪种",
+    "一律采用分组结论，因为拆得越细越接近真实情况",
+    "因果结构：分组变量是混杂就分层看，是中介就不该分层",
+    "一律采用合并结论，因为分组越多越容易出现偶然波动"
+   ],
+   "answer": 2,
+   "explanation": "辛普森悖论的要点是数据本身不能告诉你该拆还是该合：分组变量同时影响处理和结果（混杂）就该分层；处理正是通过它起作用（中介），分层反而会挡掉真实效应。「拆得越细越真实」是最诱人的误解，同一组数字因果故事不同，正确答案就相反。",
+   "question_en": "When splitting a dataset by some grouping variable reverses the conclusion you'd draw from the pooled data, what should decide which conclusion to trust?",
+   "options_en": [
+    "Sample size: trust whichever view has more data and tighter confidence intervals",
+    "Always the split view, since finer breakdowns get closer to the truth",
+    "The causal structure: stratify if the grouping variable is a confounder, don't if it's a mediator",
+    "Always the pooled view, since more subgroups mean more chance fluctuation"
+   ],
+   "explanation_en": "The core lesson of Simpson's paradox is that the data alone can't tell you whether to split or pool. If the grouping variable affects both treatment and outcome (a confounder), stratify; if the treatment works through it (a mediator), stratifying blocks the real effect. \"Finer is always truer\" is the tempting mistake: same numbers, different causal story, opposite right answer."
+  },
+  {
+   "id": "24301f7b2f",
+   "question": "一次部署后线上系统崩溃，复盘发现内存早已逼近上限。按反事实推理，应如何定位原因？",
+   "options": [
+    "回滚这次部署并禁止类似改动，就等于消除了这次故障的原因",
+    "崩溃紧跟部署发生，时间先后足以证明这次部署就是根本原因",
+    "内存与部署都相关，应视为同等重要的原因",
+    "问没有这次部署还会不会崩；迟早会崩，根因就是容量"
+   ],
+   "answer": 3,
+   "explanation": "若非检验问的是抽掉某因素结果还会不会发生：内存已逼近上限时，没有这次部署也迟早会崩，部署只是最后一根稻草，容量规划才是必要的负载。按「先后发生」归因、只处理扳机，下次换个扳机照样崩。",
+   "question_en": "A production system crashes right after a deploy, and the postmortem finds memory was already near its limit. How does counterfactual reasoning locate the cause?",
+   "options_en": [
+    "Rolling back the deploy and banning similar changes removes the cause of the incident",
+    "The crash followed the deploy immediately, and that sequence is enough to prove the deploy is the root cause",
+    "Memory and the deploy both correlate with the crash, so they should count as equally important causes",
+    "Ask whether it would have crashed without the deploy; if so, capacity is the root cause and the deploy just the trigger"
+   ],
+   "explanation_en": "The but-for test asks whether the outcome still happens once a factor is removed. With memory already near the limit, the system would have crashed sooner or later anyway; the deploy was the last straw, and capacity planning was the necessary load. Blaming whatever came last and fixing only the trigger means the next trigger brings it down again."
+  },
+  {
+   "id": "a1ea7fc254",
+   "question": "用工具变量估计因果效应时，哪个假设最脆弱、而且无法用数据本身检验？",
+   "options": [
+    "相关性：工具变量确实会推动处理变量发生变化",
+    "排他性：工具只通过处理变量影响结果，没有其他后门",
+    "处理变量与结果之间的关系近似线性",
+    "样本量足够大，使估计值的置信区间足够窄"
+   ],
+   "answer": 1,
+   "explanation": "工具变量要满足相关性、排他性和与混杂无关。相关性可以从数据里直接看出来，排他性却只能靠领域知识论证；一旦工具有第二条通往结果的路，估计就全盘崩坏。文章还提醒，工具太弱比没有工具更危险，估出的也只是被工具推动的那部分人群的效应（LATE）。",
+   "question_en": "When estimating a causal effect with an instrumental variable, which assumption is the most fragile and cannot be tested with the data itself?",
+   "options_en": [
+    "Relevance: the instrument actually moves the treatment variable",
+    "Exclusion: the instrument affects the outcome only through the treatment, with no back door",
+    "The relationship between treatment and outcome is roughly linear",
+    "The sample is large enough to keep the confidence interval narrow"
+   ],
+   "explanation_en": "An instrument must be relevant, satisfy exclusion, and be independent of confounders. Relevance can be read straight off the data; exclusion can only be argued from domain knowledge, and if the instrument has a second path to the outcome the estimate collapses. The piece adds that a weak instrument is worse than none, and that IV recovers only the effect for people whose treatment the instrument moved (the LATE)."
+  }
+ ]
+}
