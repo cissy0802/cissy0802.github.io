@@ -1,0 +1,69 @@
+{
+ "page": "/deep-research/scaling-wall-deep.html",
+ "title": "Scaling laws 撞墙了吗?一场没有定义的争论(深入版) — BigCat Deep Research",
+ "page_en": "/deep-research/scaling-wall-deep.en.html",
+ "title_en": "Have Scaling Laws Hit a Wall? An Argument Without a Definition (Deep Dive) — BigCat Deep Research",
+ "src_hash": "366409eec449",
+ "questions": [
+  {
+   "id": "c95189c5e9",
+   "question": "按文章的分析，「scaling 的回报在递减」为什么本身不构成「撞墙」的证据？",
+   "options": [
+    "边际收益递减是幂律的内生性质，2020 年原论文就写明参数翻倍损失只降约 5%",
+    "因为厂商公开的 loss 数据显示曲线没有任何偏离",
+    "因为最新的前沿模型损失仍然精确落在幂律线上，这一点已经被多家独立机构复测证实",
+    "因为收益递减只出现在小模型上，大模型的回报反而在加速"
+   ],
+   "answer": 0,
+   "explanation": "幂律本来就意味着投入翻倍、回报只剩零头，这是五年前就写死的算术事实。可检验的墙只有两种：实测点系统性偏离幂律线，或经济上不可行。文章强调前沿模型的 loss 不公开，幂律照旧的说法也只是厂商在私有指标上的自述。",
+   "question_en": "According to the article, why is \"scaling returns are diminishing\" not by itself evidence of hitting a wall?",
+   "options_en": [
+    "Diminishing returns are built into a power law; the 2020 paper already said doubling parameters cuts loss only about 5%",
+    "Because vendors' published loss data show no deviation from the curve at all",
+    "Because the latest frontier models' losses still sit exactly on the power-law line, as independent remeasurement confirms",
+    "Because diminishing returns appear only in small models, while returns for large models are accelerating"
+   ],
+   "explanation_en": "A power law already implies that doubling inputs yields a sliver of extra return — an arithmetic fact written down five years earlier. The only testable walls are systematic deviation of measured points from the fitted line, or economic infeasibility. Frontier losses aren't public, and claims that the law still holds are vendor self-reports on private metrics."
+  },
+  {
+   "id": "03327c54fe",
+   "question": "为什么文章认为「前沿模型的实测 loss 已偏离幂律线」这件事在公开信息条件下无法被检验？",
+   "options": [
+    "因为学术界禁止公开发表与 scaling law 相矛盾的结果",
+    "因为前沿模型的训练还没完成，最终 loss 要几年后才知道",
+    "前沿模型的参数量、token 数和同口径 loss 都不公开，loss 跨语料也不可比",
+    "因为幂律本身无法证伪，任何新数据都能被重新拟合成另一条斜率不同的幂律线，检验没有意义"
+   ],
+   "answer": 2,
+   "explanation": "GPT-4 报告立下了不公开模型规模、训练算力等细节的规矩，此后成为行业惯例；而 loss 只在同一测试分布、同一分词器下才可比。所以说墙存在的人拿不出实测，说墙不存在的人拿出的是没有刻度的自家图。",
+   "question_en": "Why does the article argue that \"frontier losses have deviated from the power law\" cannot be tested with public information?",
+   "options_en": [
+    "Because academia forbids publishing results that contradict scaling laws",
+    "Because frontier training isn't finished, so final losses won't be known for years",
+    "Frontier closed models don't disclose parameter counts, training tokens or comparable losses, and loss isn't comparable across corpora and tokenizers",
+    "Because power laws are unfalsifiable; any data can be refit into some power law"
+   ],
+   "explanation_en": "The GPT-4 report set the norm of withholding model size, training compute and similar details, which the industry adopted; and losses are only comparable on the same test distribution and tokenizer. So those claiming a wall have no measurements, and those denying it offer their own unlabeled charts."
+  },
+  {
+   "id": "052dbd4d60",
+   "question": "Epoch AI 预测前沿算力扩张会放缓。按文章的解读，拿它支持「收益递减」为什么是读反了？",
+   "options": [
+    "它的机制是数据中心、电厂、晶圆厂的交付周期，并不主张同等算力买到的能力变少",
+    "它其实预测算力会加速增长，放缓说法是媒体误传",
+    "它的结论正是同等算力买到的能力在减少，只不过全文刻意避开了「撞墙」这个敏感的词",
+    "它只研究了推理算力，与预训练的规模扩张无关"
+   ],
+   "answer": 0,
+   "explanation": "Epoch 的放缓来自供给侧：每往上跳 10 倍，建数据中心、电厂、晶圆厂的前置期就变长。全文没有一处说同等算力换来的能力变少，所以它属于经济或物理约束，而不是定律失效。",
+   "question_en": "Epoch AI forecasts that frontier compute growth will slow. Why does the article say citing it as evidence of diminishing returns reads it backwards?",
+   "options_en": [
+    "Its mechanism is lead times for data centers, power plants and fabs; it never claims the same compute buys less capability",
+    "It actually forecasts accelerating compute growth; the slowdown claim is a media distortion",
+    "Its conclusion is that the same compute buys less capability; it just avoids the word \"wall\"",
+    "It studied only inference compute, which has nothing to do with pretraining scale-up"
+   ],
+   "explanation_en": "Epoch's slowdown is supply-side: each further 10x step lengthens lead times for data centers, power plants and fabs. Nowhere does it say the same compute yields less capability, so it is an economic and physical constraint, not a failure of the law."
+  }
+ ]
+}

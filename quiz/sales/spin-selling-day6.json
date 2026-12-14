@@ -1,0 +1,69 @@
+{
+ "page": "/sales/spin-selling-day6.html",
+ "title": "销售 Day 6：会问才会卖",
+ "page_en": "/sales/spin-selling-day6.en.html",
+ "title_en": "Sales Day 6: Ask to Sell (SPIN)",
+ "src_hash": "aa71627bee22",
+ "questions": [
+  {
+   "id": "f6681bc2df",
+   "question": "按 SPIN 的研究发现，在大额复杂销售里，真正把高绩效者和普通销售拉开差距的是哪类问题？",
+   "options": [
+    "背景问题，问得越全越能建立专业感",
+    "暗示问题和需求-回报问题",
+    "封闭式确认问题，用来锁定成交条件",
+    "难点问题，越早点出客户的不满越好"
+   ],
+   "answer": 1,
+   "explanation": "Rackham 的观察是：难点问题新手老手都会问，背景问题反而是新手问得过多；拉开大单差距的是暗示（I）与需求-回报（N）问题。点出不满只是起点，还要把它问成客户自己算得清的代价。",
+   "question_en": "According to SPIN research, which question types most separate top performers from average sellers in large, complex sales?",
+   "options_en": [
+    "Situation questions — the more thorough, the more expert you seem",
+    "Implication and need-payoff questions",
+    "Closed confirmation questions that lock in the terms of the deal",
+    "Problem questions — surface dissatisfaction as early as possible"
+   ],
+   "explanation_en": "Rackham found that novices and veterans alike ask problem questions, and novices overuse situation questions. What distinguishes big-deal performers is heavy use of implication and need-payoff questions, which turn a mild complaint into a cost the buyer prices for themselves."
+  },
+  {
+   "id": "9027fa1801",
+   "question": "客户说「现在这套也还能用」。按 SPIN 的思路，下一步最合适的做法是什么？",
+   "options": [
+    "先报一个有诱惑力的折扣，降低他换方案的门槛",
+    "顺着问这个问题会连累到什么、多久发生一次、上次代价多大",
+    "立刻总结「所以你需要我们这个」，替他说出好处",
+    "直接指出他的方案已经落后于行业，列出升级之后能马上带来的三大好处"
+   ],
+   "answer": 1,
+   "explanation": "「还能用」是隐性需求，直接反驳会激起辩护，替他总结好处则变成推销。暗示问题让客户自己把孤立的小麻烦连成成本链、算出不改变的代价，这笔账是他自己算的，所以他信。",
+   "question_en": "A prospect says, \"What we have now still works.\" Following SPIN, what is the best next move?",
+   "options_en": [
+    "Offer an attractive discount first to lower the barrier to switching",
+    "Ask what it knocks on to, how often it happens, and what it cost last time",
+    "Sum up right away: \"So what you need is our product,\" voicing the payoff for them",
+    "Point out that their setup is outdated and list three benefits of upgrading"
+   ],
+   "explanation_en": "\"It still works\" is an implied need. Contradicting it triggers defensiveness, and summarizing the payoff for them turns into a pitch. Implication questions let the buyer link an isolated annoyance into a chain of costs and price the cost of doing nothing themselves — so they believe it."
+  },
+  {
+   "id": "704e4f3235",
+   "question": "关于 SPIN 的适用边界，Rackham 本人的说法是什么？",
+   "options": [
+    "它只在面对面拜访时有效，线上沟通完全无法使用这套思路",
+    "它适用于一切销售场景，小生意只要把四个步骤压缩到一分钟之内快速问完就行",
+    "它在 1988 年之后已被证明过时，今天只剩开放式提问还有用",
+    "它是为大额、复杂、周期长的销售总结的，小额即时交易硬走四步反而做作低效"
+   ],
+   "answer": 3,
+   "explanation": "Rackham 明确说 SPIN 来自大额复杂销售，买杯咖啡也问「这解决不了会连累到什么」就成了笑话；那种场景应直接给关键信息和报价。文章也说线上可以把 SPIN 拆开用，并非完全失效。",
+   "question_en": "What does Rackham himself say about the limits of SPIN?",
+   "options_en": [
+    "It only works in face-to-face visits and cannot be applied to online communication at all",
+    "It works for every sale; for small deals, just squeeze all four steps into under a minute",
+    "It has been shown to be outdated since 1988; only open questions remain useful today",
+    "It was distilled from large, complex, long-cycle sales; forcing all four steps on small instant purchases is awkward and inefficient"
+   ],
+   "explanation_en": "Rackham states SPIN came from large, complex sales; asking \"what does this knock on to\" over a cup of coffee is absurd, and there the right move is to give key information and a price. The piece also says SPIN can be split up and used online, so it is not useless there."
+  }
+ ]
+}

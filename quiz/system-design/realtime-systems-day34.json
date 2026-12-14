@@ -1,0 +1,69 @@
+{
+ "page": "/system-design/realtime-systems-day34.html",
+ "title": "Day 34 · 实时系统 (Real-time Systems) — System Design",
+ "page_en": "/system-design/realtime-systems-day34.en.html",
+ "title_en": "Day 34 · Real-time Systems — System Design",
+ "src_hash": "11950d09049a",
+ "questions": [
+  {
+   "id": "1bddc972ba",
+   "question": "为什么高频动作游戏的位置同步不用 TCP？",
+   "options": [
+    "TCP 不支持服务器向客户端主动推送，只能由客户端轮询",
+    "TCP 的带宽开销太大，单个连接根本无法承载每秒 30 次以上的状态更新",
+    "TCP 无法加密，权威服务器无法防止外挂篡改位置",
+    "丢一个包后，已到达的新包要排队等旧包重传，而旧位置早已过时"
+   ],
+   "answer": 3,
+   "explanation": "这就是队头阻塞：TCP 保证有序，为一个没人要的旧值付出一次 RTT 卡顿。位置数据会被下一 tick 覆盖，宁可丢掉继续往前。反过来，聊天和协作编辑不可丢、需有序，正该用可靠通道。",
+   "question_en": "Why don't fast-paced action games use TCP to sync positions?",
+   "options_en": [
+    "TCP can't push from server to client, so the client would have to poll",
+    "TCP's bandwidth overhead is too high for a single connection to carry 30 updates a second",
+    "TCP can't be encrypted, so the authoritative server can't stop cheats from tampering with positions",
+    "After a lost packet, newer packets that already arrived wait for the stale one's retransmission"
+   ],
+   "explanation_en": "That's head-of-line blocking: TCP's ordering makes you pay a round trip of stutter for a value nobody wants. Position data is overwritten by the next tick, so it's better to drop it and move on. Chat and collaborative editing, by contrast, can't lose or reorder data and belong on a reliable channel."
+  },
+  {
+   "id": "27866d662b",
+   "question": "实体插值让客户端故意晚约 100ms 渲染其他玩家。在此基础上，延迟补偿（lag compensation）如何判定命中？",
+   "options": [
+    "取射击者与被击者看到的两个位置的中点来判定",
+    "以服务器当前时刻的世界状态为准，射击者需要自己提前预判目标的移动",
+    "由射击者的客户端判定命中，再把结果报告给服务器",
+    "服务器把世界回退到射击者开火时实际看到的状态再判定"
+   ],
+   "answer": 3,
+   "explanation": "服务器保留一段位置历史，按射击者的延迟回退世界，让「瞄准了就命中」。命中判定必须服务器权威，信任客户端等于放任外挂。代价是被击者可能已躲到墙后仍被打中：这是在双方之间转移不公，而不是消除它。",
+   "question_en": "Entity interpolation renders other players about 100ms in the past. Given that, how does lag compensation decide whether a shot hits?",
+   "options_en": [
+    "It uses the midpoint between where the shooter and the target saw the target",
+    "The server uses the current world state; shooters must lead their targets themselves",
+    "The shooter's client decides the hit and reports the result to the server",
+    "The server rewinds the world to what the shooter actually saw when firing"
+   ],
+   "explanation_en": "The server keeps a history of positions and rewinds by the shooter's latency so that what you aimed at is what you hit. Hit detection must be server-authoritative; trusting the client invites cheating. The cost is that a target already behind cover can still be hit — unfairness is shifted between players, not eliminated."
+  },
+  {
+   "id": "efd60ba109",
+   "question": "Figma 做多人协作为什么没有选择纯 CRDT，而是用中心服务器加每对象每属性的 LWW register？",
+   "options": [
+    "整个文档做一次 LWW 最简单，只要时间戳精确，并发编辑就不会互相覆盖、丢失内容",
+    "已有中心服务器定序时，CRDT 要解决的无中心难题消失了，不必背它的元数据包袱",
+    "LWW 支持离线和 P2P，而 CRDT 必须时刻连着服务器",
+    "CRDT 无法保证最终收敛，并发编辑会让文档永久分叉"
+   ],
+   "answer": 1,
+   "explanation": "CRDT 的复杂度主要用于应对没有权威定序者，代价是每个元素带 ID 和墓碑、元数据膨胀。Figma 本来就有服务器仲裁，所以按属性做 LWW 就够，且冲突结果可控。粒度太粗的整文档 LWW 恰恰会互相覆盖、丢编辑。",
+   "question_en": "Why did Figma choose a central server with per-object, per-property LWW registers instead of a pure CRDT for multiplayer editing?",
+   "options_en": [
+    "A single LWW over the whole document is simplest, and concurrent edits won't overwrite each other",
+    "With a central server to order operations, the no-coordinator problem CRDTs solve disappears, so there's no need for their metadata overhead",
+    "LWW supports offline and peer-to-peer use, while CRDTs must stay connected to a server",
+    "CRDTs can't guarantee eventual convergence, so concurrent edits would fork the document forever"
+   ],
+   "explanation_en": "Most of a CRDT's complexity exists to cope with having no authoritative orderer, at the cost of per-element IDs and tombstones that bloat metadata. Figma already has a server arbitrating, so per-property LWW suffices and yields predictable conflict outcomes. Whole-document LWW is too coarse and would overwrite edits."
+  }
+ ]
+}

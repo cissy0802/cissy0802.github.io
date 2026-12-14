@@ -5010,6 +5010,141 @@
     "aaadb28542",
     "ed42525e13"
    ]
+  },
+  "/sales/spin-selling-day6.html": {
+   "t": "销售 Day 6：会问才会卖",
+   "f": "sales/spin-selling-day6.json",
+   "q": [
+    "f6681bc2df",
+    "9027fa1801",
+    "704e4f3235"
+   ]
+  },
+  "/chapter-deepread/gaisdi-ch09-text-to-image-generation-book101.html": {
+   "t": "生成式 AI 系统设计面试 第 9 章 · 文生图 — 专业书籍精读 Book 101",
+   "f": "chapter-deepread/gaisdi-ch09-text-to-image-generation-book101.json",
+   "q": [
+    "56692dc21d",
+    "94c2fc08e5",
+    "36f01d51d2"
+   ]
+  },
+  "/podcast-deepread/naval-happiness-topic12.html": {
+   "t": "Naval 专题 · 幸福是一种可以练的技能",
+   "f": "podcast-deepread/naval-happiness-topic12.json",
+   "q": [
+    "b7394eb483",
+    "333a03ddcb",
+    "db01435f99"
+   ]
+  },
+  "/psychology/unemployment-day62.html": {
+   "t": "心理学 Day 62：失业的心理学 — 丢掉的不只是工资",
+   "f": "psychology/unemployment-day62.json",
+   "q": [
+    "0a3d7dc3b7",
+    "7cfe414d6a",
+    "c3592c7c07"
+   ]
+  },
+  "/sales/challenger-sale-day36.html": {
+   "t": "销售 Day 36：挑战者销售",
+   "f": "sales/challenger-sale-day36.json",
+   "q": [
+    "bdb9803ddb",
+    "db3e22cacb",
+    "a2dcf684be"
+   ]
+  },
+  "/deep-reading/seven-habits-read931.html": {
+   "t": "《高效能人士的七个习惯》— 好书精读 Read 931",
+   "f": "deep-reading/seven-habits-read931.json",
+   "q": [
+    "18aa461c9c",
+    "d0e38e89d8",
+    "e24a118b58"
+   ]
+  },
+  "/deep-research/scaling-wall-deep.html": {
+   "t": "Scaling laws 撞墙了吗?一场没有定义的争论(深入版) — BigCat Deep Research",
+   "f": "deep-research/scaling-wall-deep.json",
+   "q": [
+    "c95189c5e9",
+    "03327c54fe",
+    "052dbd4d60"
+   ]
+  },
+  "/ai-ml/reliability-metrics-day62.html": {
+   "t": "AI/ML 详解：可靠性的度量学 — Day 62",
+   "f": "ai-ml/reliability-metrics-day62.json",
+   "q": [
+    "2d048b6fb9",
+    "822f9cdba0",
+    "72d9507788"
+   ]
+  },
+  "/system-design/cost-capacity-engineering-day27.html": {
+   "t": "Day 27 · 成本与容量工程 (Cost & Capacity Engineering) — System Design",
+   "f": "system-design/cost-capacity-engineering-day27.json",
+   "q": [
+    "730b4b9410",
+    "0c34fc87a1",
+    "c8979483d4"
+   ]
+  },
+  "/system-design/realtime-systems-day34.html": {
+   "t": "Day 34 · 实时系统 (Real-time Systems) — System Design",
+   "f": "system-design/realtime-systems-day34.json",
+   "q": [
+    "1bddc972ba",
+    "27866d662b",
+    "efd60ba109"
+   ]
+  },
+  "/neuroscience/psychedelics-topic31.html": {
+   "t": "Topic 31 · 迷幻药与神经科学 — 神经科学",
+   "f": "neuroscience/psychedelics-topic31.json",
+   "q": [
+    "f30c943f80",
+    "384cb29886",
+    "adc9efe85f"
+   ]
+  },
+  "/talk-deepread/wallace-this-is-water-talk11.html": {
+   "t": "David Foster Wallace ·《This Is Water》— 他用十八分钟说「别把这当励志演讲」，然后它成了史上最著名的励志演讲",
+   "f": "talk-deepread/wallace-this-is-water-talk11.json",
+   "q": [
+    "cbc14821b9",
+    "a70ba45e49",
+    "b3418c1277"
+   ]
+  },
+  "/parenting/self-growth-day60.html": {
+   "t": "育儿与教育：育儿者的自我成长 — Day 60",
+   "f": "parenting/self-growth-day60.json",
+   "q": [
+    "a5b7db2b6b",
+    "8918ed9036",
+    "0c0bad0b7b"
+   ]
+  },
+  "/meta-knowledge/decision-science-day18.html": {
+   "t": "元知识详解：决策科学 — Day 18",
+   "f": "meta-knowledge/decision-science-day18.json",
+   "q": [
+    "9155e0dc21",
+    "4afe47a051",
+    "64065252ca"
+   ]
+  },
+  "/sociology-anthropology/sociological-imagination-day1.html": {
+   "t": "社会学与人类学 Day 1：社会学的想象力",
+   "f": "sociology-anthropology/sociological-imagination-day1.json",
+   "q": [
+    "da1dbe283c",
+    "8501f07dfc",
+    "848e1bf3f6"
+   ]
   }
  },
  "aliases": {
@@ -5022,6 +5157,7 @@
   "/deep-research/longevity-evidence-plain.html": "/deep-research/longevity-evidence-deep.html",
   "/deep-research/learning-science-plain.html": "/deep-research/learning-science-deep.html",
   "/deep-research/release-detection-plain.html": "/deep-research/release-detection-deep.html",
-  "/deep-research/scalable-oversight-plain.html": "/deep-research/scalable-oversight-deep.html"
+  "/deep-research/scalable-oversight-plain.html": "/deep-research/scalable-oversight-deep.html",
+  "/deep-research/scaling-wall-plain.html": "/deep-research/scaling-wall-deep.html"
  }
 }

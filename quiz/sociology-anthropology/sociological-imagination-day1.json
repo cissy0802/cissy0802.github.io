@@ -1,0 +1,69 @@
+{
+ "page": "/sociology-anthropology/sociological-imagination-day1.html",
+ "title": "社会学与人类学 Day 1：社会学的想象力",
+ "page_en": "/sociology-anthropology/sociological-imagination-day1.en.html",
+ "title_en": "Sociology & Anthropology Day 1: The Sociological Imagination",
+ "src_hash": "79db6330598d",
+ "questions": [
+  {
+   "id": "da1dbe283c",
+   "question": "米尔斯说，十万人的城里一人失业是「个人烦恼」，一千五百万人失业则是「公共议题」。区分两者的关键是什么？",
+   "options": [
+    "处境的发生率和集中程度：没有任何机会结构能同时被一千五百万个性格毁掉",
+    "媒体是否报道：被广泛讨论的事就成了公共议题",
+    "当事人感受的痛苦强度：足够痛的就是公共议题",
+    "当事人是否真的努力过：只有尽了全力还是失败，才算得上是需要研究制度的结构性问题"
+   ],
+   "answer": 0,
+   "explanation": "当同一处境大规模发生，「个人品格」的解释就断了，要研究的是制度本身。痛苦你感受得到、制度感受不到，所以人容易把议题误读成烦恼。文章也提醒，发生率高不一定就是公共议题，还要看是否由可改动的安排系统性产生。",
+   "question_en": "Mills says one unemployed man in a city of 100,000 is a personal trouble, while 15 million unemployed is a public issue. What is the key distinction?",
+   "options_en": [
+    "How common and concentrated the situation is: no opportunity structure can be wrecked by 15 million characters at once",
+    "Whether the media cover it: anything widely discussed becomes a public issue",
+    "How intensely the individuals suffer: anything painful enough becomes a public issue",
+    "Whether the individuals tried hard: only failure despite effort counts as structural"
+   ],
+   "explanation_en": "When the same situation happens at scale, explanations by personal character break down and the institution itself must be studied. You feel troubles but not institutions, which is why issues get misread as troubles. The article also cautions that high prevalence alone isn't enough — the situation must be systematically produced by arrangements that could be changed."
+  },
+  {
+   "id": "8501f07dfc",
+   "question": "Elder 追踪大萧条中的奥克兰孩子，发现家庭经济损失的后果因孩子当时的年龄大不相同。这项研究在方法上的关键转向是什么？",
+   "options": [
+    "证明了年龄、时期、同期群三者可以被清楚地分开估计",
+    "把历史事件从背景板变成按生命阶段分发后果的变量",
+    "发现年龄越大的孩子受到的负面影响越持久",
+    "证明了大萧条对所有孩子都留下了同样深的终身伤害"
+   ],
+   "answer": 1,
+   "explanation": "Elder 发现年长的孩子被推入成人角色，日后往往不差；损失发生在完全依赖期的幼童受影响更久。所以后果不均匀，而是按年龄分发。文章同时指出，年龄、时期、同期群在数学上恰恰无法同时分辨。",
+   "question_en": "Elder followed Oakland children through the Depression and found that family economic loss had very different effects depending on the child's age. What was the key methodological shift?",
+   "options_en": [
+    "Proving that age, period and cohort effects can be cleanly estimated separately",
+    "Treating a historical event not as backdrop but as a variable that allocates consequences by life stage",
+    "Finding that the older the child, the longer-lasting the harm",
+    "Proving the Depression left equally deep lifelong damage on every child"
+   ],
+   "explanation_en": "Elder found that older children were pushed into adult roles and often did fine later, while those hit during full dependency suffered longer. So effects weren't uniform but distributed by age. The article also notes that age, period and cohort precisely cannot be separated mathematically."
+  },
+  {
+   "id": "848e1bf3f6",
+   "question": "一个团队里第三个人说「我扛不住了」。按社会学的想象力，管理者最该做的是什么？",
+   "options": [
+    "判断这是结构问题，所以个人努力已经毫无意义",
+    "继续逐个谈心，给每个人推荐冥想应用和时间管理课程",
+    "停止一对一谈心，转去查排班、编制和考核周期这些安排",
+    "认定这三个人心理韧性不足，调整招聘标准"
+   ],
+   "answer": 2,
+   "explanation": "一个人是烦恼，三个人是排班：同一处境的发生率高、集中在同一安排下，就该切换到结构层面。谈心便宜、见效快、看起来像负责，所以容易一直停在那里。但结构解释取消的是用努力解释整体的资格，而不是努力本身的作用。",
+   "question_en": "A third person on a team says \"I can't cope anymore.\" Using the sociological imagination, what should the manager do?",
+   "options_en": [
+    "Decide it's structural, so individual effort is now completely pointless",
+    "Keep talking to each person and recommend meditation apps and time-management courses",
+    "Stop the one-on-one pep talks and examine scheduling, headcount and review cycles",
+    "Conclude these three lack resilience and tighten hiring criteria"
+   ],
+   "explanation_en": "One person is a trouble; three is the schedule. When the same situation recurs under the same arrangements, switch to the structural level. One-on-ones are cheap, quick and look responsible, which is why managers get stuck there. Structural explanation removes effort's claim to explain the aggregate — not effort's effect on your own position."
+  }
+ ]
+}

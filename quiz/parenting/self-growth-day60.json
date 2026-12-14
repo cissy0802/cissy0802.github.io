@@ -1,0 +1,69 @@
+{
+ "page": "/parenting/self-growth-day60.html",
+ "title": "育儿与教育：育儿者的自我成长 — Day 60",
+ "page_en": "/parenting/self-growth-day60.en.html",
+ "title_en": "Parenting & Education: The Parent's Own Growth — Day 60",
+ "src_hash": "2c399817333f",
+ "questions": [
+  {
+   "id": "a5b7db2b6b",
+   "question": "按 Mary Main 的成人依恋访谈研究，预测孩子依恋安全度最强的因子是什么？",
+   "options": [
+    "父母每天陪伴孩子的时间是否足够长",
+    "父母是否已经原谅了当年对待自己的方式",
+    "父母自己的童年是否幸福、有没有经历创伤",
+    "父母能否连贯、有反思地讲述自己的童年"
+   ],
+   "answer": 3,
+   "explanation": "反直觉之处在于：决定代际链条会不会断的不是童年经历本身，而是有没有把它想清楚。经历过创伤却能条理清晰叙述的父母，也能挣得安全型依恋；需要的是理解，不是原谅。",
+   "question_en": "According to Mary Main's Adult Attachment Interview research, what most strongly predicts a child's attachment security?",
+   "options_en": [
+    "Whether the parent spends enough time with the child every day",
+    "Whether the parent has forgiven how they were treated as a child",
+    "Whether the parent's own childhood was happy and free of trauma",
+    "Whether the parent can tell their own childhood story coherently and reflectively"
+   ],
+   "explanation_en": "The counterintuitive finding is that what breaks the intergenerational chain isn't the childhood itself but whether you've made sense of it. Parents who went through trauma but can narrate it coherently can achieve earned security; what's needed is understanding, not forgiveness."
+  },
+  {
+   "id": "8918ed9036",
+   "question": "父母吼了孩子之后，按文章的建议，怎样做才算有效的「修复」？",
+   "options": [
+    "假装什么都没发生，避免再次提起让孩子难堪",
+    "反复道歉表达愧疚，直到孩子说出原谅为止",
+    "先道歉表明态度，然后顺带指出孩子刚才哪里也做得不对，提醒他下次注意别再这样",
+    "平静后承认是自己没管好情绪、不是孩子坏，道歉并重新连接，不谈孩子的错"
+   ],
+   "answer": 3,
+   "explanation": "健康关系是破裂与修复的循环，修复本身教孩子关系可以修好。假装没发生，孩子会记住情绪却不敢提；过度道歉会让孩子变成安慰父母的人；修复时附带说教又把它变回新一轮指责。",
+   "question_en": "After a parent yells at a child, what counts as effective repair according to the article?",
+   "options_en": [
+    "Act as if nothing happened, so as not to embarrass the child by bringing it up",
+    "Apologize repeatedly to show remorse until the child says they forgive you",
+    "Apologize first, then also point out what the child did wrong",
+    "Once calm, own that you lost control and that the child isn't bad, apologize and reconnect without raising the child's faults"
+   ],
+   "explanation_en": "Healthy relationships cycle through rupture and repair, and repair itself teaches that relationships can be mended. Pretending nothing happened leaves the child holding feelings they dare not raise; over-apologizing turns the child into the parent's comforter; tacking on a lecture turns repair into another round of blame."
+  },
+  {
+   "id": "0c0bad0b7b",
+   "question": "按情绪安全理论，父母之间的冲突在什么情况下最伤孩子？",
+   "options": [
+    "父母当着孩子的面和好，暴露了之前的矛盾",
+    "父母为了孩子压下矛盾，表面上保持恩爱",
+    "父母在孩子面前有任何意见分歧，哪怕只是就事论事地讨论",
+    "冲突带着敌意和贬低，当着孩子爆发后又不修复"
+   ],
+   "answer": 3,
+   "explanation": "伤害孩子的不是有没有冲突，而是冲突的类型。就事论事、能当着孩子面和好的建设性冲突反而教会孩子冲突可解；为孩子假装恩爱，孩子能读出真假，紧张的和谐比诚实的修复更让人不安。",
+   "question_en": "According to emotional security theory, when does conflict between parents harm children most?",
+   "options_en": [
+    "When parents make up in front of the child, exposing the earlier conflict",
+    "When parents suppress conflict for the child's sake and act affectionate",
+    "Whenever parents disagree in front of the child, even calmly about the issue",
+    "When it is hostile and belittling, erupts in front of the child, and is never repaired"
+   ],
+   "explanation_en": "What harms children isn't whether there is conflict but what kind. Constructive conflict that sticks to the issue and is resolved in front of the child teaches that conflict can be solved; faking affection doesn't work, because children read it, and tense harmony unsettles them more than honest repair."
+  }
+ ]
+}

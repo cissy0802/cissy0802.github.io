@@ -1,0 +1,69 @@
+{
+ "page": "/psychology/unemployment-day62.html",
+ "title": "心理学 Day 62：失业的心理学 — 丢掉的不只是工资",
+ "page_en": "/psychology/unemployment-day62.en.html",
+ "title_en": "Psychology Day 62: The Psychology of Unemployment — It's Not Just the Paycheck",
+ "src_hash": "0d56aa5b5860",
+ "questions": [
+  {
+   "id": "0a3d7dc3b7",
+   "question": "按 Jahoda 的潜在剥夺理论，为什么救济金补不平失业的心理伤害？",
+   "options": [
+    "失业者大多本来心理就差，痛苦是失业前就有的",
+    "失业痛苦主要来自日常每个时刻的情绪都在变差，而救济金改善不了这种逐时的心情",
+    "工作还提供时间结构、社会接触、集体目标、身份和规律活动，钱补不上",
+    "救济金金额太低，只要补足原工资，心理伤害就会完全消失"
+   ],
+   "answer": 2,
+   "explanation": "收入只是工作的显性功能，五项潜在功能不会随救济金发放。Paul 与 Moser 的纵向数据也支持因果方向，并非只是心理差的人更易失业；日重建法则显示日常情绪差距不大，痛苦主要在对人生的整体评价里。",
+   "question_en": "Under Jahoda's latent deprivation theory, why can't unemployment benefits make up for the psychological harm of job loss?",
+   "options_en": [
+    "Most unemployed people were already in poor mental health; the distress predates the job loss",
+    "The harm lies mainly in worse moment-to-moment mood, which money can't lift",
+    "Work also supplies time structure, social contact, collective purpose, identity and regular activity, which money can't replace",
+    "Benefits are simply too low; topping them up to the full former wage would erase the harm"
+   ],
+   "explanation_en": "Income is only work's manifest function; the five latent functions don't arrive with the benefit check. Longitudinal data from Paul and Moser support the causal direction rather than pure selection, and day-reconstruction studies show daily mood gaps are small — the pain lives mainly in people's overall evaluation of their lives."
+  },
+  {
+   "id": "7cfe414d6a",
+   "question": "长期失业者到了退休年龄、身份转为「退休」那一刻，生活满意度明显上升。这一发现最能说明什么？",
+   "options": [
+    "年纪大的人对工作本来就不在乎，所以失业对他们伤害小",
+    "退休金比失业救济金高得多，是收入改善带来了满意度上升",
+    "人对任何生活事件最终都会适应，时间一长痛苦自然消退",
+    "偏离「应该工作」的社会规范与身份失落，是失业痛苦的核心成分"
+   ],
+   "answer": 3,
+   "explanation": "处境没变，只是标签变了，满意度就上升，说明痛苦很大程度绑在「应该工作却没在工作」上。文章也指出失业恰恰是享乐适应的例外：人几乎不适应失业，再就业后也会留下疤痕。",
+   "question_en": "When long-term unemployed people reach retirement age and are relabeled as \"retired,\" their life satisfaction rises markedly. What does this best show?",
+   "options_en": [
+    "Older people never cared much about work, so unemployment hurts them less",
+    "Pensions pay more than unemployment benefits, and the income gain lifts satisfaction",
+    "People eventually adapt to any life event, so the pain fades with time",
+    "Deviating from the norm that one should work, and the lost identity, are core parts of unemployment's pain"
+   ],
+   "explanation_en": "Nothing about their situation changed except the label, yet satisfaction rose — so much of the pain is tied to not working when one is expected to. The article also notes unemployment is an exception to hedonic adaptation: people barely adapt, and it leaves a scar even after re-employment."
+  },
+  {
+   "id": "c3592c7c07",
+   "question": "马林塔尔小镇失业后，图书馆取消了借阅费，借阅量却大降。文章用这个现象反驳了哪种想法？",
+   "options": [
+    "有了空闲时间，人自然会去做想做的事",
+    "只要书免费，人们读书的意愿就会上升",
+    "失业者会因愤怒而变得政治上更激进",
+    "女性因家务繁重，时间感比男性瓦解得更严重"
+   ],
+   "answer": 0,
+   "explanation": "马林塔尔的人时间多了，做的事反而少了：时间结构是行动的脚手架，撤掉它，主动性往往一起塌掉。研究者原本预期愤怒和激进，看到的却是疲惫；女性因家务仍有日程，时间感瓦解得反而更轻。",
+   "question_en": "After Marienthal's factory closed, the library dropped its fees, yet borrowing fell sharply. Which idea does the article use this to refute?",
+   "options_en": [
+    "That free time naturally leads people to do what they want",
+    "That making books free raises people's willingness to read",
+    "That the unemployed become politically radical out of anger",
+    "That women's time sense collapsed more than men's because of housework"
+   ],
+   "explanation_en": "In Marienthal, more time meant less activity: time structure is the scaffolding for action, and when it goes, initiative tends to collapse with it. Researchers expected anger and radicalism but found a weary community; women, whose housework kept a schedule, lost their sense of time far less."
+  }
+ ]
+}

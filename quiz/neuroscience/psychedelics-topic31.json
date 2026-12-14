@@ -1,0 +1,69 @@
+{
+ "page": "/neuroscience/psychedelics-topic31.html",
+ "title": "Topic 31 · 迷幻药与神经科学 — 神经科学",
+ "page_en": "/neuroscience/psychedelics-topic31.en.html",
+ "title_en": "Topic 31 · Psychedelics & Neuroscience — Neuroscience",
+ "src_hash": "621d19c0050a",
+ "questions": [
+  {
+   "id": "f30c943f80",
+   "question": "迷幻药为什么会让人体验到墙纸蠕动、意义泛滥甚至自我消解？按文章介绍的 REBUS 模型，核心机制是什么？",
+   "options": [
+    "高层先验的权重被调松，平时被它压住的低层信号冒了上来",
+    "大脑平时没被使用的区域被激活了，人因此看到了更多平时被屏蔽的真相",
+    "默认模式网络被强烈点亮，内部同步性大幅增强",
+    "感官神经元被直接刺激，产生了外界并不存在的信号"
+   ],
+   "answer": 0,
+   "explanation": "脑影像看到的是去同步：网络之间的界限溶解，默认模式网络受影响最大，而不是某块被点亮。REBUS 认为这是先验权重放松。「用上平时没用的脑区」这一流行说法方向正好反了；先验松开也不保证多看到的东西是真的。",
+   "question_en": "Why do psychedelics produce crawling wallpaper, a flood of meaning, even ego dissolution? Under the REBUS model the article describes, what is the core mechanism?",
+   "options_en": [
+    "The weighting of high-level priors is relaxed, so low-level signals they normally suppress surface",
+    "Brain regions that normally go unused are activated, revealing more of the truth",
+    "The default mode network lights up strongly, with much stronger internal synchrony",
+    "Sensory neurons are stimulated directly, producing signals with no external source"
+   ],
+   "explanation_en": "Imaging shows desynchronization — network boundaries dissolve, with the default mode network hit hardest — not a region lighting up. REBUS reads this as relaxed weighting on priors. The popular \"unused brain regions\" claim gets it backwards, and loosened priors don't guarantee that what you see is true."
+  },
+  {
+   "id": "384cb29886",
+   "question": "人脑里天天都有血清素，也作用于 5-HT2A 受体，为什么它既不致幻也不促进树突棘生长？",
+   "options": [
+    "人体会持续分泌 ketanserin，日常抵消了血清素的作用",
+    "血清素与 5-HT2A 的结合力太弱，必须靠极高浓度才能起效",
+    "血清素主要作用于皮层第 5 层以外的神经元，与往感官方向下发预测的那一层无关",
+    "血清素亲水进不了细胞，只能开表面受体；亲脂的迷幻药能打开细胞内那批"
+   ],
+   "answer": 3,
+   "explanation": "2023 年的研究发现大量 5-HT2A 受体在细胞内部，长树突棘的信号正由此发出。血清素穿不过细胞膜，亲脂的经典迷幻药可以。ketanserin 是实验里人为给的阻断药，不是体内分泌的。",
+   "question_en": "The brain is full of serotonin, which also acts on 5-HT2A receptors. Why does it neither cause hallucinations nor promote dendritic spine growth?",
+   "options_en": [
+    "The body continuously secretes ketanserin, which cancels serotonin's effects day to day",
+    "Serotonin binds 5-HT2A too weakly and works only at extremely high concentrations",
+    "Serotonin acts on neurons outside cortical layer 5, unrelated to top-down prediction",
+    "Serotonin is hydrophilic and can't enter cells, so it opens only surface receptors; lipophilic psychedelics reach the ones inside"
+   ],
+   "explanation_en": "A 2023 study found a large pool of 5-HT2A receptors inside cells, and the spine-growth signal comes from them. Serotonin can't cross the membrane; lipophilic classic psychedelics can. Ketanserin is a blocker given in experiments, not something the body makes."
+  },
+  {
+   "id": "adc9efe85f",
+   "question": "一项自盲微剂量研究发现，微剂量组和安慰剂组都好转了，两组之间没有差别。文章怎么解读？",
+   "options": [
+    "说明安慰剂组也偷偷服用了药物，实验设计失败",
+    "好转是真的，但来自预期和同时进行的生活改变，不能记在药物分子上",
+    "说明微剂量者报告的好转全都是假的，他们其实根本没有变好",
+    "说明微剂量对所有人有效，只是剂量太小测不出差别"
+   ],
+   "answer": 1,
+   "explanation": "文章说愿意微剂量的人往往同时在改作息、改工作，加上仪式感和预期，这些本身就是有效成分。研究没说感受是假的，而是把药换成空壳好转照样发生；安慰剂效应是真效应，只是不归功于分子。",
+   "question_en": "A self-blinding microdosing study found that both the microdose and placebo groups improved, with no difference between them. How does the article interpret this?",
+   "options_en": [
+    "It shows the placebo group secretly took the drug, so the design failed",
+    "The improvement is real but comes from expectation and concurrent life changes, not the molecule",
+    "It shows microdosers' reported improvements are fake; they didn't actually get better",
+    "It shows microdosing works for everyone; the dose is just too small to detect a difference"
+   ],
+   "explanation_en": "The article notes that people who microdose are often also changing sleep and work, and ritual plus expectation are active ingredients in themselves. The study didn't say the feelings were fake — it showed improvement happens even when the pill is an empty shell. Placebo effects are real, just not credited to the molecule."
+  }
+ ]
+}

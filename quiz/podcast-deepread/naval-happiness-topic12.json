@@ -1,0 +1,69 @@
+{
+ "page": "/podcast-deepread/naval-happiness-topic12.html",
+ "title": "Naval 专题 · 幸福是一种可以练的技能",
+ "page_en": "/podcast-deepread/naval-happiness-topic12.en.html",
+ "title_en": "Naval Series · Happiness Is a Skill You Can Practice",
+ "src_hash": "c07543ed3087",
+ "questions": [
+  {
+   "id": "b7394eb483",
+   "question": "Naval 说「欲望是你和自己签的一份契约」，这份契约的内容是什么？",
+   "options": [
+    "欲望越多，人越有动力，幸福也随之增加",
+    "只要足够想要，就一定能得到想要的东西",
+    "得到想要的东西之后，必须付出等价的代价",
+    "得到想要的东西之前，先让自己不快乐"
+   ],
+   "answer": 3,
+   "explanation": "Naval 的意思是：一旦想要某样东西，就先接受了不安，直到得到为止；而得到后又回到原状。所以他主张挑一个压倒一切的欲望，其余的放下，而不是让欲望越多越好。",
+   "question_en": "Naval calls desire \"a contract you make with yourself.\" What are its terms?",
+   "options_en": [
+    "That more desires mean more drive, and therefore more happiness",
+    "That wanting something hard enough guarantees you'll get it",
+    "To pay an equal price once you get what you want",
+    "To be unhappy until you get what you want"
+   ],
+   "explanation_en": "Naval means that wanting something commits you to restlessness until you get it, and afterwards you return to baseline anyway. So he advises picking one overriding desire and letting the rest go, rather than piling on more."
+  },
+  {
+   "id": "333a03ddcb",
+   "question": "Naval 主张「快乐让人更有效」，文章如何评价这一环？",
+   "options": [
+    "已被积极心理学的大样本随机对照实验反复证实，是他整套理论里最稳固的一环",
+    "Naval 从未承认过任何反驳，文章认为这是他的盲点",
+    "文章认为它完全错误，平静的人决策反而更差",
+    "证据只有他本人经历，且年龄、财富增长等混杂因素他自己都承认分不开"
+   ],
+   "answer": 3,
+   "explanation": "文章称它是幸福与致富理论之间的接口，却是链上最弱一环：样本量为一，Naval 在 Ferriss 节目里主动承认很难与「职业后段、处境更好」区分。文章没说它错，只说它是观察而非论证。",
+   "question_en": "Naval claims that being happy makes you more effective. How does the article assess this link?",
+   "options_en": [
+    "Large positive-psychology experiments have confirmed it, making it the sturdiest link in his theory",
+    "Naval never acknowledged any objection, which the article treats as his blind spot",
+    "The article argues it is plainly false: calm people actually make worse decisions",
+    "Its only evidence is his own experience, and he admits age and growing wealth are confounds he can't separate"
+   ],
+   "explanation_en": "The article calls it the interface between his happiness and wealth theories and the weakest link: a sample of one, and Naval himself told Ferriss it is hard to disentangle from being later in his career and better off. The article doesn't call it false — just an observation, not an argument."
+  },
+  {
+   "id": "db01435f99",
+   "question": "Naval 怎样看待「自我提升」与平静的关系？",
+   "options": [
+    "平静来自清空所有欲望，所以他主张出家式的生活",
+    "平静是天生的性情，后天的努力和理解都改变不了",
+    "平静不能直接追，只能靠理解；自我提升是乔装的自我冲突",
+    "平静要靠一套持续的自我提升计划，把各种技巧一步步练熟"
+   ],
+   "answer": 2,
+   "explanation": "他说平静无法直接去追，只能通过理解真相获得，就像看到肺癌诊断后烟瘾可能自己掉了；并说「自我提升不过是乔装打扮过的自我冲突」。他不主张出家，也明确认为幸福可以练。",
+   "question_en": "How does Naval see the relationship between self-improvement and peace?",
+   "options_en": [
+    "Peace comes from emptying out all desire, so he advocates a monastic life",
+    "Peace is an inborn temperament that neither effort nor understanding can change",
+    "Peace can't be chased directly, only reached through understanding; self-improvement is disguised self-conflict",
+    "Peace comes from a sustained self-improvement program that drills techniques step by step"
+   ],
+   "explanation_en": "He says peace cannot be pursued head-on, only arrived at through understanding — the way a habit might drop away after a lung cancer diagnosis — and that self-improvement is \"a dressed up form of self-conflict.\" He does not advocate renunciation, and he explicitly holds that happiness can be trained."
+  }
+ ]
+}

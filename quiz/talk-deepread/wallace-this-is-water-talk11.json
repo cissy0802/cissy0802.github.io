@@ -1,0 +1,69 @@
+{
+ "page": "/talk-deepread/wallace-this-is-water-talk11.html",
+ "title": "David Foster Wallace ·《This Is Water》— 他用十八分钟说「别把这当励志演讲」，然后它成了史上最著名的励志演讲",
+ "page_en": "/talk-deepread/wallace-this-is-water-talk11.en.html",
+ "title_en": "David Foster Wallace · This Is Water — he spent eighteen minutes saying \"don't take this as inspirational,\" and it became the most famous inspirational speech ever given",
+ "src_hash": "ff1c550fb803",
+ "questions": [
+  {
+   "id": "cbc14821b9",
+   "question": "Wallace 在演讲中数落 SUV 司机时全场鼓掌，他随即插话「这就是一个不该这么想的例子」。这一刻揭示了什么？",
+   "options": [
+    "他在批评消费社会，鼓掌说明听众已被他说服",
+    "他想示范如何用幽默拉近与年轻听众的距离",
+    "他认为开 SUV 的人确实自私，只是觉得不该在毕业典礼这种正式场合当众说出来",
+    "「有社会意识」的愤怒同样是自动运转的默认设置，听众当场证实了它"
+   ],
+   "answer": 3,
+   "explanation": "他把那段刻薄当成病理切片：骂 SUV、骂消费社会只是默认设置换了方向输出。听众为之鼓掌，以为自己站在道德一边，恰好证明他们的默认程序也一样在运转。",
+   "question_en": "When Wallace mocked SUV drivers, the crowd applauded, and he cut in: \"this is an example of how NOT to think.\" What did that moment reveal?",
+   "options_en": [
+    "He was critiquing consumer society, and the applause showed the audience was convinced",
+    "He wanted to show how humor builds rapport with a young audience",
+    "He thought SUV drivers really were selfish, just that a commencement wasn't the place to say so",
+    "\"Socially conscious\" outrage is just as automatic a default setting, and the audience proved it on the spot"
+   ],
+   "explanation_en": "He was holding up the snark as a specimen: railing against SUVs and consumerism is the default setting pointed in another direction. The audience applauded, thinking they were on the moral side — proving their own default was running the same way."
+  },
+  {
+   "id": "a70ba45e49",
+   "question": "Wallace 说文科教育「教你如何思考」，他认为这句老话真正的意思是什么？",
+   "options": [
+    "传授足够多的人文知识，让人对世界有正确的看法",
+    "训练分析和论证能力，让人能在任何辩论中都胜过对手",
+    "培养对一切保持怀疑的习惯，不轻信任何信念",
+    "对想什么、注意什么有一点选择权，不让默认设置自动接管"
+   ],
+   "answer": 3,
+   "explanation": "他说真正的教育不在思考的能力，而在思考什么的选择权；堵车、排长队这类琐碎时刻正是这份选择派上用场的地方。他还批评了盲目确信，但核心不是普遍怀疑，而是有意识地选择怎么看。",
+   "question_en": "Wallace takes on the cliché that a liberal arts education \"teaches you how to think.\" What does he say it really means?",
+   "options_en": [
+    "Imparting enough humanistic knowledge that you hold the correct views of the world",
+    "Training analytical and argumentative skills so you can beat opponents in debate",
+    "Cultivating a habit of doubting everything so that you never trust any belief",
+    "Having some choice over what you think about and attend to, instead of letting the default take over"
+   ],
+   "explanation_en": "He says real education isn't about the capacity to think but about choosing what to think about, and that traffic jams and checkout lines are exactly where that choice gets exercised. He does criticize blind certainty, but his core point is conscious choice about how to see, not universal doubt."
+  },
+  {
+   "id": "b3418c1277",
+   "question": "文章为什么说《This Is Water》「没有被推翻，而是被滥用」？",
+   "options": [
+    "它的版权被遗产方收回，此后再也无法公开阅读",
+    "它的核心论点已被后来的心理学研究证伪，但仍被当作励志名言在网上广泛传播",
+    "后人把他没说过的话加进讲稿，彻底改变了原意",
+    "它警告别把觉察变成廉价感悟，却被做成一页一句的礼品书和配乐励志短片"
+   ],
+   "answer": 3,
+   "explanation": "默认设置是自我中心的、注意力可以选择，这些从未被驳倒；但它被排成箴言式礼品书、配上音乐传遍网络，还被删掉了解释自杀机制的那句。一篇警告廉价感悟的演讲，成了廉价感悟的模板。",
+   "question_en": "Why does the article say \"This Is Water\" was \"misused rather than refuted\"?",
+   "options_en": [
+    "The estate reclaimed the copyright, and it can no longer be read publicly",
+    "Psychology research has falsified its central claim, yet it still circulates as an inspirational quote",
+    "Later editors inserted words he never said, completely changing its meaning",
+    "It warned against turning awareness into cheap uplift, then became a one-line-per-page gift book and a scored inspirational video"
+   ],
+   "explanation_en": "Its claims — that the default setting is self-centered and attention can be chosen — have never been refuted. But it was set as an aphoristic gift book, scored to music and spread online, and the line explaining the mechanics of suicide was cut. A speech warning against cheap uplift became its template."
+  }
+ ]
+}

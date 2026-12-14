@@ -1,0 +1,69 @@
+{
+ "page": "/system-design/cost-capacity-engineering-day27.html",
+ "title": "Day 27 · 成本与容量工程 (Cost & Capacity Engineering) — System Design",
+ "page_en": "/system-design/cost-capacity-engineering-day27.en.html",
+ "title_en": "Day 27 · Cost & Capacity Engineering — System Design",
+ "src_hash": "ac0d42974011",
+ "questions": [
+  {
+   "id": "730b4b9410",
+   "question": "老板看到在线服务平均 CPU 只有 15%，要求把目标利用率提到 90% 来省钱。按排队论的分析，主要风险是什么？",
+   "options": [
+    "高利用率会让成本归因失效，共享成本无法分摊到团队",
+    "等待时间按 1/(1-ρ) 非线性爆炸，p99 击穿 SLO，赔付和重试可能吃掉省下的钱",
+    "利用率提高后 autoscaler 会一直认为容量充足而永远不触发扩容，峰值时系统无法应对突发",
+    "利用率越高，CPU 的单位能耗越大，电费会抵消省下的机器钱"
+   ],
+   "answer": 1,
+   "explanation": "利用率从 70% 到 90%，排队因子从约 3.3 跳到 10，等待时间约翻三倍。省下的机器是线性的，尾延迟恶化是非线性的，还会因超时重试进一步抬高 ρ。所以在线服务目标利用率多定在 50–70%，由 SLO 下的延迟曲线反推。",
+   "question_en": "Seeing average CPU at just 15%, a boss wants to raise target utilization to 90% to save money. Per queueing theory, what is the main risk?",
+   "options_en": [
+    "High utilization breaks cost attribution, so shared costs can't be allocated to teams",
+    "Waiting time explodes as 1/(1-ρ), p99 blows the SLO, and penalties plus retries can eat the savings",
+    "Higher utilization means the autoscaler never fires, so the system can't scale in",
+    "Higher utilization raises per-unit CPU energy use, so power bills offset the hardware savings"
+   ],
+   "explanation_en": "Going from 70% to 90% utilization moves the queueing factor from about 3.3 to 10, roughly tripling waits. Hardware savings are linear while tail-latency damage is nonlinear, and timeouts trigger retries that push ρ higher still. That is why online services usually target 50–70%, derived from the latency curve under the SLO."
+  },
+  {
+   "id": "0c34fc87a1",
+   "question": "关于自动扩缩容，文章说的「铁律」是什么？",
+   "options": [
+    "扩容要快、缩容要慢，用稳定窗口和冷却期防止震荡",
+    "扩容要慢、缩容要快，避免为转瞬即逝的尖峰多付机器钱",
+    "只用预测式扩缩，反应式在生产中应当关闭",
+    "扩缩速度应对称，才能精确跟随负载曲线"
+   ],
+   "answer": 0,
+   "explanation": "缩太快会在下一波突发时击穿 SLO、反复 flapping，比不缩还糟，所以 scale-in 看过去一段时间的最大值并加冷却。预测式与反应式通常叠加：预测只抬容量下界，反应式兜住没料到的尖峰。",
+   "question_en": "What does the article call the iron rule of autoscaling?",
+   "options_en": [
+    "Scale out fast, scale in slowly, using stabilization windows and cooldowns to prevent flapping",
+    "Scale out slowly and scale in fast, to avoid paying for brief spikes",
+    "Use only predictive scaling; reactive scaling should be turned off in production",
+    "Scale out and in at the same speed so capacity tracks the load curve precisely"
+   ],
+   "explanation_en": "Scaling in too fast means the next burst blows the SLO and the system flaps, which is worse than not scaling in. So scale-in looks at the recent maximum and adds a cooldown. Predictive and reactive scaling are usually layered: prediction raises the capacity floor and reactive catches spikes it missed."
+  },
+  {
+   "id": "c8979483d4",
+   "question": "cost per request 下降了，文章认为这个指标在什么情况下会骗人？",
+   "options": [
+    "大量灌入健康检查、轮询、重试等廉价请求稀释分母，总成本却没降",
+    "只要 tag 齐全，cost per request 就不会失真",
+    "流量高峰时固定成本被摊薄，cost per request 会虚高",
+    "业务量翻倍、总成本也翻倍时，cost per request 会显示异常上涨"
+   ],
+   "answer": 0,
+   "explanation": "它是比值，分母可以被玩坏；请求也不同质，跨服务转嫁成本会让局部数字好看。业务和成本同涨两倍是健康的，比值不变；固定成本主导的是流量低谷而非高峰。所以它适合看趋势，决策要看边际成本。",
+   "question_en": "Cost per request has dropped. When, according to the article, can this metric mislead you?",
+   "options_en": [
+    "When cheap requests like health checks, polling and retries flood the denominator while total cost doesn't fall",
+    "As long as tagging is complete, cost per request cannot be distorted",
+    "At traffic peaks fixed costs get diluted, so cost per request is inflated",
+    "When traffic and total cost both double, cost per request shows an anomalous rise"
+   ],
+   "explanation_en": "It's a ratio, so the denominator can be gamed; requests aren't uniform, and shifting cost to another service flatters local numbers. Traffic and cost doubling together is healthy and leaves the ratio flat; fixed costs dominate in troughs, not peaks. Use it for trends and alerts, and use marginal cost for decisions."
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "page": "/meta-knowledge/decision-science-day18.html",
+ "title": "元知识详解：决策科学 — Day 18",
+ "page_en": "/meta-knowledge/decision-science-day18.en.html",
+ "title_en": "Meta Knowledge: Decision Science — Day 18",
+ "src_hash": "367a96c95c80",
+ "questions": [
+  {
+   "id": "9155e0dc21",
+   "question": "阿莱悖论中，多数人在实验一选「确定拿 100 万」，在实验二却选「10% 拿 500 万」。为什么说这违反了期望效用理论？",
+   "options": [
+    "实验二的概率太小，超出了人类能理解的范围，所以结果无效",
+    "两个实验的期望金钱并不相同，理性的人本来就应该随着期望金钱的变化而改变自己的选择",
+    "人们在实验一表现出风险厌恶，说明效用函数不是凹的",
+    "两个实验只是同时删去了共同的「89% 拿 100 万」，独立性公理要求偏好保持不变"
+   ],
+   "answer": 3,
+   "explanation": "独立性公理说：两个选项里相同的部分不应影响偏好。删去共同部分后多数人翻转，说明真实偏好无法被任何效用函数表示。风险厌恶本身正是凹效用的体现，并不违反理论；这道裂缝后来催生了前景理论。",
+   "question_en": "In the Allais paradox, most people pick \"a sure $1M\" in experiment one but \"a 10% chance of $5M\" in experiment two. Why does this violate expected utility theory?",
+   "options_en": [
+    "The probabilities in experiment two are too small for humans to grasp, so the result is invalid",
+    "The two experiments have different expected values, so a rational person should switch",
+    "People show risk aversion in experiment one, which means the utility function isn't concave",
+    "The two experiments differ only by removing a shared \"89% chance of $1M\", and the independence axiom says preferences shouldn't change"
+   ],
+   "explanation_en": "The independence axiom says a component common to both options shouldn't affect preference. Removing it flips most people's choice, so their real preferences can't be represented by any utility function. Risk aversion itself is what concave utility captures and doesn't violate the theory; this crack later gave rise to prospect theory."
+  },
+  {
+   "id": "4afe47a051",
+   "question": "关于启发式造成的偏误，文章认为最实用的应对是什么？",
+   "options": [
+    "偏误是随机噪声，多做几次判断取平均就能抵消",
+    "只要真正了解了偏误背后的原理，人就能在判断的当下自觉地把它纠正过来",
+    "偏误有方向、可预测，与其试图消除它，不如改造决策环境去对冲",
+    "偏误只在祖先环境中有用，现代人应彻底放弃启发式"
+   ],
+   "answer": 2,
+   "explanation": "要害在系统性：同类情境里偏向同一方向，所以能被预测、利用，也能被针对性对冲，比如用基率清单对抗代表性、用预先承诺的标准对抗锚定。文章说消除偏误几乎不可能；生态理性一派还指出快速节俭启发式在匹配的环境里常胜过复杂模型。",
+   "question_en": "What does the article see as the most practical response to heuristic-driven biases?",
+   "options_en": [
+    "Biases are random noise, so averaging several judgments cancels them out",
+    "Once you understand how a bias works, you can consciously correct it in the moment",
+    "Biases are directional and predictable, so instead of trying to remove them, redesign the decision environment to hedge them",
+    "Heuristics only helped in ancestral environments; modern people should abandon them entirely"
+   ],
+   "explanation_en": "The key is that biases are systematic — they lean the same way in similar situations — so they can be predicted, exploited, and hedged: a base-rate checklist against representativeness, pre-committed criteria against anchoring. The article says eliminating bias is nearly impossible, and the ecological-rationality camp notes that fast-and-frugal heuristics often beat complex models in matching environments."
+  },
+  {
+   "id": "64065252ca",
+   "question": "按文章的看法，做多属性加权评分矩阵最大的价值在哪里？",
+   "options": [
+    "证明直觉总是错的，凡与矩阵冲突的直觉都应忽略",
+    "让所有属性的权重相等，避免个人偏好影响结果",
+    "算出一个精确的加权总分，从而用客观的计算替代主观直觉，做出正确的决定",
+    "逼人把隐藏的权重和权衡摆上台面，打破被单个鲜明属性绑架的直觉"
+   ],
+   "answer": 3,
+   "explanation": "MAUT 的核心价值不在最后的数字，而在过程本身：暴露你真正在乎什么、各选项差距多大。当矩阵结果和直觉打架，那个分歧点最值得深挖，常指向没写进矩阵的隐藏权重，而不是直接忽略直觉。",
+   "question_en": "According to the article, what is the main value of a weighted multi-attribute scoring matrix?",
+   "options_en": [
+    "It proves intuition is always wrong, so any gut feeling that conflicts with the matrix should be ignored",
+    "It gives every attribute equal weight, keeping personal preference out of the result",
+    "It produces a precise total score that replaces intuition with an objectively correct decision",
+    "It forces hidden weights and trade-offs into the open, breaking the pull of one vivid attribute on intuition"
+   ],
+   "explanation_en": "MAUT's value lies less in the final number than in the process: it exposes what you really care about and how far apart the options are. When the matrix and your gut disagree, that gap is worth digging into — it often points to a weight you left out — rather than overriding intuition."
+  }
+ ]
+}

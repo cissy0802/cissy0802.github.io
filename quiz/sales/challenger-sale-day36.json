@@ -1,0 +1,69 @@
+{
+ "page": "/sales/challenger-sale-day36.html",
+ "title": "销售 Day 36：挑战者销售",
+ "page_en": "/sales/challenger-sale-day36.en.html",
+ "title_en": "Sales Day 36: The Challenger Sale",
+ "src_hash": "e5a1b88547dd",
+ "questions": [
+  {
+   "id": "bdb9803ddb",
+   "question": "按挑战者销售的思路，洞见式开场的关键是什么？",
+   "options": [
+    "一开场就把产品功能和技术参数讲透，用硬指标上的明显优势直接压过所有竞争对手",
+    "先和客户建立私人关系，让他把你当成最懂他的那个供应商",
+    "把客户熟悉的问题重构成他没算过的更大问题，且新框架正好指向你的强项",
+    "顺着客户自己对问题的定义，帮他把需求拆得更细"
+   ],
+   "answer": 2,
+   "explanation": "挑战者不从产品开场，而是给一个反直觉的洞见，换掉客户衡量这件事的尺子，于是比较规则由你重写。研究里关系维护型在复杂销售中垫底；顺着客户定义问题是上一期顾问式销售的假设。",
+   "question_en": "In the Challenger approach, what is the key to an insight-led opening?",
+   "options_en": [
+    "Lay out every product feature up front and beat rivals on specs",
+    "Build a personal rapport first so they see you as the vendor who understands them best",
+    "Reframe the customer's familiar problem as a bigger, unmeasured one, built so the new frame points to your strengths",
+    "Accept the customer's own definition of the problem and help break the need down further"
+   ],
+   "explanation_en": "The Challenger doesn't open with the product but with a counterintuitive insight that swaps the yardstick the customer uses, letting you rewrite the rules of comparison. Relationship builders ranked last in complex sales, and accepting the customer's problem definition is the consultative-selling assumption from the previous issue."
+  },
+  {
+   "id": "db3e22cacb",
+   "question": "采购说「你们比另一家贵 20%，能不能对齐」。按挑战者的「掌控」原则，最好的回应是？",
+   "options": [
+    "转移话题，先聊别的功能，等对方忘了价格再说",
+    "立刻申请折扣先保住这一单，至于价值，等签约后再慢慢证明",
+    "不对齐价格，说明差价对应的价值，甚至说出对自己不利的实话",
+    "强硬回绝并质疑对方的专业判断，表明自己绝不让步"
+   ],
+   "answer": 2,
+   "explanation": "一压就软等于承认价值有水分；但果断与成效呈倒 U，太硬像推土机同样掉信任。顶住并给出理由、说违背自身利益的话，会被判断为偏见更小、更可信。",
+   "question_en": "Procurement says, \"You're 20% more expensive than the other vendor — can you match?\" Under the Challenger principle of taking control, what is the best response?",
+   "options_en": [
+    "Change the subject to other features and return to price once they forget",
+    "Request a discount right away to save the deal and prove the value later",
+    "Decline to match, explain what the gap pays for, even voicing a truth that costs you",
+    "Refuse flatly and question their professional judgment to show you won't budge"
+   ],
+   "explanation_en": "Folding at once concedes the value was padded, but assertiveness follows an inverted U — bulldozing loses trust too. Holding firm with reasons, and saying something against your own interest, reads as less biased and more credible."
+  },
+  {
+   "id": "a2dcf684be",
+   "question": "为什么挑战者销售主张把洞见落在一个问句上，而不是直接告诉客户「你们错了」？",
+   "options": [
+    "当面纠正会威胁自主感、引发逆反，而自己说出口的结论记得更牢、也更愿意守",
+    "问句能掩饰销售其实没有横向观察，让话术显得更有深度",
+    "问句可以拖延时间，让客户在犹豫中逐渐降低对价格的敏感",
+    "客户只会回答问题而不会认真听陈述，所以任何信息都必须先改写成问句才能传达过去"
+   ],
+   "answer": 0,
+   "explanation": "心理逆反让被当面纠正的人为保住面子反而更犟；生成效应说明自己生成的结论记得更好。文章强调先给足横向观察再留问句，没有真样本还用问句伪装洞见只是话术空转。",
+   "question_en": "Why does the Challenger approach land an insight as a question rather than telling the customer \"you've got it wrong\"?",
+   "options_en": [
+    "Direct correction threatens autonomy and triggers reactance, while conclusions people voice themselves stick and get defended",
+    "A question hides that the seller has no cross-customer observations, making the pitch sound deeper",
+    "Questions buy time, letting the customer's price sensitivity fade while they hesitate",
+    "Customers answer questions but ignore statements, so every piece of information must be phrased as one"
+   ],
+   "explanation_en": "Reactance makes people corrected to their face dig in to save face, and the generation effect means self-generated conclusions are better remembered. The article insists you first supply real cross-customer observations, then leave the question; using questions to fake insight you don't have is empty technique."
+  }
+ ]
+}

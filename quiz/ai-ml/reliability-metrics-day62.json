@@ -1,0 +1,69 @@
+{
+ "page": "/ai-ml/reliability-metrics-day62.html",
+ "title": "AI/ML 详解：可靠性的度量学 — Day 62",
+ "page_en": "/ai-ml/reliability-metrics-day62.en.html",
+ "title_en": "AI/ML Deep Dive: The Metrology of Reliability — Day 62",
+ "src_hash": "0ffe9bd6f144",
+ "questions": [
+  {
+   "id": "2d048b6fb9",
+   "question": "两个 agent 的单次成功率都是 65%。A 的失败集中在固定的几道题上，B 的失败完全随机。同一任务连跑 8 次都要成功（pass^8），结果会怎样？",
+   "options": [
+    "两者的 pass^8 都约等于 0.65 的 8 次方，因为单次成功率决定了一切",
+    "两者的 pass^8 相同，因为单次成功率相同",
+    "A 的 pass^8 远高于 B，因为 A 稳定做对的题每次都对",
+    "B 的 pass^8 远高于 A，因为随机失败多试几次总能成功"
+   ],
+   "answer": 2,
+   "explanation": "pass^k 是各题 p_i^k 的平均，不是平均 p 的 k 次方。失败集中时曲线很快变平（文中示例约 0.60），失败随机时才按 p^k 指数下滑（约 0.03）。多试几次能成功说的是 pass@k，不是 pass^k。",
+   "question_en": "Two agents both have a 65% single-run success rate. A's failures are concentrated on a fixed set of tasks; B's are completely random. What happens to pass^8 (succeeding on all 8 runs of a task)?",
+   "options_en": [
+    "Both have a pass^8 of roughly 0.65 to the 8th power",
+    "Their pass^8 is the same, since their single-run success rates match",
+    "A's pass^8 is far higher than B's, since the tasks A gets right it gets right every time",
+    "B's pass^8 is far higher than A's, since random failures eventually succeed with enough tries"
+   ],
+   "explanation_en": "pass^k is the average of each task's p_i^k, not the average p raised to k. With concentrated failures the curve flattens quickly (about 0.60 in the example); only random failures decay as p^k (about 0.03). \"Retry until it works\" describes pass@k, not pass^k."
+  },
+  {
+   "id": "822f9cdba0",
+   "question": "某模型的 50% 时长视界翻了一倍。按 METR 的 logistic 拟合，能放心交给它的任务长度会怎样？",
+   "options": [
+    "没有任何变化，因为时长视界只衡量人类专家的用时",
+    "一定同样翻倍，因为 80% 视界总是 50% 视界的四分之一",
+    "不一定同步变好，50% 与 80% 视界之比只由曲线斜率决定，与能力强弱无关",
+    "会超过翻倍，因为能力提升会让曲线变得更陡，从而把 50% 与 80% 两个视界拉得更近"
+   ],
+   "answer": 2,
+   "explanation": "h50/h80 = 4^(1/β) 只取决于斜率 β；β=1 时比值才是 4，β=0.7 时约 7 倍。社区测算显示这一比值并没有随能力提升而收窄，部分模型反而更大。50% 视界只是抛硬币水平的能力边界。",
+   "question_en": "A model's 50% time horizon doubles. Under METR's logistic fit, what happens to the task length you can safely hand it?",
+   "options_en": [
+    "Nothing changes, because time horizons only measure how long human experts take",
+    "It doubles too, because the 80% horizon is always a quarter of the 50% horizon",
+    "It doesn't necessarily improve in step; the 50%-to-80% ratio depends only on the curve's slope, not on capability",
+    "It more than doubles, because better capability steepens the curve and pulls the two horizons together"
+   ],
+   "explanation_en": "h50/h80 = 4^(1/β) depends only on the slope β; the ratio is 4 only when β = 1, and about 7 when β = 0.7. Community estimates show the ratio hasn't narrowed as models improved — for some it grew. The 50% horizon is a coin-flip boundary."
+  },
+  {
+   "id": "72d9507788",
+   "question": "Weibull 拟合 agent 数据得到形状参数 k 约 0.6（小于 1）。文章提醒这个结果为什么不能直接读成「模型越做越稳」？",
+   "options": [
+    "k 小于 1 在数学上意味着风险率随时间上升，结论正好相反",
+    "多一个参数的模型总是拟合得更差，所以这个 k 值本身就不可信",
+    "难易任务混在一起时，难题早早失败退出，总体风险率也会看似下降",
+    "k 只反映人类基线的自我纠错能力，与模型本身无关"
+   ],
+   "answer": 2,
+   "explanation": "这就是生存分析里的异质性（frailty）效应：即便每类任务风险率恒定，混合后活到后期的多是容易题。要区分两者，得看同一任务内部失败发生在何时。另外，多一个参数的模型总能拟合得至少一样好，而不是更差。",
+   "question_en": "Fitting a Weibull to agent data gives a shape parameter k of about 0.6 (below 1). Why does the article warn against reading this directly as \"the model gets steadier as it goes\"?",
+   "options_en": [
+    "Mathematically, k below 1 means the hazard rises over time, so the conclusion is reversed",
+    "A model with an extra parameter always fits worse, so the k estimate itself is unreliable",
+    "When easy and hard tasks are pooled, hard ones fail out early, so the overall hazard appears to fall anyway",
+    "k reflects only the human baseline's self-correction and says nothing about the model"
+   ],
+   "explanation_en": "This is the frailty effect from survival analysis: even if each task type has a constant hazard, the survivors late on are mostly easy tasks. Telling the two apart requires looking at when failures occur within the same task. And a model with an extra parameter always fits at least as well, not worse."
+  }
+ ]
+}

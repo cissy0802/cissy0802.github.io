@@ -1,0 +1,69 @@
+{
+ "page": "/chapter-deepread/gaisdi-ch09-text-to-image-generation-book101.html",
+ "title": "生成式 AI 系统设计面试 第 9 章 · 文生图 — 专业书籍精读 Book 101",
+ "page_en": "/chapter-deepread/gaisdi-ch09-text-to-image-generation-book101.en.html",
+ "title_en": "Generative AI System Design Interview Ch 9 · Text-to-Image Generation — Books Deep Read Book 101",
+ "src_hash": "d875e1e1e18f",
+ "questions": [
+  {
+   "id": "56692dc21d",
+   "question": "文生图里的无分类器引导（CFG）是怎样让模型更「听话」的？",
+   "options": [
+    "额外训练一个能识别带噪图的分类器，用它的梯度推动采样",
+    "把提示词向量加到网络输入端，在开头一次性交代清楚",
+    "每步跑有条件和无条件两次预测，沿两者之差按倍数外推",
+    "推理时重新微调权重，让模型逐步适配这一条提示词"
+   ],
+   "answer": 2,
+   "explanation": "CFG 训练时随机丢弃条件，同一套权重学会有条件和无条件两种去噪；采样时两者之差就是提示词的拉力方向，乘以 w 外推。另训噪声分类器是它要淘汰的前身「分类器引导」，而且 CFG 不改权重。",
+   "question_en": "How does classifier-free guidance (CFG) make a text-to-image model follow the prompt more closely?",
+   "options_en": [
+    "It trains an extra classifier on noisy images and uses its gradient to steer sampling",
+    "It adds the prompt embedding to the network input once, stating it clearly at the start",
+    "It runs a conditional and an unconditional prediction each step and extrapolates along their difference",
+    "It fine-tunes the weights at inference so the model gradually adapts to this prompt"
+   ],
+   "explanation_en": "CFG drops the condition at random during training, so one set of weights learns both conditional and unconditional denoising. At sampling time their difference is the direction the prompt pulls, scaled up by w. A separately trained noise classifier is its predecessor, classifier guidance, and CFG never touches the weights."
+  },
+  {
+   "id": "94c2fc08e5",
+   "question": "用户抱怨生成的图「颜色发艳、构图千篇一律」，而系统最近调高了 CFG 强度 w。按书中的分析，最可能的原因是什么？",
+   "options": [
+    "w 是贴合度旋钮，拧大后多样性和真实感下降",
+    "w 调高让负面提示失灵，水印和模糊重新出现",
+    "w 调高会让交叉注意力失效，提示词不再被读取",
+    "w 是画质旋钮，拧大后反而说明模型容量不够"
+   ],
+   "answer": 0,
+   "explanation": "CFG 换来的是服从度而非画质：w 越大越字面照办，但过饱和、构图套路化、多样性塌缩。所以图不好看时先查 w，而不是去换更大的模型。",
+   "question_en": "Users complain that images look oversaturated and formulaic, and the system recently raised the CFG scale w. According to the chapter, what is the most likely cause?",
+   "options_en": [
+    "w is an adherence knob; turning it up costs diversity and realism",
+    "A high w breaks the negative prompt, so watermarks and blur come back",
+    "A high w disables cross-attention, so the prompt is no longer read",
+    "w is a quality knob; poor results at high w mean the model lacks capacity"
+   ],
+   "explanation_en": "CFG buys prompt adherence, not image quality: the higher w, the more literal the output, at the cost of oversaturation, formulaic composition and collapsed diversity. When images look bad, check w before reaching for a bigger model."
+  },
+  {
+   "id": "36f01d51d2",
+   "question": "评估一个文生图系统「听不听话」时，为什么只报 FID 一个数不够？",
+   "options": [
+    "FID 只衡量整体像不像真照片，无视提示词的高质量图照样得高分",
+    "FID 只适用于 GAN 模型，扩散模型必须改用别的指标",
+    "FID 的数值会随随机种子剧烈波动，单次测量没有意义",
+    "FID 衡量的其实是贴合度，很容易被「把关键词字面糊进画面」的做法刷高"
+   ],
+   "answer": 0,
+   "explanation": "FID 只看生成分布是否像真照片，对「说了什么」近乎失明，所以错得流畅的图也能拿好分数。会被字面关键词刷高的是 CLIP score，两者沿 w 反向移动，应报一条曲线再加人评。",
+   "question_en": "When evaluating whether a text-to-image system follows prompts, why is reporting FID alone insufficient?",
+   "options_en": [
+    "FID only measures how photo-like the outputs are, so high-quality images that ignore the prompt still score well",
+    "FID only applies to GANs; diffusion models require a different metric",
+    "FID swings wildly with the random seed, so a single measurement is meaningless",
+    "FID measures prompt alignment and can be gamed by pasting keywords literally into the image"
+   ],
+   "explanation_en": "FID only asks whether the output distribution looks like real photos; it is nearly blind to what the prompt said, so fluent failures can still score well. The metric gamed by literal keywords is CLIP score; the two move in opposite directions along w, so report a curve and back it with human evaluation."
+  }
+ ]
+}

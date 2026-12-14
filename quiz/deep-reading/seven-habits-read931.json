@@ -1,0 +1,69 @@
+{
+ "page": "/deep-reading/seven-habits-read931.html",
+ "title": "《高效能人士的七个习惯》— 好书精读 Read 931",
+ "page_en": "/deep-reading/seven-habits-read931.en.html",
+ "title_en": "The 7 Habits of Highly Effective People — Deep Reading Read 931",
+ "src_hash": "2eabb66cd339",
+ "questions": [
+  {
+   "id": "18aa461c9c",
+   "question": "柯维用「下金蛋的鹅」来定义效能。按他的 P/PC 平衡，下面哪种情况最典型地违背了效能？",
+   "options": [
+    "团队连续冲刺不给恢复和培养，交付数字先漂亮后崩塌",
+    "一台机器定期停机保养，短期产量略有减少",
+    "一个人做事慢但从不出错，产出总量因此一直偏低",
+    "公司把一部分利润拿去培训员工，当季利润下降"
+   ],
+   "answer": 0,
+   "explanation": "效能是产出（金蛋）与产能（鹅）的平衡。只顾榨取产出、不维护产能，短期漂亮、长期塌方，正是杀鹅取蛋。为保养和培养牺牲一点短期产出，恰恰是在维护产能。",
+   "question_en": "Covey defines effectiveness with the goose that lays golden eggs. Under his P/PC balance, which case most clearly violates effectiveness?",
+   "options_en": [
+    "A team sprints nonstop with no recovery or development; delivery looks great, then collapses",
+    "A machine is taken offline for regular maintenance, slightly cutting short-term output",
+    "Someone works slowly but never makes mistakes, so total output is modest",
+    "A company spends part of its profit on training, and quarterly profit dips"
+   ],
+   "explanation_en": "Effectiveness balances production (the eggs) and production capability (the goose). Squeezing output while neglecting capability looks great short-term and collapses later — killing the goose. Sacrificing a little output for maintenance and development is exactly how capability is preserved."
+  },
+  {
+   "id": "d0e38e89d8",
+   "question": "按柯维的习惯三，花在「重要但不紧急」的第二象限上的时间，主要应该从哪里来？",
+   "options": [
+    "从「不紧急不重要」的纯消耗里省",
+    "靠更高的效率在一天里多塞进几件事",
+    "从「紧急但不重要」的假急事里抢",
+    "从「紧急且重要」的危机处理里省"
+   ],
+   "answer": 2,
+   "explanation": "柯维认为危机不容商量，纯消耗本就没多少油水；真正吞掉人生的是显得很急、其实与目标无关的事，所以第二象限的时间只能从第三象限抢。他还说「时间管理」是误导词，第四代方法不再问怎样塞进更多事。",
+   "question_en": "Under Covey's Habit 3, where should time for Quadrant II (important but not urgent) mainly come from?",
+   "options_en": [
+    "From the not-urgent, not-important time wasters",
+    "From working more efficiently to fit more into each day",
+    "From urgent-but-unimportant pseudo-emergencies",
+    "From urgent-and-important crisis handling"
+   ],
+   "explanation_en": "Covey argues crises can't be negotiated and pure time-wasters hold little to reclaim; what really eats a life is the urgent-looking stuff unrelated to your goals, so Quadrant II time must be taken from Quadrant III. He also calls \"time management\" a misnomer — the fourth generation stops asking how to fit more in."
+  },
+  {
+   "id": "e24a118b58",
+   "question": "柯维说的「双赢」与日常说的「各让一步」有什么区别？",
+   "options": [
+    "双赢要求一方先让步换取信任，下一轮再由对方补偿",
+    "双赢就是折中的另一种说法，关键在于让步的幅度对等",
+    "双赢要双方都真心满意，并配有「不成交」的退路，而不是双方都不满的折中",
+    "双赢意味着无论如何都要成交，因为一旦不成交，双方的投入就都白费了，等于双输"
+   ],
+   "answer": 2,
+   "explanation": "折中是 1+1=1.5，双方都不满意；双赢是双方都觉得方案好。柯维说「不成交」才是双赢的底气：敢不成交，才不必为成交假装双赢。漏掉它，双赢就退化成老好人。",
+   "question_en": "How does Covey's Win/Win differ from everyday \"meeting halfway\"?",
+   "options_en": [
+    "Win/Win requires one side to concede first to build trust, with the other repaying next round",
+    "Win/Win is just another word for compromise; what matters is that concessions are equal",
+    "Win/Win means both sides are genuinely satisfied, backed by a No Deal option — not a compromise neither side likes",
+    "Win/Win means closing the deal no matter what, since no deal is lose/lose"
+   ],
+   "explanation_en": "A compromise is 1+1=1.5 and leaves both unhappy; Win/Win means both genuinely like the solution. Covey says No Deal is what gives Win/Win its spine: only if you can walk away do you not need to fake a win-win to close. Drop it and Win/Win degrades into people-pleasing."
+  }
+ ]
+}
