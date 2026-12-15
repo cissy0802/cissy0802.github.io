@@ -123,3 +123,31 @@ CREATE TABLE IF NOT EXISTS quiz_answers (
   ts           INTEGER NOT NULL,
   PRIMARY KEY (user_id, qid)
 );
+
+-- Owner-only personal reflections & distilled Personal-OS pages.
+-- Strictly gated on QUIZ_PRIORITY_USER on read and ADMIN_TOKEN on write.
+CREATE TABLE IF NOT EXISTS reflections (
+  id            TEXT    PRIMARY KEY,
+  kind          TEXT    NOT NULL DEFAULT 'entry', -- entry | principle
+  date          TEXT    NOT NULL DEFAULT '',
+  title         TEXT    NOT NULL,
+  tags_json     TEXT    NOT NULL DEFAULT '[]',
+  status        TEXT    NOT NULL DEFAULT 'active',
+  revisit_at    TEXT    NOT NULL DEFAULT '',
+  summary       TEXT    NOT NULL DEFAULT '',
+  html          TEXT    NOT NULL,
+  segments_json TEXT    NOT NULL DEFAULT '[]', -- [{hash, label}]
+  updated_ts    INTEGER NOT NULL
+);
+CREATE INDEX IF NOT EXISTS idx_reflections_kind ON reflections (kind, date DESC);
+
+-- Reverse index from Hub articles to Owner-only reflections for subtle owner badges.
+CREATE TABLE IF NOT EXISTS reflection_links (
+  reflection_id TEXT NOT NULL,
+  page          TEXT NOT NULL,
+  title         TEXT NOT NULL DEFAULT '',
+  relation      TEXT NOT NULL DEFAULT 'direct', -- direct | blind-spot | support
+  why           TEXT NOT NULL DEFAULT '',
+  PRIMARY KEY (reflection_id, page)
+);
+CREATE INDEX IF NOT EXISTS idx_rlinks_page ON reflection_links (page);

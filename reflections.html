@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-pagefind-ignore data-no-hub-nav>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>我的反思 · Reflections</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🪞</text></svg>">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#1a1a2e">
+<link rel="apple-touch-icon" href="/icons/icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,"SF Pro Display","Noto Serif SC","Songti SC",sans-serif;background:linear-gradient(135deg,#1a1a2e 0%,#16213e 50%,#0a0e1a 100%);color:#e4e6eb;line-height:1.8;min-height:100vh}
+.container{max-width:820px;margin:0 auto;padding:40px 20px 140px}
+.top-nav{position:fixed;top:16px;left:16px;display:flex;gap:8px;z-index:100}
+.nav-pill{padding:7px 13px;border-radius:14px;background:rgba(30,30,50,.84);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.12);color:#a0a8c0;text-decoration:none;font-size:.8rem;cursor:pointer;font-family:inherit}
+.nav-pill:hover{color:#fff;border-color:rgba(123,97,255,.55)}
+header{text-align:center;padding:26px 0 16px}
+h1.page-title{font-size:2rem;font-weight:800;background:linear-gradient(135deg,#00d4ff 0%,#7b61ff 50%,#ff6ec4 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;letter-spacing:1px}
+.sub{color:#a0a8c0;font-size:.88rem;margin-top:6px}
+.gate-card{margin:40px auto;max-width:460px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:32px 24px;text-align:center}
+.gate-card h2{font-size:1.2rem;color:#fff;margin-bottom:10px}
+.gate-card p{color:#a0a8c0;font-size:.92rem;margin-bottom:20px}
+.primary-btn{display:inline-block;padding:10px 22px;border-radius:12px;background:#7b61ff;color:#fff;text-decoration:none;font-weight:700;font-size:.9rem;border:none;cursor:pointer}
+.primary-btn:hover{background:#6a4ef5}
+.toolbar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:18px 0 16px}
+input[type=search]{flex:1;min-width:190px;padding:9px 13px;border-radius:12px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.05);color:#e4e6eb;font-size:.9rem;font-family:inherit}
+input[type=search]::placeholder{color:#6b7390}
+.pill-btn{padding:7px 13px;border-radius:12px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.04);color:#a0a8c0;font-size:.82rem;cursor:pointer;font-family:inherit}
+.pill-btn:hover{color:#fff;background:rgba(255,255,255,.09)}
+.pill-btn.active{background:rgba(123,97,255,.24);border-color:#7b61ff;color:#fff;font-weight:600}
+.cards{display:flex;flex-direction:column;gap:12px}
+.rcard{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.09);border-left:3px solid #7b61ff;border-radius:14px;padding:16px 18px;cursor:pointer;transition:all .15s}
+.rcard:hover{background:rgba(255,255,255,.075);transform:translateX(2px)}
+.rcard.principle{border-left-color:#00d4ff}
+.rcard-top{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:.76rem;color:#8a92ad;margin-bottom:6px;font-family:"SF Mono",Menlo,monospace}
+.badge{padding:2px 8px;border-radius:10px;font-size:.72rem;font-weight:600}
+.badge.principle{background:rgba(0,212,255,.14);color:#5eead4}
+.badge.entry{background:rgba(123,97,255,.2);color:#c4b5fd}
+.rcard h3{font-size:1.12rem;color:#fff;line-height:1.45;margin-bottom:6px}
+.rcard .summary{font-size:.88rem;color:#a8b0c8;margin-bottom:10px;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+.tags{display:flex;gap:6px;flex-wrap:wrap}
+.tag{font-size:.72rem;padding:2px 8px;border-radius:8px;background:rgba(255,255,255,.06);color:#9aa3be}
+.empty{text-align:center;color:#7b8299;padding:56px 20px;font-size:.94rem}
+
+/* Reader view */
+.reader-head{padding:20px 0 18px;border-bottom:1px solid rgba(255,255,255,.1);margin-bottom:24px}
+.reader-meta{display:flex;gap:10px;flex-wrap:wrap;align-items:center;font-size:.8rem;color:#8a92ad;margin-bottom:10px;font-family:"SF Mono",Menlo,monospace}
+.reader-body h1{font-size:1.75rem;color:#fff;margin:8px 0 14px;line-height:1.35}
+.reader-body h2{font-size:1.28rem;color:#d6ccff;margin:34px 0 12px;padding-left:12px;border-left:3px solid #7b61ff;line-height:1.45;cursor:pointer}
+.reader-body h3{font-size:1.06rem;color:#7dd3fc;margin:24px 0 8px}
+.reader-body h1[data-tts]:hover,.reader-body h2[data-tts]:hover{color:#fff}
+.reader-body p{margin:12px 0;color:#d8dce8}
+.reader-body ul,.reader-body ol{margin:10px 0 12px 1.4em;color:#d8dce8}
+.reader-body li{margin:6px 0}
+.reader-body strong{color:#fff}
+.reader-body em{color:#a5b4fc}
+.reader-body code{font-family:"SF Mono",Menlo,monospace;font-size:.85em;background:rgba(0,212,255,.1);color:#7dd8f0;padding:1px 6px;border-radius:5px}
+.reader-body blockquote{margin:16px 0;padding:12px 18px;background:rgba(123,97,255,.08);border-left:3px solid #7b61ff;border-radius:0 10px 10px 0;color:#cbd5e1}
+.reader-body a{color:#7dd3fc;text-decoration:none;border-bottom:1px solid rgba(125,211,252,.35)}
+.reader-body a:hover{color:#fff;border-bottom-color:#fff}
+.reader-body hr{border:none;border-top:1px solid rgba(255,255,255,.1);margin:26px 0}
+.reader-body .table-wrap{overflow-x:auto;margin:16px 0}
+.reader-body table{width:100%;border-collapse:collapse;font-size:.9rem}
+.reader-body th,.reader-body td{border:1px solid rgba(255,255,255,.12);padding:8px 10px;text-align:left;vertical-align:top}
+.reader-body th{background:rgba(123,97,255,.16);color:#e2e8f0}
+.tts-active{background:rgba(123,97,255,.22);border-radius:8px;padding:3px 8px;box-shadow:0 0 0 1px rgba(123,97,255,.45)}
+
+.links-section{margin-top:42px;padding-top:22px;border-top:1px solid rgba(255,255,255,.1)}
+.links-section h2{font-size:1.12rem;color:#fff;margin-bottom:14px}
+.link-card{display:block;padding:13px 16px;margin-bottom:10px;border-radius:12px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.09);text-decoration:none;color:inherit;transition:background .15s}
+.link-card:hover{background:rgba(255,255,255,.08)}
+.link-card-top{display:flex;align-items:center;gap:8px;margin-bottom:4px}
+.rel-tag{font-size:.72rem;padding:2px 8px;border-radius:8px;font-family:"SF Mono",Menlo,monospace}
+.rel-tag.blind-spot{background:rgba(255,110,196,.18);color:#f9a8d4}
+.rel-tag.direct{background:rgba(0,212,255,.16);color:#67e8f9}
+.rel-tag.support{background:rgba(167,139,250,.18);color:#c4b5fd}
+.link-title{font-weight:700;color:#fff;font-size:.96rem}
+.link-why{font-size:.86rem;color:#a8b0c8}
+
+/* Sticky Private TTS Bar */
+.tts-bar{position:fixed;left:50%;bottom:14px;transform:translateX(-50%);width:min(780px,calc(100vw - 24px));background:rgba(20,24,44,.94);backdrop-filter:blur(16px);border:1px solid rgba(123,97,255,.38);border-radius:16px;padding:10px 14px;z-index:200;box-shadow:0 10px 30px rgba(0,0,0,.45);display:none}
+.tts-bar.show{display:block}
+.tts-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.tts-btn{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);color:#e4e6eb;border-radius:10px;padding:6px 11px;font-size:.84rem;cursor:pointer;font-family:inherit}
+.tts-btn:hover{background:rgba(123,97,255,.28)}
+.tts-btn.play{background:#7b61ff;border-color:#7b61ff;color:#fff;font-weight:700;min-width:72px}
+.tts-label{flex:1;min-width:140px;font-size:.82rem;color:#cbd5e1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tts-time{font-family:"SF Mono",Menlo,monospace;font-size:.75rem;color:#94a3b8}
+.tts-seek{width:100%;margin-top:8px;accent-color:#7b61ff;cursor:pointer}
+</style>
+</head>
+<body>
+<div class="top-nav">
+  <a class="nav-pill" href="/index.zh.html">← Hub</a>
+  <button class="nav-pill" id="backListBtn" style="display:none">← 反思列表</button>
+</div>
+
+<div class="container">
+  <header id="pageHeader">
+    <h1 class="page-title">我的反思</h1>
+    <div class="sub" id="subStatus">正在核验权限…</div>
+  </header>
+
+  <div id="gateBox" class="gate-card" style="display:none"></div>
+
+  <div id="listView" style="display:none">
+    <div class="toolbar">
+      <input type="search" id="searchBox" placeholder="搜索标题、标签或摘要…">
+      <button class="pill-btn active" data-kind="all">全部</button>
+      <button class="pill-btn" data-kind="principle">🧭 个人 OS</button>
+      <button class="pill-btn" data-kind="entry">🪞 事件复盘</button>
+    </div>
+    <div id="cardsWrap" class="cards"></div>
+  </div>
+
+  <div id="readerView" style="display:none">
+    <div class="reader-head">
+      <div class="reader-meta" id="readerMeta"></div>
+      <div class="tags" id="readerTags"></div>
+    </div>
+    <article class="reader-body" id="articleBody"></article>
+    <section class="links-section" id="linksSection" style="display:none">
+      <h2>🔗 关联站内文章</h2>
+      <div id="linksWrap"></div>
+    </section>
+  </div>
+</div>
+
+<div class="tts-bar" id="ttsBar">
+  <div class="tts-row">
+    <button class="tts-btn" id="ttsPrev" title="上一段">⏮</button>
+    <button class="tts-btn play" id="ttsPlay">▶ 朗读</button>
+    <button class="tts-btn" id="ttsNext" title="下一段">⏭</button>
+    <span class="tts-label" id="ttsLabel">准备就绪</span>
+    <span class="tts-time" id="ttsTime">0:00 / 0:00</span>
+    <button class="tts-btn" id="ttsRate">1x</button>
+  </div>
+  <input type="range" class="tts-seek" id="ttsSeek" min="0" max="1000" value="0" disabled>
+</div>
+
+<script>
+(function () {
+  'use strict';
+
+  var API = 'https://bigcat-engage.cissychen.workers.dev';
+  var SESSION_KEY = 'bigcat-session';
+  var RATE_KEY = 'mmd-tts-rate';
+  var RATES = [0.75, 1, 1.25, 1.5, 1.75, 2];
+
+  var subStatus = document.getElementById('subStatus');
+  var gateBox = document.getElementById('gateBox');
+  var listView = document.getElementById('listView');
+  var readerView = document.getElementById('readerView');
+  var backListBtn = document.getElementById('backListBtn');
+  var pageHeader = document.getElementById('pageHeader');
+  var cardsWrap = document.getElementById('cardsWrap');
+  var searchBox = document.getElementById('searchBox');
+  var readerMeta = document.getElementById('readerMeta');
+  var readerTags = document.getElementById('readerTags');
+  var articleBody = document.getElementById('articleBody');
+  var linksSection = document.getElementById('linksSection');
+  var linksWrap = document.getElementById('linksWrap');
+
+  // TTS state: single persistent Audio instance for iOS lock-screen continuity.
+  var ttsBar = document.getElementById('ttsBar');
+  var ttsPlay = document.getElementById('ttsPlay');
+  var ttsPrev = document.getElementById('ttsPrev');
+  var ttsNext = document.getElementById('ttsNext');
+  var ttsLabel = document.getElementById('ttsLabel');
+  var ttsTime = document.getElementById('ttsTime');
+  var ttsRateBtn = document.getElementById('ttsRate');
+  var ttsSeek = document.getElementById('ttsSeek');
+
+  var audio = new Audio();
+  audio.preload = 'auto';
+  var rate = parseFloat(localStorage.getItem(RATE_KEY) || '1') || 1;
+  if (RATES.indexOf(rate) === -1) rate = 1;
+  ttsRateBtn.textContent = rate + 'x';
+
+  var allItems = [];
+  var activeKind = 'all';
+  var currentId = '';
+  var currentSegments = [];
+  var currentUrls = {};
+  var urlsFetchedAt = 0;
+  var segIdx = 0;
+  var isPlaying = false;
+  var playToken = 0;
+  var scrubbing = false;
+
+  function session() {
+    try { return localStorage.getItem(SESSION_KEY) || ''; } catch (e) { return ''; }
+  }
+
+  function esc(s) {
+    return String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  }
+
+  function fmtTime(sec) {
+    if (!isFinite(sec) || sec <= 0) return '0:00';
+    var m = Math.floor(sec / 60);
+    var s = Math.floor(sec % 60);
+    return m + ':' + (s < 10 ? '0' : '') + s;
+  }
+
+  function showGate(title, msg, showLogin) {
+    listView.style.display = 'none';
+    readerView.style.display = 'none';
+    backListBtn.style.display = 'none';
+    ttsBar.classList.remove('show');
+    gateBox.style.display = 'block';
+    gateBox.innerHTML = '<h2>' + esc(title) + '</h2><p>' + esc(msg) + '</p>' +
+      (showLogin ? '<a class="primary-btn" href="/account.html?next=' +
+        encodeURIComponent(location.pathname + location.hash) + '">前往登录</a>' : '');
+  }
+
+  function postJSON(path, payload) {
+    return fetch(API + path, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(payload)
+    }).then(function (r) {
+      return r.json().catch(function () { return {}; }).then(function (d) {
+        return { status: r.status, data: d };
+      });
+    });
+  }
+
+  function renderList() {
+    var q = (searchBox.value || '').trim().toLowerCase();
+    var shown = allItems.filter(function (it) {
+      if (activeKind !== 'all' && it.kind !== activeKind) return false;
+      if (!q) return true;
+      var hay = (it.title + ' ' + (it.tags || []).join(' ') + ' ' + (it.summary || '')).toLowerCase();
+      return hay.indexOf(q) !== -1;
+    });
+
+    if (!shown.length) {
+      cardsWrap.innerHTML = '<div class="empty">没有匹配的反思条目。</div>';
+      return;
+    }
+
+    cardsWrap.innerHTML = shown.map(function (it) {
+      var kindLabel = it.kind === 'principle' ? '🧭 个人 OS' : '🪞 事件复盘';
+      var tagsHtml = (it.tags || []).map(function (t) {
+        return '<span class="tag">' + esc(t) + '</span>';
+      }).join('');
+      var metaParts = [it.date || '—'];
+      if (it.revisit_at) metaParts.push('复看 ' + it.revisit_at);
+      if (it.links_count) metaParts.push('🔗 ' + it.links_count);
+      if (it.tts_count) metaParts.push('🔊 ' + it.tts_count + ' 段');
+      return '<div class="rcard ' + esc(it.kind) + '" data-id="' + esc(it.id) + '">' +
+        '<div class="rcard-top"><span class="badge ' + esc(it.kind) + '">' + kindLabel + '</span>' +
+        '<span>' + esc(metaParts.join(' · ')) + '</span></div>' +
+        '<h3>' + esc(it.title) + '</h3>' +
+        (it.summary ? '<div class="summary">' + esc(it.summary) + '</div>' : '') +
+        (tagsHtml ? '<div class="tags">' + tagsHtml + '</div>' : '') +
+        '</div>';
+    }).join('');
+  }
+
+  cardsWrap.addEventListener('click', function (e) {
+    var card = e.target.closest('.rcard');
+    if (!card) return;
+    var id = card.getAttribute('data-id');
+    if (id) location.hash = 'id=' + encodeURIComponent(id);
+  });
+
+  document.querySelectorAll('.pill-btn[data-kind]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      activeKind = btn.getAttribute('data-kind');
+      document.querySelectorAll('.pill-btn[data-kind]').forEach(function (b) {
+        b.classList.toggle('active', b === btn);
+      });
+      renderList();
+    });
+  });
+  searchBox.addEventListener('input', renderList);
+
+  function stopPlayback() {
+    playToken++;
+    isPlaying = false;
+    try { audio.pause(); } catch (e) {}
+    ttsPlay.textContent = '▶ 朗读';
+    articleBody.querySelectorAll('.tts-active').forEach(function (el) {
+      el.classList.remove('tts-active');
+    });
+  }
+
+  function refreshSignedUrlsIfNeeded() {
+    if (!currentId) return Promise.resolve();
+    if (Date.now() - urlsFetchedAt < 45 * 60 * 1000) return Promise.resolve();
+    return postJSON('/reflections-get', { session: session(), id: currentId }).then(function (res) {
+      if (res.status === 200 && res.data && res.data.ok) {
+        currentUrls = res.data.audio_urls || {};
+        urlsFetchedAt = Date.now();
+      }
+    });
+  }
+
+  function highlightSegment(idx) {
+    articleBody.querySelectorAll('.tts-active').forEach(function (el) {
+      el.classList.remove('tts-active');
+    });
+    var seg = currentSegments[idx];
+    if (!seg) return;
+    ttsLabel.textContent = (idx + 1) + '/' + currentSegments.length + ' · ' + seg.label;
+    var el = articleBody.querySelector('[data-tts="' + seg.hash + '"]');
+    if (el) {
+      el.classList.add('tts-active');
+      el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+  }
+
+  function updateMediaSession(itemTitle, segLabel) {
+    if (!('mediaSession' in navigator)) return;
+    try {
+      navigator.mediaSession.metadata = new MediaMetadata({
+        title: segLabel || itemTitle || '我的反思',
+        artist: 'BigCat Reflections',
+        album: itemTitle || 'Reflections'
+      });
+      navigator.mediaSession.setActionHandler('play', function () { startSegment(segIdx); });
+      navigator.mediaSession.setActionHandler('pause', function () { stopPlayback(); });
+      navigator.mediaSession.setActionHandler('previoustrack', function () {
+        if (segIdx > 0) startSegment(segIdx - 1);
+      });
+      navigator.mediaSession.setActionHandler('nexttrack', function () {
+        if (segIdx + 1 < currentSegments.length) startSegment(segIdx + 1);
+      });
+    } catch (e) {}
+  }
+
+  function startSegment(idx) {
+    if (!currentSegments.length) return;
+    if (idx < 0) idx = 0;
+    if (idx >= currentSegments.length) {
+      stopPlayback();
+      return;
+    }
+    segIdx = idx;
+    var seg = currentSegments[idx];
+    isPlaying = true;
+    ttsPlay.textContent = '⏸ 暂停';
+    highlightSegment(idx);
+    updateMediaSession(document.title, seg.label);
+
+    var myTok = ++playToken;
+    refreshSignedUrlsIfNeeded().then(function () {
+      if (myTok !== playToken || !isPlaying) return;
+      var src = currentUrls[seg.hash];
+      if (!src) {
+        ttsLabel.textContent = '该段落暂无音频，跳至下一段';
+        startSegment(idx + 1);
+        return;
+      }
+      if (audio.src !== src) audio.src = src;
+      else { try { audio.currentTime = 0; } catch (e) {} }
+      audio.playbackRate = rate;
+      audio.onended = function () {
+        if (myTok !== playToken || !isPlaying) return;
+        startSegment(segIdx + 1);
+      };
+      audio.onerror = function () {
+        if (myTok !== playToken || !isPlaying) return;
+        ttsLabel.textContent = '音频加载失败';
+        stopPlayback();
+      };
+      audio.play().catch(function () {
+        if (myTok !== playToken) return;
+        stopPlayback();
+      });
+    });
+  }
+
+  audio.ontimeupdate = function () {
+    if (scrubbing) return;
+    var dur = isFinite(audio.duration) ? audio.duration : 0;
+    var cur = audio.currentTime || 0;
+    ttsTime.textContent = fmtTime(cur) + ' / ' + fmtTime(dur);
+    if (dur > 0) {
+      ttsSeek.disabled = false;
+      ttsSeek.value = String(Math.round((cur / dur) * 1000));
+    } else {
+      ttsSeek.disabled = true;
+      ttsSeek.value = '0';
+    }
+  };
+
+  ttsSeek.addEventListener('input', function () {
+    scrubbing = true;
+    var dur = isFinite(audio.duration) ? audio.duration : 0;
+    if (dur > 0) ttsTime.textContent = fmtTime((Number(ttsSeek.value) / 1000) * dur) + ' / ' + fmtTime(dur);
+  });
+  ttsSeek.addEventListener('change', function () {
+    scrubbing = false;
+    var dur = isFinite(audio.duration) ? audio.duration : 0;
+    if (dur > 0) {
+      try { audio.currentTime = (Number(ttsSeek.value) / 1000) * dur; } catch (e) {}
+    }
+  });
+
+  ttsPlay.addEventListener('click', function () {
+    if (isPlaying) stopPlayback();
+    else startSegment(segIdx);
+  });
+  ttsPrev.addEventListener('click', function () {
+    if (!currentSegments.length) return;
+    var target = segIdx > 0 ? segIdx - 1 : 0;
+    if (isPlaying) startSegment(target);
+    else { segIdx = target; highlightSegment(segIdx); }
+  });
+  ttsNext.addEventListener('click', function () {
+    if (!currentSegments.length) return;
+    var target = segIdx + 1 < currentSegments.length ? segIdx + 1 : 0;
+    if (isPlaying) startSegment(target);
+    else { segIdx = target; highlightSegment(segIdx); }
+  });
+  ttsRateBtn.addEventListener('click', function () {
+    var next = RATES[(RATES.indexOf(rate) + 1) % RATES.length];
+    rate = next;
+    localStorage.setItem(RATE_KEY, String(rate));
+    ttsRateBtn.textContent = rate + 'x';
+    audio.playbackRate = rate;
+  });
+
+  articleBody.addEventListener('click', function (e) {
+    var h = e.target.closest('h1[data-tts], h2[data-tts]');
+    if (!h) return;
+    var hash = h.getAttribute('data-tts');
+    for (var i = 0; i < currentSegments.length; i++) {
+      if (currentSegments[i].hash === hash) {
+        startSegment(i);
+        break;
+      }
+    }
+  });
+
+  function openEntry(id) {
+    stopPlayback();
+    currentId = id;
+    listView.style.display = 'none';
+    gateBox.style.display = 'none';
+    pageHeader.style.display = 'none';
+    backListBtn.style.display = 'inline-block';
+    readerView.style.display = 'block';
+    articleBody.innerHTML = '<div class="empty">载入中…</div>';
+    linksSection.style.display = 'none';
+
+    postJSON('/reflections-get', { session: session(), id: id }).then(function (res) {
+      if (res.status === 401) return showGate('需要登录', '请先登录 Owner 账号以查看私有反思。', true);
+      if (res.status === 403) return showGate('无访问权限', '此页面仅限站长本人访问。', false);
+      if (!res.data || !res.data.ok) {
+        articleBody.innerHTML = '<div class="empty">未找到该篇反思。</div>';
+        return;
+      }
+      var it = res.data.item;
+      document.title = it.title + ' · 我的反思';
+      var kindLabel = it.kind === 'principle' ? '🧭 个人 OS' : '🪞 事件复盘';
+      readerMeta.innerHTML = '<span class="badge ' + esc(it.kind) + '">' + kindLabel + '</span>' +
+        '<span>' + esc(it.date || '') + '</span>' +
+        (it.revisit_at ? '<span>复看节点：' + esc(it.revisit_at) + '</span>' : '');
+      readerTags.innerHTML = (it.tags || []).map(function (t) {
+        return '<span class="tag">' + esc(t) + '</span>';
+      }).join('');
+      articleBody.innerHTML = it.html;
+
+      var links = res.data.links || [];
+      if (links.length) {
+        linksSection.style.display = 'block';
+        var relNames = { 'blind-spot': '补盲', 'direct': '直连', 'support': '支撑' };
+        linksWrap.innerHTML = links.map(function (lk) {
+          var rel = lk.relation || 'direct';
+          return '<a class="link-card" href="' + esc(lk.page) + '">' +
+            '<div class="link-card-top"><span class="rel-tag ' + esc(rel) + '">' +
+            esc(relNames[rel] || rel) + '</span><span class="link-title">' +
+            esc(lk.title || lk.page) + '</span></div>' +
+            (lk.why ? '<div class="link-why">' + esc(lk.why) + '</div>' : '') +
+            '</a>';
+        }).join('');
+      }
+
+      currentSegments = it.segments || [];
+      currentUrls = res.data.audio_urls || {};
+      urlsFetchedAt = Date.now();
+      segIdx = 0;
+      if (currentSegments.length) {
+        ttsBar.classList.add('show');
+        ttsLabel.textContent = '1/' + currentSegments.length + ' · ' + currentSegments[0].label + '（点击标题可跳读）';
+        ttsTime.textContent = '0:00 / 0:00';
+        ttsSeek.value = '0';
+        ttsSeek.disabled = true;
+      } else {
+        ttsBar.classList.remove('show');
+      }
+      window.scrollTo(0, 0);
+    }).catch(function () {
+      articleBody.innerHTML = '<div class="empty">加载失败，请稍后重试。</div>';
+    });
+  }
+
+  function showLibrary() {
+    stopPlayback();
+    currentId = '';
+    document.title = '我的反思 · Reflections';
+    ttsBar.classList.remove('show');
+    backListBtn.style.display = 'none';
+    readerView.style.display = 'none';
+    gateBox.style.display = 'none';
+    pageHeader.style.display = 'block';
+    listView.style.display = 'block';
+    renderList();
+  }
+
+  backListBtn.addEventListener('click', function () {
+    location.hash = '';
+  });
+
+  function routeFromHash() {
+    var m = /^#id=([^&]+)/.exec(location.hash || '');
+    if (m) openEntry(decodeURIComponent(m[1]));
+    else showLibrary();
+  }
+
+  window.addEventListener('hashchange', routeFromHash);
+
+  function boot() {
+    var s = session();
+    if (!s) {
+      subStatus.textContent = '私有空间 · 未登录';
+      showGate('需要登录', '这里存放个人私有反思与私人语音朗读，请先登录站长账号。', true);
+      return;
+    }
+    postJSON('/reflections-list', { session: s }).then(function (res) {
+      if (res.status === 401) {
+        subStatus.textContent = '登录已过期';
+        showGate('需要重新登录', '当前登录状态已失效，请重新登录。', true);
+        return;
+      }
+      if (res.status === 403) {
+        subStatus.textContent = 'Owner-only 空间';
+        showGate('无访问权限', '此页面仅限站长本人访问。', false);
+        return;
+      }
+      if (!res.data || !res.data.ok) {
+        subStatus.textContent = '加载失败';
+        showGate('加载失败', '无法读取反思列表，请稍后再试。', false);
+        return;
+      }
+      allItems = res.data.items || [];
+      var pCount = allItems.filter(function (x) { return x.kind === 'principle'; }).length;
+      var eCount = allItems.length - pCount;
+      subStatus.textContent = pCount + ' 篇个人 OS · ' + eCount + ' 篇事件复盘（仅本人可见）';
+      routeFromHash();
+    }).catch(function () {
+      subStatus.textContent = '网络异常';
+      showGate('连接失败', '请检查网络后刷新重试。', false);
+    });
+  }
+
+  boot();
+})();
+</script>
+</body>
+</html>

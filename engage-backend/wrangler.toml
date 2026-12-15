@@ -9,3 +9,9 @@ compatibility_date = "2025-01-01"
 binding = "DB"
 database_name = "bigcat-engage"
 database_id = "2989a792-bc40-4bbd-9be7-118f98315556"
+
+# Private R2 bucket holding Owner-only reflection TTS MP3s (reflections/zh/<hash>.mp3).
+# Created via: npx wrangler r2 bucket create bigcat-private
+[[r2_buckets]]
+binding = "PRIVATE"
+bucket_name = "bigcat-private"

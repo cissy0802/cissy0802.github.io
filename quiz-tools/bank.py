@@ -27,7 +27,7 @@ MAX_CHARS = 14000
 MIN_CHARS = 800
 MAX_ATTEMPTS = 2
 NOT_CONTENT = {"cissy0802.github.io", "hub", "cissychen-homepage", "video-pipeline", "daily-quiz",
-               "podcast-transcripts", "career-radar", "ai-code-review"}
+               "podcast-transcripts", "career-radar", "reflections", "ai-code-review"}
 ENGAGE_API = os.environ.get("ENGAGE_API", "https://bigcat-engage.cissychen.workers.dev")
 SKIP = re.compile(r"(^|/)(index|404|skills|profiles|ideas|debate)(\.en)?\.html$")
 TWIN = re.compile(r"-(plain|deep)\.html$")

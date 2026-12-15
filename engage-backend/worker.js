@@ -79,17 +79,17 @@ function cors(origin) {
   const allow = ALLOWED_ORIGINS.has(origin) ? origin : "https://cissy0802.github.io";
   return {
     "Access-Control-Allow-Origin": allow,
-    "Access-Control-Allow-Methods": "GET, POST, OPTIONS",
-    "Access-Control-Allow-Headers": "Content-Type",
+    "Access-Control-Allow-Methods": "GET, HEAD, POST, PUT, OPTIONS",
+    "Access-Control-Allow-Headers": "Content-Type, X-Admin-Token",
     "Access-Control-Max-Age": "86400",
     Vary: "Origin",
   };
 }
 
-function json(data, status, origin) {
+function json(data, status, origin, extraHeaders) {
   return new Response(JSON.stringify(data), {
     status,
-    headers: { "Content-Type": "application/json", ...cors(origin) },
+    headers: { "Content-Type": "application/json", ...cors(origin), ...(extraHeaders || {}) },
   });
 }
 
@@ -849,6 +849,272 @@ export default {
         }
       }
 
+      // ---- Owner-only Reflections & Private TTS ------------------------
+      if (url.pathname.startsWith("/reflections")) {
+        const noStore = { "Cache-Control": "no-store" };
+
+        // Signed private audio stream: GET/HEAD /reflections-audio/<16-hex>.mp3?exp=&sig=
+        const audioGetM = /^\/reflections-audio\/([0-9a-f]{16})\.mp3$/.exec(url.pathname);
+        if (audioGetM) {
+          if (request.method !== "GET" && request.method !== "HEAD") {
+            return json({ ok: false, error: "method_not_allowed" }, 405, origin, noStore);
+          }
+          const hash = audioGetM[1];
+          const expMs = Number(url.searchParams.get("exp") || 0);
+          const sig = String(url.searchParams.get("sig") || "");
+          if (!(await verifyAudioToken(env, hash, expMs, sig))) {
+            return new Response("Forbidden\n", {
+              status: 403,
+              headers: { "Content-Type": "text/plain; charset=utf-8", ...cors(origin), "Cache-Control": "private, no-store" },
+            });
+          }
+          if (!env.PRIVATE) {
+            return new Response("Private bucket not configured\n", {
+              status: 500,
+              headers: { "Content-Type": "text/plain; charset=utf-8", ...cors(origin), "Cache-Control": "private, no-store" },
+            });
+          }
+          const range = request.headers.get("Range");
+          const obj = await env.PRIVATE.get(`reflections/zh/${hash}.mp3`, {
+            range: range ? request.headers : undefined,
+          });
+          if (!obj) {
+            return new Response("Not found\n", {
+              status: 404,
+              headers: { "Content-Type": "text/plain; charset=utf-8", ...cors(origin), "Cache-Control": "private, no-store" },
+            });
+          }
+          const h = new Headers(cors(origin));
+          obj.writeHttpMetadata(h);
+          h.set("ETag", obj.httpEtag);
+          h.set("Content-Type", "audio/mpeg");
+          h.set("Accept-Ranges", "bytes");
+          h.set("Cache-Control", "private, no-store");
+          h.set("Access-Control-Expose-Headers", "Content-Length, Content-Range, ETag");
+
+          let status = 200;
+          if (range && obj.range && typeof obj.range.offset === "number" && typeof obj.range.length === "number") {
+            const start = obj.range.offset;
+            const end = start + obj.range.length - 1;
+            h.set("Content-Range", `bytes ${start}-${end}/${obj.size}`);
+            h.set("Content-Length", String(obj.range.length));
+            status = 206;
+          }
+          return new Response(request.method === "HEAD" ? null : obj.body, { status, headers: h });
+        }
+
+        // Admin binary upload: PUT /reflections-audio-put/<16-hex>.mp3
+        const audioPutM = /^\/reflections-audio-put\/([0-9a-f]{16})\.mp3$/.exec(url.pathname);
+        if (audioPutM) {
+          if (request.method !== "PUT") {
+            return json({ ok: false, error: "method_not_allowed" }, 405, origin, noStore);
+          }
+          if (!isAdminReq(env, request, null)) {
+            return json({ ok: false, error: "unauthorized" }, 401, origin, noStore);
+          }
+          if (!env.PRIVATE) {
+            return json({ ok: false, error: "private_bucket_missing" }, 500, origin, noStore);
+          }
+          const hash = audioPutM[1];
+          const bytes = await request.arrayBuffer();
+          if (!bytes.byteLength) {
+            return json({ ok: false, error: "empty_body" }, 400, origin, noStore);
+          }
+          await env.PRIVATE.put(`reflections/zh/${hash}.mp3`, bytes, {
+            httpMetadata: { contentType: "audio/mpeg" },
+          });
+          return json({ ok: true, hash, bytes: bytes.byteLength }, 200, origin, noStore);
+        }
+
+        if (request.method !== "POST") {
+          return json({ ok: false, error: "method_not_allowed" }, 405, origin, noStore);
+        }
+        const body = await request.json().catch(() => ({}));
+
+        // Admin JSON endpoints
+        if (url.pathname === "/reflections-upsert") {
+          if (!isAdminReq(env, request, body)) {
+            return json({ ok: false, error: "unauthorized" }, 401, origin, noStore);
+          }
+          const id = String(body.id || "").trim().slice(0, 120);
+          const title = String(body.title || "").trim().slice(0, 300);
+          const html = String(body.html || "");
+          if (!/^[a-z0-9][a-z0-9-]*$/.test(id) || !title || !html) {
+            return json({ ok: false, error: "missing_fields" }, 400, origin, noStore);
+          }
+          const kind = body.kind === "principle" ? "principle" : "entry";
+          const date = String(body.date || "").trim().slice(0, 32);
+          const tagsJson = JSON.stringify(Array.isArray(body.tags) ? body.tags.slice(0, 30) : []);
+          const status = String(body.status || "active").trim().slice(0, 32);
+          const revisitAt = String(body.revisit_at || "").trim().slice(0, 32);
+          const summary = String(body.summary || "").trim().slice(0, 500);
+          const segmentsJson = JSON.stringify(Array.isArray(body.segments) ? body.segments : []);
+          const now = Date.now();
+
+          await env.DB.prepare(
+            "INSERT INTO reflections (id, kind, date, title, tags_json, status, revisit_at, summary, html, segments_json, updated_ts) " +
+              "VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8, ?9, ?10, ?11) " +
+              "ON CONFLICT(id) DO UPDATE SET kind=?2, date=?3, title=?4, tags_json=?5, status=?6, revisit_at=?7, summary=?8, html=?9, segments_json=?10, updated_ts=?11"
+          )
+            .bind(id, kind, date, title, tagsJson, status, revisitAt, summary, html, segmentsJson, now)
+            .run();
+
+          await env.DB.prepare("DELETE FROM reflection_links WHERE reflection_id = ?").bind(id).run();
+          const links = Array.isArray(body.links) ? body.links : [];
+          for (const lk of links) {
+            const page = canonicalHubPage(lk && lk.page ? lk.page : lk && lk.url ? lk.url : "");
+            if (!page || page === "/") continue;
+            const ltitle = String((lk && lk.title) || "").trim().slice(0, 300);
+            const rel = ["direct", "blind-spot", "support"].includes(lk && lk.relation) ? lk.relation : "direct";
+            const why = String((lk && lk.why) || "").trim().slice(0, 500);
+            await env.DB.prepare(
+              "INSERT OR REPLACE INTO reflection_links (reflection_id, page, title, relation, why) VALUES (?1, ?2, ?3, ?4, ?5)"
+            )
+              .bind(id, page, ltitle, rel, why)
+              .run();
+          }
+          return json({ ok: true, id, links: links.length }, 200, origin, noStore);
+        }
+
+        if (url.pathname === "/reflections-delete") {
+          if (!isAdminReq(env, request, body)) {
+            return json({ ok: false, error: "unauthorized" }, 401, origin, noStore);
+          }
+          const id = String(body.id || "").trim().slice(0, 120);
+          if (!id) return json({ ok: false, error: "missing_id" }, 400, origin, noStore);
+          await env.DB.prepare("DELETE FROM reflection_links WHERE reflection_id = ?").bind(id).run();
+          const res = await env.DB.prepare("DELETE FROM reflections WHERE id = ?").bind(id).run();
+          return json({ ok: true, deleted: res.meta.changes > 0 }, 200, origin, noStore);
+        }
+
+        if (url.pathname === "/reflections-audio-has") {
+          if (!isAdminReq(env, request, body)) {
+            return json({ ok: false, error: "unauthorized" }, 401, origin, noStore);
+          }
+          if (!env.PRIVATE) {
+            return json({ ok: false, error: "private_bucket_missing" }, 500, origin, noStore);
+          }
+          const reqHashes = new Set(
+            (Array.isArray(body.hashes) ? body.hashes : []).filter((h) => /^[0-9a-f]{16}$/.test(String(h)))
+          );
+          const found = [];
+          let cursor;
+          do {
+            const listed = await env.PRIVATE.list({ prefix: "reflections/zh/", cursor });
+            for (const o of listed.objects || []) {
+              const m = /^reflections\/zh\/([0-9a-f]{16})\.mp3$/.exec(o.key);
+              if (m && (reqHashes.size === 0 || reqHashes.has(m[1]))) {
+                found.push(m[1]);
+              }
+            }
+            cursor = listed.truncated ? listed.cursor : undefined;
+          } while (cursor);
+          return json({ ok: true, existing: found }, 200, origin, noStore);
+        }
+
+        // Owner-only read endpoints
+        const gate = await isOwnerSession(env, body.session);
+        if (gate.status !== 200) {
+          return json({ ok: false, error: gate.error }, gate.status, origin, noStore);
+        }
+
+        if (url.pathname === "/reflections-list") {
+          const { results } = await env.DB.prepare(
+            "SELECT r.id, r.kind, r.date, r.title, r.tags_json, r.status, r.revisit_at, r.summary, r.segments_json, r.updated_ts, " +
+              "(SELECT COUNT(*) FROM reflection_links rl WHERE rl.reflection_id = r.id) AS links_count " +
+              "FROM reflections r ORDER BY CASE WHEN r.kind = 'principle' THEN 0 ELSE 1 END, r.date DESC, r.updated_ts DESC"
+          ).all();
+          const items = results.map((r) => {
+            let tags = [];
+            let segs = [];
+            try { tags = JSON.parse(r.tags_json || "[]"); } catch (e) {}
+            try { segs = JSON.parse(r.segments_json || "[]"); } catch (e) {}
+            return {
+              id: r.id,
+              kind: r.kind,
+              date: r.date,
+              title: r.title,
+              tags,
+              status: r.status,
+              revisit_at: r.revisit_at,
+              summary: r.summary,
+              links_count: Number(r.links_count || 0),
+              tts_count: segs.length,
+              updated_ts: r.updated_ts,
+            };
+          });
+          return json({ ok: true, items }, 200, origin, noStore);
+        }
+
+        if (url.pathname === "/reflections-get") {
+          const id = String(body.id || "").trim().slice(0, 120);
+          if (!id) return json({ ok: false, error: "missing_id" }, 400, origin, noStore);
+          const row = await env.DB.prepare(
+            "SELECT id, kind, date, title, tags_json, status, revisit_at, summary, html, segments_json, updated_ts " +
+              "FROM reflections WHERE id = ?"
+          )
+            .bind(id)
+            .first();
+          if (!row) return json({ ok: false, error: "not_found" }, 404, origin, noStore);
+          const { results: links } = await env.DB.prepare(
+            "SELECT page, title, relation, why FROM reflection_links WHERE reflection_id = ?"
+          )
+            .bind(id)
+            .all();
+          let tags = [];
+          let segments = [];
+          try { tags = JSON.parse(row.tags_json || "[]"); } catch (e) {}
+          try { segments = JSON.parse(row.segments_json || "[]"); } catch (e) {}
+          const expMs = Date.now() + 60 * 60 * 1000;
+          const audio_urls = {};
+          for (const seg of segments) {
+            const h = String((seg && seg.hash) || "");
+            if (/^[0-9a-f]{16}$/.test(h)) {
+              const sig = await signAudioToken(env, h, expMs);
+              if (sig) {
+                audio_urls[h] = `${url.origin}/reflections-audio/${h}.mp3?exp=${expMs}&sig=${sig}`;
+              }
+            }
+          }
+          return json(
+            {
+              ok: true,
+              item: {
+                id: row.id,
+                kind: row.kind,
+                date: row.date,
+                title: row.title,
+                tags,
+                status: row.status,
+                revisit_at: row.revisit_at,
+                summary: row.summary,
+                html: row.html,
+                segments,
+                updated_ts: row.updated_ts,
+              },
+              links,
+              audio_urls,
+            },
+            200,
+            origin,
+            noStore
+          );
+        }
+
+        if (url.pathname === "/reflections-for-page") {
+          const page = canonicalHubPage(body.page || "");
+          if (!page || page === "/") return json({ ok: true, reflections: [] }, 200, origin, noStore);
+          const { results } = await env.DB.prepare(
+            "SELECT r.id, r.kind, r.date, r.title, rl.relation, rl.why " +
+              "FROM reflection_links rl JOIN reflections r ON r.id = rl.reflection_id " +
+              "WHERE rl.page = ? ORDER BY CASE WHEN r.kind = 'principle' THEN 0 ELSE 1 END, r.date DESC"
+          )
+            .bind(page)
+            .all();
+          return json({ ok: true, reflections: results }, 200, origin, noStore);
+        }
+      }
+
       return json({ ok: false, error: "not_found" }, 404, origin);
     } catch (err) {
       return json({ ok: false, error: "server_error", detail: String(err) }, 500, origin);
@@ -1102,4 +1368,75 @@ async function tallyPoll(env, poll) {
   const tally = {};
   for (const r of results) tally[r.choice] = r.n;
   return tally;
+}
+
+// ---- Owner-only Reflections helpers --------------------------------------
+
+async function isOwnerSession(env, sessionRaw) {
+  const me = await sessionUser(env, sessionRaw);
+  if (!me) return { status: 401, error: "unauthorized" };
+  const ownerId = String(env.QUIZ_PRIORITY_USER || "").trim();
+  if (!/^[0-9a-f-]{36}$/.test(ownerId)) {
+    return { status: 500, error: "owner_not_configured" };
+  }
+  if (!safeEqual(me.id, ownerId)) {
+    return { status: 403, error: "forbidden" };
+  }
+  return { status: 200, user: me };
+}
+
+function isAdminReq(env, request, body) {
+  if (!env.ADMIN_TOKEN) return false;
+  const hdr = request.headers.get("X-Admin-Token") || "";
+  const tok = hdr || (body && body.admin) || "";
+  return Boolean(tok) && safeEqual(tok, env.ADMIN_TOKEN);
+}
+
+function canonicalHubPage(raw) {
+  let s = String(raw || "").trim();
+  s = s.replace(/^https?:\/\/[^/]+/i, "");
+  s = s.split("#")[0];
+  const qIdx = s.indexOf("?");
+  let path = qIdx >= 0 ? s.slice(0, qIdx) : s;
+  const qs = qIdx >= 0 ? s.slice(qIdx) : "";
+  if (!path.startsWith("/")) path = "/" + path;
+  if (path === "/thinker-arena/debate.en.html") path = "/thinker-arena/debate.html";
+  else path = path.replace(/\.en\.html$/, ".html");
+  path = path.replace(/-(plain|deep)\.html$/, "-deep.html");
+  if (path.startsWith("/thinker-arena/debate.html") && qs) {
+    const p = new URLSearchParams(qs.slice(1));
+    const d = p.get("d");
+    return d ? `/thinker-arena/debate.html?d=${d}` : path;
+  }
+  return path.slice(0, 220);
+}
+
+async function signAudioToken(env, hash, expMs) {
+  if (!env.ADMIN_TOKEN) return "";
+  const key = await crypto.subtle.importKey(
+    "raw",
+    new TextEncoder().encode(env.ADMIN_TOKEN),
+    { name: "HMAC", hash: "SHA-256" },
+    false,
+    ["sign"]
+  );
+  const sig = await crypto.subtle.sign(
+    "HMAC",
+    key,
+    new TextEncoder().encode(`reflections-audio-v1|${hash}|${expMs}`)
+  );
+  return [...new Uint8Array(sig)]
+    .map((b) => b.toString(16).padStart(2, "0"))
+    .join("")
+    .slice(0, 32);
+}
+
+async function verifyAudioToken(env, hash, expMs, sig) {
+  if (!env.ADMIN_TOKEN) return false;
+  if (!/^[0-9a-f]{16}$/.test(hash) || !/^[0-9a-f]{32}$/.test(sig)) return false;
+  if (!Number.isFinite(expMs)) return false;
+  const now = Date.now();
+  if (expMs < now || expMs > now + 2 * 60 * 60 * 1000) return false;
+  const expect = await signAudioToken(env, hash, expMs);
+  return Boolean(expect) && safeEqual(sig, expect);
 }
