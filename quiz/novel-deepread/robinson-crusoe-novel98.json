@@ -1,0 +1,69 @@
+{
+ "page": "/novel-deepread/robinson-crusoe-novel98.html",
+ "title": "鲁滨逊漂流记 — 小说精读 No.98",
+ "page_en": "/novel-deepread/robinson-crusoe-novel98.en.html",
+ "title_en": "Robinson Crusoe — Novels, Deep-Read No.98",
+ "src_hash": "22426b2119d6",
+ "questions": [
+  {
+   "id": "07b1b13088",
+   "question": "《鲁滨逊漂流记》里，鲁滨逊在沉船上翻出一抽屉钱，骂它「连一把刀都不值」，随即「转念一想」还是带走了；二十八年后离岛时，他又带走了那堆已经锈黑的钱。按这篇精读，这前后两处合起来揭示了什么？",
+   "options": [
+    "他带走钱是为了日后向人证明这段经历确实发生过",
+    "荒岛生活让他彻底看透了金钱，离岛时带钱只是留作纪念",
+    "言行之间那半句「转念」才是真人，而这是他身上二十八年都没被荒岛改变的东西",
+    "这说明笛福写作粗疏，前后情节没有照应好，出现了矛盾"
+   ],
+   "answer": 2,
+   "explanation": "那段骂钱的独白很漂亮，干巴巴的「转念一想」却更像真人：我们都会说钱买不来幸福，然后把钱包好。到离岛时这句挖苦才响完：二十多年里它一文不值，一上船马上又是钱。岛改变了他很多，唯独没改变这一点，所以这不是看透，也不是纪念。",
+   "question_en": "In Robinson Crusoe, Crusoe finds a drawer of money on the wreck, scorns it as \"not worth a knife\"—then, on second thought, takes it anyway; twenty-eight years later he leaves the island carrying that same tarnished, rusted money. According to this close reading, what do these two moments reveal together?",
+   "options_en": [
+    "He took the money so he could later prove to people that the ordeal really happened",
+    "Island life taught him to see through money entirely; taking it when he left was merely a keepsake",
+    "The half-sentence \"second thought\" between word and deed is the real person—and it's the one thing in him that twenty-eight years on the island never changed",
+    "It shows Defoe's carelessness: the two episodes don't fit together and contradict each other"
+   ],
+   "explanation_en": "The speech denouncing money is fine rhetoric, but the dry \"on second thought\" is more human: we all say money can't buy happiness and then pocket it. The irony only lands fully at his departure—useless for twenty-odd years, the money is money again the moment he's aboard. The island changed him in many ways but not this, so it's neither enlightenment nor a souvenir."
+  },
+  {
+   "id": "3c237213e6",
+   "question": "这篇精读把开头被鲁滨逊以六十块银元卖掉的男孩佐立，和后来被他救下、教他叫「主人」的星期五放在一起看。这样对照想指出什么？",
+   "options": [
+    "佐立和星期五其实是同一个人，笛福用前后呼应制造了身份悬念",
+    "他一生遇到的每个深肤色的人，都被放进了同一个位置：为他效力、归他所有",
+    "笛福有意用这组对照批判奴隶制，表明鲁滨逊为卖掉佐立深深悔罪",
+    "鲁滨逊在荒岛上完成了道德转变，从此不再卖人，并与星期五建立起平等的友谊"
+   ],
+   "answer": 1,
+   "explanation": "鲁滨逊卖了发誓忠于他的佐立，到巴西又惦记少一双干活的手，为此登上买奴隶的船；在岛上他又得到一个跪在脚下的人，这次不卖了，却给他起名、教他叫「主人」，从没问过他原来叫什么。文章说笛福未必有意对照，但结构就是这样排的；书里也没有一个字反省贩奴本身。",
+   "question_en": "This close reading sets Xury—the boy Crusoe sells early on for sixty Spanish dollars—beside Friday, whom he later rescues and teaches to call him \"Master.\" What is the comparison meant to show?",
+   "options_en": [
+    "Xury and Friday are actually the same person, and Defoe uses the echo to create a mystery about identity",
+    "Every darker-skinned person Crusoe meets is put in the same place: serving him and belonging to him",
+    "Defoe deliberately uses the pairing to condemn slavery, showing Crusoe deeply repenting the sale of Xury",
+    "Crusoe undergoes a moral transformation on the island, stops selling people, and forms an equal friendship with Friday"
+   ],
+   "explanation_en": "Crusoe sells Xury, who had sworn loyalty to him, then in Brazil misses having another pair of working hands and boards a slaving voyage to get them. On the island he gains someone kneeling at his feet; this time he doesn't sell him, but names him and teaches him to say \"Master,\" never asking his real name. The essay notes Defoe may not have intended the parallel, but that's how the structure falls—and the book never once reflects on the slave trade itself."
+  },
+  {
+   "id": "f1fae34979",
+   "question": "鲁滨逊在岛上把「不满足于安排给自己的位置」认作原罪，离岛后却发现自己已是年入千镑的富人。按这篇精读，这笔财富真正从哪里来，又说明了这本书的什么特点？",
+   "options": [
+    "来自他夺回英国船后船长给他的酬谢，是对他勇敢的奖赏",
+    "来自他不在场时一直被代管的巴西种植园；书一边宣讲安分，一边让不安分的人被奖赏",
+    "来自他在荒岛上辛勤开垦积累的产业，证明勤劳终会得到回报",
+    "来自他从沉船上搬下的财物，在岛上多年保存后升值"
+   ],
+   "answer": 1,
+   "explanation": "财富来自巴西种植园在他缺席的二十八年里替他长钱，恰恰是他离开时没来得及毁掉的安稳，岛本身什么都没给他。这本书最狡猾的地方在于，书面上一遍遍认罪、站在父亲那边，情节却让不听话的人发了财，结尾还让他再次出海。",
+   "question_en": "On the island, Crusoe comes to see his original sin as refusing to be content with the station assigned to him—yet after leaving, he finds himself a rich man with over a thousand pounds a year. According to this close reading, where did the money really come from, and what does that say about the book?",
+   "options_en": [
+    "From the captain's reward after they retook the English ship, in recognition of his courage",
+    "From his Brazilian plantation, managed in his absence; the book preaches contentment while rewarding the restless",
+    "From the estate he built up by hard work on the island, proving that diligence is eventually rewarded",
+    "From goods he salvaged from the wreck, which gained value over the years he kept them"
+   ],
+   "explanation_en": "The money came from the Brazilian plantation that kept earning during his twenty-eight-year absence—the very settled life he'd failed to wreck when he left; the island itself gave him nothing. The book's slyest move is that on the surface it keeps confessing and siding with the father, while the plot makes the disobedient son rich and ends with him setting sail again."
+  }
+ ]
+}

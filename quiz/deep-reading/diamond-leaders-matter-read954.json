@@ -1,0 +1,69 @@
+{
+ "page": "/deep-reading/diamond-leaders-matter-read954.html",
+ "title": "《Profits, Prophets, Coaches, and Kings》— 好书精读",
+ "page_en": "/deep-reading/diamond-leaders-matter-read954.en.html",
+ "title_en": "Profits, Prophets, Coaches, and Kings — Deep Reading",
+ "src_hash": "2d9998da8a29",
+ "questions": [
+  {
+   "id": "bbd6d9af65",
+   "question": "在戴蒙德的「哈姆雷特测验」下，贝佐斯这类公认极其成功的创始人为什么过不了关？",
+   "options": [
+    "互联网浪潮来了，同时代总会有人做出类似的网上商店，他可以被替代",
+    "他所在行业的自由裁量权太低，个人的决策几乎影响不了公司的经营结果",
+    "他的成功主要靠运气而非能力，个人本事其实相当平庸",
+    "他的公司在他离任后依然增长，说明他从来就不重要"
+   ],
+   "answer": 0,
+   "explanation": "哈姆雷特测验问的不是这个人厉不厉害，而是没有他会不会有人补上。贝佐斯是成功的冒险者，但「什么都卖的网上商店」换谁都可能做出来，所以只算杰出、不算关键。说他能力平庸是把「可替代」误读成「不出色」。",
+   "question_en": "Under Jared Diamond's \"Hamlet test,\" why does a hugely successful founder like Jeff Bezos fail?",
+   "options_en": [
+    "Once the internet took off, someone else of his era would likely have built a similar online store—he was replaceable",
+    "His industry gives leaders so little discretion that individual decisions barely move the outcome",
+    "His success came mostly from luck rather than skill; his actual abilities were fairly ordinary",
+    "His company kept growing after he stepped down, which shows he never really mattered"
+   ],
+   "explanation_en": "The Hamlet test doesn't ask how talented someone is but whether anyone of their time would have filled the gap without them. Bezos was a successful risk-taker, but an \"everything store\" online was bound to be built by someone, so he counts as outstanding rather than decisive. Calling him mediocre confuses \"replaceable\" with \"unexceptional.\""
+  },
+  {
+   "id": "b338771474",
+   "question": "按戴蒙德对自由裁量权的分析，下面哪种说法最准确？",
+   "options": [
+    "所谓自由裁量权，指的是领导者做决定时的谨慎与分寸，越有分寸的人影响越大",
+    "CEO 能解释大部分公司利润差异，各行业之间的差别并不明显",
+    "裁量权大的位置（如香水、电脑公司的 CEO）让领导者的好坏判断都被放大，公用事业老板则谁来差别不大",
+    "裁量权越大，领导者越容易做出好决策，所以集中权力总体上能提升组织表现"
+   ],
+   "answer": 2,
+   "explanation": "戴蒙德说的裁量权是「手里有多少可以自己拍板的决策权」，不是谨慎、有分寸。它随行业剧烈变化：消费口味多变的行业里一个判断就定成败，公用事业则几乎谁来都一样。方向盘大放大的是一切，包括错误，所以集中权力并不自动带来好结果。",
+   "question_en": "According to Diamond's analysis of discretion, which statement is most accurate?",
+   "options_en": [
+    "Discretion means a leader's prudence and sense of proportion; the more measured the leader, the bigger the impact",
+    "CEOs explain most of the variation in company profits, and this barely differs from one industry to another",
+    "High-discretion roles, like CEOs of perfume or computer companies, magnify both good and bad judgment, whereas a utility boss barely makes a difference",
+    "The more discretion leaders have, the better their decisions tend to be, so concentrating power generally improves organizations"
+   ],
+   "explanation_en": "By discretion Diamond means how much decision-making power someone has to act unilaterally, not prudence. It varies sharply by industry: where consumer tastes shift fast, one call can make or break a firm, while in utilities almost anyone would do. A big steering wheel amplifies everything, mistakes included, so concentrated power is no guarantee of good outcomes."
+  },
+  {
+   "id": "b17a7a5a41",
+   "question": "一支球队连败后解雇主教练，新帅上任后成绩明显回升。按这本书的思路，评价新帅之前最该先问什么？",
+   "options": [
+    "球员们是否公开表示更认可新帅的领导风格",
+    "同样烂却没换帅的球队，之后是不是也回升了",
+    "新帅的执教理念和前任相比到底有什么不同",
+    "新帅过去在别的球队有没有过类似的扭亏为盈记录"
+   ],
+   "answer": 1,
+   "explanation": "球队成绩混着实力与运气，极差的一段往往含大量坏运气，之后本来就会往平均回弹，这就是均值回归。只有看没换帅的对照组也回升了，才知道功劳不在新帅。比较执教理念或过往战绩，都还是在找支持「他起了作用」的故事，绕开了对照组。",
+   "question_en": "After a losing streak, a team fires its head coach, and results improve markedly under the new one. Following the book's reasoning, what should you ask first before crediting the new coach?",
+   "options_en": [
+    "Have the players said publicly that they prefer the new coach's style?",
+    "Did similarly bad teams that kept their coach also bounce back afterward?",
+    "How exactly does the new coach's philosophy differ from the old one's?",
+    "Has the new coach turned other struggling teams around before?"
+   ],
+   "explanation_en": "Results mix skill and luck, and an awful stretch usually contains a lot of bad luck that won't last, so performance tends to drift back toward average regardless—regression to the mean. Only a control group of teams that didn't switch coaches tells you whether the new coach deserves credit. Comparing philosophies or past records still hunts for a story that he made the difference, skipping the comparison that matters."
+  }
+ ]
+}

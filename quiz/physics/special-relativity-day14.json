@@ -1,0 +1,69 @@
+{
+ "page": "/physics/special-relativity-day14.html",
+ "title": "物理：狭义相对论 · Day 14",
+ "page_en": "/physics/special-relativity-day14.en.html",
+ "title_en": "Physics: Special Relativity · Day 14",
+ "src_hash": "dd3d71759ca3",
+ "questions": [
+  {
+   "id": "335f87dd91",
+   "question": "狭义相对论里，不同惯性系的观察者可以对两件事的先后有分歧。这为什么不会导致「结果先于原因」？",
+   "options": [
+    "运动越快的观察者测得的顺序越接近真实，静止观察者的判断会失真",
+    "观察者之间的分歧只是测量误差造成的，用足够精确的钟就能消除",
+    "分歧只出现在相隔太远、光来不及连接的事件之间，有因果联系的事件先后对谁都一样",
+    "任何两件事的先后，只要换算回光源所在的那个参考系，就总能得出唯一正确的真实顺序"
+   ],
+   "answer": 2,
+   "explanation": "同时性的分歧只发生在类空间隔的事件之间，它们本来就不可能有因果联系；凡能被不超光速的信号联系起来的两件事，所有惯性系判断的先后完全一致。相对论用因果的绝对换掉了同时的绝对，并不存在一个更「真实」的参考系。",
+   "question_en": "In special relativity, observers in different inertial frames can disagree about which of two events came first. Why doesn't this allow an effect to precede its cause?",
+   "options_en": [
+    "Faster-moving observers measure an order closer to the truth, so a stationary observer's judgment is distorted",
+    "The disagreement is just measurement error, which sufficiently precise clocks would eliminate",
+    "Disagreements only arise for events too far apart for even light to connect them; causally linked events have the same order for everyone",
+    "If you translate any two events back into the light source's frame, you recover their one true order"
+   ],
+   "explanation_en": "Disagreements about simultaneity occur only between spacelike-separated events, which can't be causally connected in the first place. For any two events that a signal no faster than light could link, every inertial frame agrees on the order. Relativity trades absolute simultaneity for absolute causal order—there is no privileged \"true\" frame."
+  },
+  {
+   "id": "cfe562a6a9",
+   "question": "宇宙射线在高空撞出的 μ 子平均只活约 2.2 微秒，按光速也只能走几百米，地面却每分钟都能测到大量 μ 子。在 μ 子自己的参考系里，怎么解释它能到达地面？",
+   "options": [
+    "它实际上跑得比光还快，只是在地面参考系里测不出来",
+    "它在接近光速时获得了额外能量，衰变过程因此被暂时抑制",
+    "它的寿命一点没变，是它要穿过的那十几公里大气沿运动方向被压缩成了几百米",
+    "它的内部时钟被拖慢了约二十倍，所以它在自己看来活得更久"
+   ],
+   "answer": 2,
+   "explanation": "地面看，μ 子的钟被 γ 约 20 拖慢；μ 子自己看，寿命没变，是大气被长度收缩压成了几百米。两套解释不同而结论一致，说明时间膨胀和长度收缩是同一件事的两种切法。「自己的钟变慢」是地面参考系的描述，μ 子在自己系里永远测得固有寿命。",
+   "question_en": "Muons created high in the atmosphere live only about 2.2 microseconds on average—enough to travel a few hundred meters even at light speed—yet ground detectors catch large numbers of them every minute. In the muon's own frame, how does it reach the ground?",
+   "options_en": [
+    "It actually travels faster than light, though this can't be detected from the ground frame",
+    "Moving near light speed gives it extra energy that temporarily suppresses its decay",
+    "Its lifetime is unchanged; it's the 15 or so kilometers of atmosphere that are contracted to a few hundred meters along its direction of motion",
+    "Its internal clock runs about twenty times slower, so from its own point of view it lives longer"
+   ],
+   "explanation_en": "From the ground, the muon's clock is slowed by a factor of about 20; from the muon's frame, its lifetime is normal and the atmosphere is length-contracted to a few hundred meters. The two accounts differ but agree on the outcome, showing that time dilation and length contraction are two slices of the same thing. \"My clock runs slow\" is the ground frame's description—a muon always measures its own proper lifetime."
+  },
+  {
+   "id": "5b6a9287f5",
+   "question": "关于 E = mc²，下面哪种理解最准确？",
+   "options": [
+    "这个关系只在核反应和粒子物理里成立，化学反应、日常加热这些过程都完全不涉及任何质量变化",
+    "质量本身就是静止的那部分能量；把核反应放出的能量全关在密闭盒子里称，总质量不变",
+    "核反应中有一部分质量被彻底消灭，按 c² 的比例兑换成了新产生的能量",
+    "光子没有静质量，所以按这个公式它既没有能量也不可能带有动量"
+   ],
+   "answer": 1,
+   "explanation": "质量不是能量的原料，而是「待在原地不动」那部分能量的另一个名字，c² 只是单位换算率。核反应里碎片捆得更紧、称起来更轻，差额以动能和辐射跑掉；全关进盒子总质量分毫不差。化学反应、加热的气体同样有质量变化，只是小到测不出；光子满足 E = pc，有能量也有动量。",
+   "question_en": "Which reading of E = mc² is most accurate?",
+   "options_en": [
+    "The relation only applies to nuclear and particle physics; chemical reactions and everyday heating involve no change in mass",
+    "Mass simply is the energy something has at rest; if you trapped all the energy from a nuclear reaction in a sealed box, its total mass wouldn't change",
+    "In a nuclear reaction, some mass is destroyed outright and converted into newly created energy at a rate of c²",
+    "Photons have no rest mass, so by this formula they have neither energy nor momentum"
+   ],
+   "explanation_en": "Mass isn't a fuel that becomes energy; it's another name for the energy a thing has while sitting still, and c² is just a unit conversion. In nuclear reactions the products are more tightly bound and weigh slightly less, with the difference carried off as kinetic energy and radiation—seal it all in a box and the mass is unchanged. Chemical reactions and heated gases change mass too, just immeasurably little, and photons obey E = pc, carrying both energy and momentum."
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "page": "/super-individual/research-skills-roundup-skill19.html",
+ "title": "Skill 19 · 研究类 Skills 榜单 — Super Individual",
+ "page_en": "/super-individual/research-skills-roundup-skill19.en.html",
+ "title_en": "Skill 19 · Research Skills Roundup — Super Individual",
+ "src_hash": "e2c53b7a3f4b",
+ "questions": [
+  {
+   "id": "f25f30e03e",
+   "question": "一个研究类 skill 自带引用校验脚本，报告里每个 DOI 都存在、每个 URL 都能打开，全部通过了自动校验。按这一期的判断，这说明什么？",
+   "options": [
+    "只能说明引用是真实存在的，不能说明那句论断确实是那篇文章说的",
+    "说明引用格式规范，但链接仍可能是模型凭空编造的",
+    "说明报告至少有 10 个来源，而且每个主要论断都有多个来源互相印证",
+    "说明报告的事实已被核实，可以直接拿去做决定"
+   ],
+   "answer": 0,
+   "explanation": "引用核验不等于事实核验：脚本能确认 DOI 存在、URL 打得开，却不检查「这句话是不是那篇文章说的」。链接真实、编号规整却撑不住论断，是研究类最高频的假阳性，恰好能通过所有自动校验。所以要拿去做决定的数字，得亲手点开那条引用。",
+   "question_en": "A research skill ships with a citation-checking script, and every DOI in its report resolves and every URL opens—everything passes the automated checks. According to this installment, what does that tell you?",
+   "options_en": [
+    "Only that the citations exist—not that each claim is actually what the cited source says",
+    "That the citation format is clean, though the links themselves may still be fabricated",
+    "That the report draws on at least ten sources, with every major claim corroborated by several",
+    "That the report's facts have been verified and it's safe to act on directly"
+   ],
+   "explanation_en": "Checking citations isn't checking facts: the script confirms a DOI exists and a URL loads, but not whether the sentence is something that source actually says. A real link with tidy numbering that doesn't support its claim is the most common false positive in research tools—and it sails through every automated check. Any number you'll base a decision on, open the citation yourself."
+  },
+  {
+   "id": "0d9a7bd3b8",
+   "question": "你装了一个流程非常严格的深度研究 skill（拆题、登记引用、重开原文核对），但没装任何检索类 MCP。结果报告格式规整，引用却总是那几个 SEO 聚合站。按这一期的分析，问题出在哪？",
+   "options": [
+    "检索层缺位：流程再严，用的还是默认网页搜索这只眼睛",
+    "姿态层缺位，没有在答完后追问用户该核哪些点",
+    "流程层还不够严，应该再多加装一两套研究流程来互相补充",
+    "模型本身能力不足，换一个更强的模型就能解决"
+   ],
+   "answer": 0,
+   "explanation": "检索层决定能拿到什么，流程层决定留下什么痕迹，二者互补。流程管得再严，它调用的还是默认搜索，能搜到的仍是聚合页。再叠加流程层只会让几套流程抢同一个触发词、格式每次不同，眼睛却没变；这不是模型不行。",
+   "question_en": "You install a deep-research skill with a very rigorous process—breaking down the question, logging citations, reopening sources to check claims—but no search MCP. The reports come out neatly formatted, yet always cite the same few SEO aggregator sites. According to this installment, what's wrong?",
+   "options_en": [
+    "The retrieval layer is missing: however strict the process, it's still looking through the default web search",
+    "The disposition layer is missing—nothing prompts you afterward about which points to verify",
+    "The process layer isn't strict enough; you should add another research workflow or two to complement it",
+    "The model itself isn't capable enough; switching to a stronger one would fix it"
+   ],
+   "explanation_en": "The retrieval layer determines what you can get, the process layer what trail you leave; they complement each other. A strict process still calls the default search and still finds the same aggregator pages. Stacking more process layers just makes them fight over the same trigger phrase and vary the format, while the \"eyes\" stay the same—it isn't the model's fault."
+  },
+  {
+   "id": "7e13671329",
+   "question": "评估研究类 skill 时，这一期为什么看重「在第一阶段就让人审批大纲、批准后才开搜」的设计？",
+   "options": [
+    "大纲阶段让人介入能保证最后的结论在事实上完全准确",
+    "人工审批能替代自动校验，省掉检查引用是否可打开的步骤",
+    "先出大纲可以减少 subagent 的数量，从而显著降低 token 成本",
+    "研究最贵的错是方向错，而方向错只在开头几分钟里改正起来便宜"
+   ],
+   "answer": 3,
+   "explanation": "方向错是研究里代价最高的错误，而它只在开头便宜，所以把人工闸门放在第一阶段、阻塞式地等你点头最有价值；只在最后让你审阅报告等于没有闸门。它解决的是方向，不替代引用核验，也不保证事实准确。",
+   "question_en": "When evaluating research skills, why does this installment value a design where a human approves the outline in the first stage before any searching begins?",
+   "options_en": [
+    "Human input at the outline stage guarantees the final conclusions will be factually accurate",
+    "Human approval can replace automated checks, removing the need to verify that citations open",
+    "Producing an outline first reduces the number of subagents and so cuts token costs substantially",
+    "The costliest research mistake is heading in the wrong direction, and that's only cheap to fix in the first few minutes"
+   ],
+   "explanation_en": "Going in the wrong direction is the most expensive research error, and it's only cheap to correct at the start—so a blocking human checkpoint in stage one is where review pays off most; asking you to review only the finished report is barely a checkpoint at all. It addresses direction, not citation checking, and it doesn't guarantee factual accuracy."
+  }
+ ]
+}

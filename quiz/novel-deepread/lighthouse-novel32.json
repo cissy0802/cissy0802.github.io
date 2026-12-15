@@ -1,0 +1,69 @@
+{
+ "page": "/novel-deepread/lighthouse-novel32.html",
+ "title": "到灯塔去 — 小说精读 No.32",
+ "page_en": "/novel-deepread/lighthouse-novel32.en.html",
+ "title_en": "To the Lighthouse — Novels, Deep-Read No.32",
+ "src_hash": "8aaadad39239",
+ "questions": [
+  {
+   "id": "77d64471e9",
+   "question": "《到灯塔去》把拉姆齐夫人之死写进方括号，而且她甚至不是那个句子的主语，主语是她丈夫扑空的双臂。按这篇精读，这种写法的用意是什么？",
+   "options": [
+    "作者借此表达对母亲的怨恨，用最冷漠的语法让她在小说中消失",
+    "方括号是出版时编辑删节后留下的痕迹，原稿里本来有完整的临终场面",
+    "从房子和十年的尺度看，人的死与飞蛾撞玻璃同一字号；噩耗也总是这样从侧面、不郑重地递到活人面前",
+    "作者刻意淡化母亲的死，表明拉姆齐夫人在全书中只是一个次要人物"
+   ],
+   "answer": 2,
+   "explanation": "第二部的叙述者是时间本身，它给飞蛾和一个女人的死同样的字号，把人从宇宙中心挪开一次；同时这也是消息到达活人的真实形状：总在你忙别的事时从侧面递来。删掉临终戏是对维多利亚式虚假安慰的拒绝，而不是轻视她——她死后十年仍主导着草坪上的每个念头。",
+   "question_en": "To the Lighthouse reports Mrs. Ramsay's death in square brackets, and she isn't even the subject of the sentence—her husband's empty outstretched arms are. According to this close reading, what is the point of writing it this way?",
+   "options_en": [
+    "Woolf is expressing resentment toward her mother by erasing her with the coldest possible grammar",
+    "The brackets are traces of an editor's cuts at publication; the manuscript originally had a full deathbed scene",
+    "From the scale of the house and a decade, a human death gets the same type size as a moth hitting the glass—and bad news always reaches the living like this, sideways and without ceremony",
+    "Woolf deliberately downplays the death to signal that Mrs. Ramsay was only a minor character all along"
+   ],
+   "explanation_en": "The narrator of the middle section is time itself, which gives a moth and a woman's death the same weight, displacing humans from the center for once. It's also how news actually reaches the living: from the side, while you're busy with something else. Dropping the deathbed scene rejects the false comfort of Victorian death scenes rather than slighting her—a decade later, she still dominates every thought on the lawn."
+  },
+  {
+   "id": "4ccb39132e",
+   "question": "第一部结尾，拉姆齐先生等妻子说「我爱你」，她说不出口，最后抬头说了句「你说得对，明天会下雨」。按这篇精读，这句话的分量在哪？",
+   "options": [
+    "她以讽刺的口吻表达不满，暗示丈夫只关心自己说的话是否正确",
+    "这句话说明她对婚姻已经彻底失望，从此不再与丈夫争论任何事情",
+    "她终于承认丈夫在学术上的判断比自己更可靠，夫妻之间的权力关系由此逆转",
+    "她用在天气上认输代替了说不出口的爱，可这同时亲口取消了给孩子的允诺，船一推就是十年"
+   ],
+   "answer": 3,
+   "explanation": "在这个家里，天气是两人争夺现实解释权的战场，所以对天气认输就是爱的动作；他赢了天气、输了那句话，却明白了她爱他。更冷的一层是，「明天不会晴」等于取消了「明天天好就去」的允诺。这里是一次温柔的让步，不是失望或讽刺。",
+   "question_en": "At the end of Part One, Mr. Ramsay is waiting for his wife to say she loves him; she can't, and finally looks up and says, \"Yes, you were right. It's going to be wet tomorrow.\" According to this close reading, why does that line carry so much weight?",
+   "options_en": [
+    "She says it sarcastically to signal that he only cares about being right",
+    "It shows she has given up on the marriage entirely and will never argue with him about anything again",
+    "She finally concedes that her husband's intellectual judgment is more reliable than hers, reversing the balance of power in the marriage",
+    "She gives in about the weather in place of the love she can't voice—yet in doing so she cancels her own promise to their son, postponing the trip for ten years"
+   ],
+   "explanation_en": "In this household, the weather is the battleground over who gets to define reality, so conceding it is an act of love; he wins the weather, loses the words, and knows she loves him. The colder layer is that \"it won't be fine\" withdraws her promise that they'd go if it were. It's a tender concession, not despair or sarcasm."
+  },
+  {
+   "id": "629ac39e3f",
+   "question": "十年后，詹姆斯把船稳稳开到灯塔前，父亲说了一句「干得好」。按这篇精读，这个结局应该怎么理解？",
+   "options": [
+    "詹姆斯意识到父亲一直是对的，决定以后成为和他一样的人",
+    "父子并没有和解，只是各自完成了一个动作：一个终于夸了，一个终于不必再想杀他",
+    "这句表扬是父亲在妻子死后为弥补愧疚刻意做出的姿态",
+    "父子在这一刻彻底和解，詹姆斯从此原谅了父亲多年来的专横"
+   ],
+   "answer": 1,
+   "explanation": "那句表扬是詹姆斯自己开船挣来的，他绷着脸不肯笑，因为一露就承认它有多重。六岁时那把斧头没有落下，也没有被原谅掉，而是被迟到十年的表扬拆了引信。小说刻意不给圆满：他明白要杀的从来不是父亲本人，而是常骑在父亲身上的那个专横的东西。",
+   "question_en": "Ten years later, James steers the boat steadily up to the lighthouse, and his father says, \"Well done.\" According to this close reading, how should the ending be understood?",
+   "options_en": [
+    "James realizes his father was right all along and resolves to become a man like him",
+    "Father and son don't reconcile; each simply completes an act—one finally praises, the other no longer needs to kill him",
+    "The praise is a calculated gesture by a guilt-ridden father trying to make amends after his wife's death",
+    "Father and son reconcile completely, and James forgives years of tyranny from that moment on"
+   ],
+   "explanation_en": "James earned the praise himself by sailing the boat, and he keeps a straight face because showing pleasure would admit how much it means. The axe he imagined at six neither falls nor is forgiven—a decade-late compliment simply defuses it. The novel withholds a tidy resolution: James sees that what he wanted to kill was never the man himself but the tyranny that so often rode on him."
+  }
+ ]
+}

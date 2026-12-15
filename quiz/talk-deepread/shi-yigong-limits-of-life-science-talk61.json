@@ -1,0 +1,69 @@
+{
+ "page": "/talk-deepread/shi-yigong-limits-of-life-science-talk61.html",
+ "title": "施一公 ·《生命科学认知的极限》— 从结构生物学一步跨到「第六感官」",
+ "page_en": "/talk-deepread/shi-yigong-limits-of-life-science-talk61.en.html",
+ "title_en": "Shi Yigong · The Limits of Knowing in Life Science — from protein structures to a \"sixth sense\" in one step",
+ "src_hash": "e50a6cf7b2cf",
+ "questions": [
+  {
+   "id": "45a67b1170",
+   "question": "施一公 2016 年的演讲从「量子纠缠适用于地球上的物质」倒推出「一定有第六感官」，即两个人可能以未知方式交流。按这篇评析，哪一步在物理上从一开始就走不通？",
+   "options": [
+    "目前的仪器无法测到大脑中的纠缠，所以这一步暂时只是尚未被证实",
+    "纠缠只在粒子相距很近时才成立，两个人相隔太远，纠缠必然中断",
+    "大脑里的量子纠缠维持时间太短，只要能延长到数年，交流在原理上就可行",
+    "纠缠只制造相关、不能单独传递任何信息（无通信定理），所以它撑不起人与人之间的交流"
+   ],
+   "answer": 3,
+   "explanation": "量子力学的无通信定理说，测量一个纠缠粒子不会改变另一端看到的统计分布；纠缠制造相关，却不能传递一比特信息，量子通信因此必须另配经典信道。所以即便大脑里到处是纠缠，「以未知方式交流」那一级台阶在演讲之前就已被堵死，问题不在纠缠能撑多久或距离多远。",
+   "question_en": "In his 2016 talk, Shi Yigong reasoned backward from \"quantum entanglement applies to matter on Earth\" to \"there must be a sixth sense\"—that two people might communicate in unknown ways. According to this critique, which step was physically impossible from the outset?",
+   "options_en": [
+    "Current instruments can't detect entanglement in the brain, so this step is simply not yet proven",
+    "Entanglement only holds when particles are close together, so it must break down between two people far apart",
+    "Entanglement in the brain lasts too briefly; if it could be extended to years, communication would be possible in principle",
+    "Entanglement creates correlations but can't by itself transmit any information (the no-communication theorem), so it can't support communication between people"
+   ],
+   "explanation_en": "The no-communication theorem says that measuring one entangled particle doesn't change the statistics seen at the other end; entanglement yields correlations but can't carry a single bit, which is why quantum communication always needs a classical channel too. So even if the brain were full of entanglement, the \"communicate in unknown ways\" step was blocked before the talk began—the issue isn't how long entanglement lasts or how far apart people are."
+  },
+  {
+   "id": "a18fa35b70",
+   "question": "演讲中引用「神经细胞里的微管可以形成量子纠缠，时间为 10⁻²⁰ 到 10⁻¹³ 秒」。按这篇评析，这组数字的原始出处实际上在论证什么？",
+   "options": [
+    "Tegmark 用这组退相干时间论证大脑中与认知相关的过程应视为经典系统",
+    "Fisher 用这组数字说明波斯纳分子的纠缠时间远超生物所需",
+    "彭罗斯用这组数字证明意识必须用量子引力来解释",
+    "Tegmark 用这组数字证明微管能长时间维持纠缠，从而支持大脑是量子计算机的观点"
+   ],
+   "answer": 0,
+   "explanation": "这组数字出自 Tegmark 2000 年的论文，算的是退相干时间，即量子态被环境冲散要多久。与神经活动毫秒级的尺度一比，他的结论是大脑应被视为经典系统，这正是对彭罗斯「大脑是量子计算机」的反驳。演讲把一篇否定性论文讲成了半个支持。",
+   "question_en": "The talk cited microtubules in neurons as able to \"form quantum entanglement\" lasting 10⁻²⁰ to 10⁻¹³ seconds. According to this critique, what was the original source of those numbers actually arguing?",
+   "options_en": [
+    "Tegmark used these decoherence times to argue that the brain's cognitively relevant processes should be treated as classical",
+    "Fisher used them to show that Posner molecules stay entangled far longer than biology requires",
+    "Penrose used them to prove that consciousness must be explained by quantum gravity",
+    "Tegmark used them to show that microtubules sustain entanglement for long periods, supporting the idea of the brain as a quantum computer"
+   ],
+   "explanation_en": "The figures come from Tegmark's 2000 paper and are decoherence times—how quickly the environment destroys a quantum state. Compared with the millisecond timescale of neural activity, his conclusion was that the brain should be treated as a classical system, a rebuttal of Penrose's \"quantum brain.\" The talk turned a paper arguing against the idea into half an endorsement."
+  },
+  {
+   "id": "b8f49f3b2e",
+   "question": "演讲说磷酸钙以波斯纳分子形式存在时「纠缠时间长达 10⁵ 秒」。按这篇评析，Fisher 原论文里的这个数字到底是什么？",
+   "options": [
+    "单个分子内核自旋相干时间的纸面量级估算，论文没有测量，并明说大脑里长时间维持相干极不可能",
+    "Fisher 在实验室直接测得的两个波斯纳分子间的纠缠持续时间，后来被多次独立复现",
+    "Fisher 根据多年活体实验推算出的大脑神经元之间量子信号的传递时间",
+    "Fisher 引用他人数据得出的微管纠缠时间，比 Tegmark 的估计长了 15 个数量级"
+   ],
+   "answer": 0,
+   "explanation": "原文的 10⁵ 秒是单个分子内自旋的相干时间，是量级估算，不是纠缠能撑多久，论文也没有任何测量；Fisher 开篇就写湿热大脑里维持秒级以上的量子相干「极不可能」，并列出了可能否证假说的实验。后续计算把两个波斯纳分子的纠缠压到至多 37 分钟，2023 年模拟再压到不到一秒。",
+   "question_en": "The talk claimed that calcium phosphate in the form of Posner molecules can stay \"entangled for as long as 10⁵ seconds.\" According to this critique, what was that number in Fisher's original paper?",
+   "options_en": [
+    "An order-of-magnitude paper estimate of nuclear-spin coherence within a single molecule—no measurement—and Fisher stated that sustaining coherence long in the brain is highly unlikely",
+    "The entanglement lifetime between two Posner molecules that Fisher measured directly in the lab, later replicated independently several times",
+    "The transmission time for quantum signals between neurons that Fisher inferred from years of in vivo experiments",
+    "A microtubule entanglement time Fisher derived from others' data, 15 orders of magnitude longer than Tegmark's estimate"
+   ],
+   "explanation_en": "The 10⁵ seconds is the coherence time of spins within one molecule, a rough estimate rather than how long entanglement lasts, and the paper contains no measurements. Fisher's opening says maintaining quantum coherence for seconds or more in the warm, wet brain is \"highly unlikely,\" and he lists experiments that could falsify his hypothesis. Later calculations cut entanglement between two Posner molecules to at most 37 minutes, and a 2023 simulation to under a second."
+  }
+ ]
+}

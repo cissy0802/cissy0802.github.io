@@ -1,0 +1,69 @@
+{
+ "page": "/mathematics/operations-research-day35.html",
+ "title": "运筹学 · Day 35 — Mathematics",
+ "page_en": "/mathematics/operations-research-day35.en.html",
+ "title_en": "Operations Research · Day 35 — Mathematics",
+ "src_hash": "cb2c3f303834",
+ "questions": [
+  {
+   "id": "ad436c07f8",
+   "question": "一个服务的 CPU 利用率从 90% 涨到 95%，均值上看只多用了 5%。按排队论，用户感受到的等待会怎样，团队还有什么不加机器的办法？",
+   "options": [
+    "等待时间与利用率大致成正比，只会多出约 5%，暂时不必处理",
+    "等待只取决于平均服务时间，想缩短只能增加机器或换更快的硬件",
+    "只要平均容量仍大于平均负载，队列就不会积压，等待基本不变",
+    "拥塞放大倍数约 1/(1−ρ)，等待大约翻倍；降低到达和服务时间的波动同样能缩短等待"
+   ],
+   "answer": 3,
+   "explanation": "排队的放大因子 1/(1−ρ) 在 ρ 逼近 1 时爆炸：ρ=0.9 放大 10 倍，0.95 放大 20 倍，等待翻倍。Kingman 公式说等待还正比于到达与服务的变异系数，所以削峰填谷、统一请求大小与加容量是同一件事的两个旋钮。「平均够用就不排队」恰恰忽略了到达不均匀造成的积压。",
+   "question_en": "A service's CPU utilization rises from 90% to 95%—on average, just 5% more load. According to queueing theory, what happens to the wait users experience, and what can the team do besides adding machines?",
+   "options_en": [
+    "Waiting time scales roughly with utilization, so it grows only about 5% and can be left alone for now",
+    "Waits depend only on mean service time, so the only fix is more machines or faster hardware",
+    "As long as average capacity exceeds average load, no backlog forms and waits stay basically the same",
+    "The congestion multiplier is about 1/(1−ρ), so waits roughly double; reducing variability in arrivals and service times also shortens them"
+   ],
+   "explanation_en": "The queueing multiplier 1/(1−ρ) blows up as ρ approaches 1: 10× at 0.9, 20× at 0.95, so the wait doubles. Kingman's formula adds that waiting also scales with the variability of arrivals and service, making smoothing peaks and uniform request sizes a second knob alongside capacity. \"Enough capacity on average means no queue\" ignores the backlog that bursty arrivals build up."
+  },
+  {
+   "id": "7b94b1f92a",
+   "question": "按最大流最小割定理，评估一套系统最多能扛多少吞吐、冗余该加在哪里，正确的思路是什么？",
+   "options": [
+    "吞吐由容量最小的那一条单独链路决定，只要把这一条链路升级扩容就足够了",
+    "吞吐取决于最长那条路径的长度，缩短路径就能提高系统能力",
+    "吞吐等于所有链路容量的总和，平均给每条链路加冗余最稳妥",
+    "吞吐等于把源和汇分开的最便宜的一组链路容量之和，冗余要加在这道割上"
+   ],
+   "answer": 3,
+   "explanation": "终止时把网络一刀切成两半，被切断的容量之和恰好等于最大流量：瓶颈不是某一条管子，而是某一组管子。只盯着最细的单条链路会漏掉那一组同时失效才会断服的组件，把冗余加在本来不紧的地方也不会提高能力。",
+   "question_en": "According to the max-flow min-cut theorem, what is the right way to think about a system's maximum throughput and where to add redundancy?",
+   "options_en": [
+    "Throughput is set by the single lowest-capacity link, so upgrading that one link is enough",
+    "Throughput depends on the length of the longest path, so shortening paths increases capacity",
+    "Throughput equals the sum of all link capacities, so adding redundancy evenly to every link is safest",
+    "Throughput equals the total capacity of the cheapest set of links separating source from sink, so redundancy belongs on that cut"
+   ],
+   "explanation_en": "When the algorithm stops, cutting the network in two severs links whose total capacity exactly equals the maximum flow: the bottleneck is a set of pipes, not one pipe. Fixating on the thinnest single link misses the group of components whose joint failure would cut service, and adding redundancy where things aren't tight doesn't raise capacity at all."
+  },
+  {
+   "id": "6f3c65e419",
+   "question": "用线性规划给生产计划求最优解后，发现「仓储面积」这项资源的影子价格是 0。这说明什么？",
+   "options": [
+    "模型的求解过程出错了，因为每种资源的影子价格都应该是正数",
+    "仓储在最优方案里没有被用满，多给一些面积也不会增加利润",
+    "仓储是最关键的瓶颈资源，应该优先追加投入",
+    "仓储面积没有成本，可以任意占用而不影响其他约束"
+   ],
+   "answer": 1,
+   "explanation": "影子价格是对偶变量，含义是多给一单位该资源，利润能涨多少。为 0 意味着这条约束在最优点不紧，资源还有富余，追加它不改变最优利润；真正的瓶颈是影子价格为正的那些资源。影子价格衡量的是边际价值，不是资源的成本。",
+   "question_en": "After solving a production plan as a linear program, you find that the shadow price of warehouse space is zero. What does that mean?",
+   "options_en": [
+    "The solver made an error, since every resource should have a positive shadow price",
+    "Warehouse space isn't fully used in the optimal plan, so adding more wouldn't raise profit",
+    "Warehouse space is the critical bottleneck and should be the first place to invest",
+    "Warehouse space is free and can be used without limit without affecting other constraints"
+   ],
+   "explanation_en": "A shadow price is a dual variable: how much profit would rise if you had one more unit of that resource. Zero means the constraint isn't binding at the optimum—there's slack—so more of it won't change the optimal profit; the real bottlenecks are resources with positive shadow prices. It measures marginal value, not what the resource costs."
+  }
+ ]
+}

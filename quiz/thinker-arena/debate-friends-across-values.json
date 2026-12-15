@@ -1,0 +1,69 @@
+{
+ "page": "/thinker-arena/debate.html?d=friends-across-values",
+ "title": "辩论：三观不合，还能做朋友吗？",
+ "page_en": "/thinker-arena/debate.en.html?d=friends-across-values",
+ "title_en": "Can you stay friends with someone whose core values clash with yours?",
+ "src_hash": "9e271db3039a",
+ "questions": [
+  {
+   "id": "0265441a32",
+   "question": "老同学坚持「鸡娃」、你主张放养，每次聊育儿都不欢而散；另一位朋友观点和你一致，却多次在背后克扣员工加班费。按「三观不合能否做朋友」的共识，哪种处理最贴切？",
+   "options": [
+    "前者是可并存的价值取舍，换个方式相处即可；后者踩到欺弱底线，该疏远",
+    "两人都只是观念差异，只要真诚沟通，任何分歧最终都能被理解和化解",
+    "两人都该保持同等距离，因为一旦掺入价值判断，友谊就不再纯粹",
+    "观点一致的人更值得留下，育儿观的长期冲突会持续消耗关系，应先疏远前者"
+   ],
+   "answer": 0,
+   "explanation": "共识把笼统的「三观」拆成两层：育儿、消费、政治偏好属于可并存的价值取舍；欺弱、背信、残忍才是踩破就该转身的做人底线。只看意见是否一致而留下行为越线的人，正是被反复批评的「口号一致的塑料战友」。",
+   "question_en": "An old classmate is a hard-driving \"tiger parent\" while you favor a hands-off approach, and every parenting conversation turns sour. Another friend shares all your views but has repeatedly shorted his employees' overtime pay. According to the consensus on whether people with clashing values can stay friends, which response fits best?",
+   "options_en": [
+    "The first is a tradeoff between legitimate values—avoid the topic and find other ways to spend time; the second crosses the line of exploiting the weak, so pull back",
+    "Both are just differences of opinion; with honest enough communication, any disagreement can eventually be understood",
+    "Keep the same distance from both, because once value judgments enter a friendship it is no longer pure",
+    "The like-minded friend is the one to keep, since a long-running clash over parenting will keep wearing the relationship down"
+   ],
+   "explanation_en": "The consensus splits \"values\" into two layers: parenting, spending and political preferences are tradeoffs that can coexist, while cruelty, betrayal and exploiting the weak are bottom lines that end a friendship. Keeping someone because their slogans match yours while their conduct crosses the line is exactly the \"fair-weather comrade\" the debate warns against."
+  },
+  {
+   "id": "0a5bf90808",
+   "question": "同样一句「我不赞成你的生活方式」，出自偶尔见面的球友和出自掌握你收入的老板，分量截然不同。按这场辩论的共识，判断这类冲突时最该问的是什么？",
+   "options": [
+    "对方说这句话时的语气和措辞是否足够尊重",
+    "对方能否把他的想法单方面变成我要付的代价",
+    "对方的观点在道德上是否站得住、经得起推敲",
+    "对方的想法和我的想法相差有多远、分歧有多根本"
+   ],
+   "answer": 1,
+   "explanation": "共识指出要看权力与依赖结构：同一观点出自没有支配力的人只是刺耳，出自能决定你收入、抚养或医疗的人就可能成为实质控制。所以关键不是分歧有多大，而是对方能否把想法单方面变成你的代价；只衡量观点距离恰恰忽略了这种风险不对称。",
+   "question_en": "\"I don't approve of how you live\" means one thing from a friend you play ball with now and then, and something very different from a boss who controls your income. According to the debate's consensus, what is the key question to ask in conflicts like this?",
+   "options_en": [
+    "Is this person's tone and wording respectful enough when they say it?",
+    "Can this person unilaterally turn their view into a cost that I have to bear?",
+    "Does their position hold up morally under careful scrutiny?",
+    "How far apart, and how fundamentally, do our views actually differ?"
+   ],
+   "explanation_en": "The consensus says to look at power and dependence: the same view is merely grating from someone with no leverage, but can become real control coming from someone who shapes your income, co-parents your child or makes your medical decisions. What matters is not how wide the gap is but whether they can make you pay for it—measuring the distance between opinions misses that asymmetry of risk."
+  },
+  {
+   "id": "3982db32c0",
+   "question": "丁克的你和刚生二胎的老友一聊「怎么活才对」就吵。按这场辩论的结论，火药味的根源和最有效的降温方式是什么？",
+   "options": [
+    "根源是对方的人品有问题；按底线标准尽快疏远，避免继续被消耗",
+    "这是多元价值的正面碰撞；只要讲清自由与责任各有其善，对方就会接受",
+    "双方的道德直觉配比不同；只要把分歧拆成六种道德基础逐一讨论，就能说服对方接受",
+    "对方在保卫退不回去的人生投入；不必认同，只要承认「你选这条路真的不容易」"
+   ],
+   "answer": 3,
+   "explanation": "结论指出，人生阶段错位引发的争吵，表面是价值碰撞，底层是各自押上半生筹码、急需对方为自己的选择盖「合理性印章」，被否定就像前半生的牺牲被否定。所以不必认同或辩赢，只需承认对方的不易。用讲道理去说服，正好误判了对方真正在守护的东西。",
+   "question_en": "You've chosen to stay child-free, and an old friend just had a second baby; every talk about \"the right way to live\" turns into a fight. According to the debate's conclusion, what is driving the heat, and what cools it down most effectively?",
+   "options_en": [
+    "The real problem is their character; apply the bottom-line test and distance yourself before it drains you further",
+    "It's a head-on clash of plural values; explain that freedom and responsibility are each genuine goods and they'll accept it",
+    "Your moral intuitions are weighted differently; walk through the six moral foundations one by one and you can win them over",
+    "They're defending life investments they can't take back; you needn't agree, just acknowledge \"the path you chose really isn't easy\""
+   ],
+   "explanation_en": "The conclusion argues that fights born of mismatched life stages look like clashes of values but are really about each side having staked half a life on a choice and needing the other to validate it—disagreement feels like a verdict on their sacrifices. So you don't need to agree or win; just recognize what it cost them. Trying to argue them around misreads what they're actually protecting."
+  }
+ ]
+}

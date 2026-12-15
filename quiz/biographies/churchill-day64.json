@@ -1,0 +1,69 @@
+{
+ "page": "/biographies/churchill-day64.html",
+ "title": "人物传记 · Winston Churchill · Day 64",
+ "page_en": "/biographies/churchill-day64.en.html",
+ "title_en": "Biographies · Winston Churchill · Day 64",
+ "src_hash": "d0887d21cfb3",
+ "questions": [
+  {
+   "id": "76888498ff",
+   "question": "1940 年 5 月英国战时内阁的争论中，丘吉尔反对的到底是什么，他的理由是哪一条？",
+   "options": [
+    "反对向美国求援：美国此时保持中立，求援只会暴露英国的虚弱",
+    "反对通过墨索里尼去打听德国的条件：消息必然走漏，抵抗意志会先垮，筹码也只会随时间变差",
+    "反对立即向德国投降：英国远征军尚未从敦刻尔克撤回，投降会使他们全部被俘",
+    "反对从敦刻尔克撤军：他认为远征军应留在法国与法军一起坚守防线"
+   ],
+   "answer": 1,
+   "explanation": "哈利法克斯提出的不是投降，而是一个听上去很温和的动作：只探询条件、不承诺。丘吉尔的判断是关于滑坡的：一旦开始打听就会走漏，抵抗意志先于军队垮掉，而今天不能接受的条件三个月后会显得宽厚。真正的分叉点往往是这种看似无害、却改变后续所有选项的小动作。",
+   "question_en": "In the British War Cabinet debate of May 1940, what exactly did Churchill oppose, and on what grounds?",
+   "options_en": [
+    "Appealing to the United States for help—America was neutral, and an appeal would only expose British weakness",
+    "Sounding out Germany's terms through Mussolini—word would leak, the will to resist would collapse first, and Britain's bargaining position would only worsen over time",
+    "Surrendering to Germany immediately—the expeditionary force hadn't yet left Dunkirk and would all be captured",
+    "Evacuating from Dunkirk—he believed the expeditionary force should stay in France and hold the line with the French"
+   ],
+   "explanation_en": "Halifax didn't propose surrender but something that sounded mild: just ask about terms, without committing. Churchill's argument was about a slippery slope: once you start asking, it leaks, the will to resist collapses before the army does, and terms unacceptable today will look generous in three months. The real fork is often a harmless-seeming small step that changes every option after it."
+  },
+  {
+   "id": "92ed198258",
+   "question": "1925 年丘吉尔作为财政大臣让英镑以战前平价重返金本位，后来称之为一生最大的失误。按这篇传记，这件事最值得记住的教训是什么？",
+   "options": [
+    "他听从了凯恩斯的建议，却没有考虑英格兰银行的反对意见",
+    "他把这个决定当作政治姿态，完全没有关心它在经济上的后果",
+    "他一向过于自信，根本没有质疑过财政部，完全凭着直觉独断地做出了这个决定",
+    "他自知不懂，于是把判断交给在场最权威的人，而那群人恰好共享同一个盲点"
+   ],
+   "answer": 3,
+   "explanation": "丘吉尔当时并无把握，1 月还写过尖锐质问财政部的备忘录，最终却被英格兰银行行长和整个财政部说服。教训比「他错了」更细：自认外行而把判断外包给权威，权威们彼此确认、共享同一盲点。这一次恰恰不是他过度自信的独断。",
+   "question_en": "In 1925, as Chancellor of the Exchequer, Churchill returned sterling to the gold standard at its prewar parity—a move he later called the biggest mistake of his life. According to this biography, what is the key lesson?",
+   "options_en": [
+    "He followed Keynes's advice but ignored objections from the Bank of England",
+    "He treated it as a political gesture and paid no attention to its economic consequences",
+    "Overconfident as ever, he never questioned the Treasury and made the call alone on instinct",
+    "Knowing he didn't understand the issue, he deferred to the most authoritative people in the room—who happened to share the same blind spot"
+   ],
+   "explanation_en": "Churchill wasn't sure—that January he wrote a sharp memo grilling the Treasury—but was ultimately persuaded by the Governor of the Bank of England and the whole Treasury. The lesson is subtler than \"he got it wrong\": admitting he was out of his depth, he outsourced judgment to authorities who reinforced one another and shared a blind spot. This was precisely not a case of his usual overconfidence."
+  },
+  {
+   "id": "562f1999af",
+   "question": "同一种确信在 1940 年救了英国，又让丘吉尔对 1943 年孟加拉饥荒无动于衷。按这篇传记，应该如何理解这两件事的关系？",
+   "options": [
+    "它们来自同一个帝国世界观：最强的信念同时也是最大的盲区，是一件事的两面",
+    "1940 年是他的真实本性，1943 年只是战时压力下一次偶然的判断失误",
+    "两者毫无关联，饥荒完全由日军切断缅米进口等外部因素造成，与他的观念无关",
+    "说明他晚年判断力衰退，早年的正确判断已不能代表后来的他"
+   ],
+   "answer": 0,
+   "explanation": "他相信英国就是文明本身的容器，正因此谈判根本不可想象；同一个停在 1900 年前后帝国秩序的模型，装不下去殖民化，也给孟加拉的死亡数留不出位置。所以该问的不是「我判断力好不好」，而是「这套判断力和眼前的环境匹配吗」。饥荒成因虽复合，伦敦的责任落在一串具体的拒绝运粮上。",
+   "question_en": "The same convictions that saved Britain in 1940 left Churchill indifferent to the Bengal famine of 1943. According to this biography, how should the relationship between the two be understood?",
+   "options_en": [
+    "Both came from the same imperial worldview: a person's strongest belief is often also their biggest blind spot—two sides of one thing",
+    "1940 reflected his true character; 1943 was a one-off lapse of judgment under wartime pressure",
+    "They are unrelated: the famine was caused entirely by outside factors such as Japan cutting off Burmese rice, not by his views",
+    "It shows his judgment declined with age, so his earlier good calls no longer represented the later man"
+   ],
+   "explanation_en": "He believed Britain was the very vessel of civilization, which made negotiating unthinkable—and that same model, frozen in the imperial order of around 1900, had no room for decolonization or for Bengal's dead. So the right question isn't \"is my judgment good?\" but \"does my judgment fit this environment?\" The famine had several causes, but London's share of blame lies in a series of specific refusals to send grain ships."
+  }
+ ]
+}

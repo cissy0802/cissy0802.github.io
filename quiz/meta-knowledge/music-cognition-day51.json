@@ -1,0 +1,69 @@
+{
+ "page": "/meta-knowledge/music-cognition-day51.html",
+ "title": "元知识详解：音乐认知科学 — Day 51",
+ "page_en": "/meta-knowledge/music-cognition-day51.en.html",
+ "title_en": "Meta Knowledge: The Cognitive Science of Music — Day 51",
+ "src_hash": "87cfb2065ede",
+ "questions": [
+  {
+   "id": "20d01d23f0",
+   "question": "实验发现，人跟着节拍敲手指时，落点平均比真实拍点早几十毫秒；抽掉一下鼓点留出静默，运动区仍在该有拍点的时刻放电。这两个现象共同说明什么？",
+   "options": [
+    "大脑在预测下一拍，节拍已经内化成内部模型，而不是听到鼓点再反应",
+    "人只有在声音持续出现时才能维持节拍，静默会立即打断同步",
+    "人的运动系统反应过快、控制得不够精确，所以手指总是会抢在拍子前面",
+    "运动区的放电是对前一拍声音的延迟回响，与预测无关"
+   ],
+   "answer": 0,
+   "explanation": "提前落点（负平均异步）说明大脑在预判而不是追赶；静默时运动区照样放电，说明节拍已成为内部模型，音乐只是给它校准。节拍感的本质是预测，内部振荡的相位被锁定到外部节奏上，并非被动跟随。",
+   "question_en": "Experiments show that when people tap along to a beat, their taps land a few dozen milliseconds before the actual beat on average; and when a beat is removed and replaced with silence, the motor areas still fire at the moment it should have occurred. What do these two findings show together?",
+   "options_en": [
+    "The brain predicts the next beat—the beat has become an internal model rather than a reaction to each drum hit",
+    "People can keep a beat only while the sound continues; silence immediately breaks synchronization",
+    "People's motor systems are too quick and imprecise, so they keep jumping ahead of the beat",
+    "The motor-area firing is a delayed echo of the previous beat and has nothing to do with prediction"
+   ],
+   "explanation_en": "Tapping early (negative mean asynchrony) shows the brain is anticipating rather than catching up; firing during silence shows the beat has become an internal model that music merely calibrates. The sense of beat is fundamentally predictive—internal oscillations phase-lock to the external rhythm rather than passively following it."
+  },
+  {
+   "id": "8ae8a741d6",
+   "question": "脑成像研究了听音乐起鸡皮疙瘩时的多巴胺释放。关于它的时间点，研究发现了什么？",
+   "options": [
+    "多巴胺在高潮之后才逐渐升高，是对已经听到的满足感的事后回味",
+    "多巴胺只在高潮到来那一刻集中释放，越响亮的高潮释放越多",
+    "多巴胺释放与音乐的结构无关，只取决于听者当天的情绪状态",
+    "多巴胺在期待高潮临近时已于尾状核释放，高潮时才轮到伏隔核，「就要来了」的悬置感驱动奖赏"
+   ],
+   "answer": 3,
+   "explanation": "研究把多巴胺释放分成两段：期待阶段在尾状核，高潮阶段才在伏隔核。也就是说，大脑奖赏的是预测这个动作本身，悬置感比「终于来了」更能驱动奖赏系统，这也解释了一首歌听很多遍仍好听。",
+   "question_en": "Brain-imaging studies have examined dopamine release when music gives listeners chills. What did they find about its timing?",
+   "options_en": [
+    "Dopamine rises gradually only after the climax, as an afterglow of satisfaction with what was heard",
+    "Dopamine is released all at once at the moment of the climax, and louder climaxes release more",
+    "Dopamine release is unrelated to musical structure and depends only on the listener's mood that day",
+    "Dopamine is released in the caudate as the climax approaches, and only at the climax in the nucleus accumbens—the suspense of \"it's coming\" drives reward"
+   ],
+   "explanation_en": "The studies separate dopamine release into two phases: anticipation in the caudate and the peak itself in the nucleus accumbens. The brain rewards the act of prediction, so suspense drives the reward system more than arrival does—which also explains why a song can stay enjoyable after many listens."
+  },
+  {
+   "id": "286ecbdc23",
+   "question": "有极少数人听力正常、能准确分辨旋律和节奏，对金钱、美食也有正常的愉悦反应，却唯独听音乐毫无情绪波动。这个现象为什么重要？",
+   "options": [
+    "它说明音乐愉悦只是一般奖赏系统的副产品，好听自然就会开心",
+    "它说明这些人的听觉皮层受损，无法正确加工音乐中的声音结构",
+    "它说明「音乐→愉悦」是一条专门、可被单独切断的通路，与听觉皮层和奖赏中枢之间的连接有关",
+    "它说明这些人缺乏音乐训练，只要多听多学就能恢复对音乐的感受"
+   ],
+   "answer": 2,
+   "explanation": "音乐快感缺失者的听觉加工和其他愉悦反应都正常，问题在听觉皮层与奖赏中枢的连接偏弱。这证明音乐带来的愉悦是一项独立的神经配置，而不是泛泛的「好听就开心」；他们恰恰能准确分辨旋律，所以不是听觉受损。",
+   "question_en": "A small number of people have normal hearing, can accurately tell melodies and rhythms apart, and enjoy money and good food as much as anyone—yet feel no emotion at all from music. Why does this matter?",
+   "options_en": [
+    "It shows musical pleasure is just a byproduct of the general reward system—if it sounds good, you feel good",
+    "It shows their auditory cortex is damaged and can't properly process the structure of musical sound",
+    "It shows that \"music → pleasure\" is a dedicated pathway that can be cut on its own, tied to the connection between auditory cortex and reward centers",
+    "It shows these people lack musical training and could regain the feeling by listening and learning more"
+   ],
+   "explanation_en": "People with musical anhedonia process sound normally and enjoy other rewards; what's weak is the connection between auditory cortex and reward centers. That shows musical pleasure is a separate neural configuration rather than a generic \"sounds nice, feels good\"—and since they discriminate melodies accurately, it isn't an auditory deficit."
+  }
+ ]
+}

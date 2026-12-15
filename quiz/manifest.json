@@ -5145,6 +5145,141 @@
     "8501f07dfc",
     "848e1bf3f6"
    ]
+  },
+  "/thinker-arena/debate.html?d=friends-across-values": {
+   "t": "辩论：三观不合，还能做朋友吗？",
+   "f": "thinker-arena/debate-friends-across-values.json",
+   "q": [
+    "0265441a32",
+    "0a5bf90808",
+    "3982db32c0"
+   ]
+  },
+  "/deep-reading/diamond-leaders-matter-read954.html": {
+   "t": "《Profits, Prophets, Coaches, and Kings》— 好书精读",
+   "f": "deep-reading/diamond-leaders-matter-read954.json",
+   "q": [
+    "bbd6d9af65",
+    "b338771474",
+    "b17a7a5a41"
+   ]
+  },
+  "/psychology/find-therapist-day28.html": {
+   "t": "心理学 Day 28：怎么找心理咨询师 — 比选对流派更重要的是选对关系",
+   "f": "psychology/find-therapist-day28.json",
+   "q": [
+    "0a82755c7f",
+    "92620864b7",
+    "a0ff678ce2"
+   ]
+  },
+  "/sales/the-mom-test-day8.html": {
+   "t": "销售 Day 8：The Mom Test",
+   "f": "sales/the-mom-test-day8.json",
+   "q": [
+    "1e10cd627d",
+    "038ec0e7fc",
+    "adf0ba327a"
+   ]
+  },
+  "/physics/special-relativity-day14.html": {
+   "t": "物理：狭义相对论 · Day 14",
+   "f": "physics/special-relativity-day14.json",
+   "q": [
+    "335f87dd91",
+    "cfe562a6a9",
+    "5b6a9287f5"
+   ]
+  },
+  "/complexity-science/scale-free-preferential-attachment-topic22.html": {
+   "t": "无标度与优先连接 — 富者愈富，但富不等于无标度 · 复杂性科学 T22",
+   "f": "complexity-science/scale-free-preferential-attachment-topic22.json",
+   "q": [
+    "80127107fa",
+    "5dca8581fe",
+    "54a60769b6"
+   ]
+  },
+  "/mathematics/operations-research-day35.html": {
+   "t": "运筹学 · Day 35 — Mathematics",
+   "f": "mathematics/operations-research-day35.json",
+   "q": [
+    "ad436c07f8",
+    "7b94b1f92a",
+    "6f3c65e419"
+   ]
+  },
+  "/super-individual/research-skills-roundup-skill19.html": {
+   "t": "Skill 19 · 研究类 Skills 榜单 — Super Individual",
+   "f": "super-individual/research-skills-roundup-skill19.json",
+   "q": [
+    "f25f30e03e",
+    "0d9a7bd3b8",
+    "7e13671329"
+   ]
+  },
+  "/chapter-deepread/mlsdi-ch06-video-recommendation-book87.html": {
+   "t": "ML 系统设计面试 第 6 章 · 视频推荐系统 — 专业书籍精读 Book 87",
+   "f": "chapter-deepread/mlsdi-ch06-video-recommendation-book87.json",
+   "q": [
+    "521c408087",
+    "bc9235878a",
+    "b0ff8787dd"
+   ]
+  },
+  "/novel-deepread/lighthouse-novel32.html": {
+   "t": "到灯塔去 — 小说精读 No.32",
+   "f": "novel-deepread/lighthouse-novel32.json",
+   "q": [
+    "77d64471e9",
+    "4ccb39132e",
+    "629ac39e3f"
+   ]
+  },
+  "/art-aesthetics/calligraphy-abstraction-day19.html": {
+   "t": "艺术与审美：书法的抽象",
+   "f": "art-aesthetics/calligraphy-abstraction-day19.json",
+   "q": [
+    "ec59000daa",
+    "db6177f255",
+    "65df122252"
+   ]
+  },
+  "/talk-deepread/shi-yigong-limits-of-life-science-talk61.html": {
+   "t": "施一公 ·《生命科学认知的极限》— 从结构生物学一步跨到「第六感官」",
+   "f": "talk-deepread/shi-yigong-limits-of-life-science-talk61.json",
+   "q": [
+    "45a67b1170",
+    "a18fa35b70",
+    "b8f49f3b2e"
+   ]
+  },
+  "/biographies/churchill-day64.html": {
+   "t": "人物传记 · Winston Churchill · Day 64",
+   "f": "biographies/churchill-day64.json",
+   "q": [
+    "76888498ff",
+    "92ed198258",
+    "562f1999af"
+   ]
+  },
+  "/meta-knowledge/music-cognition-day51.html": {
+   "t": "元知识详解：音乐认知科学 — Day 51",
+   "f": "meta-knowledge/music-cognition-day51.json",
+   "q": [
+    "20d01d23f0",
+    "8ae8a741d6",
+    "286ecbdc23"
+   ]
+  },
+  "/novel-deepread/robinson-crusoe-novel98.html": {
+   "t": "鲁滨逊漂流记 — 小说精读 No.98",
+   "f": "novel-deepread/robinson-crusoe-novel98.json",
+   "q": [
+    "07b1b13088",
+    "3c237213e6",
+    "f1fae34979"
+   ]
   }
  },
  "aliases": {

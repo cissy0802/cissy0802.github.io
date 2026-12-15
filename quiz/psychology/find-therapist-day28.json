@@ -1,0 +1,69 @@
+{
+ "page": "/psychology/find-therapist-day28.html",
+ "title": "心理学 Day 28：怎么找心理咨询师 — 比选对流派更重要的是选对关系",
+ "page_en": "/psychology/find-therapist-day28.en.html",
+ "title_en": "Psychology Day 28: How to Find a Therapist — Choosing the Right Relationship Matters More Than the Right School",
+ "src_hash": "88cf8299abc3",
+ "questions": [
+  {
+   "id": "0a82755c7f",
+   "question": "做了五次心理咨询，你开始觉得别扭，好像咨询师说中了你不愿面对的事。按治疗「破裂—修复」研究，下一步最合适的是什么？",
+   "options": [
+    "既然关系已经出现裂痕，说明匹配不好，尽快换一位更合拍的咨询师",
+    "先把这份别扭在会谈里说出来，看咨询师能否不防御地接住并调整",
+    "换一个流派的咨询师，用不同的技术绕开这个让人不舒服的话题",
+    "先忍着不提，再多观察几次，等自己想清楚了再决定要不要讲"
+   ],
+   "answer": 1,
+   "explanation": "联盟出现破裂是常态而非失败，能被公开谈论并修复的破裂往往带来最大的进展，咨询师怎么回应本身就是诊断信息。没谈过就换人，可能正好错过最有价值的部分；只有持续被评判、越界、不安全或反复谈过仍无改善，才是真正的不匹配。",
+   "question_en": "Five sessions into therapy, you start feeling uneasy—as if the therapist has touched on something you'd rather not face. According to research on alliance ruptures and repair, what is the best next step?",
+   "options_en": [
+    "A rupture means the fit is wrong, so switch quickly to a therapist you click with better",
+    "Raise the unease in session and see whether the therapist can take it in without getting defensive and adjust",
+    "Switch to a therapist from a different school whose techniques would sidestep the uncomfortable topic",
+    "Keep it to yourself for a few more sessions and decide whether to mention it once you've sorted out your thoughts"
+   ],
+   "explanation_en": "Ruptures in the alliance are normal rather than a failure, and ruptures that are talked about openly and repaired often lead to the biggest gains—how the therapist responds is itself diagnostic. Leaving before you've raised it can mean walking away from the most valuable part; a genuine mismatch looks like persistent judgment, boundary violations, feeling unsafe, or no change after repeated attempts to talk it through."
+  },
+  {
+   "id": "92620864b7",
+   "question": "选心理咨询师时，研究对「学位、流派、年资」的发现是什么？",
+   "options": [
+    "博士学位的心理学家训练更系统、更严格，疗效通常会稳定地优于临床社工",
+    "流派是关键变量，选对了适合自己的流派，比选哪位治疗师更重要",
+    "它们对疗效的预测力都很弱，治疗师个体之间的差异远大于流派之间的差异",
+    "年资越长的治疗师疗效越好，因此应优先选择执业时间最久的人"
+   ],
+   "answer": 2,
+   "explanation": "近几十年的研究反复显示，学位、流派、年资都不太能预测疗效；共同因子研究发现，关键变量是「这个人」，个体治疗师之间的差异远超流派差异。学位是入场券而非疗效保证，大量顶尖临床者是 LCSW，把头衔当能力排序是最常见的浪费。",
+   "question_en": "When choosing a therapist, what does research find about degrees, therapeutic schools and years of experience?",
+   "options_en": [
+    "Psychologists with doctorates are trained more rigorously and reliably get better results than clinical social workers",
+    "Therapeutic school is the key variable—finding the right approach for you matters more than which therapist you see",
+    "All three predict outcomes weakly; differences between individual therapists far outweigh differences between schools",
+    "Outcomes improve with seniority, so you should prioritize whoever has been practicing the longest"
+   ],
+   "explanation_en": "Decades of research show that degree, school and seniority do little to predict outcomes; common-factors research finds the key variable is the individual therapist, whose effect dwarfs that of the school. A degree gets someone in the door but doesn't guarantee results—many excellent clinicians are LCSWs—so ranking therapists by title is the most common waste of effort."
+  },
+  {
+   "id": "a0ff678ce2",
+   "question": "治疗联盟是心理治疗疗效最稳健的预测因子。对此最准确的理解是哪一种？",
+   "options": [
+    "联盟与疗效相关只是因为治好了关系才变好，早期的关系好坏说明不了什么",
+    "好的联盟意味着咨询师让你一直感到舒服、被认同，从不让你难受",
+    "联盟决定一切，只要关系够好，用什么技术对疗效几乎没有影响",
+    "联盟是地基，但强迫症、PTSD 等问题仍需要有明确证据的专门技术"
+   ],
+   "answer": 3,
+   "explanation": "联盟跨流派稳定预测疗效，而且早期联盟能预测后续改善，并非单纯「治好了所以关系好」。但「联盟决定一切」是过度简化：强迫症的暴露反应阻止、PTSD 的延长暴露等技术有很强的特异性证据。好的联盟也不等于一味舒服，而是安全到能承受不舒服。",
+   "question_en": "The therapeutic alliance is the most robust predictor of therapy outcomes. Which interpretation of this is most accurate?",
+   "options_en": [
+    "The alliance only correlates with outcomes because getting better improves the relationship; early alliance tells you little",
+    "A good alliance means the therapist keeps you feeling comfortable and validated and never makes you uneasy",
+    "The alliance is everything: if the relationship is good enough, the choice of technique barely affects outcomes",
+    "The alliance is the foundation, but problems like OCD and PTSD still call for specific, well-evidenced techniques"
+   ],
+   "explanation_en": "The alliance predicts outcomes consistently across schools, and early alliance predicts later improvement, so it isn't just that recovery makes the relationship better. But \"the alliance is everything\" oversimplifies: exposure and response prevention for OCD and prolonged exposure for PTSD have strong technique-specific evidence. And a good alliance isn't constant comfort—it's safe enough to tolerate discomfort."
+  }
+ ]
+}

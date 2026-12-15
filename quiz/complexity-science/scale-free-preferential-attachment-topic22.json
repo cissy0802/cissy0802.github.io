@@ -1,0 +1,69 @@
+{
+ "page": "/complexity-science/scale-free-preferential-attachment-topic22.html",
+ "title": "无标度与优先连接 — 富者愈富，但富不等于无标度 · 复杂性科学 T22",
+ "page_en": "/complexity-science/scale-free-preferential-attachment-topic22.en.html",
+ "title_en": "Scale-Free Networks and Preferential Attachment · Complexity Science T22",
+ "src_hash": "525eab77bd46",
+ "questions": [
+  {
+   "id": "80127107fa",
+   "question": "按 Barabási–Albert 模型，要让一个网络自发长出少数巨型枢纽，需要什么条件？",
+   "options": [
+    "只要网络持续增长，新点哪怕随机挑选连接对象，也会长出巨头",
+    "部分节点本身质量更高、更受青睐，才会把连接吸引到自己身上",
+    "网络持续增长，且新连接按各节点已有连接数成比例分配，两条缺一不可",
+    "只要新连接按已有连接数成比例分配，哪怕点数固定，也能稳定地形成幂律分布"
+   ],
+   "answer": 2,
+   "explanation": "只有增长、新点随机挑，得到的是指数分布，没有枢纽；只有优先连接、点数固定，分布不稳定，最后整张网连成一片。起作用的是「增长中的系统按存量分配增量」这个组合。规则里也不需要任何节点更好——「优先」只是概率偏向，被连多的点只是更容易被看见。",
+   "question_en": "In the Barabási–Albert model, what does it take for a network to spontaneously grow a few giant hubs?",
+   "options_en": [
+    "Growth alone is enough; even if newcomers pick whom to link to at random, giants emerge",
+    "Some nodes must be intrinsically better or more favored so that they attract links to themselves",
+    "The network keeps growing and new links attach in proportion to each node's existing links—both are required",
+    "Proportional attachment alone is enough; even with a fixed set of nodes it produces a stable power law"
+   ],
+   "explanation_en": "Growth with random attachment gives an exponential distribution and no hubs; preferential attachment on a fixed node set never settles, eventually linking everything together. It's the combination—a growing system that allocates new links by existing stock—that does the work. Nor does any node need to be better: \"preferential\" is just a probabilistic bias, since well-linked nodes are simply easier to find."
+  },
+  {
+   "id": "5dca8581fe",
+   "question": "Salganik 等人把听众随机分进八个互不相通、能看到本世界前人下载量的「平行世界」试听同一批新歌。这个实验对「复盘爆款成功经验」意味着什么？",
+   "options": [
+    "只要投入足够多的样本做复盘，就能从冠军身上提炼出可复制的成功公式",
+    "能看到下载量的世界头部反而更分散，说明社会影响会抑制赢者通吃",
+    "每个世界里最终胜出的歌大体相同，说明歌曲质量才是决定排名的关键",
+    "头部一定会出现是可复现的，但谁登顶不可复现，事后分析冠军做对了什么多半在解释噪声"
+   ],
+   "answer": 3,
+   "explanation": "能看到别人下载量的世界里头部更集中，但八个世界的冠军各不相同，同一首歌在一个世界第 1、另一个第 40。累积优势放大的是最早几次随机点击，所以「有头部」可复现、「谁是头部」不可复现，对冠军做事后归因系统性地是在解释噪声。",
+   "question_en": "Salganik and colleagues randomly assigned listeners to eight isolated \"parallel worlds,\" each showing download counts from earlier listeners in that world, and had them sample the same set of unknown songs. What does this imply for post-mortems of breakout hits?",
+   "options_en": [
+    "With a large enough sample of post-mortems, you can distill a replicable success formula from the winners",
+    "Worlds with visible download counts had less concentrated top tiers, showing that social influence dampens winner-take-all dynamics",
+    "The winning songs were largely the same across worlds, showing that song quality is what really determines rankings",
+    "That a top tier will emerge is reproducible, but which song tops it is not—analyzing what the winner did right mostly explains noise"
+   ],
+   "explanation_en": "Seeing others' downloads made the top tier more concentrated, yet each of the eight worlds crowned a different winner—the same song ranked 1st in one world and 40th in another. Cumulative advantage amplifies the first few random clicks, so \"there will be a top tier\" replicates while \"who's on top\" doesn't, and explaining the winner after the fact is systematically explaining noise."
+  },
+  {
+   "id": "54a60769b6",
+   "question": "你测得某个网络的度分布呈明显的重尾，看起来像幂律。按这一期的论证，能据此得出什么结论？",
+   "options": [
+    "可以确定这个网络设计得更加高效、更先进，因为无标度正是成熟系统的典型特征",
+    "可以确定网络里存在优先连接，因为幂律正是这种机制的独特标志",
+    "可以把测得的幂指数当作硬指标，用它的具体数值来指导关键决策",
+    "不能断定是优先连接在起作用，多种机制乃至采样方式本身都能造出同样的尾巴"
+   ],
+   "answer": 3,
+   "explanation": "从形状反推机制是解多对一映射：优先连接、适应度、复制-分歧、随机比例增长都能给出同一条尾巴；traceroute 式采样甚至在每点度数相同的图上也会测出幂律。要判断机制，得直接测新边怎么分配。无标度也不是勋章，而幂指数对下界和观测窗口很敏感，不宜作为决策依据。",
+   "question_en": "You find that a network's degree distribution has a pronounced heavy tail that looks like a power law. According to this installment's argument, what can you conclude?",
+   "options_en": [
+    "That the network is more efficient and advanced, since being scale-free is a hallmark of mature systems",
+    "That preferential attachment is present, since a power law is that mechanism's unique signature",
+    "That the fitted exponent is a hard metric whose exact value can guide key decisions",
+    "Not that preferential attachment is at work—many mechanisms, and even the sampling method itself, can produce the same tail"
+   ],
+   "explanation_en": "Inferring mechanism from shape inverts a many-to-one map: preferential attachment, fitness, duplication–divergence and random proportional growth all yield the same tail, and traceroute-style sampling produces a power law even on a graph where every node has the same degree. To identify the mechanism you have to measure how new links are actually allocated. Scale-free isn't a badge of merit, and the exponent is too sensitive to cutoffs and observation windows to base decisions on."
+  }
+ ]
+}

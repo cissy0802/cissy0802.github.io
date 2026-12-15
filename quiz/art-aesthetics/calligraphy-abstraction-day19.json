@@ -1,0 +1,69 @@
+{
+ "page": "/art-aesthetics/calligraphy-abstraction-day19.html",
+ "title": "艺术与审美：书法的抽象",
+ "page_en": "/art-aesthetics/calligraphy-abstraction-day19.en.html",
+ "title_en": "Art & Aesthetics: Calligraphy as Abstraction",
+ "src_hash": "a21c001e948b",
+ "questions": [
+  {
+   "id": "ec59000daa",
+   "question": "欣赏一幅书法时，你注意到某一笔干枯、露出丝丝白痕，另一处则浓黑而微微洇开。按书法看线条的方法，这说明什么？",
+   "options": [
+    "干枯露白说明蘸墨不足，属于书写失误，好作品应当墨色均匀一致",
+    "这是装裱和年代久远造成的褪色差异，欣赏时应当忽略不看",
+    "干枯露白处笔走得快、墨来不及铺满，浓黑洇开处是慢和顿，快慢就是这幅字的节奏",
+    "浓黑洇开说明纸张质量欠佳，与书写者的用笔和节奏没有关系"
+   ],
+   "answer": 2,
+   "explanation": "飞白是笔走得快、墨来不及铺满留下的痕迹，浓黑洇开是慢、是顿，快慢就是一幅字的心跳。把均匀当作标准恰恰是常见误区：笔笔一样粗、墨色一律的线是「死」的，书法要的是有起伏、有涩笔枯笔的「活」线。",
+   "question_en": "Looking at a piece of calligraphy, you notice one stroke is dry and streaked with white, while elsewhere the ink is dense and slightly bleeding. According to the way of reading lines in calligraphy, what does this tell you?",
+   "options_en": [
+    "The dry streaks mean the brush ran out of ink, a mistake; a good work should have even ink tone throughout",
+    "These are differences in fading caused by mounting and age, and should be ignored when appreciating the work",
+    "The dry, streaky stroke was written fast, before ink could fill it; the dense, bleeding spot is slow and deliberate—that variation is the work's rhythm",
+    "The bleeding ink reflects poor paper quality and has nothing to do with the writer's brushwork or rhythm"
+   ],
+   "explanation_en": "\"Flying white\" streaks appear when the brush moves faster than the ink can spread; dense, bleeding ink marks slowness and pauses—that tempo is the work's heartbeat. Treating evenness as the standard is a common misconception: lines of uniform thickness and tone are \"dead,\" while calligraphy prizes \"living\" lines with rises and falls, rough and dry strokes included."
+  },
+  {
+   "id": "db6177f255",
+   "question": "关于篆、隶、楷、行、草五种字体，下面哪种理解最准确？",
+   "options": [
+    "篆隶已被楷书取代，只具有历史价值，今天的书写场合不再使用",
+    "它们是一条进化链，越晚出现的字体越成熟，草书因最难而成就最高",
+    "它们是五种性情而非五个台阶，各有用场，至今仍在并用",
+    "五体的差别只在笔画繁简，欣赏时看哪种最容易辨认就是最好"
+   ],
+   "answer": 2,
+   "explanation": "把五体看成「越晚越高级」是常见误区。篆的庄重、隶的朴拙、楷的端严、行的从容、草的奔放各美其美，它们不是替代关系，直到今天仍在并用：匾额爱用篆隶，正文用楷，抒情用行草。",
+   "question_en": "Which understanding of the five Chinese scripts—seal, clerical, regular, running and cursive—is most accurate?",
+   "options_en": [
+    "Seal and clerical scripts have been replaced by regular script and are of purely historical value, no longer used today",
+    "They form an evolutionary chain in which later scripts are more mature, with cursive the highest achievement because it is hardest",
+    "They are five temperaments rather than five rungs on a ladder, each with its own uses, and all are still in use today",
+    "They differ only in how many strokes they have, and the most legible one is the best to appreciate"
+   ],
+   "explanation_en": "Seeing the scripts as \"later is better\" is a common mistake. Seal script is solemn, clerical plain and sturdy, regular upright, running relaxed and cursive unrestrained—each has its own beauty. They didn't replace one another and remain in use: signboards favor seal and clerical, body text uses regular, and expressive work uses running and cursive."
+  },
+  {
+   "id": "65df122252",
+   "question": "「书为心画」——字能看出一个人吗？按这篇的看法，最准确的回答是哪一个？",
+   "options": [
+    "可以，笔迹学已经证明字形特征能可靠地预测一个人的性格",
+    "笔迹不能精确测定先天性格，但会照见书写者长年的修养习气和当下的心境",
+    "只有在认识字、读懂内容之后，才能从书法里看出书写者的心情",
+    "不能，书法完全是长期技法训练的产物，与书写者当时的情绪和状态毫无关系"
+   ],
+   "answer": 1,
+   "explanation": "文章把这个问题分两层：像笔迹学那样精确算性格缺乏可靠的科学证据；但书写确实反映身心状态，《祭侄文稿》越写越急、越写越乱就是证据。书法照见的是修养、习气与此刻的心境，而且即使不识字，也能从线条的急缓、涂改里感到情绪。",
+   "question_en": "\"Calligraphy is a picture of the mind\"—can you read a person from their handwriting? According to this piece, which answer is most accurate?",
+   "options_en": [
+    "Yes—graphology has shown that features of handwriting reliably predict personality",
+    "Handwriting can't pin down innate personality, but it does reveal the writer's long-cultivated habits and their state of mind at that moment",
+    "Only once you can read the characters and understand the text can you sense the writer's mood",
+    "No—calligraphy is purely a product of technical training and has nothing to do with the writer's emotions or state"
+   ],
+   "explanation_en": "The piece splits this into two levels: there's no reliable scientific evidence for graphology-style personality reading, but writing does reflect one's mental and physical state—Yan Zhenqing's Draft Elegy for His Nephew grows faster and messier as grief takes over. Calligraphy shows cultivation, habit and present mood, and even without reading the characters you can feel the emotion in the pace of the lines and the corrections."
+  }
+ ]
+}

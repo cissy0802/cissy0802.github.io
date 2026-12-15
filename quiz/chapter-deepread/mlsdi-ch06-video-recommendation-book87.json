@@ -1,0 +1,69 @@
+{
+ "page": "/chapter-deepread/mlsdi-ch06-video-recommendation-book87.html",
+ "title": "ML 系统设计面试 第 6 章 · 视频推荐系统 — 专业书籍精读 Book 87",
+ "page_en": "/chapter-deepread/mlsdi-ch06-video-recommendation-book87.en.html",
+ "title_en": "ML System Design Interview Ch 6 · Video Recommendation System — Books Deep-Read 87",
+ "src_hash": "32a3762ed75a",
+ "questions": [
+  {
+   "id": "521c408087",
+   "question": "在「召回 → 排序 → 重排」的推荐漏斗里，召回层应该用什么标准来评估，为什么？",
+   "options": [
+    "看多样性：召回层的主要职责是保证首页内容不单调、不重复",
+    "看用户参与度：召回层同样要以观看时长为优化目标，才能和后面的排序层始终保持一致",
+    "看召回率：这一层漏掉的视频，后面排序再强也救不回来，误收的可以交给排序层处理",
+    "看精确率：召回层圈出的候选越精准，排序层的计算负担就越轻"
+   ],
+   "answer": 2,
+   "explanation": "召回层的全部职责是「别漏」：宁可错收，不可漏收，误收的由排序层收拾，所以要用召回率评。用精确率评召回层是最常见的一处用错尺子。参与度是排序层的目标，多样性、去重这类约束则在重排层处理。",
+   "question_en": "In a recommendation funnel of retrieval, ranking and re-ranking, what metric should the retrieval stage be judged by, and why?",
+   "options_en": [
+    "Diversity: retrieval's main job is to keep the home feed from feeling repetitive and monotonous",
+    "User engagement: retrieval should also target watch time so it stays aligned with the ranking stage",
+    "Recall: whatever this stage misses can never be rescued by ranking, while false positives get cleaned up downstream",
+    "Precision: the more accurate the candidates, the lighter the computational load on the ranking stage"
+   ],
+   "explanation_en": "Retrieval's whole job is not to miss things: better to let some junk in than leave a good video out, since ranking will sort out the junk—so it should be judged on recall. Evaluating retrieval by precision is the most common case of using the wrong yardstick. Engagement is the ranking stage's objective, and diversity and deduplication belong to re-ranking."
+  },
+  {
+   "id": "bc9235878a",
+   "question": "一位用户刚注册、没有任何观看历史，但你知道他所在的城市、使用的设备，以及他刚刚搜索过什么。为什么双塔模型能给他算出推荐，而矩阵分解不能？",
+   "options": [
+    "矩阵分解只认 ID，表里没有他的那一行；双塔用编码器吃属性和上下文特征，照样能算出向量",
+    "双塔模型会先把新用户归入热门用户群，直接复用那群人的历史记录",
+    "矩阵分解的计算量太大，来不及在请求时为新用户实时完成分解",
+    "矩阵分解只能处理显式反馈，而新用户的搜索行为属于隐式反馈"
+   ],
+   "answer": 0,
+   "explanation": "矩阵分解把交互表拆成每个用户一串数、每个视频一串数，靠 ID 查表，新用户没有那一行就一无所知。双塔把查表换成神经网络编码器，人口属性和上下文这两路特征在新用户身上依然存在，所以能出向量，冷启动因此打通。问题不在计算量，而在输入只有 ID。",
+   "question_en": "A user has just signed up and has no viewing history, but you know their city, their device and what they just searched for. Why can a two-tower model produce recommendations for them when matrix factorization can't?",
+   "options_en": [
+    "Matrix factorization works only from IDs, and this user has no row in the table; the two-tower model encodes attributes and context, so it can still produce a vector",
+    "The two-tower model first assigns new users to a popular-user cluster and reuses that group's history",
+    "Matrix factorization is too computationally expensive to run for a new user in real time at request time",
+    "Matrix factorization can only handle explicit feedback, while a new user's searches are implicit feedback"
+   ],
+   "explanation_en": "Matrix factorization splits the interaction table into a vector per user and per video, looked up by ID—a new user with no row is a blank. The two-tower model replaces lookup with a neural encoder, and demographic and contextual features still exist for a new user, so it can produce a vector and handle cold start. The issue isn't compute; it's that matrix factorization's only input is the ID."
+  },
+  {
+   "id": "b0ff8787dd",
+   "question": "新的推荐模型在离线评估中各项指标明显提升，上线 A/B 测试后用户参与度却没有变化。按这一章的分析，最根本的原因是什么？",
+   "options": [
+    "新模型过拟合了训练集，换用更强的正则化就能让线上表现跟上",
+    "离线指标算在旧策略生产的日志上，新模型想推的、旧策略没推过的内容在日志里根本没有标签",
+    "线上用户的兴趣在上线前后恰好发生了变化，属于偶然的时间巧合",
+    "离线评估的样本量太小，统计噪声掩盖了模型真实的提升幅度"
+   ],
+   "answer": 1,
+   "explanation": "训练和评估数据都是系统自己生产的：日志只覆盖旧策略推过的内容，离线指标于是只能在旧策略的视野里打转，对新模型想推的那部分结构性失明。所以「离线涨、线上不涨」是常态而非意外，唯一可信的裁判是线上 A/B。把它当作过拟合或样本噪声，就没看到这种曝光偏差。",
+   "question_en": "A new recommendation model shows clear gains on every offline metric, but in an online A/B test, user engagement doesn't budge. According to this chapter, what is the root cause?",
+   "options_en": [
+    "The new model overfit the training set, and stronger regularization would bring online performance in line",
+    "Offline metrics are computed on logs produced by the old policy, so the content the new model wants to surface—which the old one never showed—has no labels",
+    "User interests happened to shift around the launch, a coincidence of timing",
+    "The offline evaluation sample was too small, and statistical noise masked the model's true improvement"
+   ],
+   "explanation_en": "The training and evaluation data are produced by the system itself: logs cover only what the old policy showed, so offline metrics are stuck inside the old policy's field of view and are structurally blind to what the new model wants to recommend. \"Up offline, flat online\" is the norm, not a fluke, and only an online A/B test is a trustworthy judge. Blaming overfitting or sample noise misses this exposure bias."
+  }
+ ]
+}

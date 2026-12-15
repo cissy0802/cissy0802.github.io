@@ -1,0 +1,69 @@
+{
+ "page": "/sales/the-mom-test-day8.html",
+ "title": "销售 Day 8：The Mom Test",
+ "page_en": "/sales/the-mom-test-day8.en.html",
+ "title_en": "Sales Day 8: The Mom Test",
+ "src_hash": "3bb78b81654c",
+ "questions": [
+  {
+   "id": "1e10cd627d",
+   "question": "你想验证「有没有人愿意为自动记账 App 每月付 30 元」。按 The Mom Test，下面哪个问题拿到的信息最可靠？",
+   "options": [
+    "你觉得每月 30 元对这样一个记账 App 来说贵不贵？",
+    "假如这个 App 免费试用一个月，试完之后你会续费吗？",
+    "如果有个 App 能自动帮你记账，你愿意每月付 30 元吗？",
+    "你过去为管钱花过钱吗？买过什么、多少钱、现在还在用吗？"
+   ],
+   "answer": 3,
+   "explanation": "问「愿不愿意付」「贵不贵」「试完会不会续费」都是让对方预测未来的自己，而意图和行为之间有鸿沟、预测还偏乐观。过去真实发生的花销编不出来，「买过 98 元一年的会员、用到现在」才是付费信号。加上免费试用的假设，问的仍是未来。",
+   "question_en": "You want to find out whether anyone would pay 30 yuan a month for an automatic budgeting app. According to The Mom Test, which question yields the most reliable information?",
+   "options_en": [
+    "Does 30 yuan a month seem expensive to you for an app like this?",
+    "If you got a free one-month trial, would you keep paying after it ended?",
+    "If an app could track your spending automatically, would you pay 30 yuan a month for it?",
+    "Have you ever spent money on managing your finances? On what, how much, and are you still using it?"
+   ],
+   "explanation_en": "\"Would you pay,\" \"is it expensive\" and \"would you renew after a trial\" all ask people to predict their future selves, and there's a gap between intention and behavior—plus a bias toward optimism. Past spending can't be faked: \"I bought a 98-yuan annual membership and still use it\" is a real payment signal. Wrapping the question in a free-trial hypothetical still asks about the future."
+  },
+  {
+   "id": "038ec0e7fc",
+   "question": "一场会谈结束时，以下几位客户的反应里，按 The Mom Test 哪一个才算真信号？",
+   "options": [
+    "对方说你的想法非常棒，是他近期听过最有意思的方案",
+    "对方说以后要真有这样的工具，他们肯定会认真考虑采购",
+    "对方主动约了下周的会，还要拉上管预算的同事",
+    "对方说他们公司一直都很重视这类问题，平时也很关注"
+   ],
+   "answer": 2,
+   "explanation": "恭维、空泛（「一直很重视」）和假设（「以后肯定会考虑」）是三类假数据，零成本，不能当证据。真信号是对方肯付出他珍惜的东西：时间、名声或金钱。主动排会并拉上决策人，同时付出了时间和名声，才算推进到了真实承诺。",
+   "question_en": "At the end of a meeting, which of these customer reactions counts as a real signal according to The Mom Test?",
+   "options_en": [
+    "They say your idea is brilliant—the most interesting pitch they've heard in a while",
+    "They say that if a tool like this ever exists, they'd definitely consider buying it",
+    "They book a meeting for next week and say they'll bring the colleague who owns the budget",
+    "They say their company has always taken this problem seriously and pays close attention to it"
+   ],
+   "explanation_en": "Compliments, fluff (\"we've always taken it seriously\") and hypotheticals (\"we'd definitely consider it\") are the three kinds of bad data—they cost nothing and prove nothing. A real signal is when someone spends something they value: time, reputation or money. Booking a meeting and pulling in the decision-maker spends both time and reputation, so it's a genuine advance."
+  },
+  {
+   "id": "adf0ba327a",
+   "question": "你在做一个全新品类的产品，目标客户从没用过类似东西。按 The Mom Test 的思路，验证需求的合适做法是什么？",
+   "options": [
+    "请客户畅想理想中的解决方案，按他们描述得最多的功能来开发",
+    "挖他们眼下凑合的土办法有多痛，再用最小版本看人肯不肯真付出",
+    "专门请家人朋友试用，他们更愿意耐心听你讲清楚这个全新概念",
+    "既然没有过去可问，只能详细介绍产品愿景，再请客户评价它的吸引力"
+   ],
+   "answer": 1,
+   "explanation": "再新的需求，人们现在也总有凑合的办法（Excel、手动、忍着），挖它的痛点就能问到过去；如果大家忍着也没事，需求可能没那么刚。客户越想象不出来，越要用小规模真实测试的揭示偏好来验证，而不是信他们对未来的描述或评价。",
+   "question_en": "You're building a product in a brand-new category, and your target customers have never used anything like it. Following The Mom Test, what's the right way to validate demand?",
+   "options_en": [
+    "Ask customers to imagine their ideal solution, then build the features they describe most often",
+    "Dig into how painful their current workaround is, then use a minimal version to see whether people will actually commit",
+    "Have family and friends try it first, since they'll be more patient while you explain such a new concept",
+    "Since there's no past to ask about, walk them through your product vision in detail and ask how appealing they find it"
+   ],
+   "explanation_en": "However new the need, people are always getting by somehow—spreadsheets, doing it by hand, or just putting up with it—and digging into that workaround lets you ask about the past. If people cope fine, the need may be weaker than you think. The harder it is for customers to imagine the product, the more you should rely on revealed preference from a small real test rather than their opinions about the future."
+  }
+ ]
+}
