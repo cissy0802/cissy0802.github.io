@@ -45,7 +45,7 @@ footer a{color:#7b61ff}
 <header>
   <div class="kicker">// Engineering Notes</div>
   <h1>One Human + a Fleet of Agents:<br>How This Hub Is Built</h1>
-  <div class="meta">BigCat · first draft 2026-07 · updated 2026-11 · Tech Blog</div>
+  <div class="meta">BigCat · first draft 2026-07 · updated 2026-12 · Tech Blog</div>
 </header>
 
 <div class="lede">
@@ -58,7 +58,7 @@ BigCat's Learning Hub is a family of static sites I built for my own learning: m
 <li><strong>Each subject site</strong> is an independent repo — <code>ai-ml</code>, <code>mental-models</code>, <code>system-design</code>, <code>cs-papers-deepread</code> — adding one page of in-depth content per day (or every other day / weekly), as a standalone Chinese HTML file plus a standalone English one.</li>
 <li><strong>Site-wide infrastructure</strong>: Pagefind static search (press <code>/</code>), login-free comments, email subscribe &amp; polls, an image lightbox, language toggle + TTS narration — all provided by shared JavaScript; content pages don't carry a single line of it themselves.</li>
 <li><strong>It installs as an app</strong>: the whole hub is a PWA — "Add to Home Screen" runs it full-screen; tap "⤓ Offline" on an article and it, narration included, is saved locally so you can read and listen on a plane; select any text to highlight and annotate it, with notes grouped by subject site and synced across devices, and anyone can register their own account.</li>
-<li><strong>Hosting cost is close to zero</strong>: GitHub Pages / Actions, Cloudflare (Worker, D1, R2), Azure Speech and Resend all run within their free tiers; the one exception is audio storage in R2, about $0.17 a month (see §11).</li>
+<li><strong>Hosting cost is close to zero</strong>: GitHub Pages / Actions, Cloudflare (Worker, D1, R2), Azure Speech and Resend all run within their free tiers; the one exception is audio storage in R2, about $0.17 a month (see §12).</li>
 </ul>
 <p>The core idea in one sentence: <strong>I only maintain each site's roadmap (TOPICS.md); production, publishing, post-processing, aggregation, and inspection are all automated — with the "write the content" step delegated to Claude agents running on a schedule in the cloud.</strong></p>
 
@@ -246,7 +246,7 @@ BigCat's Learning Hub is a family of static sites I built for my own learning: m
 
 <h3>Opening a new site: capabilities live in one place, registration in seven</h3>
 <p>From August to November I opened eight new sites (linguistics, evolutionary biology, sociology and anthropology, blog deep-reads, talk deep-reads, Nobel prizes, podcast deep-reads, and AI-native transformation notes). Each one showed that a "new site" is not one registration in the hub but seven: the landing card, the search clone list, the sitemap, two R2 audio allowlists (one for playback, one for offline download), the site label on the notes page, and the roster of repos that get Actions secrets. Missing any of them <strong>raises no error</strong>: miss the search list and the site can't be searched; miss an allowlist and playback quietly falls back to the robot voice (that is exactly how blog deep-reads launched: card, search and notes all registered, both audio allowlists forgotten, so the player and the offline downloader got a 404 for every mp3); miss the secrets and the bake produces no audio at all while CI stays green (see §9).</p>
-<p>This is the mirror image of the §10 principle "capabilities grow in the injection layer": a <strong>capability</strong> can live in one place, but <strong>registration</strong> naturally sits next to each consumer. I handle it in two ways. Onboarding is now a fixed checklist, worked through item by item. And wherever a build can fail, it does: a card with no accent colour fails the hub build instead of rendering a colourless card. Filling in secrets is one script too, which sets every missing secret for a repo in one go.</p>
+<p>This is the mirror image of the §11 principle "capabilities grow in the injection layer": a <strong>capability</strong> can live in one place, but <strong>registration</strong> naturally sits next to each consumer. I handle it in two ways. Onboarding is now a fixed checklist, worked through item by item. And wherever a build can fail, it does: a card with no accent colour fails the hub build instead of rendering a colourless card. Filling in secrets is one script too, which sets every missing secret for a repo in one go.</p>
 
 <h2>6. Interaction layer: subscribe, comment, vote — the one backend</h2>
 <p>The five layers above contain not a single line of server code. But three things — email subscription, comments, voting — inherently write state, which pure static can't do. This is the <strong>one place in the whole system with a backend</strong>, kept as small as I could make it: one Cloudflare Worker (<code>worker.js</code>) plus one D1 (SQLite) database, entirely within the free tier (100k Worker requests/day, 5M D1 row-reads/day).</p>
@@ -403,7 +403,92 @@ BigCat's Learning Hub is a family of static sites I built for my own learning: m
 </ul>
 <p>Around the same time the weekly automatic deep-research run was paused; it now only takes topics I name. The random quiz in §7 is a step in the same direction: the system's centre of gravity moved from "write more" to "write it right, and make sure what's written is actually absorbed".</p>
 
-<h2>10. Design principles that emerged</h2>
+<h2>10. Harness generalization: decoupling the ops layer from a single agent platform</h2>
+<p>Up through November, every rule, memory file, hook, and scheduled job was wired into a single platform. Once I began running <strong>Antigravity, Claude Code, Codex, and Cursor</strong> side by side, the lock-in bit immediately: battle-tested invariants were trapped inside one tool's private directory, while the four customization systems looked alike on the surface and contradicted each other underneath.</p>
+<p>In December I extracted the control plane into a standalone, git-versioned SSOT repo — <strong><code>agent-harness</code></strong> — validated and projected onto all four harnesses by a single idempotent <code>./sync.sh</code> adapter.</p>
+
+<div style="overflow-x:auto;margin:20px 0">
+<svg viewBox="0 0 720 340" width="100%" style="min-width:580px;height:auto;display:block" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,'SF Pro Display',sans-serif">
+<defs>
+<marker id="ah10" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L7,3 L0,6 Z" fill="#6a7080"/></marker>
+</defs>
+
+<!-- Top: SSOT -->
+<rect x="20" y="12" width="680" height="82" rx="10" fill="rgba(123,97,255,0.06)" stroke="#7b61ff" stroke-width="1.6"/>
+<text x="360" y="31" text-anchor="middle" fill="#fff" font-size="13.5" font-weight="700">SSOT Repo · agent-harness (Single Source of Truth)</text>
+
+<rect x="32" y="41" width="152" height="43" rx="7" fill="rgba(255,255,255,0.04)" stroke="#00d4ff" stroke-width="1.3"/>
+<text x="108" y="59" text-anchor="middle" fill="#e4e6eb" font-size="11" font-weight="700">AGENTS.md + rules/</text>
+<text x="108" y="75" text-anchor="middle" fill="#9aa2b8" font-size="9.5">thin core + on-demand</text>
+
+<rect x="200" y="41" width="152" height="43" rx="7" fill="rgba(255,255,255,0.04)" stroke="#34d0ba" stroke-width="1.3"/>
+<text x="276" y="59" text-anchor="middle" fill="#e4e6eb" font-size="11" font-weight="700">skills/</text>
+<text x="276" y="75" text-anchor="middle" fill="#9aa2b8" font-size="9.5">open Agent Skills</text>
+
+<rect x="368" y="41" width="152" height="43" rx="7" fill="rgba(255,255,255,0.04)" stroke="#ff6ec4" stroke-width="1.3"/>
+<text x="444" y="59" text-anchor="middle" fill="#e4e6eb" font-size="11" font-weight="700">hooks/</text>
+<text x="444" y="75" text-anchor="middle" fill="#9aa2b8" font-size="9.5">shared PreToolUse guard</text>
+
+<rect x="536" y="41" width="152" height="43" rx="7" fill="rgba(255,255,255,0.04)" stroke="#ffd166" stroke-width="1.3"/>
+<text x="612" y="59" text-anchor="middle" fill="#e4e6eb" font-size="11" font-weight="700">memory/ + schedules/</text>
+<text x="612" y="75" text-anchor="middle" fill="#9aa2b8" font-size="9.5">shared memory · registry</text>
+
+<line x1="360" y1="94" x2="360" y2="114" stroke="#6a7080" stroke-width="1.4" marker-end="url(#ah10)"/>
+
+<!-- Middle: Gate & Sync -->
+<rect x="20" y="116" width="680" height="42" rx="10" fill="rgba(82,183,136,0.08)" stroke="#52b788" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="360" y="134" text-anchor="middle" fill="#7ee0b0" font-size="12.5" font-weight="700">./sync.sh --check · Gate &amp; Sync Adapter</text>
+<text x="360" y="150" text-anchor="middle" fill="#c2d8cc" font-size="10">size cap · syntax · secret &amp; privacy scan · scope gate</text>
+
+<line x1="360" y1="158" x2="360" y2="171" stroke="#6a7080" stroke-width="1.4"/>
+<line x1="99" y1="171" x2="621" y2="171" stroke="#6a7080" stroke-width="1.4"/>
+<line x1="99" y1="171" x2="99" y2="184" stroke="#6a7080" stroke-width="1.4" marker-end="url(#ah10)"/>
+<line x1="273" y1="171" x2="273" y2="184" stroke="#6a7080" stroke-width="1.4" marker-end="url(#ah10)"/>
+<line x1="447" y1="171" x2="447" y2="184" stroke="#6a7080" stroke-width="1.4" marker-end="url(#ah10)"/>
+<line x1="621" y1="171" x2="621" y2="184" stroke="#6a7080" stroke-width="1.4" marker-end="url(#ah10)"/>
+
+<!-- Bottom: 4 Harnesses -->
+<rect x="20" y="186" width="158" height="84" rx="9" fill="rgba(255,255,255,0.04)" stroke="#00d4ff" stroke-width="1.5"/>
+<text x="99" y="206" text-anchor="middle" fill="#fff" font-size="12.5" font-weight="700">Antigravity</text>
+<text x="99" y="222" text-anchor="middle" fill="#7dd8f0" font-size="10">~/.gemini/config/</text>
+<text x="99" y="239" text-anchor="middle" fill="#9aa2b8" font-size="9.5">always_on / model_decision</text>
+<text x="99" y="255" text-anchor="middle" fill="#9aa2b8" font-size="9.5">JSON deny · Cloud Triggers</text>
+
+<rect x="194" y="186" width="158" height="84" rx="9" fill="rgba(255,255,255,0.04)" stroke="#7b61ff" stroke-width="1.5"/>
+<text x="273" y="206" text-anchor="middle" fill="#fff" font-size="12.5" font-weight="700">Claude Code</text>
+<text x="273" y="222" text-anchor="middle" fill="#c4b8ff" font-size="10">~/.claude/</text>
+<text x="273" y="239" text-anchor="middle" fill="#9aa2b8" font-size="9.5">CLAUDE.md + on-demand read</text>
+<text x="273" y="255" text-anchor="middle" fill="#9aa2b8" font-size="9.5">exit 2 guard · local cron</text>
+
+<rect x="368" y="186" width="158" height="84" rx="9" fill="rgba(255,255,255,0.04)" stroke="#34d0ba" stroke-width="1.5"/>
+<text x="447" y="206" text-anchor="middle" fill="#fff" font-size="12.5" font-weight="700">Codex</text>
+<text x="447" y="222" text-anchor="middle" fill="#8ee8da" font-size="10">~/.codex/ &amp; ~/.agents/</text>
+<text x="447" y="239" text-anchor="middle" fill="#9aa2b8" font-size="9.5">AGENTS.md symlink</text>
+<text x="447" y="255" text-anchor="middle" fill="#9aa2b8" font-size="9.5">shared non-cron skills</text>
+
+<rect x="542" y="186" width="158" height="84" rx="9" fill="rgba(255,255,255,0.04)" stroke="#ff6ec4" stroke-width="1.5"/>
+<text x="621" y="206" text-anchor="middle" fill="#fff" font-size="12.5" font-weight="700">Cursor</text>
+<text x="621" y="222" text-anchor="middle" fill="#ff9ed8" font-size="10">~/.cursor/</text>
+<text x="621" y="239" text-anchor="middle" fill="#9aa2b8" font-size="9.5">compiled .mdc (alwaysApply)</text>
+<text x="621" y="255" text-anchor="middle" fill="#9aa2b8" font-size="9.5">shared non-cron skills</text>
+
+<!-- Footer: Unified memory & local boundary -->
+<rect x="20" y="288" width="680" height="40" rx="8" fill="rgba(255,209,102,0.06)" stroke="#ffd166" stroke-width="1.3"/>
+<text x="360" y="305" text-anchor="middle" fill="#ffdf8a" font-size="10.5" font-weight="700">Unified memory &amp; local boundary: ~/.agent-memory/ (shared/ in git, private/ local-only)</text>
+<text x="360" y="320" text-anchor="middle" fill="#d8cba0" font-size="9.5">TCC copy-drift checks · no-remote local dirs stay strictly off git &amp; sync</text>
+</svg>
+</div>
+
+<p>Five architectural conclusions came out of the extraction:</p>
+<ul>
+<li><strong>Thin always-on, thick on-demand; thin triggers, thick skills</strong>: the shared <code>AGENTS.md</code> holds only cross-task invariants, while domain rules load on demand under a hard per-file size cap (avoiding silent truncation on harnesses with strict limits). Reusable workflows and scheduled runbooks live as versioned open-standard Agent Skills, keeping cloud trigger prompts thin and every original prompt archived in git rather than trapped inside a web form.</li>
+<li><strong>One unified memory store, physically split by privacy</strong>: disable every harness's built-in memory silo and point all four at a single entry point (<code>~/.agent-memory/MEMORY.md</code>). Non-sensitive project and site knowledge symlinks into the git-tracked SSOT (with a generated, drift-checked index), while private personal memory and no-remote local directories stay strictly on-machine outside git and sync — guarded by content-level scans, not just filenames, inside <code>./sync.sh --check</code>.</li>
+<li><strong>One safety guard, adapted to incompatible blocking protocols</strong>: prose rules are suggestions; hard red lines (never <code>git clean -x</code> on <code>audio/</code> backups, never push local-only private directories) require PreToolUse hooks. Because Claude Code blocks on stderr + <code>exit 2</code> while Antigravity ignores exit codes (fail-open) and requires stdout <code>{"decision":"deny"}</code>, one shared Python guard inspects the stdin payload to speak each harness's native protocol and recursively tokenizes nested shells rather than trusting fragile raw regexes.</li>
+<li><strong>Trap "same name, opposite semantics" quirks inside the adapter</strong>: the same <code>rules/</code> folder loads on-demand on one harness and always-on on another; in-place <code>.bak</code> folders inside <code>skills/</code> get discovered as ghost skills; scheduled runbooks leak into interactive harnesses; macOS TCC forces background <code>launchd</code> jobs onto copies that silently drift from git. Each silent failure is caught deterministically by <code>./sync.sh --check</code> scope gates, out-of-tree backups, and drift checks rather than human memory.</li>
+<li><strong>Place scheduled jobs by capability boundary, not dogma</strong>: one registry tracks every cap-guarded site — active and paused alike, so adding topics later still revives paused sites — and cutovers never leave old and new triggers enabled simultaneously. Tasks requiring cross-repo reads or local private directories stay local instead of fighting cloud egress proxies.</li>
+</ul>
+
+<h2>11. Design principles that emerged</h2>
 <div class="principle"><b>Static first, with one small backend.</b> On the content side: no database, no server, no build framework — HTML is the artifact, git is the CMS, GitHub Pages is the CDN, and search (Pagefind) and TTS (pre-baked mp3s) solve traditionally "needs a backend" problems with static answers. The only genuinely stateful piece — subscribe / comment / vote — is confined to one Cloudflare Worker + D1, entirely on the free tier. Static-first isn't dogma; it's keeping the backend's footprint as small as possible.</div>
 <div class="principle"><b>The filesystem is the state.</b> Topic progress = the output of <code>ls</code>; the publishing record = commit messages; completion status = whether the page is in the file listing. There is no independently maintained state store anywhere — so nothing can drift out of sync with reality.</div>
 <div class="principle"><b>Every step is idempotent.</b> A re-fired routine won't rewrite existing pages (the file already exists); a re-run TTS bake won't double-bill (hash hit); a re-run injection won't stack tags (only adds what's missing). For unattended systems, retries are the norm — idempotency is a precondition, not an optimization.</div>
@@ -413,9 +498,10 @@ BigCat's Learning Hub is a family of static sites I built for my own learning: m
 <div class="principle"><b>Capabilities grow in the injection layer, not the content repos.</b> Offline, highlight notes, accounts — all these "app-ification" capabilities hang off the single script spread over the whole site; not one line changed in any of the 30-plus content repos. To add a new capability to every site you change one shared JS file, not 30 repos.</div>
 <div class="principle"><b>Lay foundations for the future without over-building for it.</b> Subscription was deliberately made "email → verify" — not because login was needed then, but to lay the foundation; when the account system was actually needed, the same Worker + D1 extended straight onto it with no rewrite. Reserve the seams, but don't build the floors early.</div>
 <div class="principle"><b>A green light proves nothing; verify at the end of the line.</b> Exit 0, a green CI run, a successful ff-only: each says only that the process raised no error, not that the result arrived. In an unattended system the dangerous failures are not the ones that raise errors but the ones a fallback dresses up as normal (§9). Every fallback needs a matching check at the point where the reader is.</div>
+<div class="principle"><b>Keep the control plane independent of any single agent harness.</b> Models and agent tools churn quickly, but your rules, runbooks, and safety guards are durable assets. Keeping them in a standalone SSOT repo and isolating platform quirks — loading semantics, hook blocking protocols, file-size limits — behind a sync adapter turns switching harnesses into writing a mapping instead of rebuilding operations from scratch (§10).</div>
 <div class="principle"><b>Graduate when it's time.</b> Every site has a cap; when it's reached, the routine auto-pauses and the badge flips to Completed. This system serves my own learning — a finished field deserves closure, not hostage-taking by "consistent output."</div>
 
-<h2>11. Cost</h2>
+<h2>12. Cost</h2>
 <ul>
 <li>GitHub Pages / Actions: within the free tier</li>
 <li>Content generation: cloud routines included in a claude.ai subscription, no extra API bills</li>

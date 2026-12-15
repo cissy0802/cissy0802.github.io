@@ -45,7 +45,7 @@ footer a{color:#7b61ff}
 <header>
   <div class="kicker">// Engineering Notes</div>
   <h1>一个人 + 一支 Agent 车队：<br>这个 Hub 是怎么搭起来的</h1>
-  <div class="meta">BigCat · 2026-07 初稿 · 2026-11 更新 · 技术博客</div>
+  <div class="meta">BigCat · 2026-07 初稿 · 2026-12 更新 · 技术博客</div>
 </header>
 
 <div class="lede">
@@ -58,7 +58,7 @@ BigCat's Learning Hub 是我为自己学习而建的一组静态站：思维模�
 <li><strong>每个主题站</strong>是一个独立 repo：<code>ai-ml</code>、<code>mental-models</code>、<code>system-design</code>、<code>cs-papers-deepread</code>……每天（或隔天/每周）新增一页深度内容，中文页 + 英文页各一个独立 HTML。</li>
 <li><strong>全站基础设施</strong>：Pagefind 静态搜索（按 <code>/</code> 呼出）、登录-free 评论、邮件订阅与投票、图片 lightbox、双语切换 + TTS 朗读——全部由共享 JS 提供，内容页自己一行都不用写。</li>
 <li><strong>可以装成 App</strong>：整个 Hub 是个 PWA，「添加到主屏幕」后全屏运行；点篇文章「⤓ 离线」，它连同语音就存到本地，飞机上也能看能听；选中任意文字能划线做笔记、写批注，笔记按主题站归类、跨设备同步，人人可注册自己的账号。</li>
-<li><strong>托管成本接近零</strong>：GitHub Pages / Actions、Cloudflare（Worker、D1、R2）、Azure Speech、Resend 都在免费额度内，唯一超出的是 R2 里的音频存储，每月约 0.17 美元（见 §11）。</li>
+<li><strong>托管成本接近零</strong>：GitHub Pages / Actions、Cloudflare（Worker、D1、R2）、Azure Speech、Resend 都在免费额度内，唯一超出的是 R2 里的音频存储，每月约 0.17 美元（见 §12）。</li>
 </ul>
 <p>核心思路一句话：<strong>我只维护每个站的路线图（TOPICS.md），内容生产、发布、加工、聚合、巡检全部交给自动化——其中「写内容」这一步交给云端定时运行的 Claude agent。</strong></p>
 
@@ -250,7 +250,7 @@ BigCat's Learning Hub 是我为自己学习而建的一组静态站：思维模�
 
 <h3>开一个新站：能力集中在一处，登记却散在七处</h3>
 <p>8 月到 11 月新开了 8 个站（语言学、演化生物学、社会学与人类学、博客精读、演讲精读、诺奖精读、播客精读、AI-native 转型笔记）。每开一个，才发现「新站」在 hub 里不是一处登记，而是七处：首页卡片、搜索的 clone 列表、sitemap、两处 R2 音频白名单（朗读一处、离线下载一处）、笔记列表的站名标签、各仓 Actions secrets 的名册。漏掉任何一处都<strong>不会报错</strong>：漏了搜索列表，那个站就搜不到；漏了白名单，朗读静默退回机器音（博客精读上线时就是这样：卡片、搜索、笔记都登记了，唯独两处音频白名单没加，播放器和离线下载对每段 mp3 都 404）；漏了 secrets，bake 一条音频都不产出，而 CI 照样是绿的（见 §9）。</p>
-<p>这和 §10 那条「能力长在注入层」恰好相反：<strong>能力</strong>可以集中在一处，<strong>登记</strong>却天然分散在每个消费者身边。我的应对分两步。一是新站接入固定成一份清单，按清单逐项登记；二是能让构建失败的地方就让它失败，比如卡片缺配色，hub 构建直接报错，而不是渲染出一张没有颜色的卡。secrets 的补齐也收进了一个脚本，一次把一个仓缺的几个 secret 全部补上。</p>
+<p>这和 §11 那条「能力长在注入层」恰好相反：<strong>能力</strong>可以集中在一处，<strong>登记</strong>却天然分散在每个消费者身边。我的应对分两步。一是新站接入固定成一份清单，按清单逐项登记；二是能让构建失败的地方就让它失败，比如卡片缺配色，hub 构建直接报错，而不是渲染出一张没有颜色的卡。secrets 的补齐也收进了一个脚本，一次把一个仓缺的几个 secret 全部补上。</p>
 
 <h2>6. 互动层：订阅、评论、投票——唯一的一块后端</h2>
 <p>前面五层没有一行服务器代码。但「订阅邮件、留言、投票」这三件事天然要写状态，纯静态做不到。这是整个系统里<strong>唯一一处后端</strong>，我把它压到最小：一个 Cloudflare Worker（<code>worker.js</code>）+ 一个 D1（SQLite）库，全在免费额度内（Worker 每天 10 万请求、D1 每天 500 万行读）。</p>
@@ -407,7 +407,92 @@ BigCat's Learning Hub 是我为自己学习而建的一组静态站：思维模�
 </ul>
 <p>同一时期，deep-research 的每周自动调研停了，只做我点名的题。§7 的随机抽题也是这个方向上的一步：系统的重心从「多写」转向「写对、写过的真被吸收」。</p>
 
-<h2>10. 沉淀下来的设计原则</h2>
+<h2>10. 跨 Harness 抽象：别把整套运维锁死在一个 Agent 平台上</h2>
+<p>直到 11 月，规则、记忆、Hooks 和定时任务全绑死在一个平台里。等我同时用起 <strong>Antigravity、Claude Code、Codex、Cursor</strong> 四套 harness，锁死立刻咬人：同一批用事故换来的约束被困在某一家工具的私有目录里，而各家定制系统表面相似、默认语义却常常正相反。</p>
+<p>12 月我把整个控制面抽进独立的 git 仓库 <strong><code>agent-harness</code></strong> 作单一事实来源（SSOT），由一个幂等的 <code>./sync.sh</code> 脚本先过校验闸门，再编译或软链接到四端。</p>
+
+<div style="overflow-x:auto;margin:20px 0">
+<svg viewBox="0 0 720 340" width="100%" style="min-width:580px;height:auto;display:block" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,'PingFang SC','Noto Sans SC',sans-serif">
+<defs>
+<marker id="ah10" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L7,3 L0,6 Z" fill="#6a7080"/></marker>
+</defs>
+
+<!-- Top: SSOT -->
+<rect x="20" y="12" width="680" height="82" rx="10" fill="rgba(123,97,255,0.06)" stroke="#7b61ff" stroke-width="1.6"/>
+<text x="360" y="31" text-anchor="middle" fill="#fff" font-size="13.5" font-weight="700">SSOT 仓 · agent-harness（唯一真相源）</text>
+
+<rect x="32" y="41" width="152" height="43" rx="7" fill="rgba(255,255,255,0.04)" stroke="#00d4ff" stroke-width="1.3"/>
+<text x="108" y="59" text-anchor="middle" fill="#e4e6eb" font-size="11" font-weight="700">AGENTS.md + rules/</text>
+<text x="108" y="75" text-anchor="middle" fill="#9aa2b8" font-size="9.5">薄常驻 + 按需规则</text>
+
+<rect x="200" y="41" width="152" height="43" rx="7" fill="rgba(255,255,255,0.04)" stroke="#34d0ba" stroke-width="1.3"/>
+<text x="276" y="59" text-anchor="middle" fill="#e4e6eb" font-size="11" font-weight="700">skills/</text>
+<text x="276" y="75" text-anchor="middle" fill="#9aa2b8" font-size="9.5">开放标准 Agent Skills</text>
+
+<rect x="368" y="41" width="152" height="43" rx="7" fill="rgba(255,255,255,0.04)" stroke="#ff6ec4" stroke-width="1.3"/>
+<text x="444" y="59" text-anchor="middle" fill="#e4e6eb" font-size="11" font-weight="700">hooks/</text>
+<text x="444" y="75" text-anchor="middle" fill="#9aa2b8" font-size="9.5">共享 PreToolUse 守卫</text>
+
+<rect x="536" y="41" width="152" height="43" rx="7" fill="rgba(255,255,255,0.04)" stroke="#ffd166" stroke-width="1.3"/>
+<text x="612" y="59" text-anchor="middle" fill="#e4e6eb" font-size="11" font-weight="700">memory/ + schedules/</text>
+<text x="612" y="75" text-anchor="middle" fill="#9aa2b8" font-size="9.5">共享记忆 · 统一登记表</text>
+
+<line x1="360" y1="94" x2="360" y2="114" stroke="#6a7080" stroke-width="1.4" marker-end="url(#ah10)"/>
+
+<!-- Middle: Gate & Sync -->
+<rect x="20" y="116" width="680" height="42" rx="10" fill="rgba(82,183,136,0.08)" stroke="#52b788" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="360" y="134" text-anchor="middle" fill="#7ee0b0" font-size="12.5" font-weight="700">./sync.sh --check · 校验闸门 &amp; 编译适配层</text>
+<text x="360" y="150" text-anchor="middle" fill="#c2d8cc" font-size="10">体积上限 · 语法 · 密钥与隐私正文扫描 · 作用域闸门</text>
+
+<line x1="360" y1="158" x2="360" y2="171" stroke="#6a7080" stroke-width="1.4"/>
+<line x1="99" y1="171" x2="621" y2="171" stroke="#6a7080" stroke-width="1.4"/>
+<line x1="99" y1="171" x2="99" y2="184" stroke="#6a7080" stroke-width="1.4" marker-end="url(#ah10)"/>
+<line x1="273" y1="171" x2="273" y2="184" stroke="#6a7080" stroke-width="1.4" marker-end="url(#ah10)"/>
+<line x1="447" y1="171" x2="447" y2="184" stroke="#6a7080" stroke-width="1.4" marker-end="url(#ah10)"/>
+<line x1="621" y1="171" x2="621" y2="184" stroke="#6a7080" stroke-width="1.4" marker-end="url(#ah10)"/>
+
+<!-- Bottom: 4 Harnesses -->
+<rect x="20" y="186" width="158" height="84" rx="9" fill="rgba(255,255,255,0.04)" stroke="#00d4ff" stroke-width="1.5"/>
+<text x="99" y="206" text-anchor="middle" fill="#fff" font-size="12.5" font-weight="700">Antigravity</text>
+<text x="99" y="222" text-anchor="middle" fill="#7dd8f0" font-size="10">~/.gemini/config/</text>
+<text x="99" y="239" text-anchor="middle" fill="#9aa2b8" font-size="9.5">always_on / model_decision</text>
+<text x="99" y="255" text-anchor="middle" fill="#9aa2b8" font-size="9.5">JSON deny · 定时 Runbook</text>
+
+<rect x="194" y="186" width="158" height="84" rx="9" fill="rgba(255,255,255,0.04)" stroke="#7b61ff" stroke-width="1.5"/>
+<text x="273" y="206" text-anchor="middle" fill="#fff" font-size="12.5" font-weight="700">Claude Code</text>
+<text x="273" y="222" text-anchor="middle" fill="#c4b8ff" font-size="10">~/.claude/</text>
+<text x="273" y="239" text-anchor="middle" fill="#9aa2b8" font-size="9.5">CLAUDE.md + 按需读仓</text>
+<text x="273" y="255" text-anchor="middle" fill="#9aa2b8" font-size="9.5">exit 2 拦截 · 本地定时</text>
+
+<rect x="368" y="186" width="158" height="84" rx="9" fill="rgba(255,255,255,0.04)" stroke="#34d0ba" stroke-width="1.5"/>
+<text x="447" y="206" text-anchor="middle" fill="#fff" font-size="12.5" font-weight="700">Codex</text>
+<text x="447" y="222" text-anchor="middle" fill="#8ee8da" font-size="10">~/.codex/ &amp; ~/.agents/</text>
+<text x="447" y="239" text-anchor="middle" fill="#9aa2b8" font-size="9.5">AGENTS.md 软链接</text>
+<text x="447" y="255" text-anchor="middle" fill="#9aa2b8" font-size="9.5">仅共享非定时 Skill</text>
+
+<rect x="542" y="186" width="158" height="84" rx="9" fill="rgba(255,255,255,0.04)" stroke="#ff6ec4" stroke-width="1.5"/>
+<text x="621" y="206" text-anchor="middle" fill="#fff" font-size="12.5" font-weight="700">Cursor</text>
+<text x="621" y="222" text-anchor="middle" fill="#ff9ed8" font-size="10">~/.cursor/</text>
+<text x="621" y="239" text-anchor="middle" fill="#9aa2b8" font-size="9.5">编译 .mdc (alwaysApply)</text>
+<text x="621" y="255" text-anchor="middle" fill="#9aa2b8" font-size="9.5">仅共享非定时 Skill</text>
+
+<!-- Footer: Unified memory & local boundary -->
+<rect x="20" y="288" width="680" height="40" rx="8" fill="rgba(255,209,102,0.06)" stroke="#ffd166" stroke-width="1.3"/>
+<text x="360" y="305" text-anchor="middle" fill="#ffdf8a" font-size="10.5" font-weight="700">统一记忆 &amp; 本机边界：~/.agent-memory/（shared/ 入 git，private/ 仅留本机）</text>
+<text x="360" y="320" text-anchor="middle" fill="#d8cba0" font-size="9.5">TCC 后台副本漂移检查 · 无 remote 私密目录严禁离开本机</text>
+</svg>
+</div>
+
+<p>抽离过程中真正值得记下来的，是五条最终结论：</p>
+<ul>
+<li><strong>薄常驻、厚按需；薄 Trigger、厚 Skill</strong>：四端共享的 <code>AGENTS.md</code> 只留跨任务不变的底线，领域规矩拆成按需加载的 <code>rules/*.md</code> 并卡死单文件体积上限（避开某些平台超限静默截断）。可复用的操作流和定时任务手册统一写成开放标准的 Agent Skills，云端 trigger 的 prompt 只做薄引导，所有旧 prompt 完整归档进 git，不再让唯一副本只活在网页表单里。</li>
+<li><strong>一套统一记忆，公私物理分层</strong>：禁用各家 harness 自带的记忆孤岛，四端统一指向单一入口 <code>~/.agent-memory/MEMORY.md</code>。非敏感的项目与站点知识软链进入 git 的 SSOT（由脚本自动重建索引并检查过期），个人私密记忆和无 remote 的本地私密目录只留本机、绝不进 git 或同步链，并由 <code>./sync.sh --check</code> 做正文级扫描拦截误引用。</li>
+<li><strong>同一个安全护栏，适配不同拦截协议</strong>：文字规矩只是建议，两条红线（禁对 <code>audio/</code> 灾备跑 <code>git clean -x</code>、禁推送本地私密目录）必须靠 PreToolUse 钩子硬拦。因为 Claude Code 看 stderr + <code>exit 2</code>，而 Antigravity 会忽略退出码（fail-open）、只认 stdout 的 <code>{"decision":"deny"}</code>，所以抽出一个共享 Python 守卫，按 stdin payload 自动切换协议，并用分词递归拆解嵌套 shell，而不是依赖脆弱的原始正则。</li>
+<li><strong>把「同名反义」的平台差异锁进适配层</strong>：同样叫 <code>rules/</code>，一端按需加载、另一端却会无条件全量注入变成上下文膨胀；原地 <code>.bak</code> 备份会被当成第二个幽灵 Skill 加载；定时任务 runbook 同步给交互式助手会被误触发；macOS TCC 逼着 <code>launchd</code> 跑副本，仓里修了 bug 后台却悄悄漂移。这些静默坑全靠 <code>./sync.sh --check</code> 的作用域闸门、目录树外备份和副本漂移检查确定性兜住，不靠人脑记。</li>
+<li><strong>定时任务按能力边界分流，不一刀切上云</strong>：统一登记表必须同时收着「启用中」和「已封顶暂停」的全部站点（否则补题后无法自动复活），平台切换严格单活防编号撞车；而需要跨仓全站读或写本地私密目录的任务直接留在本地，不硬推去跟云端出网代理较劲。</li>
+</ul>
+
+<h2>11. 沉淀下来的设计原则</h2>
 <div class="principle"><b>静态优先，后端只留一小块。</b>内容侧没有数据库、没有服务器、没有构建框架：HTML 就是产物，git 就是 CMS，GitHub Pages 就是 CDN，搜索（Pagefind）、TTS（预烘焙 mp3）都用静态方案解决了传统上「需要后端」的功能。唯一非有状态不可的订阅 / 评论 / 投票，收敛到一个 Cloudflare Worker + D1、全在免费额度内——静态优先不是教条，是把后端的面积压到最小。</div>
 <div class="principle"><b>文件系统就是状态。</b>选题进度 = <code>ls</code> 的结果；发布记录 = commit message；完结状态 = 文件列表里那一页在不在。没有任何一处需要独立维护的状态存储，所以没有任何一处会和现实脱节。</div>
 <div class="principle"><b>每一步都幂等。</b>routine 重复触发不会重写已有页面（文件已存在）；TTS 重跑不会重复计费（hash 命中）；注入重跑不会叠加标签（缺才补）。无人值守系统的重试是常态，幂等不是优化而是前提。</div>
@@ -417,9 +502,10 @@ BigCat's Learning Hub 是我为自己学习而建的一组静态站：思维模�
 <div class="principle"><b>能力长在注入层，不改内容仓。</b>离线、划线笔记、账号——这些「App 化」的能力全部挂在那一个铺满全站的注入脚本上，30 多个内容仓一行都没改。想给所有站加一个新能力，改的是一处共享 JS，不是 30 个仓。</div>
 <div class="principle"><b>给未来留地基，而不是为未来过度设计。</b>订阅当初刻意做成「邮箱 → 验证」，不是当时就要登录，而是把地基埋好；等真要账号系统时，同一个 Worker + D1 直接往上接，没有重构。预留接口，但不提前盖楼。</div>
 <div class="principle"><b>绿灯不算数，要验证到终点。</b>exit 0、CI 变绿、ff-only 成功，都只说明过程没报错，不说明结果到了。无人值守系统里最危险的不是会报错的故障，而是被兜底化妆成正常的故障（§9）。每一处兜底都要配一个「在用户终点检查」的手段。</div>
+<div class="principle"><b>控制面独立于 Agent 平台。</b>模型和 Agent 工具迭代很快，但自己沉淀的规则、运行手册和安全护栏是长期资产。把它们收进独立的 SSOT 仓库、把平台差异（加载语义、拦截协议、单文件大小上限）隔离在同步适配层里——换工具时搬的是一次映射，而不是重写整套运维（§10）。</div>
 <div class="principle"><b>该毕业就毕业。</b>每个站有封顶，写完自动停机、打完结徽章。这个系统是为我自己学习服务的，学完一个领域就该收口，而不是被「持续产出」绑架。</div>
 
-<h2>11. 成本</h2>
+<h2>12. 成本</h2>
 <ul>
 <li>GitHub Pages / Actions：免费额度内</li>
 <li>内容生成：claude.ai 订阅内的云端 routine，无额外 API 费</li>
