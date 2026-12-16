@@ -1,0 +1,69 @@
+{
+ "page": "/psychology/ifs-day5.html",
+ "title": "心理学 Day 5：IFS 内在家庭系统 — 你不是一个，你是一群",
+ "page_en": "/psychology/ifs-day5.en.html",
+ "title_en": "Psychology Day 5: IFS Internal Family Systems — You Are Not One, You Are Many",
+ "src_hash": "b81c91fdc160",
+ "questions": [
+  {
+   "id": "09ede555b0",
+   "question": "按 IFS（内在家庭系统）的观点，面对一个让你暴食或刷手机停不下来的「救火员」部分，更有效的态度是什么？",
+   "options": [
+    "找出并清除它，因为它就是系统里那个坏掉的部分",
+    "不去理它，把注意力全部放到加强管理者部分上",
+    "用意志力坚决压制它，直到这个部分不再出现为止",
+    "好奇地问它想保护你什么，它是在替被流放的伤痛扑火"
+   ],
+   "answer": 3,
+   "explanation": "IFS 最反直觉的前提是没有坏的部分：救火员在被流放者的痛苦冲破防线时用即刻麻痹的手段扑火，本意是保护系统。用压制、战胜的语言治疗会陷入僵局，越攻击它越顽固；带着好奇问「你想保护我什么」，它才会软化。",
+   "question_en": "In Internal Family Systems (IFS), what is the more effective stance toward a 'firefighter' part that drives binge eating or endless scrolling?",
+   "options_en": [
+    "Find it and get rid of it, since it's the broken part of the system",
+    "Ignore it and put all your attention into strengthening the manager parts",
+    "Suppress it firmly with willpower until the part stops showing up",
+    "Ask it with curiosity what it's protecting you from; it's putting out fires for an exiled pain"
+   ],
+   "explanation_en": "IFS's most counterintuitive premise is that there are no bad parts: firefighters numb an exile's pain when it breaks through, trying to protect the system. Language of suppressing or defeating stalls therapy and makes the part dig in; asking with curiosity what it protects is what lets it soften."
+  },
+  {
+   "id": "5e5e680b1b",
+   "question": "你想到自己内心的批判者时，感到「讨厌它，想干掉它」。按 IFS，这说明什么？",
+   "options": [
+    "这是健康的愤怒，表示你已准备好清除批判者",
+    "说明你的 Self 已经受损，需要先修复才能工作",
+    "此刻是另一个部分在反应，还不是 Self 在场",
+    "这是 Self 在保护你，应当顺着这股力量行动"
+   ],
+   "answer": 2,
+   "explanation": "IFS 的检验问题是「我现在对那个部分是什么感觉」：想干掉它、讨厌它、怕它，都是另一个部分在反应；感到好奇或一丝慈悲，才是 Self 在场。IFS 还主张 Self 从未受损，只是被部分的喧哗遮住，像云挡住太阳。",
+   "question_en": "When you think of your inner critic, you feel 'I hate it and want to get rid of it.' According to IFS, what does that indicate?",
+   "options_en": [
+    "It's healthy anger showing you're ready to eliminate the critic",
+    "Your Self has been damaged and must be repaired before it can work",
+    "Another part is reacting right now; it isn't the Self that's present",
+    "It's the Self protecting you, so you should act on that energy"
+   ],
+   "explanation_en": "IFS's check is how you feel toward the part right now: wanting to destroy it, hating or fearing it are other parts reacting; curiosity or a trace of compassion means the Self is present. IFS also holds the Self is never damaged, only obscured by the parts' noise, like clouds over the sun."
+  },
+  {
+   "id": "057d262001",
+   "question": "在 IFS 的 6F 流程里，接近被流放者（Exile）之前最重要的规则是什么？",
+   "options": [
+    "先让 Exile 把全部童年记忆讲完，再回头去处理那些保护它的部分",
+    "先让来访者停止所有救火行为，确认安全后再进入",
+    "先用水、火等意象把负担交还，然后再与 Exile 交谈",
+    "先获得保护它的 Protector 许可，不能绕过它强行深挖"
+   ],
+   "answer": 3,
+   "explanation": "绕过保护者直接挖 Exile，会触发救火员紧急扑火，比如暴食、自伤、解离；IFS 的安全性来自与所有部分协商、不强行突破。卸下负担是 Self 与保护者建立信任、见证 Exile 之后才做的最后一步，顺序不能倒。",
+   "question_en": "In the IFS 6 F's process, what is the most important rule before approaching an exile?",
+   "options_en": [
+    "Let the exile tell all its childhood memories first, then deal with the protectors",
+    "First have the client stop all firefighter behaviours, then proceed once safe",
+    "First hand back the burden through imagery like water or fire, then talk with the exile",
+    "Get permission from the protector guarding it; never bypass it to dig in"
+   ],
+   "explanation_en": "Bypassing protectors to dig into an exile triggers firefighters such as bingeing, self-harm or dissociation; IFS's safety comes from negotiating with every part rather than breaking through. Unburdening is the final step, after the Self has earned the protectors' trust and witnessed the exile, so the order can't be reversed."
+  }
+ ]
+}

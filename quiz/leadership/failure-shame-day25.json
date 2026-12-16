@@ -1,0 +1,69 @@
+{
+ "page": "/leadership/failure-shame-day25.html",
+ "title": "领导力 Day 25：失败与羞耻",
+ "page_en": "/leadership/failure-shame-day25.en.html",
+ "title_en": "Leadership Day 25: Failure & Shame",
+ "src_hash": "47367b257476",
+ "questions": [
+  {
+   "id": "1541e7d5b6",
+   "question": "失败之后，怎样快速判断自己是在内疚的轨道上，还是已经滑进了羞耻？",
+   "options": [
+    "看情绪的强度，痛得越厉害越说明已经陷入了羞耻",
+    "看这次失败有没有被公开，公开了才会产生羞耻感",
+    "看自责持续了多久，超过一周还放不下、反复回想，就说明是羞耻",
+    "看能否说出一个具体的修复动作，一个都说不出就是滑进了羞耻"
+   ],
+   "answer": 3,
+   "explanation": "内疚指向行为，可修复，所以能落到一个具体动作上，比如「加上灰度闸门」；羞耻指向「我这个人不行」，只驱动隐藏，说不出任何修复动作。痛的强度和时长都不是判据，内疚也可以很痛。",
+   "question_en": "After a failure, how can you quickly tell whether you're on the guilt track or have slid into shame?",
+   "options_en": [
+    "Check the intensity; the more it hurts, the more it's shame",
+    "Check whether the failure was public; shame only arises when others know",
+    "Check how long the self-blame has lasted; more than a week means shame",
+    "Check whether you can name one concrete repair action; if you can't name any, it's shame"
+   ],
+   "explanation_en": "Guilt targets behaviour and is fixable, so it lands on a concrete action like 'add a canary gate'; shame targets 'I am bad', drives hiding and produces no repair action. Neither intensity nor duration is the test; guilt can hurt a lot too."
+  },
+  {
+   "id": "d957f73c2d",
+   "question": "一封故障复盘邮件里，作者大段自责、反复道歉。文章为什么认为这样不妥？",
+   "options": [
+    "道歉太多会让上级觉得你是在为后续推卸责任、甩锅给别人做铺垫",
+    "自责时写下的细节太多，会留下日后被追责的书面证据",
+    "职场上道歉本身就不专业，复盘邮件里应当完全不道歉",
+    "自我鞭笞本质上是在向读者索取安慰，把情绪负担推给了他们"
+   ],
+   "answer": 3,
+   "explanation": "文章要的是不卑不亢：认责任，但不自我鞭笞。过度道歉逼得旁观者反过来安慰你，等于把情绪劳动外包出去。它并不反对道歉，而是要求「我的疏失」与「我的改进计划」放在一起，道歉一句到位，重头戏放在怎么修。",
+   "question_en": "In an incident post-mortem email, the author writes long passages of self-blame and apologises repeatedly. Why does the article consider this a mistake?",
+   "options_en": [
+    "Too many apologies make managers suspect you're laying groundwork to dodge blame later",
+    "Detailed self-blame leaves a written record that can be used against you later",
+    "Apologising is unprofessional in itself, so a post-mortem should contain no apology at all",
+    "Self-flagellation is really a bid for reassurance, pushing the emotional burden onto readers"
+   ],
+   "explanation_en": "The article wants neither grovelling nor defensiveness: own it without self-flagellation. Over-apologising forces onlookers to comfort you, outsourcing the emotional labour. It doesn't ban apology; it asks you to pair 'my mistake' with 'my fix plan', apologise once, and put the weight on the repair."
+  },
+  {
+   "id": "83b0f93dc2",
+   "question": "文章所说的失败后「复原」，真实含义是什么？",
+   "options": [
+    "证明这次失败其实主要不是自己的责任",
+    "带着教训抵达一个新的位置，而不是退回失败前的原点",
+    "尽快恢复到失败之前的状态，把声誉和信任原样找回来",
+    "彻底放下这件事，不再回想也不再做任何分析"
+   ],
+   "answer": 1,
+   "explanation": "文章借生态学区分稳定性与韧性：韧性是吸收冲击后仍能存续，哪怕落到新状态。复原不是回到失败前，也不是零代价，而是把代价限定在该有的范围；强行翻篇压抑羞耻，下次类似情境还会引爆。",
+   "question_en": "What does the article say 'recovery' after a failure really means?",
+   "options_en": [
+    "Showing that the failure wasn't mainly your fault after all",
+    "Arriving at a new place carrying the lessons, rather than returning to where you were before",
+    "Getting back to your pre-failure state as fast as possible, reputation and trust intact",
+    "Letting it go completely, never revisiting or analysing it again"
+   ],
+   "explanation_en": "The article borrows ecology's distinction between stability and resilience: resilience is surviving a shock even if you land in a new state. Recovery isn't a return to before, nor cost-free; it keeps the cost within proper bounds. Forcing yourself to move on buries the shame, which resurfaces in the next similar situation."
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "page": "/neuroscience/neural-manifolds-topic37.html",
+ "title": "Topic 37 · 神经动力学与神经流形 — 神经科学",
+ "page_en": "/neuroscience/neural-manifolds-topic37.en.html",
+ "title_en": "Topic 37 · Neural Dynamics & Neural Manifolds — Neuroscience",
+ "src_hash": "48dfb3e3078c",
+ "questions": [
+  {
+   "id": "5357388df7",
+   "question": "猴子用脑机接口控制光标，练熟后实验者偷偷改了映射。按文中的实验，哪种改动让猴子当天很难重新学会？",
+   "options": [
+    "新映射仍在原流形之内，但光标方向与原来正好相反",
+    "新映射只读取了比原来更少的一部分神经元",
+    "新映射只调高了光标的移动速度和灵敏度增益",
+    "新映射要求的神经活动模式落在原有神经流形之外"
+   ],
+   "answer": 3,
+   "explanation": "Sadtler 等 2014 发现，留在原流形内的新映射猴子几小时就重新学会，需要跑到流形外的映射同一天怎么练都学不会，后续研究显示要练好几天才长出新模式。方向相反但仍在流形内的映射，属于能快速学会的那一类。",
+   "question_en": "Monkeys controlling a cursor through a brain-computer interface had the mapping secretly changed after training. In the experiment described, which change were they unable to relearn the same day?",
+   "options_en": [
+    "One still inside the manifold but moving the cursor in the opposite direction",
+    "One that read from a smaller subset of the neurons",
+    "One that only raised the cursor's speed and gain",
+    "One requiring neural activity patterns outside the existing neural manifold"
+   ],
+   "explanation_en": "Sadtler et al. (2014) found within-manifold perturbations were relearned in hours, while outside-manifold ones could not be learned that day; later work showed they take days as new patterns grow. A reversed mapping that stays within the manifold belongs to the quickly learned kind."
+  },
+  {
+   "id": "1e98dcd5ac",
+   "question": "伸手前两三百毫秒，运动皮层已经很活跃，手却没动。按群体动力学的观点，这段活动在做什么？",
+   "options": [
+    "把群体状态摆到一个起点，且落在下游加总后会相互抵消的方向上",
+    "在逐个比较各种可选动作，直到代表某个方向的细胞胜出",
+    "编码好要发给肌肉的方向指令，只是暂时被脊髓抑制住、还没有放行",
+    "回放上一次伸手的完整轨迹，用来校准这一次可能的误差"
+   ],
+   "answer": 0,
+   "explanation": "Churchland 等发现伸手时群体状态在流形上旋转，准备期是在设初值，手一放回路自己的动力学就把轨迹转出去。手不动是因为准备活动落在输出零空间里，下游加总正好抵消（Kaufman 等 2014），而不是指令被下游拦住。",
+   "question_en": "For two or three hundred milliseconds before a reach, motor cortex is very active yet the hand doesn't move. From the population-dynamics view, what is that activity doing?",
+   "options_en": [
+    "Setting the population state to a starting point, in directions that cancel out downstream",
+    "Comparing candidate movements one by one until cells for one direction win out",
+    "Encoding the direction command for the muscles, which the spinal cord temporarily holds back",
+    "Replaying the previous reach's trajectory to calibrate errors for this one"
+   ],
+   "explanation_en": "Churchland et al. found population activity rotates on the manifold during reaching; preparation sets the initial condition, and once released the circuit's own dynamics unfold the trajectory. The hand stays still because preparatory activity lies in an output-null subspace whose components cancel downstream (Kaufman et al. 2014), not because a command is blocked."
+  },
+  {
+   "id": "2e64ea976d",
+   "question": "Stringer 等同时记录一万多个小鼠视觉皮层细胞、给它看几千张自然图像，测出的维度并不低。文章由此得出的更稳妥的结论是？",
+   "options": [
+    "维度越高说明该脑区的计算能力越强，也越接近人工神经网络",
+    "神经流形是早期记录技术不足造成的假象，这个概念在今后应当被彻底放弃",
+    "视觉皮层只是特例，运动皮层的固有维度确实只有十来个",
+    "测出多少维取决于记录多少细胞、任务多难；流形是某个任务下的有效低维"
+   ],
+   "answer": 3,
+   "explanation": "让猴子来回够几个固定靶子当然只需要几个自由度；记录更多细胞、给更丰富的任务，维度就上去了。所以流形是「在这个任务下、这套连接允许的活动空间」，而不是大脑的固有维度。但文中也强调它有因果分量，并没有被推翻。",
+   "question_en": "Stringer et al. recorded over ten thousand mouse visual-cortex neurons viewing thousands of natural images and found dimensionality was not low. What more careful conclusion does the article draw?",
+   "options_en": [
+    "Higher dimensionality means greater computational power and a closer resemblance to artificial networks",
+    "Neural manifolds were an artefact of limited early recording technology and the concept should be dropped",
+    "Visual cortex is a special case; motor cortex really does have only about ten intrinsic dimensions",
+    "Measured dimensionality depends on how many neurons you record and how hard the task is; a manifold is low-dimensional for a given task"
+   ],
+   "explanation_en": "Reaching to a few fixed targets naturally needs only a few degrees of freedom; record more cells under richer tasks and dimensionality rises. So a manifold is the activity space a task and its wiring allow, not the brain's intrinsic dimensionality. The article also stresses manifolds have causal bite, so the concept is not overturned."
+  }
+ ]
+}

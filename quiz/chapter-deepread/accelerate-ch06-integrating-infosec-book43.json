@@ -1,0 +1,69 @@
+{
+ "page": "/chapter-deepread/accelerate-ch06-integrating-infosec-book43.html",
+ "title": "Accelerate 第 6 章 · 把安全融入交付 — 专业书籍精读 Book 43",
+ "page_en": "/chapter-deepread/accelerate-ch06-integrating-infosec-book43.en.html",
+ "title_en": "Accelerate Ch 6 · Integrating Infosec — Chapter Deep Read Book 43",
+ "src_hash": "a19fee9581e3",
+ "questions": [
+  {
+   "id": "19aa302a0f",
+   "question": "研究发现高效能团队花在修复安全问题上的时间约为低效能团队的一半。《Accelerate》第 6 章对此的解释是？",
+   "options": [
+    "他们用交付速度换来了效率，默默接受了更多残余的安全风险",
+    "他们在安全上投入得更少，所以发现和需要修复的问题本来就少",
+    "问题在引入后不久就被发现，省下的是重做已完成工作的返工",
+    "他们雇用了更多安全专家，因此发布前的人工审批流程更快"
+   ],
+   "answer": 2,
+   "explanation": "核心机制是「返工半径」：问题的成本由它被引入后多久才被发现决定。末端安全大门把发现堆在最贵的一格，左移把发现摊到沿途，省下的不是安全工作，而是返工。高效能组是在安全和速度两个维度同时更好，而不是拿一个换另一个。",
+   "question_en": "Research found high performers spend about half as much time fixing security issues as low performers. How does Chapter 6 of Accelerate explain this?",
+   "options_en": [
+    "They trade delivery speed for efficiency and quietly accept more residual risk",
+    "They invest less in security, so there are simply fewer issues found and fixed",
+    "Problems are caught soon after they're introduced, so what's saved is rework on finished work",
+    "They hire more security experts, so the manual pre-release approval goes faster"
+   ],
+   "explanation_en": "The mechanism is the 'rework radius': a problem's cost is set by how long after its introduction it is found. An end-of-line security gate piles findings into the most expensive slot; shifting left spreads them along the way. What's saved isn't security work but rework, and high performers are better on both speed and security, not trading one for the other."
+  },
+  {
+   "id": "e876df5bc0",
+   "question": "在开发远多于安全人员的组织里，《Accelerate》第 6 章认为安全团队最该把有限人力投在哪里？",
+   "options": [
+    "采购更多扫描器，把全部告警直接派给开发团队清理",
+    "给每个重要功能都安排发布前人工评审，确保没有遗漏",
+    "加强全员安全培训，并发布一份统一的安全编码规范",
+    "做预先批准、开箱即用的安全库和工具链，让做对的事最省事"
+   ],
+   "answer": 3,
+   "explanation": "人工评审的产能随安全人数线性增长，注定追不上开发规模；预批准的库是「做一次、被用一万次」的资产，把安全从线性产能切到杠杆产能。培训和规范提高的是「知道」，而瓶颈是做对的路比做错的更费劲；把告警甩给开发则是典型的落地失败。",
+   "question_en": "In an organisation where developers vastly outnumber security staff, where does Chapter 6 of Accelerate say the security team should invest its limited effort?",
+   "options_en": [
+    "More scanners, with every alert routed straight to development teams to clear",
+    "A manual pre-release review for every significant feature so nothing slips through",
+    "More security training for everyone plus a unified secure-coding standard",
+    "Pre-approved, ready-to-use security libraries and toolchains that make the right thing the easiest"
+   ],
+   "explanation_en": "Manual review capacity grows linearly with security headcount and can never keep up with development; a pre-approved library is built once and used thousands of times, turning linear capacity into leverage. Training raises knowledge, but the bottleneck is that the right path is harder than the wrong one; dumping alerts on developers is the classic failed rollout."
+  },
+  {
+   "id": "32f21c3da2",
+   "question": "一家公司把安全评审挪到设计阶段，同时保留安全团队对每个功能的一票否决权和排期特权。按《Accelerate》第 6 章，这算做到了吗？",
+   "options": [
+    "不算，这只是一道更早的门；判据是变更前置时间有没有因此变长",
+    "不算，真正的左移要求取消人工评审，完全依靠自动扫描",
+    "算，保留否决权正是保证安全评审真正有效的必要条件",
+    "算，只要安全评审发生在写任何代码之前，就已经是本章所说的左移"
+   ],
+   "answer": 0,
+   "explanation": "本章第一条实践的限定词是「评审方式不得拖慢交付」：前移的是参与，不是审批权。保留否决与排期特权，得到的只是更早的守门人。它也没有要求取消人工参与，设计期威胁建模恰恰需要有经验的安全工程师。",
+   "question_en": "A company moves security review to the design phase but keeps the security team's veto and scheduling privileges over every feature. By Chapter 6 of Accelerate, does that count?",
+   "options_en": [
+    "No, it's just an earlier gate; the test is whether lead time for changes got longer",
+    "No, real shift-left means abolishing human review and relying entirely on scanners",
+    "Yes, keeping the veto is what makes security review actually effective",
+    "Yes, as long as review happens before code is written, it is shifting left"
+   ],
+   "explanation_en": "The first practice comes with a qualifier: reviews must not slow delivery. What moves earlier is participation, not approval authority; keeping the veto just creates an earlier gatekeeper. Nor does the chapter abolish human involvement; design-time threat modelling needs experienced security engineers."
+  }
+ ]
+}

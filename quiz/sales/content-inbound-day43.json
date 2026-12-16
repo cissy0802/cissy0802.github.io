@@ -1,0 +1,69 @@
+{
+ "page": "/sales/content-inbound-day43.html",
+ "title": "销售 Day 43：内容与 inbound",
+ "page_en": "/sales/content-inbound-day43.en.html",
+ "title_en": "Sales Day 43: Content & Inbound",
+ "src_hash": "29e948769a72",
+ "questions": [
+  {
+   "id": "9ace0dfb72",
+   "question": "一位做小微企业代理记账的人想写一篇引来客户的文章。按文中方法，选题最好的依据是什么？",
+   "options": [
+    "关键词工具里「代理记账」这类搜索量最大的行业词",
+    "平台近期推荐流量最高的同类爆款文章选题",
+    "自己最擅长、同行还很少写到的进阶专业话题",
+    "最近真实对话里客户用原话问过三次以上的那个问题"
+   ],
+   "answer": 3,
+   "explanation": "重复讲了三遍的那段话已被真人验证有效，客户原话就是标题，打出这句话的人正在做购买决定。搜索量最大的行业词下面站着的是同行、学生和求职者；而觉得「太基础」的判断常是知识的诅咒在作怪。",
+   "question_en": "A bookkeeper for small businesses wants to write something that brings in clients. By the article's method, what is the best basis for choosing the topic?",
+   "options_en": [
+    "The highest-volume industry term in a keyword tool, such as 'bookkeeping services'",
+    "Whatever kind of post the platform has recently been pushing the most traffic to",
+    "An advanced topic you know best that few competitors have covered yet",
+    "The question clients have asked, in their own words, three or more times in recent real conversations"
+   ],
+   "explanation_en": "A paragraph you've explained three times has already been tested on real people, and the client's own phrasing is the headline, typed only by people mid-decision. The biggest industry term draws peers, students and job seekers; and dismissing a topic as 'too basic' is usually the curse of knowledge talking."
+  },
+  {
+   "id": "6ddb570d5d",
+   "question": "为什么文章主张教育式内容要把「怎么做」写全，连你收费做的那一步也公开？",
+   "options": [
+    "内容越完整，搜索引擎给的排名越高，带来的总流量也越大",
+    "读者照着做成功之后，大多数会回头为高级服务付费升级",
+    "读者自己推出「还是找人做」不会打折，完整步骤也证明你真在做",
+    "公开全部步骤能吓退想自己动手的人，最后只留下更愿意付费的客户"
+   ],
+   "answer": 2,
+   "explanation": "你说「该请人做」会被当成推销而打折；读者照着步骤在脑中跑一遍、看到「这里要 40 分钟」，得出的结论是他自己的。文中也明说照做成功的人本来就不会付钱，他们的价值是替你传播，而不是回头升级。",
+   "question_en": "Why does the article insist that educational content give away the full method, including the step you charge for?",
+   "options_en": [
+    "The more complete the content, the higher search engines rank it and the more traffic it brings",
+    "Most readers who succeed by following it will come back later to pay for a premium tier",
+    "A conclusion like 'I should hire someone' that readers reach themselves isn't discounted, and the full steps prove you actually do this",
+    "Publishing every step scares off the do-it-yourselfers and leaves only clients willing to pay"
+   ],
+   "explanation_en": "Telling readers to outsource gets discounted as a sales pitch; walking them through the steps until they hit 'this part takes 40 minutes' lets them reach the conclusion themselves. The article also says those who succeed on their own were never going to pay; their value is word of mouth, not upgrades."
+  },
+  {
+   "id": "4ee5d212aa",
+   "question": "一位潜在客户订阅了你的邮件三个月，从没回复过。按文中对「培育」的理解，合理的做法是？",
+   "options": [
+    "判定他没有需求，及时把他移出名单，把精力留给有回应的人",
+    "改发限时优惠和倒计时提醒，用紧迫感促使他尽快做出决定",
+    "保持低频、每次给一件他当下用得上的东西，让他进场时还记得你",
+    "逐步提高发送频率，用持续增加的曝光把他的购买意愿一点点「催熟」"
+   ],
+   "answer": 2,
+   "explanation": "任何时点只有一小部分人在做购买决定，不回复多半是还没到他的时点，而不是不需要。培育的目标是他进场那天你还在他想得起的两三个名字里；「没回就加频次」只会把明年的客户提前赶走。",
+   "question_en": "A prospect has been on your email list for three months and never replied. Given how the article understands nurturing, what is the sensible move?",
+   "options_en": [
+    "Conclude he has no need and remove him, saving your effort for people who respond",
+    "Switch to limited-time offers and countdowns so urgency pushes him to decide",
+    "Keep it low-frequency, each send carrying one thing he can use now, so you're on his shortlist when he's ready",
+    "Gradually raise the frequency so extra exposure slowly ripens his willingness to buy"
+   ],
+   "explanation_en": "Only a small slice of any market is buying at a given moment; silence usually means his trigger hasn't arrived, not that he has no need. Nurturing aims to keep you among the two or three names he recalls when he does show up; escalating frequency just evicts next year's customer early."
+  }
+ ]
+}

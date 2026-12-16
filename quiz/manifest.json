@@ -5280,6 +5280,141 @@
     "3c237213e6",
     "f1fae34979"
    ]
+  },
+  "/buddhism/tantra-day13.html": {
+   "t": "佛经精讲：密教入门 — Day 13",
+   "f": "buddhism/tantra-day13.json",
+   "q": [
+    "ff7a794d8e",
+    "c026de4709",
+    "7f8530c3be"
+   ]
+  },
+  "/sales/content-inbound-day43.html": {
+   "t": "销售 Day 43：内容与 inbound",
+   "f": "sales/content-inbound-day43.json",
+   "q": [
+    "9ace0dfb72",
+    "6ddb570d5d",
+    "4ee5d212aa"
+   ]
+  },
+  "/writing/writing-for-ear-day42.html": {
+   "t": "写作与表达：为耳朵写 — Day 42",
+   "f": "writing/writing-for-ear-day42.json",
+   "q": [
+    "c1ece2557e",
+    "a0c8192711",
+    "3b41d6bcbb"
+   ]
+  },
+  "/chapter-deepread/accelerate-ch06-integrating-infosec-book43.html": {
+   "t": "Accelerate 第 6 章 · 把安全融入交付 — 专业书籍精读 Book 43",
+   "f": "chapter-deepread/accelerate-ch06-integrating-infosec-book43.json",
+   "q": [
+    "19aa302a0f",
+    "e876df5bc0",
+    "32f21c3da2"
+   ]
+  },
+  "/chapter-deepread/contdelivery-ch06-build-and-deployment-scripting-book104.html": {
+   "t": "持续交付 第 6 章 · 构建与部署脚本化 — 专业书籍精读 Book 104",
+   "f": "chapter-deepread/contdelivery-ch06-build-and-deployment-scripting-book104.json",
+   "q": [
+    "acebf93247",
+    "86746c3bb1",
+    "be7faa5280"
+   ]
+  },
+  "/neuroscience/neural-manifolds-topic37.html": {
+   "t": "Topic 37 · 神经动力学与神经流形 — 神经科学",
+   "f": "neuroscience/neural-manifolds-topic37.json",
+   "q": [
+    "5357388df7",
+    "1e98dcd5ac",
+    "2e64ea976d"
+   ]
+  },
+  "/deep-reading/invisible-women-read940.html": {
+   "t": "《看不见的女性》— 好书精读 Read 940",
+   "f": "deep-reading/invisible-women-read940.json",
+   "q": [
+    "96ad4792fc",
+    "71450ae8b5",
+    "f9b80d9e62"
+   ]
+  },
+  "/sales/negotiation-basics-day22.html": {
+   "t": "销售 Day 22：谈判基础",
+   "f": "sales/negotiation-basics-day22.json",
+   "q": [
+    "006a44ea37",
+    "b495cea84a",
+    "63f85b903f"
+   ]
+  },
+  "/health-longevity/red-flags-first-aid-day63.html": {
+   "t": "健康长寿 Day 63 — 危险信号识别与家庭急救",
+   "f": "health-longevity/red-flags-first-aid-day63.json",
+   "q": [
+    "003de11ff0",
+    "5ecaa4e909",
+    "0e9fb8c836"
+   ]
+  },
+  "/art-aesthetics/directors-eye-day8.html": {
+   "t": "艺术与审美：导演的眼睛",
+   "f": "art-aesthetics/directors-eye-day8.json",
+   "q": [
+    "4da30aa15c",
+    "249555aec1",
+    "67c9be4fdb"
+   ]
+  },
+  "/philosophy/individual-society-day15.html": {
+   "t": "哲学经典详解：个体与社会 · Day 15 — Philosophy",
+   "f": "philosophy/individual-society-day15.json",
+   "q": [
+    "cb07806a49",
+    "f8d7e55a34",
+    "2da6fd786a"
+   ]
+  },
+  "/chapter-deepread/dataeng-ch02-data-engineering-lifecycle-book155.html": {
+   "t": "Fundamentals of Data Engineering 第 2 章 · 数据工程生命周期 — 专业书籍精读 Book 155",
+   "f": "chapter-deepread/dataeng-ch02-data-engineering-lifecycle-book155.json",
+   "q": [
+    "e181e5d64e",
+    "6008b13b3a",
+    "f1c266dcf3"
+   ]
+  },
+  "/biographies/audreytang-day27.html": {
+   "t": "人物传记 · Audrey Tang · Day 27",
+   "f": "biographies/audreytang-day27.json",
+   "q": [
+    "9d136ba64a",
+    "6e88ee753f",
+    "b54c14dd12"
+   ]
+  },
+  "/leadership/failure-shame-day25.html": {
+   "t": "领导力 Day 25：失败与羞耻",
+   "f": "leadership/failure-shame-day25.json",
+   "q": [
+    "1541e7d5b6",
+    "d957f73c2d",
+    "83b0f93dc2"
+   ]
+  },
+  "/psychology/ifs-day5.html": {
+   "t": "心理学 Day 5：IFS 内在家庭系统 — 你不是一个，你是一群",
+   "f": "psychology/ifs-day5.json",
+   "q": [
+    "09ede555b0",
+    "5e5e680b1b",
+    "057d262001"
+   ]
   }
  },
  "aliases": {

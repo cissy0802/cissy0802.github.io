@@ -1,0 +1,69 @@
+{
+ "page": "/chapter-deepread/dataeng-ch02-data-engineering-lifecycle-book155.html",
+ "title": "Fundamentals of Data Engineering 第 2 章 · 数据工程生命周期 — 专业书籍精读 Book 155",
+ "page_en": "/chapter-deepread/dataeng-ch02-data-engineering-lifecycle-book155.en.html",
+ "title_en": "Fundamentals of Data Engineering Ch 2 · The Data Engineering Lifecycle — Book Deep-Read 155",
+ "src_hash": "a42f8017f442",
+ "questions": [
+  {
+   "id": "e181e5d64e",
+   "question": "团队要为一张每天早上只看一次的经营日报搭数据管道。按《Fundamentals of Data Engineering》第 2 章的观点，该怎么选？",
+   "options": [
+    "用流处理：实时数据总比延迟数据更有价值，越新鲜决策越好",
+    "用流处理：将来需求变成实时也不用重构，长期看反而更省",
+    "用批处理：先问数据晚到一小时会损失什么，答不出具体损失就不上流",
+    "用微批：在新鲜度和成本之间取个折中，是最稳妥的默认"
+   ],
+   "answer": 2,
+   "explanation": "本章最反直觉的结论是批处理仍是默认，实时流要有能证明其成本、运维与乱序重复处理代价的业务理由。为一张每天看一次的日报建流管道，是书里点名的最常见过度设计。",
+   "question_en": "A team needs a pipeline for a business report that is read once each morning. Following Chapter 2 of Fundamentals of Data Engineering, what should they choose?",
+   "options_en": [
+    "Streaming: real-time data is always more valuable, and fresher data means better decisions",
+    "Streaming: it avoids a rebuild if needs turn real-time later, so it's cheaper long term",
+    "Batch: ask what an hour's delay would cost, and if you can't name a loss, don't build streaming",
+    "Micro-batch: a compromise between freshness and cost is the safest default"
+   ],
+   "explanation_en": "The chapter's most counterintuitive conclusion is that batch remains the default; streaming needs a business case that justifies its cost, operational load and out-of-order or duplicate handling. Building a streaming pipeline for a once-a-day report is the classic over-engineering the book calls out."
+  },
+  {
+   "id": "6008b13b3a",
+   "question": "按更新时间戳定时拉取「上次之后改过的行」，与读取数据库变更日志的 CDC 相比，最大的盲区是什么？",
+   "options": [
+    "只适用于无 schema 的文档库",
+    "延迟必然在一整天以上",
+    "看不到被物理删除的那些行",
+    "无法捕获新插入的那些行"
+   ],
+   "answer": 2,
+   "explanation": "增量查询只能找到还存在、且时间戳被更新过的行，物理删除的行直接消失，查询看不到；它还依赖可靠的时间戳列。读 binlog 这类变更日志的 CDC 能捕获删除，代价是需要日志权限和额外组件。",
+   "question_en": "Compared with log-based change data capture, what is the biggest blind spot of periodically pulling rows changed since the last run by their update timestamp?",
+   "options_en": [
+    "It only works with schemaless document stores",
+    "Its latency is always more than a full day",
+    "It cannot see rows that were physically deleted",
+    "It cannot capture newly inserted rows"
+   ],
+   "explanation_en": "An incremental query only finds rows that still exist with an updated timestamp; physically deleted rows simply vanish, and it also depends on a reliable timestamp column. Log-based CDC, reading something like the binlog, captures deletes, at the cost of log access and extra components."
+  },
+  {
+   "id": "f1c266dcf3",
+   "question": "数据管道里的编排器（如 Airflow）和 cron 的关键区别是什么？",
+   "options": [
+    "编排器能精确到秒级调度，cron 只能精确到分钟",
+    "编排器认依赖：上游没跑完或失败，下游就不会开跑",
+    "编排器专用于流处理，cron 专用于批处理任务",
+    "编排器能自动修复脏数据，cron 只负责定时触发"
+   ],
+   "answer": 1,
+   "explanation": "cron 只认时间，上游失败下游照跑，脏数据一路传下去；编排器按 DAG 管依赖、失败重试与告警，让失败停在原地。它并不会修复数据，数据质量要靠测试与可观测去发现。",
+   "question_en": "What is the key difference between a pipeline orchestrator such as Airflow and cron?",
+   "options_en": [
+    "An orchestrator can schedule to the second, while cron only goes down to the minute",
+    "An orchestrator tracks dependencies: if upstream hasn't finished or failed, downstream doesn't start",
+    "An orchestrator is for streaming, while cron is for batch jobs",
+    "An orchestrator automatically repairs bad data, while cron only triggers on a timer"
+   ],
+   "explanation_en": "Cron only knows time: if upstream fails, downstream runs anyway and bad data flows on. An orchestrator manages a DAG of dependencies with retries and alerts, so failures stop where they happen. It doesn't fix data; quality issues are caught by tests and observability."
+  }
+ ]
+}

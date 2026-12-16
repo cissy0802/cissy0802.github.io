@@ -1,0 +1,69 @@
+{
+ "page": "/deep-reading/invisible-women-read940.html",
+ "title": "《看不见的女性》— 好书精读 Read 940",
+ "page_en": "/deep-reading/invisible-women-read940.en.html",
+ "title_en": "Invisible Women — Deep Reading Read 940",
+ "src_hash": "87e1f105ea94",
+ "questions": [
+  {
+   "id": "96ad4792fc",
+   "question": "瑞典小城卡尔斯库加把扫雪顺序改成先扫人行道。在《看不见的女性》里，这个案例最能说明什么？",
+   "options": [
+    "地方官员对女性怀有偏见，必须让更多女性进入决策层才能改变",
+    "女性更常步行和推婴儿车，所以城市的公共政策总应当优先照顾女性的需求",
+    "没人存心歧视，只是从没把行人和驾车者拆开看，一拆开成本账都算反了",
+    "扫雪这种小事影响有限，书中真正严重的偏差在医疗和算法领域"
+   ],
+   "answer": 2,
+   "explanation": "这个案例被反复引用，是因为它完整演示了全书机制：缺口来自没有按人群拆分数据，而不是恶意；一旦拆开，发现行人跌伤的医疗与误工成本比调整扫雪顺序的花费还高。它论证的是「测量」，不是「优先照顾某一方」。",
+   "question_en": "The Swedish town of Karlskoga switched to clearing pavements before roads. In Invisible Women, what does this case best illustrate?",
+   "options_en": [
+    "Local officials were biased against women, so only more women in power could fix it",
+    "Women walk and push prams more, so public policy should always prioritise women's needs",
+    "Nobody meant to discriminate; no one had split pedestrians from drivers, and once they did, even the cost accounting flipped",
+    "Snow clearing is minor; the book's serious biases are really in medicine and algorithms"
+   ],
+   "explanation_en": "The case is cited because it shows the whole mechanism: the gap came from not disaggregating data, not from malice, and once split, pedestrian injury costs turned out to exceed the cost of changing the order. Its point is about measurement, not about favouring one group."
+  },
+  {
+   "id": "71450ae8b5",
+   "question": "按《看不见的女性》，「性别数据缺口」最阴险的地方在哪里？",
+   "options": [
+    "按性别拆分数据的成本太高，多数机构根本负担不起",
+    "它源于研究者的性别偏见，比明显的歧视更难找到责任人",
+    "女性的激素周期给数据带来大量噪声，让结论变得不可靠",
+    "缺失是无声的：「没有测量」和「没有问题」在报表上长得一模一样"
+   ],
+   "answer": 3,
+   "explanation": "一个偏见你能反驳，一个空白你连指都指不出来。决策者看到仪表盘没有红灯就判定一切正常，这是全书最核心的认识论教训。把雌性激素周期当成「噪声」恰恰是书里批评的做法。",
+   "question_en": "According to Invisible Women, what is most insidious about the gender data gap?",
+   "options_en": [
+    "Disaggregating data by sex is so costly that most institutions can't afford it",
+    "It stems from researchers' gender bias, which is harder to pin on anyone than open discrimination",
+    "Women's hormonal cycles add so much noise that conclusions become unreliable",
+    "The absence is silent: 'never measured' and 'no problem' look identical on a report"
+   ],
+   "explanation_en": "You can rebut a bias, but you can't point at a blank. Decision-makers see no red light on the dashboard and conclude all is well; that is the book's central epistemic lesson. Treating female hormonal cycles as 'noise' is precisely the practice the book criticises."
+  },
+  {
+   "id": "f9b80d9e62",
+   "question": "有人读完《看不见的女性》后总结：「男女之间的差异基本都是设计造成的。」这个理解对吗？",
+   "options": [
+    "基本对，书承认存在少量生理差异，但认为它们对设计无关紧要",
+    "读反了：书主张未被测量才未被设计，并论证生理差异真实存在、必须被测",
+    "不对，书认为差异主要来自女性自身的选择和偏好，而非设计",
+    "对，全书的核心论点就是：性别差异主要是由社会文化和产品设计建构出来的"
+   ],
+   "answer": 1,
+   "explanation": "书的主张是「未被测量 → 未被设计」，而非否认生理差异；药物剂量、心脏病症状那几章整章都在说差异真实存在却没被研究。把女性「不选」某样东西当作偏好，正是书中所说的闭环：代价被误读成「她们就是不适合」。",
+   "question_en": "After reading Invisible Women, someone sums it up: 'Differences between men and women are basically all created by design.' Is that right?",
+   "options_en": [
+    "Roughly, the book admits a few biological differences but treats them as irrelevant to design",
+    "It's backwards: the book argues what isn't measured isn't designed for, and its medical chapters insist biological differences are real and must be measured",
+    "No, the book attributes the differences mainly to women's own choices and preferences",
+    "Yes, the book's core claim is that sex differences are mostly constructed by society and product design"
+   ],
+   "explanation_en": "The book's claim is 'unmeasured, therefore undesigned for', not a denial of biology; the chapters on drug dosing and heart-attack symptoms argue differences are real but unstudied. Reading women's non-uptake as preference is exactly the feedback loop the book describes, where costs get misread as 'they just aren't suited to it'."
+  }
+ ]
+}

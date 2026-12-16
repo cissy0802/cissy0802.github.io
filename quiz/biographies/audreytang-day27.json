@@ -1,0 +1,69 @@
+{
+ "page": "/biographies/audreytang-day27.html",
+ "title": "人物传记 · Audrey Tang · Day 27",
+ "page_en": "/biographies/audreytang-day27.en.html",
+ "title_en": "Biography · Audrey Tang · Day 27",
+ "src_hash": "2f96b4ac9a14",
+ "questions": [
+  {
+   "id": "9d136ba64a",
+   "question": "文章认为唐凤的治理哲学最深的盲点是什么？",
+   "options": [
+    "透明做得过于彻底，让敏感决策过早曝光，反而严重削弱了政府的执行效率",
+    "对技术态度过于保守，没能及时拥抱生成式 AI 等新一代工具",
+    "过度依赖开源社群，忽视了政府内部专业文官体系应有的作用",
+    "把个人的开放当成系统的开放，而决定议程、定义谣言的权力并未被稀释"
+   ],
+   "answer": 3,
+   "explanation": "她能控制的透明只是自己的会议记录，但国家在「什么算谣言、什么议题能上桌」上仍握裁量权。这是技术乐观主义的经典陷阱：把更好的工具误当成更好的权力分配。",
+   "question_en": "What does the article see as the deepest blind spot in Audrey Tang's philosophy of governance?",
+   "options_en": [
+    "Making transparency so total that sensitive decisions leaked early and execution suffered",
+    "Being too cautious about technology and slow to embrace tools like generative AI",
+    "Relying too heavily on open-source communities and overlooking the professional civil service",
+    "Mistaking personal openness for systemic openness, while the power to set agendas and define 'rumours' stays undiluted"
+   ],
+   "explanation_en": "The transparency she controlled was her own meeting records, yet the state still held discretion over what counts as a rumour and which issues reach the table. It's the classic techno-optimist trap: mistaking better tools for a better distribution of power."
+  },
+  {
+   "id": "6e88ee753f",
+   "question": "2020 年的口罩地图被称为开放协作的一次国家级验证。按文中描述，它的分工是怎样的？",
+   "options": [
+    "民间先自发做出口罩地图，政府随后将其收归官方统一管理",
+    "政府开放药局实时库存 API，民间黑客据此做出上百个地图应用",
+    "唐凤带领自己的团队亲自开发了一款官方口罩地图，供全台民众统一使用",
+    "实名配给制度与地图应用都由数位发展部一手设计并负责运营"
+   ],
+   "answer": 1,
+   "explanation": "政府把药局口罩库存以开放 API 每 30 秒更新一次释出，上百个应用由民间自发长出来，像白蚁靠环境里的痕迹接力筑巢。文中也特意说明这不是她一个人的功劳，实名配给出自防疫指挥系统；数位部更是 2022 年才设立。",
+   "question_en": "The 2020 mask map is described as a national-scale proof of open collaboration. According to the article, how was the work divided?",
+   "options_en": [
+    "Civic hackers built the map first, and the government then took it over as an official service",
+    "The government opened a real-time API of pharmacy stock, and civic hackers built over a hundred map apps on it",
+    "Tang led a team that personally built one official mask map for everyone to use",
+    "The Ministry of Digital Affairs designed and ran both the rationing system and the map app"
+   ],
+   "explanation_en": "The government released pharmacy mask stock through an open API updated every 30 seconds, and over a hundred apps sprang up from civil society, like termites building by responding to traces in the environment. The article notes this wasn't her work alone: rationing came from the epidemic command centre, and the digital ministry wasn't created until 2022."
+  },
+  {
+   "id": "b54c14dd12",
+   "question": "唐凤约 14 岁退学自学，2016 年又先谈三个条件才入阁。文章认为这两次决策共同的可学之处是什么？",
+   "options": [
+    "敢于特立独行，不在乎外界评价，坚持走自己认定的路",
+    "遇到冲突就果断退出，把个人自由放在一切之上",
+    "先在体制外积累足够名气，再凭影响力进入体制内部",
+    "面对不适应的体制，不问「规则允许吗」，而问「能不能重写规则」"
+   ],
+   "answer": 3,
+   "explanation": "文章明说学习点不是「特立独行」：两次她都没有迁就体制，而是让体制接受新规则，把不适应变成重新定义边界的杠杆。入阁时她是带着会议全程公开、地点自由、不下也不受命令这些条件进去的，并非退出。",
+   "question_en": "Tang left school around age 14 to teach herself, and in 2016 set three conditions before joining the cabinet. What does the article say is the shared lesson of these two decisions?",
+   "options_en": [
+    "Dare to be a maverick, ignore outside opinion and stick to your own path",
+    "When conflict arises, walk away and put personal freedom above everything",
+    "Build enough fame outside the system first, then use that influence to get inside",
+    "Facing a system that doesn't fit, ask not 'do the rules allow it?' but 'can I rewrite the rules?'"
+   ],
+   "explanation_en": "The article says explicitly the lesson isn't being a maverick: both times she didn't bend to the system but got it to accept new rules, turning a misfit into leverage to redraw the boundaries. She entered government on her conditions of full public records, freedom of location and no giving or taking orders; she didn't walk away."
+  }
+ ]
+}

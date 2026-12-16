@@ -1,0 +1,69 @@
+{
+ "page": "/art-aesthetics/directors-eye-day8.html",
+ "title": "艺术与审美：导演的眼睛",
+ "page_en": "/art-aesthetics/directors-eye-day8.en.html",
+ "title_en": "Art & Aesthetics: The Director's Eye",
+ "src_hash": "071e85afaa4a",
+ "questions": [
+  {
+   "id": "4da30aa15c",
+   "question": "按希区柯克的「桌下炸弹」原理，悬念从哪里来？",
+   "options": [
+    "把危险藏到最后一刻，让观众完全猝不及防",
+    "让观众和角色一样被蒙在鼓里，一起猜真相",
+    "提前让观众看见危险，而片中人物对此毫不知情",
+    "用快速剪辑和刺耳音效制造突如其来的惊吓"
+   ],
+   "answer": 2,
+   "explanation": "观众不知道有炸弹，爆炸只换来几秒惊吓；先让观众看见炸弹、桌边的人却不知道，整段闲聊都让人坐立难安，这才是悬念。悬念的关键不是隐瞒，而是提前透露，再慢慢拧紧。",
+   "question_en": "According to Hitchcock's 'bomb under the table' principle, where does suspense come from?",
+   "options_en": [
+    "Hiding the danger until the last moment so the audience is caught off guard",
+    "Keeping the audience as much in the dark as the characters, guessing together",
+    "Letting the audience see the danger early while the characters know nothing of it",
+    "Fast cutting and jarring sound to deliver a sudden jolt"
+   ],
+   "explanation_en": "If the audience doesn't know about the bomb, the explosion buys a few seconds of surprise; show them the bomb while the people at the table are unaware, and the whole conversation becomes agonising. Suspense comes not from concealment but from early disclosure, then tightening the screw."
+  },
+  {
+   "id": "249555aec1",
+   "question": "小津把机位压到跪坐在榻榻米上的视线高度，镜头几乎不动。文中认为这让观众处在什么位置？",
+   "options": [
+    "像片中人物本人，借他的眼睛看这个世界",
+    "像一位居高临下、冷静审视一切的旁观者",
+    "像一位席地而坐、平视着房间的安静家人",
+    "像一位窥视者，隔着门窗偷看人物的生活"
+   ],
+   "answer": 2,
+   "explanation": "低而稳的「榻榻米视角」把观众从俯视的旁观者变成席地而坐的家人，稳、低、平等。借角色眼睛看是希区柯克主观镜头的手法，隔着门窗框住人物则是王家卫的签名。",
+   "question_en": "Ozu sets the camera at the eye level of someone kneeling on a tatami mat and barely moves it. According to the article, where does this place the viewer?",
+   "options_en": [
+    "Inside a character's head, seeing the world through their eyes",
+    "Like a detached observer looking down on everything from above",
+    "Like a quiet family member sitting on the floor, seeing the room at eye level",
+    "Like a voyeur peeking at the characters through doors and windows"
+   ],
+   "explanation_en": "The low, steady 'tatami shot' turns the viewer from an onlooker gazing down into a family member seated on the floor: grounded, low, on equal terms. Seeing through a character's eyes is Hitchcock's point-of-view technique, and framing people through doorways is Wong Kar-wai's signature."
+  },
+  {
+   "id": "67c9be4fdb",
+   "question": "文章如何区分导演的「作者风格」和「卖弄个人花样」？",
+   "options": [
+    "风格来自导演长期合作的固定班底，花样多半来自拍摄时的临时创意",
+    "风格是观众一眼就能认出的视觉标志，花样则往往不够鲜明、很难被观众辨认出来",
+    "风格是一以贯之、指向同一内在主题的选择，删掉它，导演想说的话就缺了一块",
+    "风格服务于把故事讲清楚，花样则让剧情变得晦涩、更难看懂"
+   ],
+   "answer": 2,
+   "explanation": "小津的静对应他对日常无常的体悟，黑泽明的动对应人在命运前的挣扎，形式和内容长在一起。花样是为炫而炫、和内容无关。至于把故事讲清楚，王家卫恰恰不靠情节，却是风格的典型。",
+   "question_en": "How does the article distinguish a director's authorial style from showing off personal tricks?",
+   "options_en": [
+    "Style comes from a long-standing crew; tricks mostly come from on-set improvisation",
+    "Style is a visual signature audiences can spot at once; tricks tend to be less distinctive and harder to recognise",
+    "Style is a consistent set of choices serving one inner theme; remove it and part of what the director is saying goes missing",
+    "Style serves telling the story clearly; tricks make the plot more obscure and harder to follow"
+   ],
+   "explanation_en": "Ozu's stillness reflects his sense of everyday impermanence and Kurosawa's motion reflects people struggling against fate: form and content grow together. Tricks are flourish for its own sake, unrelated to content. As for clear storytelling, Wong Kar-wai barely relies on plot yet is a textbook case of style."
+  }
+ ]
+}

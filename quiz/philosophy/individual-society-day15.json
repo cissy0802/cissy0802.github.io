@@ -1,0 +1,69 @@
+{
+ "page": "/philosophy/individual-society-day15.html",
+ "title": "哲学经典详解：个体与社会 · Day 15 — Philosophy",
+ "page_en": "/philosophy/individual-society-day15.en.html",
+ "title_en": "Philosophy: Individual & Society · Day 15",
+ "src_hash": "2357a1b01864",
+ "questions": [
+  {
+   "id": "cb07806a49",
+   "question": "霍布斯的「利维坦」与孔子的「礼」都被视为秩序之源。文中认为二者的根本区别在哪里？",
+   "options": [
+    "利维坦主张人人平等，礼则强调尊卑等级、任何人不可逾越",
+    "利维坦靠外在强制、动力是恐惧；礼以仁为魂内化于心，动力是认同",
+    "利维坦只适用于国家层面，礼只适用于家庭和宗族这类小群体",
+    "利维坦来自理性的契约，礼则来自天命，任何个人都不容许对它提出质疑"
+   ],
+   "answer": 1,
+   "explanation": "霍布斯的秩序靠令人敬畏的主权与惩罚压住互相征伐；孔子的礼以仁为灵魂，经由共情与习养成为第二天性，没有仁的礼只是空壳。文中认为现代治理两者都要：护栏防底线，文化提上限。",
+   "question_en": "Hobbes's Leviathan and Confucius's li (ritual propriety) are both sources of order. What does the article see as the fundamental difference?",
+   "options_en": [
+    "Leviathan holds everyone equal, while li insists on a rigid hierarchy no one may cross",
+    "Leviathan rests on external coercion driven by fear; li, animated by ren, is internalised and driven by identification",
+    "Leviathan applies only to the state, while li applies only to small groups like family and clan",
+    "Leviathan comes from a rational contract, while li comes from Heaven's mandate and cannot be questioned"
+   ],
+   "explanation_en": "Hobbes's order holds back mutual war through an awe-inspiring sovereign and punishment; Confucian li, animated by ren (benevolence), becomes second nature through empathy and cultivation, and without ren it is an empty shell. The article argues modern governance needs both: guardrails set the floor, culture raises the ceiling."
+  },
+  {
+   "id": "f8d7e55a34",
+   "question": "涂尔干的《自杀论》为什么被视为「社会事实」的有力证明？",
+   "options": [
+    "它发现不同社会的自杀率几乎完全相同，说明自杀是人类常数",
+    "它显示个人的自由意志足以抵抗任何社会压力，社会只是背景",
+    "连最私密的自杀，其稳定的群体比率也由社会整合度决定，而非纯个人意志",
+    "它证明自杀主要由遗传因素和个人心理疾病决定，与社会整合程度的关联并不大"
+   ],
+   "answer": 2,
+   "explanation": "涂尔干要反对把社会还原为个体心理。自杀看似最个人的行为，但群体比率稳定且随社会整合度（失范）变化，说明社会是自成一类的实在，涌现出个体层面没有的属性，就像分子随机而系统有稳定的温度。",
+   "question_en": "Why is Durkheim's Suicide seen as strong evidence for 'social facts'?",
+   "options_en": [
+    "It found suicide rates are nearly identical across societies, making suicide a human constant",
+    "It showed individual free will can withstand any social pressure, with society as mere background",
+    "Even for the most private act, stable group rates are set by social integration rather than individual will alone",
+    "It showed suicide is driven mainly by genetics and individual mental illness, with little social role"
+   ],
+   "explanation_en": "Durkheim opposed reducing society to individual psychology. Suicide looks like the most personal act, yet group rates are stable and vary with social integration (anomie), showing society is a reality sui generis with emergent properties, much as random molecules yield a stable temperature."
+  },
+  {
+   "id": "2da6fd786a",
+   "question": "有人质疑：大乘佛学讲「自他不二」、没有独立的我，那谁来承担道德责任？文中的回答是？",
+   "options": [
+    "确实如此，所以佛学把道德交给因果业报去自动处理，无需个人承担",
+    "责任只属于尚未开悟的人，觉悟者已经超越了善恶之分",
+    "道德责任由僧团的戒律集体承担，与修行者个人无关",
+    "无我消解的是自私的执取而非因果责任，反把责任扩展到众生福祉"
+   ],
+   "answer": 3,
+   "explanation": "正因自他边界并非铁壁，他人之苦才与我相关，慈悲与责任反而获得根基。自他相换不取消责任，而是把它从「我的得失」扩展到「众生的福祉」，文中称这与涂尔干殊途同归，都否认孤立自足的原子个体。",
+   "question_en": "A critic asks: if Mahayana Buddhism says self and other are not two and there is no independent self, who bears moral responsibility? What is the article's answer?",
+   "options_en": [
+    "Indeed no one does, so Buddhism leaves morality to karma to sort out automatically",
+    "Responsibility belongs only to the unenlightened; the awakened are beyond good and evil",
+    "Moral responsibility is borne collectively through monastic precepts, not by the individual",
+    "No-self dissolves selfish grasping, not causal responsibility, and in fact extends responsibility to all beings' welfare"
+   ],
+   "explanation_en": "Precisely because the self-other boundary isn't a wall, others' suffering concerns me, so compassion and responsibility gain a foundation. Exchanging self and other doesn't cancel responsibility; it widens it from my gains and losses to the welfare of all beings, which the article likens to Durkheim's rejection of the self-sufficient atomic individual."
+  }
+ ]
+}

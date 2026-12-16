@@ -1,0 +1,69 @@
+{
+ "page": "/buddhism/tantra-day13.html",
+ "title": "佛经精讲：密教入门 — Day 13",
+ "page_en": "/buddhism/tantra-day13.en.html",
+ "title_en": "Sutra Study: Introduction to Esoteric Buddhism — Day 13",
+ "src_hash": "f7424efba18c",
+ "questions": [
+  {
+   "id": "ff7a794d8e",
+   "question": "按宗喀巴的判教，一个人没有空性正见就修本尊观想（观自身为佛），结果会怎样？",
+   "options": [
+    "会被三昧耶戒自动纠正，转回显教次第重新修起",
+    "观想只是幻想，还可能把本想消解的我执换成一个更大的「佛我」",
+    "仍能借三密相应即身成佛，只是比有空性见的人慢一些",
+    "只要仪轨如法、真言持诵无误，见地上的欠缺其实并不影响最后的成就"
+   ],
+   "answer": 1,
+   "explanation": "宗喀巴的护栏是：没有空性见的本尊观只是幻想，没有菩提心的密法会成为我执的放大器。本尊瑜伽的前提是所观本尊与能观者皆无自性；以为仪轨正确就能弥补见地，正是文中反对的「重仪轨、走捷径」的误读。",
+   "question_en": "In Tsongkhapa's scheme, what happens if someone practises deity yoga (visualising oneself as a buddha) without the correct view of emptiness?",
+   "options_en": [
+    "The samaya vows automatically correct them and send them back to the sutra path",
+    "The visualisation is mere fantasy and can swap ordinary ego for an even bigger 'buddha-ego'",
+    "They can still attain buddhahood in this body through the three secrets, only more slowly",
+    "As long as the ritual and mantras are performed correctly, the missing view does not matter"
+   ],
+   "explanation_en": "Tsongkhapa's guardrail: deity yoga without the view of emptiness is mere fantasy, and tantra without bodhicitta amplifies self-grasping. Deity yoga presupposes that both the visualised deity and the visualiser lack inherent existence; thinking correct ritual can make up for a missing view is exactly the 'ritual shortcut' misreading the article rejects."
+  },
+  {
+   "id": "c026de4709",
+   "question": "常有人说密法方便高效，因此可以越过戒律。文中对这个说法的判断是？",
+   "options": [
+    "方向读反了：方便越强，失控代价越大，越需要严密的戒律护持",
+    "部分对：戒律只在事部要紧，修到无上瑜伽部即可逐步放下",
+    "说得对：戒律只是显教的要求，密法已用身口意三密相应取代了持戒",
+    "说得对：密戒主要为保守传承秘密而设，与修行效率并无关系"
+   ],
+   "answer": 0,
+   "explanation": "《苏悉地经》强调三昧耶戒是真言成就的前提，逻辑是方便愈强、反噬愈烈。宗喀巴的四部续次第也是同一用意：次第不可躐等，不是越往上越可以放下戒律。",
+   "question_en": "A common claim is that because tantric methods are so powerful and efficient, they can bypass ethical discipline. How does the article judge this?",
+   "options_en": [
+    "It gets things backwards: the stronger and faster the method, the costlier a loss of control, so the stricter the vows must be",
+    "Partly correct: vows matter for Action tantra but can be gradually relaxed by Highest Yoga tantra",
+    "It is correct: precepts belong to the sutra path, and tantra replaces them with the union of body, speech and mind",
+    "It is correct: tantric vows exist mainly to keep the lineage secret and have nothing to do with efficacy"
+   ],
+   "explanation_en": "The Susiddhikara Sutra makes samaya vows the precondition for accomplishment: the more powerful the method, the harder it backfires. Tsongkhapa's four classes of tantra carry the same point: the stages cannot be skipped, and higher classes do not license dropping discipline."
+  },
+  {
+   "id": "7f8530c3be",
+   "question": "「即身成佛」里的「即身」，按文中的解释主要指什么？",
+   "options": [
+    "修行者的肉身会获得神通，能够长久不坏、超越生死",
+    "把身体也纳入修行，身口意同时用功：通道更宽，标准不降",
+    "肉身本来就是佛，因此无需再发菩提心、修空性正见",
+    "不必再积累资粮，只凭一次灌顶就能在此生直接证得圆满佛果"
+   ],
+   "answer": 1,
+   "explanation": "显教用功主要在意，密教手结印、口诵真言、心观本尊，三密同时与本尊相应，「即身」指把身体纳入修行。文中特别强调这是通道更宽而非标准更低；密教也不否认资粮，只是以高效方便压缩时间，且建立在三主要道的地基上。",
+   "question_en": "In the phrase 'becoming a buddha in this very body', what does 'this very body' mainly mean according to the article?",
+   "options_en": [
+    "The practitioner's body gains supernatural powers and becomes indestructible",
+    "The body is brought into practice too, working through body, speech and mind at once: a wider channel, not a lower bar",
+    "The physical body already is the buddha, so bodhicitta and the view of emptiness are unnecessary",
+    "No accumulation of merit is needed; a single empowerment brings buddhahood in this life"
+   ],
+   "explanation_en": "Sutra practice works mainly through the mind; tantra adds mudra (body) and mantra (speech) to visualisation (mind), all three aligned with the deity. The article stresses this widens the channel without lowering the standard; tantra does not deny merit accumulation, it compresses the timeline on top of the three principal aspects of the path."
+  }
+ ]
+}

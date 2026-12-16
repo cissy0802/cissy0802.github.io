@@ -1,0 +1,69 @@
+{
+ "page": "/health-longevity/red-flags-first-aid-day63.html",
+ "title": "健康长寿 Day 63 — 危险信号识别与家庭急救",
+ "page_en": "/health-longevity/red-flags-first-aid-day63.en.html",
+ "title_en": "Health & Longevity Day 63 — Red Flags & Home First Aid",
+ "src_hash": "668400170d49",
+ "questions": [
+  {
+   "id": "003de11ff0",
+   "question": "家人突然一侧嘴角下垂、说话含糊，十分钟后完全恢复正常。按文中建议应该怎么做？",
+   "options": [
+    "先在家观察几个小时，如果再次发作再叫救护车也不迟",
+    "既然已经恢复，可以预约近期的神经内科门诊做一次复查",
+    "仍立即叫救护车急诊评估：这可能是 TIA，是大卒中最强的预警",
+    "让他嚼服一片阿司匹林后躺下休息，在家观察到第二天早上再去医院"
+   ],
+   "answer": 2,
+   "explanation": "卒中是看表的病，不是看严不严重的病；症状自行缓解的 TIA 恰恰是大卒中最强的预警，48 小时内是复发高峰。疑似卒中时还应勿自行服药，因为可能是出血性卒中或需急诊手术；嚼服阿司匹林是心梗胸痛的处理，不适用于这里。",
+   "question_en": "A family member suddenly has one side of the mouth droop and slurred speech, then is completely back to normal ten minutes later. What does the article advise?",
+   "options_en": [
+    "Watch them at home for a few hours and call an ambulance only if it happens again",
+    "Since they've recovered, book a neurology outpatient appointment in the coming days",
+    "Still call an ambulance for emergency assessment: it may be a TIA, the strongest warning of a major stroke",
+    "Have them chew an aspirin and lie down, then go to hospital the next day"
+   ],
+   "explanation_en": "Stroke is about the clock, not severity; a TIA that resolves on its own is the strongest warning of a major stroke, with recurrence peaking within 48 hours. With suspected stroke, give no medication, since it may be a haemorrhage or need emergency surgery; chewing aspirin is the protocol for heart-attack chest pain, not this."
+  },
+  {
+   "id": "5ecaa4e909",
+   "question": "有人吃了含花生的食物几分钟后，全身起荨麻疹、喉咙发紧、出现喘鸣。最关键的第一步处理是？",
+   "options": [
+    "先口服抗组胺药，观察十几分钟看症状是否缓解",
+    "让他平卧抬腿，等救护车到了再由医生用药",
+    "立即在大腿外侧肌注肾上腺素，同时叫救护车",
+    "先服用激素类药物，防止过敏反应继续加重"
+   ],
+   "answer": 2,
+   "explanation": "过敏性休克唯一的一线药是肾上腺素，它能在几分钟内收缩血管、扩张气道、稳定肥大细胞。抗组胺只缓解皮肤症状，激素用于预防数小时后的双相反应，两者都救不了急性气道水肿；先吃抗组胺「顶一下」延误肾上腺素，是过敏死亡的首因。",
+   "question_en": "Minutes after eating something with peanuts, a person develops hives all over, a tight throat and wheezing. What is the most important first step?",
+   "options_en": [
+    "Give an oral antihistamine first and watch for ten minutes to see if it eases",
+    "Lay them flat with legs raised and leave medication to the paramedics",
+    "Inject adrenaline into the outer thigh immediately and call an ambulance",
+    "Give a steroid first to stop the allergic reaction getting worse"
+   ],
+   "explanation_en": "Adrenaline (epinephrine) is the only first-line drug for anaphylaxis: within minutes it constricts vessels, opens airways and stabilises mast cells. Antihistamines only ease skin symptoms and steroids guard against a biphasic reaction hours later; neither stops acute airway swelling, and delaying adrenaline for an antihistamine is the leading cause of allergy deaths."
+  },
+  {
+   "id": "0e9fb8c836",
+   "question": "一名成年人在你面前倒地，拍肩无反应、没有正常呼吸。你没受过系统训练，也不愿做口对口。按文中建议该怎么办？",
+   "options": [
+    "等救护车到达，期间让他侧卧以防呕吐物误吸",
+    "先掐人中试着唤醒他，没有反应再开始胸外按压",
+    "不会人工呼吸就干脆别按压，以免操作不当、反而对他造成额外伤害",
+    "叫 120、找人取 AED，并立即开始不间断的只按压 CPR"
+   ],
+   "answer": 3,
+   "explanation": "成人骤停多源于心律失常，初期血中残余氧配合不间断的高质量按压已足够维持灌注，所以旁观者只按压同样有效，指南正是为降低出手门槛而简化。不做的存活率是零，掐人中也不是复苏。",
+   "question_en": "An adult collapses in front of you, doesn't respond to a shoulder tap and isn't breathing normally. You have no formal training and won't do mouth-to-mouth. What does the article advise?",
+   "options_en": [
+    "Wait for the ambulance, keeping them on their side so they don't inhale vomit",
+    "Press hard on the groove above the lip to try to rouse them, then start compressions",
+    "If you can't do rescue breaths, don't do compressions either, to avoid causing harm",
+    "Call emergency services, send someone for an AED and start continuous hands-only CPR"
+   ],
+   "explanation_en": "Most adult cardiac arrests are arrhythmic; early on, residual oxygen in the blood plus uninterrupted quality compressions is enough, so hands-only bystander CPR works, and guidelines simplified it to get more people to act. Doing nothing means zero survival, and pressing the upper lip is not resuscitation."
+  }
+ ]
+}

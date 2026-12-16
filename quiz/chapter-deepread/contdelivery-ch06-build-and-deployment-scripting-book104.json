@@ -1,0 +1,69 @@
+{
+ "page": "/chapter-deepread/contdelivery-ch06-build-and-deployment-scripting-book104.html",
+ "title": "持续交付 第 6 章 · 构建与部署脚本化 — 专业书籍精读 Book 104",
+ "page_en": "/chapter-deepread/contdelivery-ch06-build-and-deployment-scripting-book104.en.html",
+ "title_en": "Continuous Delivery Ch 6 · Build and Deployment Scripting — Books Deep-Read Book 104",
+ "src_hash": "61bd7cbb1a6d",
+ "questions": [
+  {
+   "id": "acebf93247",
+   "question": "《持续交付》第 6 章为什么坚持开发、测试、生产共用同一份部署脚本，环境差异只放在外部配置里？",
+   "options": [
+    "一份脚本的总行数更少，可以明显降低编写和后续维护所需要的人力成本",
+    "生产环境权限管控更严，只有统一的脚本才能通过安全审批",
+    "各个环境的硬件完全相同，本来就没有必要分别编写脚本",
+    "否则生产上跑的那段部署代码从没被测过，之前的演练测的是别的脚本"
+   ],
+   "answer": 3,
+   "explanation": "部署脚本本身就是被测对象。在预生产演练二十遍，若生产用的是另一份脚本，那二十遍一次也没测到真正要跑的代码；每个环境一份脚本就是在系统性地制造「只在发布日首次执行的代码」。省维护成本只是附带好处。",
+   "question_en": "Why does Chapter 6 of Continuous Delivery insist that dev, test and production all use the same deployment script, with differences only in external configuration?",
+   "options_en": [
+    "One script means fewer lines overall, noticeably cutting the effort to write and maintain it",
+    "Production has stricter access controls, and only a unified script can pass the security sign-off",
+    "All environments have identical hardware, so separate scripts were never needed",
+    "Otherwise the deployment code that runs in production has never been tested; rehearsals exercised a different script"
+   ],
+   "explanation_en": "The deployment script is itself the thing under test. Rehearse twenty times in staging with a different script than production and you have never tested the code that actually runs; one script per environment systematically creates 'code first executed on release day'. Lower maintenance is just a side benefit."
+  },
+  {
+   "id": "86746c3bb1",
+   "question": "部署脚本在第三步中途崩溃。相比把手工步骤录成命令序列的脚本，幂等收敛式脚本的关键好处是什么？",
+   "options": [
+    "直接重跑：它先读当前状态，只修改不一致的部分",
+    "它的执行速度更快，崩溃的时间窗口更短、出错更少",
+    "它在每一步前都做完整备份，崩溃后可以手工恢复现场",
+    "它会自动回滚到部署前的状态，然后从第一步重新开始"
+   ],
+   "answer": 0,
+   "explanation": "收敛式脚本描述「最后应当是什么样」，每次先读状态、只改不一致处，所以重跑永远安全，这是自动化敢于无人值守的前提。命令式脚本崩在中途会让机器停在中间状态，重跑可能因目录已存在而失败。幂等的要点不是回滚或备份。",
+   "question_en": "A deployment script crashes partway through step three. Compared with a script that just records manual steps, what is the key advantage of an idempotent, convergent script?",
+   "options_en": [
+    "Simply rerun it: it reads the current state and changes only what's out of line",
+    "It runs faster, so the window for a crash is shorter and errors are rarer",
+    "It takes a full backup before every step so the state can be restored by hand",
+    "It automatically rolls back to the pre-deployment state and restarts from step one"
+   ],
+   "explanation_en": "A convergent script describes the desired end state, reads the current state and fixes only the differences, so rerunning is always safe, which is what lets automation run unattended. An imperative script that dies midway leaves the machine half-done, and a rerun may fail because a directory already exists. Idempotence is not about rollback or backups."
+  },
+  {
+   "id": "be7faa5280",
+   "question": "按《持续交付》第 6 章，下列哪一层最不能指望「再跑一遍也安全」的幂等假设？",
+   "options": [
+    "各环境配置文件的下发",
+    "应用程序二进制的部署",
+    "操作系统与中间件的安装",
+    "数据库 schema 迁移与数据变更"
+   ],
+   "answer": 3,
+   "explanation": "数据是幂等的例外：加一列、改一个值天生不可重复执行，需要版本化迁移脚本加迁移记录表来解决。操作系统、应用和配置这几层都可以写成描述目标状态的收敛式脚本。",
+   "question_en": "According to Chapter 6 of Continuous Delivery, which layer can least rely on the idempotent 'safe to run again' assumption?",
+   "options_en": [
+    "Pushing configuration files to each environment",
+    "Deploying the application binaries",
+    "Operating system and middleware installation",
+    "Database schema migrations and data changes"
+   ],
+   "explanation_en": "Data is the exception to idempotence: adding a column or changing a value is inherently not repeatable, so it needs versioned migration scripts plus a migrations table. The OS, application and configuration layers can all be written as convergent scripts describing a target state."
+  }
+ ]
+}

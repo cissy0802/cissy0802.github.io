@@ -1,0 +1,69 @@
+{
+ "page": "/sales/negotiation-basics-day22.html",
+ "title": "销售 Day 22：谈判基础",
+ "page_en": "/sales/negotiation-basics-day22.en.html",
+ "title_en": "Sales Day 22: Negotiation Basics",
+ "src_hash": "9b89fe68e814",
+ "questions": [
+  {
+   "id": "006a44ea37",
+   "question": "采购说「预算就 10 万，一分不能多」，你的报价是 13 万。按文中思路，第一步最该做什么？",
+   "options": [
+    "用中性语气问这个数是怎么定的，分清是真没钱还是流程门槛",
+    "坚持原价一步不让，以免对方觉得只要推一下你就会降价",
+    "强调产品的价值和回报，说明 13 万其实是物有所值的价格",
+    "报一个 11.5 万的折中价，表明你有诚意并愿意往中间让步"
+   ],
+   "answer": 0,
+   "explanation": "「10 万」是立场，即对方挑中的一个解；让他挑中它的约束才是利益。问出「超过 10 万要走集团评审」后，问题就从降价变成如何不触发审批线，可以拆单、分期或走框架合同。在立场轴上来回拉，无论折中还是死守都是在猜。",
+   "question_en": "A buyer says, 'The budget is 100k, not a cent more.' You quoted 130k. Following the article, what should you do first?",
+   "options_en": [
+    "Ask, in a neutral tone, how that number was set, to tell real lack of money from a process threshold",
+    "Hold firm at your price so they don't learn that one push makes you drop",
+    "Stress the product's value and return to show that 130k is actually worth it",
+    "Offer 115k as a compromise to show good faith and willingness to meet in the middle"
+   ],
+   "explanation_en": "'100k' is a position, one solution they picked; the constraint behind it is the interest. Learn that anything over 100k needs group review, and the problem shifts from discounting to avoiding that threshold: split the order, phase it, or use a framework contract. Haggling along the position axis, whether by compromise or stonewalling, is guesswork."
+  },
+  {
+   "id": "b495cea84a",
+   "question": "按文中观点，谈判前 48 小时最能提高谈判力的动作是什么？",
+   "options": [
+    "再找一条真实的退路，比如多拿一个报价、多推进一个 offer",
+    "准备一个对方无法核实的竞争报价，关键时刻拿出来施压",
+    "把开价和底线都定得尽量高，为后面的让步留足空间",
+    "反复演练话术，提前准备好应对对方每一种压价说法的标准回应和退让节奏"
+   ],
+   "answer": 0,
+   "explanation": "谈判力来自 BATNA，即谈崩后你最好的退路，它决定保留价，所以最有效的动作发生在桌子之外。编造的退路可被追问拆穿，还撑不住你自己；话术变不出筹码。",
+   "question_en": "According to the article, what single action in the 48 hours before a negotiation most increases your leverage?",
+   "options_en": [
+    "Find one more real alternative, such as another quote or another offer in progress",
+    "Prepare a competing quote the other side can't verify and spring it at the key moment",
+    "Set both your opening and your walk-away as high as possible to leave room to concede",
+    "Rehearse your lines so you have a response ready for every kind of price pushback"
+   ],
+   "explanation_en": "Leverage comes from your BATNA, the best thing you can do if the deal dies, which sets your reservation price, so the most effective work happens away from the table. An invented alternative can be probed and exposed, and won't hold you up when called; scripts can't create leverage."
+  },
+  {
+   "id": "63f85b903f",
+   "question": "文中建议同时摆出两三个方案（MESO），它的前提和作用是什么？",
+   "options": [
+    "几个方案对你必须真的价值相当；对方选哪个，就暴露了他的优先级",
+    "主要用来试探对方底价，再按他选的最低那个继续往下砍",
+    "让其中一个方案明显更划算，引导对方选中你最想要的那个",
+    "方案一多对方就难以比较，更容易直接接受你报出的首选"
+   ],
+   "answer": 0,
+   "explanation": "MESO 的作用是让对方用选择告诉你权重，比如他选了贵但 12 月交付的方案，你就知道真正的约束是时间而不是钱。文中给它划了硬线：几个方案对你必须真的价值相当，故意做丑陪衬是在布置选择，属于诱导。",
+   "question_en": "The article recommends putting two or three packages on the table at once (MESO). What is its precondition and purpose?",
+   "options_en": [
+    "The packages must be genuinely equal in value to you; whichever they pick reveals their priorities",
+    "It's mainly a way to probe their floor, then keep cutting from the cheapest one they pick",
+    "Make one package clearly better value to steer them to the one you want most",
+    "With more options they can't compare easily, so they're likelier to take your first choice"
+   ],
+   "explanation_en": "MESO lets the other side reveal their weights by choosing: if they pick the pricier December-delivery package, the real constraint is timing, not money. The article draws a hard line: the packages must truly be of equal value to you; a deliberately ugly decoy is staging the choice, which is manipulation."
+  }
+ ]
+}

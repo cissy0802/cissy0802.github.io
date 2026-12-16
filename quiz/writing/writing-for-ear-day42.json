@@ -1,0 +1,69 @@
+{
+ "page": "/writing/writing-for-ear-day42.html",
+ "title": "写作与表达：为耳朵写 — Day 42",
+ "page_en": "/writing/writing-for-ear-day42.en.html",
+ "title_en": "Writing & Expression: Writing for the Ear — Day 42",
+ "src_hash": "75eaa77d53c4",
+ "questions": [
+  {
+   "id": "c1ece2557e",
+   "question": "文章为什么把「出声读一遍」称作最诚实的编辑器？",
+   "options": [
+    "听到自己的声音会激发情绪，帮你判断内容是否动人",
+    "出声读能放慢速度，更容易发现错别字和标点上的错误",
+    "朗读时人会自然换成口语，顺手就把书面腔改掉了",
+    "眼睛会跳读、脑补、原谅，耳朵只如实报告哪里读着别扭"
+   ],
+   "answer": 3,
+   "explanation": "默读时脑中本就有声音在发音，所以拗口的句子看着也累。出声朗读的价值在于耳朵不会像眼睛那样自动跳过、补全和原谅，舌头打结的地方就是该改的地方，重点不在查错别字。",
+   "question_en": "Why does the article call reading your draft aloud the most honest editor?",
+   "options_en": [
+    "Hearing your own voice triggers emotion, helping you judge whether the piece moves people",
+    "Reading aloud slows you down, making typos and punctuation errors easier to spot",
+    "When reading aloud you naturally switch to speech, fixing stiff phrasing as you go",
+    "The eye skims, fills in and forgives; the ear just reports where a sentence is awkward"
+   ],
+   "explanation_en": "Silent reading already involves an inner voice, so awkward sentences tire the reader even on the page. Reading aloud works because the ear won't skip, fill in or forgive the way the eye does; wherever your tongue trips is what needs fixing. It's not mainly about catching typos."
+  },
+  {
+   "id": "a0c8192711",
+   "question": "同样是重复关键句，为什么在演讲里是优点、在书面文字里却是缺点？",
+   "options": [
+    "演讲有固定的时长，重复能把时间撑满，而书面文字则要尽量节省篇幅",
+    "书面语讲究文采和精炼，口语则不在乎修辞是否精炼",
+    "读者能回看，重复只是冗余；听众无法回看，重复是在帮他记住",
+    "听众普遍比读者更不专心，所以需要被同一句话反复提醒"
+   ],
+   "answer": 2,
+   "explanation": "区别在媒介：书面读者有「外存」，忘了能翻回去；声音说出口即流走，听众只有「内存」。所以演讲里的重复就像只播一次的广播预先塞进的纠错冗余，不是为了凑时长或因为听众不专心。",
+   "question_en": "Why is repeating a key sentence a strength in a speech but a weakness in written prose?",
+   "options_en": [
+    "Speeches have a set length, so repetition fills the time, while writing should save space",
+    "Writing prizes elegance and concision, whereas speech doesn't care about tight phrasing",
+    "Readers can look back, so repetition is redundant; listeners can't, so repetition helps them retain it",
+    "Listeners are generally less attentive than readers, so they need the same line repeated"
+   ],
+   "explanation_en": "The difference is the medium: readers have external storage and can flip back, while sound vanishes as it is spoken, so listeners rely on memory alone. Repetition in a speech is like error-correcting redundancy in a one-shot broadcast, not padding or a comment on listeners' attention."
+  },
+  {
+   "id": "3b41d6bcbb",
+   "question": "一段要做成播客口播的稿子写着「如下表所示，P99 由 847ms 降至 112ms」。按文章原则，最该怎么改？",
+   "options": [
+    "把表格内容逐行完整念出来，保证听众拿到和读者一模一样的信息",
+    "删掉对表格的指代，把数字换成耳朵接得住的话，比如「快了七倍多」",
+    "保留精确数字，但放慢语速，并把每个数字都念两遍以免听漏",
+    "把关键数字加粗，并在节目简介里附上原表方便听众查看"
+   ],
+   "answer": 1,
+   "explanation": "音频只有时间一根线，「如下表」「加粗」到了耳朵里全部失效，精确到个位的长数字念出来也是噪音。应当去掉视觉指代，把数据翻成听众接得住的说法；逐行念表或加粗都还是在依赖眼睛。",
+   "question_en": "A podcast script reads: 'As the table below shows, P99 fell from 847ms to 112ms.' By the article's principles, what is the best fix?",
+   "options_en": [
+    "Read the table out row by row so listeners get exactly the same information as readers",
+    "Drop the reference to the table and turn the numbers into something the ear can catch, like 'over seven times faster'",
+    "Keep the exact figures but slow down and read each number twice so no one misses it",
+    "Put the key numbers in bold and link the original table in the episode notes"
+   ],
+   "explanation_en": "Audio has only the thread of time; 'see the table' and bold type vanish in the ear, and long exact numbers become noise when spoken. Remove visual references and translate the data into something listeners can hold; reading the table aloud or bolding figures still relies on the eye."
+  }
+ ]
+}
