@@ -1,0 +1,69 @@
+{
+ "page": "/leadership/organizational-learning-day65.html",
+ "title": "领导力 Day 65：组织学习与知识",
+ "page_en": "/leadership/organizational-learning-day65.en.html",
+ "title_en": "Leadership Day 65: Organizational Learning & Knowledge",
+ "src_hash": "2df7142d93c5",
+ "questions": [
+  {
+   "id": "766a64d70e",
+   "question": "团队每季度 retro 都抱怨「上线评审太慢」，于是每次都精简表单、加 approver，三个季度后还是慢。按双环学习，下一步最该做的是：",
+   "options": [
+    "把「每次上线都需要这么重的评审」这条前提摆上桌，问它该不该存在，比如按风险分层放行",
+    "给评审设定明确的时限 SLA，超时自动通过",
+    "引入更好的评审工具和自动化，把流程本身的速度再提上去",
+    "在每次 retro 上更详细地记录每次延误的具体原因和环节，积累足够数据后再有针对性地优化表单"
+   ],
+   "answer": 0,
+   "explanation": "单环学习是在既定前提里调整做法，双环学习是回头质疑做法背后的规范和目标。换工具、设时限、多记数据，都还是在让一个可能本不该这么重的流程跑得快一点；双环要问的是这个流程该不该存在。",
+   "question_en": "Every quarter's retro complains that 'release review is too slow', so each time the team trims the form and adds an approver; three quarters later it's still slow. Under double-loop learning, what should come next?",
+   "options_en": [
+    "Put the premise 'every release needs this heavy a review' itself on the table and ask whether it should exist, e.g. tiered approval by risk",
+    "Set a clear SLA for reviews and auto-approve when it's exceeded",
+    "Bring in better review tooling and automation to speed up the process itself",
+    "Log the specific cause and stage of each delay in more detail at every retro, and optimize the form in a targeted way once there's enough data"
+   ],
+   "explanation_en": "Single-loop learning adjusts actions within existing assumptions; double-loop learning questions the norms and goals behind those actions. Better tools, deadlines and more data all still make a possibly over-heavy process run a bit faster; double-loop asks whether the process should exist at all."
+  },
+  {
+   "id": "a7170121b2",
+   "question": "一次事故的根因，上季度另一次复盘早就写进过一模一样的 action item，只是没人做。按「关闭学习闭环」的思路，最该改的是什么？",
+   "options": [
+    "每条 action item 配齐具名 owner、截止日和可验证的完成标准，并定期复查",
+    "把复盘写得更详细、更深入，让每个人都真正理解根因",
+    "把这条 action item 在新复盘文档里标成最高优先级并加粗置顶，提醒所有人这次务必重视",
+    "多列几条覆盖面更广的 action item，确保不再有遗漏"
+   ],
+   "answer": 0,
+   "explanation": "写满 action item 却没人跟进是「学习剧场」：记录带来虚假的了结感，文档不改行为，跟进才改。缺 owner、期限和完成标准的条目大概率不会发生；条目越多越做不完，宁可锁定一两条真做到。",
+   "question_en": "The root cause of an incident turns out to be an identical action item that a postmortem wrote down last quarter, which nobody did. Following the idea of 'closing the learning loop', what most needs to change?",
+   "options_en": [
+    "Give every action item a named owner, a due date and a verifiable definition of done, and review them regularly",
+    "Write the postmortem in more depth and detail so everyone truly understands the root cause",
+    "Mark this action item top priority in the new postmortem doc, bolded and pinned to the top, so everyone takes it seriously this time",
+    "List more action items with broader coverage so nothing slips through again"
+   ],
+   "explanation_en": "Filling a page with action items nobody follows up is 'learning theater': writing it down gives a false sense of closure. Documents don't change behavior; follow-up does. Items without an owner, deadline and done criteria usually never happen, and longer lists get done less; better to lock in one or two that truly close."
+  },
+  {
+   "id": "838e7c57ec",
+   "question": "有人担心无责复盘会变成「谁犯错都没关系，反正是系统的问题」。按公正文化（Just Culture）的区分，哪种情况仍然需要问责？",
+   "options": [
+    "当事人是资深工程师，按经验本应能预见到这次失误",
+    "造成了特别严重的损失，即便当事人是按当时流程操作的",
+    "明知有风险仍执意蛮干，而一个尽责的人在当时条件下不会这么做",
+    "同一个人短期内第二次犯了类似的操作失误"
+   ],
+   "answer": 2,
+   "explanation": "无责不等于不问责，分野在意图：一个尽责的人在当时信息和工具下会不会也这么做？会，就是系统问题，拿来改系统；明知故犯才需问责。按后果严重程度、资历或次数来追责，又回到了找人背锅的老路。",
+   "question_en": "Some worry that blameless postmortems slide into 'mistakes don't matter, it's always the system'. Under the Just Culture distinction, which case still calls for accountability?",
+   "options_en": [
+    "The person is a senior engineer whose experience should have let them foresee the mistake",
+    "The damage was especially severe, even though the person followed the process as it stood",
+    "Someone knowingly pressed ahead despite the risk, in a way a conscientious person under the same conditions would not",
+    "The same person made a similar operational mistake for the second time in a short period"
+   ],
+   "explanation_en": "Blameless doesn't mean no accountability; the line is intent: would a conscientious person with the same information and tools have done the same? If yes, it's a system problem to fix; only knowing recklessness calls for accountability. Assigning blame by severity, seniority or repeat count drifts back toward finding a scapegoat."
+  }
+ ]
+}

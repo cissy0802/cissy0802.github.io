@@ -1,0 +1,69 @@
+{
+ "page": "/system-design/data-processing-day20.html",
+ "title": "Day 20 · 计算作业系统 (Batch vs Stream) — System Design",
+ "page_en": "/system-design/data-processing-day20.en.html",
+ "title_en": "Day 20 · Data Processing (Batch vs Stream) — System Design",
+ "src_hash": "4aeec2326eb5",
+ "questions": [
+  {
+   "id": "12dc5bc2bb",
+   "question": "一个按 Kappa 架构搭建的实时指标平台，发现聚合逻辑一个月前就有 bug，需要重算过去 30 天的结果，但 Kafka 只保留 3 天。最准确的判断是：",
+   "options": [
+    "Kappa 的纠错靠修好代码后从日志重放，日志已被删就无法重算，可行性本就绑定在保留期上",
+    "应在结果表里逐条定位错误数据就地改写，这正是 Kappa 相比 Lambda 的灵活之处",
+    "只要 Flink 作业开启了 exactly-once，就能从最近的 checkpoint 推回 30 天前的状态重新计算",
+    "把 watermark 调保守一些，让迟到数据重新进入窗口，就能补齐过去 30 天的结果"
+   ],
+   "answer": 0,
+   "explanation": "Kappa 砍掉批层，纠错=修好代码、从 offset 0 重放到新结果表再切换，所以重算窗口受日志保留期限制。checkpoint 只保存最近一致状态，不保存历史原始事件，exactly-once 救不回已被删除的日志。",
+   "question_en": "A real-time metrics platform built on the Kappa architecture discovers that its aggregation logic has been buggy for a month and needs to recompute the last 30 days, but Kafka retains only 3 days. What is the most accurate assessment?",
+   "options_en": [
+    "Kappa fixes errors by replaying the log through corrected code, so once the log is gone there is nothing to recompute from; feasibility is tied to retention",
+    "Locate the bad rows in the result table and correct them in place, which is exactly Kappa's advantage over Lambda",
+    "As long as the Flink job has exactly-once enabled, it can roll back from the latest checkpoint to the state of 30 days ago and recompute",
+    "Make the watermark more conservative so late data re-enters the windows, which fills in the past 30 days"
+   ],
+   "explanation_en": "Kappa drops the batch layer: correcting means fixing the code, replaying from offset 0 into a new result table, then switching over, so the recompute window is bounded by log retention. A checkpoint stores only the latest consistent state, not historical raw events, so exactly-once cannot recover a deleted log."
+  },
+  {
+   "id": "59cf745c47",
+   "question": "一个 Flink 作业开启了 checkpoint，但输出端是普通的追加写（非事务、非幂等）。作业崩溃后从上个 checkpoint 恢复，下游会怎样？",
+   "options": [
+    "上个 checkpoint 之后已写出的数据会被再写一遍，下游出现重复",
+    "丢失上个 checkpoint 之后的那段数据，但不会出现重复",
+    "只要 Kafka 开启了幂等 producer，下游追加写自然不会重复",
+    "状态和 source offset 会一起回滚，因此下游结果依然是恰好一次"
+   ],
+   "answer": 0,
+   "explanation": "端到端 exactly-once 是「内部一致快照 + 输出端原子提交」两件事，缺一不可。只做 checkpoint，内部状态是一致的，但重放时已对外写出的那段会被重复写入；恢复回滚的是内部状态和 offset，管不到已经写出去的外部数据。",
+   "question_en": "A Flink job has checkpointing enabled, but its sink is a plain append (neither transactional nor idempotent). After a crash it recovers from the last checkpoint. What happens downstream?",
+   "options_en": [
+    "Records already written after the last checkpoint get written again, producing duplicates",
+    "Data after the last checkpoint is lost, but nothing is duplicated",
+    "As long as Kafka's idempotent producer is on, the appending sink won't duplicate anything",
+    "State and source offsets roll back together, so downstream results stay exactly-once"
+   ],
+   "explanation_en": "End-to-end exactly-once requires both a consistent internal snapshot and an atomic commit at the output; neither alone suffices. With checkpoints only, internal state is consistent, but on replay the output already emitted is written again. Recovery rolls back internal state and offsets, not data already sent to the outside world."
+  },
+  {
+   "id": "416caa8729",
+   "question": "一个流作业用 processing-time 开 1 分钟窗口统计播放量。平时数据还算准，但某天从头回放一周的历史日志重算时，结果会怎样？",
+   "options": [
+    "processing-time 窗口不受回放影响，只是计算速度会变慢",
+    "一周的历史事件都在「现在」涌入，被塞进少数几个当前分钟的窗口，结果全错",
+    "只有少量乱序的迟到数据会算错，用 allowed lateness 就能补回",
+    "回放会按事件的原始顺序重新到达，因此和第一次计算的结果完全一致"
+   ],
+   "answer": 1,
+   "explanation": "processing-time 是系统处理事件的时刻，回放时所有历史数据都在此刻被处理，会挤进同一段窗口。窗口统计必须按事件自带的 event-time 开窗；allowed lateness 是 event-time 窗口的补救手段，救不了用错时间口径。",
+   "question_en": "A streaming job counts plays in 1-minute processing-time windows. Day to day the numbers look roughly right, but one day the team replays a week of historical logs from the beginning to recompute. What happens?",
+   "options_en": [
+    "Processing-time windows are unaffected by replay; computation just runs slower",
+    "A week of historical events all arrive 'now' and get crammed into a few current-minute windows, so the results are completely wrong",
+    "Only a small amount of out-of-order late data is miscounted, which allowed lateness can recover",
+    "The replay re-delivers events in their original order, so results match the first computation exactly"
+   ],
+   "explanation_en": "Processing time is when the system handles an event, so during a replay all historical data is processed at the current moment and piles into the same windows. Windowed metrics must use the event-time carried in each event; allowed lateness is a remedy for event-time windows and cannot fix using the wrong notion of time."
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "page": "/super-individual/retrieval-quality-day43.html",
+ "title": "Day 43 · 检索质量工程 — Super Individual",
+ "page_en": "/super-individual/retrieval-quality-day43.en.html",
+ "title_en": "Day 43 · Retrieval Quality Engineering — Super Individual",
+ "src_hash": "9eb191582ff6",
+ "questions": [
+  {
+   "id": "86de7a872d",
+   "question": "给 RAG 系统画召回曲线，得到 recall@5=0.71、recall@100=0.96、recall@200=0.97。下一步最该做的是：",
+   "options": [
+    "调 prompt：检索已经够好，答错多半是生成端的问题",
+    "上 reranker：正确文档已在前 100 名里，只是没排进前 5，瓶颈在排序",
+    "换更好的 embedding 模型：前 5 名命中率低，说明检索器本身不行",
+    "把第一阶段 top_k 从 100 降到 5，减少噪声进入下游"
+   ],
+   "answer": 1,
+   "explanation": "recall@100 已到 0.96，说明召回器够好，正确文档在候选里，只是没排进 top-5，这正是 reranker 的收益空间。只有 recall@200 也上不去时，才该换 embedding 或上混合检索。把第一阶段 k 调小会直接把正确文档挡在门外，方向正好相反。",
+   "question_en": "Plotting the recall curve for a RAG system gives recall@5 = 0.71, recall@100 = 0.96, recall@200 = 0.97. What's the best next step?",
+   "options_en": [
+    "Tune the prompt: retrieval is good enough, so wrong answers are mostly a generation problem",
+    "Add a reranker: the right documents are already in the top 100, just not ranked into the top 5, so the bottleneck is ranking",
+    "Switch to a better embedding model: the low top-5 hit rate shows the retriever itself is weak",
+    "Cut first-stage top_k from 100 to 5 to keep noise out of downstream stages"
+   ],
+   "explanation_en": "recall@100 at 0.96 means the retriever is fine: the correct document is among the candidates but not in the top 5, which is exactly where a reranker pays off. Only if recall@200 is also low should you change embeddings or add hybrid search. Shrinking first-stage k would lock the right documents out, the opposite of what's needed."
+  },
+  {
+   "id": "fed2310137",
+   "question": "一个 RAG 系统经常答错，团队打算花两周优化 prompt。按「分层归因」的思路，应该先做什么？",
+   "options": [
+    "用 golden set 把答错的样本分成检索失败和生成失败两类，看主战场在哪",
+    "先换一个更强的大模型，排除生成能力不足的可能",
+    "增加塞进 context 的文档数量，确保信息足够",
+    "让同一个 LLM 给自己的答案打分，找出最常答错的问题类型"
+   ],
+   "answer": 0,
+   "explanation": "检索失败（正确文档没进 top-k）要修 chunk、embedding、混合检索或 reranker；生成失败（文档在 context 里却答错）才该修 prompt 或模型。不拆开就可能在错的那一半上浪费所有时间，多数团队跑出来发现大半是检索失败。让同一个 LLM 给自己打分会有事后合理化偏差。",
+   "question_en": "A RAG system often answers wrongly, and the team plans to spend two weeks optimizing the prompt. Following 'layered attribution', what should they do first?",
+   "options_en": [
+    "Use a golden set to split wrong answers into retrieval failures and generation failures and see where the real problem is",
+    "Switch to a stronger LLM first to rule out weak generation",
+    "Stuff more documents into the context to make sure there's enough information",
+    "Have the same LLM grade its own answers to find the most commonly missed question types"
+   ],
+   "explanation_en": "Retrieval failures (the right document never reached top-k) call for fixing chunking, embeddings, hybrid search or reranking; generation failures (the document was in context but the answer was still wrong) call for prompt or model fixes. Without splitting them you may pour all your time into the wrong half; most teams find the majority are retrieval failures. Having the same LLM grade itself suffers from backward rationalization."
+  }
+ ]
+}

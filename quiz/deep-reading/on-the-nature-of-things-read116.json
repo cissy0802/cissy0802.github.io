@@ -1,0 +1,69 @@
+{
+ "page": "/deep-reading/on-the-nature-of-things-read116.html",
+ "title": "《物性论》",
+ "page_en": "/deep-reading/on-the-nature-of-things-read116.en.html",
+ "title_en": "On the Nature of Things",
+ "src_hash": "6a3e1fd80a76",
+ "questions": [
+  {
+   "id": "65171ca653",
+   "question": "卢克莱修论证「死亡与我们无关」：死亡在时我不在，我在时死亡不在。按文中介绍，哪种反驳是这个论证挡不住的？",
+   "options": [
+    "人对出生前错过的无穷岁月其实同样会感到遗憾和惋惜，所以对称论证本身就不成立",
+    "死亡之所以是坏事，是因为它剥夺了你本可拥有的美好，不必被你体验到",
+    "死亡的过程往往伴随剧痛，所以死亡本身就是痛苦的",
+    "灵魂可能独立于身体存在，死后仍会感受到痛苦"
+   ],
+   "answer": 1,
+   "explanation": "内格尔的剥夺论指出：坏事不一定要被体验，像被瞒着背叛的人没感到痛苦也仍是受损。卢克莱修的论证只说明死后没有感受痛苦的主体，挡不住「失去了本可拥有的」。死亡过程的痛是他承认值得处理的另一回事，不是对「死亡本身」的反驳。",
+   "question_en": "Lucretius argues that death is nothing to us: where death is, I am not; where I am, death is not. According to the piece, which objection can this argument not block?",
+   "options_en": [
+    "People actually feel just as much regret about the infinite ages they missed before birth, so the symmetry argument fails on its own terms",
+    "Death is bad because it deprives you of goods you could have had, whether or not you experience it",
+    "Dying is often agonizing, so death itself is painful",
+    "The soul may exist independently of the body and still feel pain after death"
+   ],
+   "explanation_en": "Nagel's deprivation account holds that a harm need not be experienced: someone betrayed behind their back feels nothing yet is still wronged. Lucretius only shows there is no subject left to suffer, which doesn't touch 'losing what you could have had'. The pain of dying is a separate matter he concedes is worth addressing, not an objection to death itself being bad."
+  },
+  {
+   "id": "6e6298389f",
+   "question": "卢克莱修描述早年大地生出许多残缺怪异的生物，因无法觅食、自卫、繁殖而灭绝。把这当作达尔文自然选择的前身，最准确的评价是：",
+   "options": [
+    "他已完整提出了自然选择，只是缺少化石证据来支持",
+    "他有「筛子」没有「渐变」：抓住了不能存活繁衍者被淘汰，缺了遗传变异的逐代累积",
+    "他只是在讲神创论的变体，与自然选择毫无关系",
+    "他抓住了遗传变异在世代之间逐步累积的那一半，却没意识到环境会把不能存活者淘汰掉"
+   ],
+   "answer": 1,
+   "explanation": "卢克莱修看到了淘汰这一半，但达尔文最关键的另一半是遗传变异在世代中渐变累积，这他没有。他明确反对世界是被设计的，所以说成神创论变体也不对；最后一个选项则把两半恰好说反了。",
+   "question_en": "Lucretius describes the early earth producing many deformed creatures that died out because they couldn't feed, defend themselves or reproduce. As a forerunner of Darwinian natural selection, what's the most accurate assessment?",
+   "options_en": [
+    "He had fully stated natural selection and merely lacked fossil evidence",
+    "He had the sieve but not the gradualism: he grasped that those unable to survive and reproduce are culled, but lacked accumulation of heritable variation",
+    "He was describing a variant of divine creation, unrelated to natural selection",
+    "He grasped that heritable variation accumulates gradually across generations, but missed that the environment culls those that can't survive"
+   ],
+   "explanation_en": "Lucretius saw the culling half, but Darwin's crucial other half, the gradual accumulation of heritable variation across generations, is missing. He explicitly denied that the world was designed, so calling it a creation story is wrong, and the last option reverses the two halves."
+  },
+  {
+   "id": "ca1d15ae4d",
+   "question": "后世常把卢克莱修当作无神论的源头。按他自己的立场，他攻击的到底是什么？",
+   "options": [
+    "只是祭司的腐败；只要仪式由正直的人主持，献祭就是正当的",
+    "神的存在本身；宇宙中只有原子与虚空，没有任何神",
+    "罗马的国家宗教制度；他希望用希腊诸神取代罗马诸神",
+    "对神的恐惧与由此而来的仪式束缚；神存在，但完美幸福、根本不干预人间"
+   ],
+   "answer": 3,
+   "explanation": "他承认神存在，但认为神正因为幸福才不关心人间，既不发怒也不奖赏。他反的是 religio，即对神的恐惧和它催生的献祭之恶，比如阿伽门农献祭女儿。恐惧来自对自然原因的无知，所以他要用物理学把它拆掉。",
+   "question_en": "Later ages often treat Lucretius as a fountainhead of atheism. By his own position, what was he actually attacking?",
+   "options_en": [
+    "Only priestly corruption; sacrifice is legitimate as long as upright people conduct it",
+    "The existence of gods as such; the universe contains only atoms and void, no gods at all",
+    "Rome's state religion; he wanted Greek gods to replace the Roman ones",
+    "Fear of the gods and the ritual bondage it breeds; the gods exist, but are perfectly happy and never intervene in human affairs"
+   ],
+   "explanation_en": "He grants that the gods exist, but holds that precisely because they are happy they ignore the human world, neither raging nor rewarding. His target is religio: the dread of gods and the evils it drives, like Agamemnon sacrificing his daughter. That fear comes from ignorance of natural causes, which is why he uses physics to dismantle it."
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "page": "/novel-deepread/golden-lotus-novel104.html",
+ "title": "金瓶梅 — 小说精读 No.104",
+ "page_en": "/novel-deepread/golden-lotus-novel104.en.html",
+ "title_en": "The Plum in the Golden Vase — Novels, Deep-Read No.104",
+ "src_hash": "eaa770701c3d",
+ "questions": [
+  {
+   "id": "b58231c154",
+   "question": "《金瓶梅》借用《水浒传》开头，却让武松在狮子楼扑空、西门庆跳窗逃走。按这篇精读，作者这样改的用意是：",
+   "options": [
+    "为武松后来上梁山埋下伏笔，延续《水浒传》的主线",
+    "让西门庆活下来，把「什么都能买」的活法完整演一遍，写一个英雄不在场的世界",
+    "制造悬念，把武松手刃西门庆的高潮往后推几十回，让读者一直期待那一刀最终落下",
+    "表现武松能力不足，借此批评《水浒传》对英雄的美化"
+   ],
+   "answer": 1,
+   "explanation": "作者需要西门庆多活七十多回，把那套用钱买女人、买官、买人命的活法演完。武松的缺席是全书前提：没有替天行道的人，只有过日子的人。等他终于回来，西门庆早已死在金莲手里，这一刀只能砍在废墟上，并不是众人期待的高潮。",
+   "question_en": "The Plum in the Golden Vase borrows its opening from Water Margin but has Wu Song miss at Lion Tower while Ximen Qing leaps out a window. According to this close reading, why did the author make this change?",
+   "options_en": [
+    "To set up Wu Song's later flight to Liangshan and continue Water Margin's main plot",
+    "To keep Ximen Qing alive and play out his 'everything can be bought' way of life in full, depicting a world with no hero present",
+    "To build suspense, pushing the climax of Wu Song killing Ximen Qing dozens of chapters later so readers keep waiting for the blow",
+    "To show Wu Song's inadequacy and thereby criticize Water Margin's glorification of heroes"
+   ],
+   "explanation_en": "The author needs Ximen Qing alive for seventy-odd more chapters to act out a life of buying women, office and lives. Wu Song's absence is the book's premise: no one enforces Heaven's justice, there are only people getting by. When he finally returns, Ximen is already dead at Jinlian's hands, so the blow falls on ruins rather than delivering an awaited climax."
+  },
+  {
+   "id": "c08b166f5c",
+   "question": "西门庆一死，妻妾、帮闲在二十一回里纷纷散去，应伯爵第一个投奔新主人。按这篇精读，这座宅子散得这么快，根本原因是：",
+   "options": [
+    "金兵南下、天下大乱，外部变故冲垮了这户人家",
+    "它靠钱这张网维系，人人照「谁给价高跟谁走」的逻辑行事，买主一死网就成了线头",
+    "武松归来复仇，吓得众人四散逃命",
+    "西门庆死后家中无人能管事，正室吴月娘软弱无能"
+   ],
+   "answer": 1,
+   "explanation": "引信是西门庆对钱的信仰：他把女人、官职、人命都当成可买卖的货，可这套买卖只在买主活着时成立。所以后二十一回不是尾声而是证明：宅子从来不是靠情义撑着的，只是一笔流动的银子。人们在金兵南下前早已散尽。",
+   "question_en": "Once Ximen Qing dies, his wives, concubines and hangers-on scatter within twenty-one chapters, with Ying Bojue the first to find a new patron. According to this close reading, why does the household fall apart so fast?",
+   "options_en": [
+    "The Jin invasion and the empire's collapse overwhelmed the family from outside",
+    "It was held together by a web of money; everyone follows the logic of going to the highest bidder, so when the buyer dies the web becomes loose threads",
+    "Wu Song returned for revenge, and everyone fled in terror",
+    "After his death no one could run the household, and his principal wife Wu Yueniang was weak and incompetent"
+   ],
+   "explanation_en": "The fuse is Ximen Qing's faith in money: he treated women, office and lives as tradeable goods, but that trade only works while the buyer lives. The last twenty-one chapters are thus not an epilogue but a proof: the house was never held up by loyalty, only by flowing silver. People had long since scattered before the Jin armies came."
+  },
+  {
+   "id": "80a0573315",
+   "question": "《金瓶梅》整本书装在佛教「因果报应」的框子里。按这篇精读，为什么张竹坡的「冷热」比「因果」更能概括全书？",
+   "options": [
+    "「冷热」指的是书中季节描写，比道德说教更具文学性",
+    "张竹坡是绣像本的批点者，他的说法比词话本原文更权威",
+    "因果框架是崇祯本改写者和后人强加的，词话本的作者本人从未写过任何报应情节",
+    "报应太齐整，有人受苦远超其罪；作者真正看见的是热闹终会冷下来，无论善恶"
+   ],
+   "answer": 3,
+   "explanation": "框子是作者自己装的，但书的身体比框子大：孙雪娥、宋惠莲受的苦远超她们的罪，孟玉楼和月娘的善终也难说是因为「善」。报应是道德结论，冷热是作者真正看见的东西：前七十九回往上烧，后二十一回往下凉。最有生命的部分恰恰是框子管不住的那些。",
+   "question_en": "The whole novel sits inside a Buddhist frame of karmic retribution. According to this close reading, why does Zhang Zhupo's 'cold and heat' describe the book better than 'retribution'?",
+   "options_en": [
+    "'Cold and heat' refers to the seasonal descriptions, which are more literary than moralizing",
+    "Zhang Zhupo annotated the illustrated edition, so his view outranks the original cihua text",
+    "The karmic frame was imposed by the Chongzhen-era revisers and later readers; the cihua author never wrote any retribution scenes",
+    "Retribution is too tidy, with some suffering far beyond their sins; what the author truly saw is that all bustle cools, good or bad"
+   ],
+   "explanation_en": "The author installed the frame himself, but the book's body is bigger than the frame: Sun Xue'e and Song Huilian suffer far beyond their wrongs, and the good endings of Meng Yulou and Wu Yueniang are hard to credit to virtue. Retribution is a moral conclusion; cold and heat is what the author actually saw: seventy-nine chapters burning upward, twenty-one cooling down. The most alive parts are exactly what the frame can't contain."
+  }
+ ]
+}

@@ -5415,6 +5415,139 @@
     "5e5e680b1b",
     "057d262001"
    ]
+  },
+  "/system-design/data-processing-day20.html": {
+   "t": "Day 20 · 计算作业系统 (Batch vs Stream) — System Design",
+   "f": "system-design/data-processing-day20.json",
+   "q": [
+    "12dc5bc2bb",
+    "59cf745c47",
+    "416caa8729"
+   ]
+  },
+  "/parenting/father-role-day24.html": {
+   "t": "育儿与教育：父亲角色与共同养育 — Day 24",
+   "f": "parenting/father-role-day24.json",
+   "q": [
+    "33ccffebf6",
+    "a57a8d8232",
+    "da26df2b9e"
+   ]
+  },
+  "/leadership/organizational-learning-day65.html": {
+   "t": "领导力 Day 65：组织学习与知识",
+   "f": "leadership/organizational-learning-day65.json",
+   "q": [
+    "766a64d70e",
+    "a7170121b2",
+    "838e7c57ec"
+   ]
+  },
+  "/biographies/ren-day13.html": {
+   "t": "人物传记 · Ren Zhengfei · Day 13",
+   "f": "biographies/ren-day13.json",
+   "q": [
+    "7019a86690",
+    "a960123f8a",
+    "9465b0906d"
+   ]
+  },
+  "/deep-reading/on-the-nature-of-things-read116.html": {
+   "t": "《物性论》",
+   "f": "deep-reading/on-the-nature-of-things-read116.json",
+   "q": [
+    "65171ca653",
+    "6e6298389f",
+    "ca1d15ae4d"
+   ]
+  },
+  "/mathematics/measure-theory-day21.html": {
+   "t": "测度论与概率基础 · Day 21 — Mathematics",
+   "f": "mathematics/measure-theory-day21.json",
+   "q": [
+    "28e4515731",
+    "4c136f3450",
+    "6e04727b08"
+   ]
+  },
+  "/family-craft/seasonal-crafts-day18.html": {
+   "t": "一起做：季节手工",
+   "f": "family-craft/seasonal-crafts-day18.json",
+   "q": [
+    "07f6c74fe1",
+    "eb4d5a7c83"
+   ]
+  },
+  "/novel-deepread/frankenstein-novel94.html": {
+   "t": "弗兰肯斯坦 — 小说精读 No.94",
+   "f": "novel-deepread/frankenstein-novel94.json",
+   "q": [
+    "d9e1073094",
+    "a7db08035a",
+    "23bf7db114"
+   ]
+  },
+  "/buddhism/humanistic-day34.html": {
+   "t": "佛经详解：人间佛教与现代化 — Day 34",
+   "f": "buddhism/humanistic-day34.json",
+   "q": [
+    "2512e26936",
+    "0b255442ff",
+    "4a42d31487"
+   ]
+  },
+  "/talk-deepread/ken-robinson-creativity-schools-talk18.html": {
+   "t": "Ken Robinson ·《学校扼杀创造力吗？》— 论点一句话就讲完了，剩下十五分钟是表演",
+   "f": "talk-deepread/ken-robinson-creativity-schools-talk18.json",
+   "q": [
+    "720f5b6fc7",
+    "19b5566be6",
+    "e6a3f0e25d"
+   ]
+  },
+  "/blog-deepread/the-pragmatic-engineer-blog33.html": {
+   "t": "Gergely Orosz · The Pragmatic Engineer — 所有薪酬报告都说他已经到顶了，然后那个 offer 让他的收入翻了一倍",
+   "f": "blog-deepread/the-pragmatic-engineer-blog33.json",
+   "q": [
+    "6091a07b63",
+    "7f2d9dfe2e",
+    "fd94b6358f"
+   ]
+  },
+  "/super-individual/retrieval-quality-day43.html": {
+   "t": "Day 43 · 检索质量工程 — Super Individual",
+   "f": "super-individual/retrieval-quality-day43.json",
+   "q": [
+    "86de7a872d",
+    "fed2310137"
+   ]
+  },
+  "/book-recommendations/economics-foundations-book51.html": {
+   "t": "Issue 51：经济学的奠基 — 财富从哪来、由谁支配、代价是什么 | 好书推荐",
+   "f": "book-recommendations/economics-foundations-book51.json",
+   "q": [
+    "f408ac2133",
+    "115d0aece5",
+    "c1606c74c7"
+   ]
+  },
+  "/novel-deepread/golden-lotus-novel104.html": {
+   "t": "金瓶梅 — 小说精读 No.104",
+   "f": "novel-deepread/golden-lotus-novel104.json",
+   "q": [
+    "b58231c154",
+    "c08b166f5c",
+    "80a0573315"
+   ]
+  },
+  "/deep-reading/software-architect-elevator-read924.html": {
+   "t": "《The Software Architect Elevator》— 好书精读 Read 924",
+   "f": "deep-reading/software-architect-elevator-read924.json",
+   "q": [
+    "a8f45a8422",
+    "ab960e6911",
+    "b942cf7ceb"
+   ]
   }
  },
  "aliases": {

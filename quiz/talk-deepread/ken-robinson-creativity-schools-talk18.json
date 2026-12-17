@@ -1,0 +1,69 @@
+{
+ "page": "/talk-deepread/ken-robinson-creativity-schools-talk18.html",
+ "title": "Ken Robinson ·《学校扼杀创造力吗？》— 论点一句话就讲完了，剩下十五分钟是表演",
+ "page_en": "/talk-deepread/ken-robinson-creativity-schools-talk18.en.html",
+ "title_en": "Ken Robinson · Do schools kill creativity? — The argument fits in one sentence; the other fifteen minutes are performance",
+ "src_hash": "59103750c3fa",
+ "questions": [
+  {
+   "id": "720f5b6fc7",
+   "question": "英国「知识派」教师批评 Ken Robinson，理由是创造力依赖学科知识，不是知识的对立面。按文中分析，Robinson 自己主持的 1999 年报告《All Our Futures》在这一点上：",
+   "options": [
+    "明确主张回到 1960 年代以儿童自由发挥为中心的进步主义教学，正是批评者攻击的立场",
+    "和批评者站在同一边：报告写明创造性成就取自技能、知识和理解，有时最好靠正式讲授",
+    "承认知识重要，但认为正式讲授总会压抑创造力，应当取消",
+    "完全没讨论知识与创造力的关系，只讲了学科等级"
+   ],
+   "answer": 1,
+   "explanation": "报告问「是要回到 1960 年代进步主义吗」，答「不」，并写明创造性成就的严谨不亚于传统学业，技能、知识和理解有时最好通过正式讲授来教。被攻击的是删掉这些限定语的十九分钟演讲，不是他写下的论点。报告只说「仅靠」正式讲授不足以鼓励创造力，并没有要取消它。",
+   "question_en": "British 'knowledge-rich' teachers criticize Ken Robinson on the grounds that creativity depends on subject knowledge rather than opposing it. According to the piece, on this point the 1999 report All Our Futures, which Robinson himself chaired:",
+   "options_en": [
+    "Explicitly calls for a return to 1960s child-led progressive teaching, exactly the position critics attack",
+    "Sides with the critics: it says creative achievement draws on skills, knowledge and understanding, sometimes best taught through formal instruction",
+    "Grants knowledge matters but argues formal instruction always stifles creativity and should be abolished",
+    "Doesn't discuss knowledge and creativity at all, only the hierarchy of subjects"
+   ],
+   "explanation_en": "The report asks 'Is this a return to the progressive ideas of the 1960s?' and answers 'No', adding that high creative achievement demands rigor no less than traditional academics, and that skills, knowledge and understanding are sometimes best taught formally. Critics attacked the 19-minute talk that stripped these qualifiers, not his written argument. The report only says formal instruction alone won't foster creativity; it doesn't call for abolishing it."
+  },
+  {
+   "id": "19b5566be6",
+   "question": "Robinson 在演讲中把创造力定义为「拥有有价值的原创想法的过程」。和他 1999 年报告的定义相比，被删掉的是什么？",
+   "options": [
+    "「想象性」和「有目的」这两条，恰恰是把创造力和随便乱想区分开的条件",
+    "「有价值」这一条，因此演讲把任何新奇想法都算作创造力",
+    "报告里没有正式定义，演讲是第一次给创造力下定义",
+    "「原创」这一条，因此演讲里的创造力只要求结果有用"
+   ],
+   "answer": 0,
+   "explanation": "报告列了四个特征：想象性、有目的（朝向目标）、原创、相对目标有价值。台上只剩「原创」和「有价值」，删掉的两条正是让创造力不同于漫无目的乱想的条件。这和演讲删掉「知识」「技能」「严谨」等限定语是同一个模式。",
+   "question_en": "In the talk Robinson defines creativity as 'the process of having original ideas that have value'. Compared with the definition in his 1999 report, what was dropped?",
+   "options_en": [
+    "The conditions of being imaginative and purposeful, precisely what separates creativity from idle fancy",
+    "'Of value', so the talk counts any novel idea as creativity",
+    "The report had no formal definition; the talk was the first to define creativity",
+    "'Original', so in the talk creativity only requires a useful outcome"
+   ],
+   "explanation_en": "The report lists four features: imaginative, purposeful (directed at an objective), original, and of value relative to the objective. On stage only 'original' and 'of value' survived; the two dropped are exactly what distinguishes creativity from aimless musing. It's the same pattern as the talk dropping qualifiers like 'knowledge', 'skills' and 'rigor'."
+  },
+  {
+   "id": "e6a3f0e25d",
+   "question": "由 Robinson 报告催生、覆盖英格兰五千多所学校的 Creative Partnerships 计划，独立评估结论是「小而有价值」的成绩提升。按文中分析，这个结果意味着：",
+   "options": [
+    "说明这个想法本身无效，经费被砍是理所当然",
+    "证明学校确实在扼杀创造力，演讲的判断被数据完全证实",
+    "说明效果小只是因为覆盖面和时间都还不够，只要继续扩大规模，效果自然会变大",
+    "既反驳了「全是空话」，也反驳了演讲里「必须从根本上重新思考」的紧迫感"
+   ],
+   "answer": 3,
+   "explanation": "效果真实存在，说明核心请求并非空谈；但效果很小，又不支持台上那种全盘重来的紧迫感。所以判词是「被滥用」而非「被推翻」：核心请求站得住，流通的却是删掉限定语的版本。经费被砍是 2010 年政府更替的结果，评估并没有说它无效。",
+   "question_en": "Creative Partnerships, the program spawned by Robinson's report that reached over 5,000 schools in England, was found by independent evaluation to give 'small but valuable' attainment gains. According to the piece, this result means:",
+   "options_en": [
+    "It shows the idea itself doesn't work, so cutting the funding was justified",
+    "It proves schools really are killing creativity; the talk's claim is fully borne out by data",
+    "It shows the effect was small only because reach and duration were insufficient; keep scaling and it would naturally grow",
+    "It refutes both 'it's all hot air' and the talk's urgency that education must be fundamentally rethought"
+   ],
+   "explanation_en": "A real effect means the core plea isn't empty talk; a small one doesn't support the stage version's call to start over. Hence the verdict 'misused' rather than 'debunked': the core plea stands, but what circulates is a version stripped of qualifiers. The funding cut followed the 2010 change of government; the evaluation didn't find the program ineffective."
+  }
+ ]
+}

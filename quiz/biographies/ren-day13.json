@@ -1,0 +1,69 @@
+{
+ "page": "/biographies/ren-day13.html",
+ "title": "人物传记 · Ren Zhengfei · Day 13",
+ "page_en": "/biographies/ren-day13.en.html",
+ "title_en": "Biography · Ren Zhengfei · Day 13",
+ "src_hash": "b14872abb029",
+ "questions": [
+  {
+   "id": "7019a86690",
+   "question": "1997 年华为花重金请 IBM 移植 IPD 等管理体系时，任正非提出「先僵化，后优化，再固化」。这八个字的核心要求是：",
+   "options": [
+    "先用严格制度把员工管住，之后再逐步放宽管理",
+    "一开始就挑出适合中国国情和华为现状的部分引入，不合适的部分直接舍弃",
+    "哪怕削足适履也先原样照搬照做，真正弄懂之后再改良，最后固定下来",
+    "先在一个部门小范围试点，效果好了再推广到全公司"
+   ],
+   "answer": 2,
+   "explanation": "他要的是先放弃「中国式聪明」的即兴，原样学会，懂了再改，改好再固化。这场变革把靠英雄主义运转的草莽公司改造成不依赖天才、可全球复制的流程型组织。「先挑适合的引入」恰恰是他反对的那种还没学懂就动手改。",
+   "question_en": "When Huawei paid heavily in 1997 to have IBM transplant IPD and related management systems, Ren Zhengfei laid down: 'First rigidify, then optimize, then solidify.' What is the core demand?",
+   "options_en": [
+    "First control employees with strict rules, then gradually loosen management",
+    "From the start, pick only the parts that suit Chinese conditions and Huawei's current state, and discard the rest",
+    "Copy it exactly as is, even if it pinches like cutting the foot to fit the shoe; improve it only once truly understood, then lock it in",
+    "Pilot it in one department first, and roll it out company-wide only if it works"
+   ],
+   "explanation_en": "He wanted the company to give up improvisational 'Chinese cleverness', learn the system as is, change it only once understood, then fix the improved version in place. The overhaul turned a scrappy, hero-driven company into a process organization that didn't depend on geniuses and could replicate globally. 'Pick the suitable parts first' is exactly the premature tinkering he opposed."
+  },
+  {
+   "id": "a960123f8a",
+   "question": "关于任正非管理方式里哪些部分可以复制，最贴近文中判断的是：",
+   "options": [
+    "他的成功完全来自中国通信市场空白和人口红利这些时代窗口，方法论离开当时的中国就毫无意义",
+    "可复制的是方法论：危机感制度化、舍得分钱、敢在舒服时自废武功；时代条件复制不了",
+    "只要复制奋斗者协议和高强度投入，任何公司都能复现华为式的增长",
+    "他的成功主要靠个人魅力和愿景感召，制度层面没有可复制之处"
+   ],
+   "answer": 1,
+   "explanation": "华为踩中的市场空白、巨头轻视低端、愿为奋斗放弃个人时间的人口红利都不再成立；可复制的只有方法论。把华为当励志故事抄，多半抄到的是床垫，抄不到时代。他也恰恰不是靠愿景鼓舞人，而是把危机感制度化。",
+   "question_en": "Which parts of Ren Zhengfei's management can be replicated? Which view is closest to the piece's judgment?",
+   "options_en": [
+    "His success came entirely from historical windows like China's empty telecom market and its demographic dividend, so the methodology means nothing outside that China",
+    "The methodology can: institutionalized crisis awareness, sharing the money, dismantling your own strengths while comfortable; the era's conditions can't",
+    "Copy the 'striver agreement' and intense hours, and any company can reproduce Huawei-style growth",
+    "His success came mainly from personal charisma and a rallying vision, so there's nothing institutional to copy"
+   ],
+   "explanation_en": "The blank telecom market, incumbents' disdain for the low end and a workforce willing to trade personal time for striving no longer hold; only the methodology transfers. Copy Huawei as an inspirational story and you'll likely copy the mattress, not the era. And he did not lead by inspiring vision; he institutionalized a sense of crisis."
+  },
+  {
+   "id": "9465b0906d",
+   "question": "华为设「蓝军」部门专门攻击自家战略、想办法「打败」华为。它体现的管理思路是：",
+   "options": [
+    "通过内部赛马让团队互相竞争，用淘汰机制提高效率",
+    "用外部咨询视角替代内部决策，减少高层拍板的失误",
+    "把自我批判从个人修养变成组织制度，趁还输得起时主动找出自己的弱点",
+    "把批评集中到一个部门处理，避免它扩散影响士气"
+   ],
+   "answer": 2,
+   "explanation": "蓝军是有意图地攻击自己的战略，和混沌工程同一结构：平时就主动制造攻击，找出弱点。任正非讲话常以检讨开场、「烧不死的鸟是凤凰」，都是把批评当淬炼。它不是内部赛马，攻击者和被攻击者是同一家公司。",
+   "question_en": "Huawei runs a 'Blue Army' unit whose sole job is to attack the company's own strategy and try to 'defeat' Huawei. What management idea does it embody?",
+   "options_en": [
+    "Making teams compete in internal horse races, using elimination to raise efficiency",
+    "Replacing internal decision-making with an outside consultant's view to reduce top-level errors",
+    "Turning self-criticism from personal virtue into organizational institution, actively finding weaknesses while you can still afford to lose",
+    "Concentrating criticism in one department so it doesn't spread and hurt morale"
+   ],
+   "explanation_en": "The Blue Army deliberately attacks its own strategy, the same structure as chaos engineering: manufacture attacks in peacetime to expose weaknesses. Ren opening speeches with self-criticism and 'the phoenix is the bird that survives the fire' both treat criticism as tempering. It isn't an internal horse race; attacker and attacked are the same company."
+  }
+ ]
+}

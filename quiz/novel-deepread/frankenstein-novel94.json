@@ -1,0 +1,69 @@
+{
+ "page": "/novel-deepread/frankenstein-novel94.html",
+ "title": "弗兰肯斯坦 — 小说精读 No.94",
+ "page_en": "/novel-deepread/frankenstein-novel94.en.html",
+ "title_en": "Frankenstein — Novels, Deep-Read No.94",
+ "src_hash": "a934e7b72604",
+ "questions": [
+  {
+   "id": "d9e1073094",
+   "question": "《弗兰肯斯坦》里怪物说「我会在你的新婚之夜与你同在」，维克多当晚揣着手枪在走廊巡视，结果死的是伊丽莎白。这句话的真实含义是：",
+   "options": [
+    "它要求出席婚礼，以此证明自己也是这个家庭的一员",
+    "它想在婚礼当晚现身，逼维克多当众承认自己造了它",
+    "它要在新婚之夜杀死维克多本人，只是临时改了主意",
+    "你撕碎了我的新娘，我就带走你的：要让他也成为失去伴侣的人"
+   ],
+   "answer": 3,
+   "explanation": "怪物从没说要杀维克多，它要的是对等的报复：维克多当着它的面撕碎了快完成的女性伴侣，它就带走维克多的新娘。维克多从头到尾把这句话读成「我要杀你」，守着的是自己的命，正是他自我中心的写照。",
+   "question_en": "In Frankenstein the creature says 'I shall be with you on your wedding-night'. That night Victor patrols the corridor with a pistol, and it is Elizabeth who dies. What did the line really mean?",
+   "options_en": [
+    "It was demanding to attend the wedding as proof that it, too, belonged to the family",
+    "It meant to appear at the wedding and force Victor to confess publicly that he had created it",
+    "It meant to kill Victor himself on his wedding night, and only changed its mind at the last moment",
+    "You destroyed my bride, so I will take yours: it meant to make him, too, someone who has lost a mate"
+   ],
+   "explanation_en": "The creature never said it would kill Victor; it wanted a matching revenge: Victor tore apart the nearly finished female companion before its eyes, so it takes Victor's bride. Victor read the line as 'I will kill you' and guarded his own life, which is exactly his self-absorption."
+  },
+  {
+   "id": "a7db08035a",
+   "question": "按这篇精读，整部《弗兰肯斯坦》悲剧的「引信」是什么？",
+   "options": [
+    "造物睁眼那一刻维克多转身逃走：此后他的每次沉默、毁约都是那次抛弃的重复",
+    "怪物生来丑陋可怖，任何人见了都会排斥它，悲剧早已注定",
+    "维克多掌握了让死物复活的秘密公式，求知本身越过了人类本不该越过的那条界限",
+    "那道劈碎老橡树的闪电，让维克多从此迷上了电与生命的奥秘"
+   ],
+   "answer": 0,
+   "explanation": "引信不是闪电，也不是秘密公式，而是维克多没有留下、没给刚睁眼的生命一个名字或一句话。贾斯汀上绞架他闭嘴，答应造伴侣又撕毁，被警告时只想到自己，五个人的死都是那一次逃跑的余波。归咎于「科学越界」正是被这篇纠正的通俗读法。",
+   "question_en": "According to this close reading, what is the 'fuse' of the whole tragedy in Frankenstein?",
+   "options_en": [
+    "Victor turning and fleeing the moment his creature opened its eyes; every later silence and broken promise repeats that abandonment",
+    "The creature was born hideous, so anyone who saw it would reject it; the tragedy was fated from the start",
+    "Victor's possession of the secret formula for reanimating dead matter: the pursuit of knowledge itself crossed a line humans never should have",
+    "The lightning that shattered the old oak, which left Victor obsessed with electricity and the secret of life"
+   ],
+   "explanation_en": "The fuse is neither the lightning nor a secret formula but Victor's failure to stay and give the newly awakened being a name or a word. He keeps silent as Justine hangs, agrees to build a companion then destroys it, hears a warning and thinks only of himself; five deaths ripple out from that one flight. Blaming 'science overreaching' is the popular reading this piece corrects."
+  },
+  {
+   "id": "23bf7db114",
+   "question": "《弗兰肯斯坦》采用套盒式叙述：沃尔顿转述维克多，维克多转述怪物。按这篇精读，这个结构最重要的效果是：",
+   "options": [
+    "把怪物的声音压到最里层，让它显得遥远可疑，突出维克多的悲剧",
+    "层层转述保证了故事的客观可靠，读者可以完全相信维克多的说法",
+    "让故事里没人肯听的那个声音坐在书的正中央，所有人都得安静听它讲完",
+    "制造悬念，让读者直到最后一章才知道怪物的真实身份"
+   ],
+   "answer": 2,
+   "explanation": "故事里没人肯听怪物说话，结构上却让它占据全书正中的六章，所有人都得听完。每一层叙述其实都不可靠：维克多不停替自己开脱，所以说「客观可靠」恰好反了；怪物的话经过两道转手依然雄辩得惊人。",
+   "question_en": "Frankenstein uses a nested narrative: Walton relays Victor, who relays the creature. According to this close reading, what is the structure's most important effect?",
+   "options_en": [
+    "It buries the creature's voice in the innermost layer, making it seem distant and suspect and highlighting Victor's tragedy",
+    "Layered retelling guarantees objectivity, so readers can fully trust Victor's account",
+    "It seats the one voice nobody in the story will listen to at the very center of the book, where everyone must hear it out",
+    "It builds suspense, so readers don't learn the creature's true identity until the final chapter"
+   ],
+   "explanation_en": "No one in the story will hear the creature out, yet the structure gives it the six central chapters, and everyone has to listen. Every layer is in fact unreliable: Victor keeps excusing himself, so 'objective' is backwards; and the creature, even passed through two tellers, remains startlingly eloquent."
+  }
+ ]
+}

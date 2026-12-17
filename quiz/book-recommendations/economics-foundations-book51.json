@@ -1,0 +1,69 @@
+{
+ "page": "/book-recommendations/economics-foundations-book51.html",
+ "title": "Issue 51：经济学的奠基 — 财富从哪来、由谁支配、代价是什么 | 好书推荐",
+ "page_en": "/book-recommendations/economics-foundations-book51.en.html",
+ "title_en": "Issue 51: The Foundations of Economics — where wealth comes from, who commands it, at what cost | Book Recommendations",
+ "src_hash": "a30eb47d15f9",
+ "questions": [
+  {
+   "id": "f408ac2133",
+   "question": "Hayek 反对中央计划，最深的理由是什么？",
+   "options": [
+    "计划者往往道德败坏，只要选出正直的官员，计划就能成功",
+    "计划者的计算能力不够，等计算机和数据足够强大，计划经济就能比市场配置得更高效",
+    "所需知识零散在千万人脑中、多半只可意会，根本无法汇总到中枢，这不是算力问题",
+    "市场竞争能激发人的积极性，计划经济缺乏激励所以效率低"
+   ],
+   "answer": 2,
+   "explanation": "价格是把海量分散知识压缩成一个信号的通讯系统，中央计划要取代它，就得先收集那些无法上报、本人都说不清的知识，这在信息上不可能。「最坏者当政」是这种失灵的后果，不是原因；把问题归于算力不够，正是 Hayek 明确否定的读法。",
+   "question_en": "What is Hayek's deepest reason for opposing central planning?",
+   "options_en": [
+    "Planners tend to be morally corrupt; choose upright officials and planning would succeed",
+    "Planners lack computing power; once computers and data are strong enough, planning could allocate better than markets",
+    "The needed knowledge is scattered across millions of minds and mostly tacit, so it can't be pooled at a center; it isn't a computing-power problem",
+    "Market competition motivates people, and planned economies lack incentives so they're inefficient"
+   ],
+   "explanation_en": "Prices are a communication system compressing vast dispersed knowledge into one signal; to replace them a planner must first collect knowledge that can't be reported and that people can't even articulate, which is impossible informationally. 'The worst get on top' is a consequence of that failure, not its cause; and 'not enough computing power' is exactly the reading Hayek rejects."
+  },
+  {
+   "id": "115d0aece5",
+   "question": "关于 Adam Smith 对市场与政府的看法，最贴近《国富论》原书的是：",
+   "options": [
+    "看不见的手会失灵，国家须承担国防、司法、公共工程与教育，商人也常合谋",
+    "国家应主导分工，由政府安排各行业的生产比例",
+    "市场靠看不见的手能自动调节一切供需问题，政府除了维持治安之外最好什么都别管",
+    "自利本身就是美德，不需要任何道德或正义感来约束"
+   ],
+   "answer": 0,
+   "explanation": "Smith 本行是道德哲学，自利要靠同情与正义感兜底才不至于变成掠夺。他写下「同行业的人但凡聚谈，最后总以合谋对付公众收场」，并主张国家承担国防、司法、公共工程与教育。把他读成「政府别管」，是后人贴的标签。",
+   "question_en": "Which view of markets and government is closest to what Adam Smith actually wrote in The Wealth of Nations?",
+   "options_en": [
+    "The invisible hand can fail; the state must provide defense, justice, public works and education, and merchants often collude",
+    "The state should direct the division of labor, setting each industry's share of production",
+    "The invisible hand automatically regulates all supply and demand, so beyond keeping order government should do nothing",
+    "Self-interest is itself a virtue and needs no restraint from morality or justice"
+   ],
+   "explanation_en": "Smith was a moral philosopher; self-interest needed sympathy and justice beneath it to avoid becoming plunder. He wrote that people of the same trade seldom meet without the conversation ending in a conspiracy against the public, and he assigned the state defense, justice, public works and education. Reading him as 'government, stay out' is a later label."
+  },
+  {
+   "id": "c1606c74c7",
+   "question": "如果市场上的买卖都按等价交换进行，Marx 认为资本整体上的增殖（利润）从哪里来？",
+   "options": [
+    "消费者愿意为品牌和稀缺性支付溢价",
+    "资本家低买高卖、善于把握商机赚到的差价",
+    "劳动力这种特殊商品在被使用时创造的价值，可以超过它自身的价值",
+    "机器和技术本身创造了新的价值"
+   ],
+   "answer": 2,
+   "explanation": "等价交换下，低买高卖只是财富在人之间转移，社会总价值没有增加。秘密在劳动力：资本家买的是工人一段时间的劳动能力，它被使用时创造的价值超过养活工人所需，这个差额就是剩余价值。「聪明买卖赚差价」正是 Marx 要拆掉的直觉。",
+   "question_en": "If every market transaction is an exchange of equivalents, where does Marx say capital's overall growth (profit) comes from?",
+   "options_en": [
+    "Consumers paying premiums for brands and scarcity",
+    "The spread capitalists earn by buying low, selling high and seizing opportunities",
+    "Labor power, a special commodity whose use creates more value than it is itself worth",
+    "Machines and technology creating new value by themselves"
+   ],
+   "explanation_en": "Under equal exchange, buying low and selling high only moves wealth between people; total social value doesn't grow. The secret is labor power: the capitalist buys a worker's capacity to work for a period, and its use creates more value than it takes to sustain the worker. That difference is surplus value. 'Clever trading for a spread' is exactly the intuition Marx sets out to dismantle."
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "page": "/blog-deepread/the-pragmatic-engineer-blog33.html",
+ "title": "Gergely Orosz · The Pragmatic Engineer — 所有薪酬报告都说他已经到顶了，然后那个 offer 让他的收入翻了一倍",
+ "page_en": "/blog-deepread/the-pragmatic-engineer-blog33.en.html",
+ "title_en": "Gergely Orosz · The Pragmatic Engineer — Every salary survey told him he was at the ceiling. Then an offer doubled his pay.",
+ "src_hash": "cb987d1e43eb",
+ "questions": [
+  {
+   "id": "6091a07b63",
+   "question": "Gergely Orosz 分析荷兰工程师薪酬，发现不是一条长尾曲线，而是三个几乎不重叠的峰。决定一家公司落在哪个峰的主要因素是：",
+   "options": [
+    "这家公司做薪酬决策时拿谁当标杆：本地同行、本地所有公司，还是区域乃至全球",
+    "所在行业：金融和互联网给得高，传统零售给得低",
+    "公司规模和融资阶段：员工越多、营收越高、越接近上市，公司给出的薪酬档次就越高",
+    "工程师个人能力：最强的人自然会被推到最高的峰"
+   ],
+   "answer": 0,
+   "explanation": "三档既不按规模也不按行业分，而按对标对象分：只对标本地同行、对标本地所有公司、对标区域或全球。Adyen、Nike 同在第二档，Uber、Booking.com、Stripe 在第三档。决定你在哪个峰的不是能力，而是公司拿谁当标杆。",
+   "question_en": "Analyzing Dutch engineers' pay, Gergely Orosz found not a long-tailed curve but three almost non-overlapping peaks. What mainly determines which peak a company falls into?",
+   "options_en": [
+    "Whom the company benchmarks pay against: local peers, all local companies, or the regional or global market",
+    "Industry: finance and internet pay more, traditional retail pays less",
+    "Company size and funding stage: the more employees and revenue and the closer to IPO, the higher the pay tier",
+    "Individual engineering ability: the strongest people naturally rise to the top peak"
+   ],
+   "explanation_en": "The tiers split neither by size nor industry but by benchmark: local peers only, all local companies, or regional and global players. Adyen and Nike sit in the second tier; Uber, Booking.com and Stripe in the third. Which peak you land in depends not on ability but on whom your company benchmarks against."
+  },
+  {
+   "id": "7f2d9dfe2e",
+   "question": "2016 年 Orosz 年薪 £93,000，薪酬调查说他已在第 90 百分位，结果 Uber 的 offer 几乎让收入翻倍。按他后来的解释，那些调查的问题在于：",
+   "options": [
+    "调查样本太小、统计方法错误，算出的百分位完全不可信",
+    "调查数据过时，市场在几个月里整体涨了一倍",
+    "调查只统计了基本工资，总包里占大头的股权和现金奖金都被系统性地漏掉了，所以偏低",
+    "数据没算错，但几乎采不到第三档，前两档的平均值被当成了全市场的平均值"
+   ],
+   "answer": 3,
+   "explanation": "第三档的薪酬在公开渠道上几乎不存在，所以调查给出的「平均值」确实是平均值，只是前两档的平均值。第 90 百分位没有骗他，它只是在一个不含第三档的分布里诚实地算出了一个数。误差也是双向的：多数公司同样以为自己比实际高一档。",
+   "question_en": "In 2016 Orosz earned £93,000 and salary surveys put him at the 90th percentile; then an Uber offer nearly doubled his pay. By his later explanation, the problem with those surveys was:",
+   "options_en": [
+    "Samples were too small and the statistics wrong, so the percentiles were entirely unreliable",
+    "The data was stale; the whole market had doubled within a few months",
+    "They counted only base salary, systematically missing the equity and cash bonuses that make up most of total comp, so they ran low",
+    "The numbers weren't wrong, but they barely captured the third tier, so the first two tiers' average passed for the whole market's"
+   ],
+   "explanation_en": "Third-tier pay is almost absent from public sources, so the surveys' 'average' really was an average, just of the first two tiers. The 90th percentile didn't lie; it was an honest number computed over a distribution that excluded the third tier. The error runs both ways: most companies likewise think they're a tier higher than they are."
+  },
+  {
+   "id": "fd94b6358f",
+   "question": "Orosz 为「动手前先写设计文档（RFC）」辩护时，认为写文档最重要的产出是什么？",
+   "options": [
+    "写的过程中暴露出来的分歧和遗漏，相当于在写代码之前跑一次集成测试",
+    "统一采用 UML、C4 等标准架构工具，保证各团队设计风格一致",
+    "一份完整规范的文档，方便新人日后查阅和交接",
+    "给管理层的审批凭证，让项目有据可查、责任清晰"
+   ],
+   "answer": 0,
+   "explanation": "他的论证是反过来的：团队若真对齐，写下来几小时就完事；写不动，恰恰说明没对齐。动笔时会冒出「这不是我的意思」「漏了个边界情况」，在项目做到一半之前把这些讨论做掉。他还明确说 Uber 的设计没用 UML、C4 这类标准工具，只用方框和箭头。",
+   "question_en": "Defending 'write a design doc (RFC) before building', what does Orosz see as the most important output of writing it?",
+   "options_en": [
+    "The disagreements and gaps that surface while writing, like running an integration test before writing code",
+    "Uniform use of standard tools like UML and C4, keeping design style consistent across teams",
+    "A complete, standardized document that newcomers can consult and use for handover later",
+    "An approval record for management, so the project is documented and accountability is clear"
+   ],
+   "explanation_en": "His argument runs backwards: if the team is truly aligned, writing it down takes a few hours; if it's hard to write, that shows you aren't aligned. Writing surfaces 'that's not what I meant' and 'we forgot an edge case', so those discussions happen before the project is half done. He also says Uber's designs used no UML or C4, just boxes and arrows."
+  }
+ ]
+}

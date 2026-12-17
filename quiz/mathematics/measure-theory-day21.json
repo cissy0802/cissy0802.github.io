@@ -1,0 +1,69 @@
+{
+ "page": "/mathematics/measure-theory-day21.html",
+ "title": "测度论与概率基础 · Day 21 — Mathematics",
+ "page_en": "/mathematics/measure-theory-day21.en.html",
+ "title_en": "Measure Theory & the Foundations of Probability · Day 21 — Mathematics",
+ "src_hash": "15e89c634c5f",
+ "questions": [
+  {
+   "id": "28e4515731",
+   "question": "区间 [0,1] 中的有理数处处稠密，但它们的 Lebesgue 测度是 0。原因是：",
+   "options": [
+    "有理数之间总有无理数隔开，所以它们彼此互不相连、各自没有长度",
+    "有理数可数，可以用总长度任意小的一列小区间把它们全部盖住",
+    "有理数只有有限多个，有限个点的长度加起来为 0",
+    "有理数不可测，所以按约定把它的测度记为 0"
+   ],
+   "answer": 1,
+   "explanation": "把第 n 个有理数用长 ε/2^n 的区间罩住，总长不超过 ε，而 ε 可任意小。决定测度为零的是可数性，不是「有缝隙」：Cantor 集不可数，测度同样为 0，这说明点有多少和占多大地方是两把独立的尺子。",
+   "question_en": "The rationals in [0,1] are dense everywhere, yet their Lebesgue measure is 0. Why?",
+   "options_en": [
+    "Irrationals always separate the rationals, so they're disconnected and have no length",
+    "The rationals are countable, so they can all be covered by a sequence of small intervals of arbitrarily small total length",
+    "There are only finitely many rationals, and finitely many points sum to length 0",
+    "The rationals are non-measurable, so by convention their measure is set to 0"
+   ],
+   "explanation_en": "Cover the n-th rational with an interval of length ε/2^n; the total is at most ε, and ε can be as small as you like. What makes the measure zero is countability, not gaps: the Cantor set is uncountable yet also has measure 0, showing that how many points and how much room are independent yardsticks."
+  },
+  {
+   "id": "4c136f3450",
+   "question": "Lebesgue 积分和 Riemann 积分的根本区别，以及它带来的好处是：",
+   "options": [
+    "按值域分堆、问每个高度对应的定义域测度多大，能积更多函数，极限也更易穿过积分号",
+    "只对连续函数定义，因此避开了病态函数，结论更可靠",
+    "沿定义域切得更细、用无穷多个越来越窄的竖条去逼近曲线，于是精度更高、误差也就更小",
+    "用随机采样代替精确切分，因此计算速度更快"
+   ],
+   "answer": 0,
+   "explanation": "Riemann 沿 x 轴竖着切，Lebesgue 按函数值分堆再乘以对应定义域的测度。对处处跳动的狄利克雷函数，Riemann 无法积分，Lebesgue 直接得到 0（有理点测度为零）；单调收敛、控制收敛定理让极限与积分可交换。「竖条切得更细」仍是 Riemann 的思路。",
+   "question_en": "What is the fundamental difference between the Lebesgue and Riemann integrals, and what does it buy?",
+   "options_en": [
+    "It groups by range, asking the measure of the domain at each height, so more functions are integrable and limits pass through the integral more readily",
+    "It is defined only for continuous functions, avoiding pathological cases and making results more reliable",
+    "It slices the domain more finely, approximating the curve with ever-narrower vertical strips, so precision is higher and error smaller",
+    "It replaces exact slicing with random sampling, so computation is faster"
+   ],
+   "explanation_en": "Riemann cuts vertical strips along the x-axis; Lebesgue groups by function value and multiplies by the measure of the corresponding domain. The everywhere-jumping Dirichlet function isn't Riemann integrable, but its Lebesgue integral is simply 0 because the rationals have measure zero; monotone and dominated convergence let limits and integrals swap. 'Finer vertical strips' is still Riemann's idea."
+  },
+  {
+   "id": "6e04727b08",
+   "question": "测度要求「可数可加」，而不是「有限可加」或「任意（不可数）可加」。为什么？",
+   "options": [
+    "有限可加太宽松，会让所有子集都可测，从而导致 Banach–Tarski 式的分球矛盾，只有可数可加能避免",
+    "任意可加最强也最好，只是计算上太复杂，所以退而求其次",
+    "有限可加撑不起极限和连续分布；任意可加会因 [0,1] 是不可数个零测度单点之并而推出 1=0",
+    "可数可加只是历史惯例，换成有限可加理论也基本不受影响"
+   ],
+   "answer": 2,
+   "explanation": "可数正是甜蜜点：强到能支撑极限与收敛定理，弱到不自相矛盾。把 [0,1] 看成不可数个单点的并，每点测度为 0，任意可加就逼出总长为 0。Banach–Tarski 这类病态来自想给所有子集定义大小，它是 σ-代数要限制可测集的理由，不是可数可加要防的东西。",
+   "question_en": "A measure is required to be countably additive, not finitely additive or arbitrarily (uncountably) additive. Why?",
+   "options_en": [
+    "Finite additivity is too loose, making every subset measurable and leading to Banach–Tarski-style paradoxes, which only countable additivity avoids",
+    "Arbitrary additivity is strongest and best, but too complex to compute with, so we settle for less",
+    "Finite additivity can't support limits or continuous distributions; arbitrary additivity would force 1 = 0, since [0,1] is an uncountable union of measure-zero points",
+    "Countable additivity is just historical convention; switching to finite additivity would barely affect the theory"
+   ],
+   "explanation_en": "Countable is the sweet spot: strong enough for limits and convergence theorems, weak enough to stay consistent. Treat [0,1] as an uncountable union of single points each of measure 0, and arbitrary additivity forces the total length to be 0. Banach–Tarski pathologies come from trying to size every subset; they are why σ-algebras restrict which sets are measurable, not what countable additivity guards against."
+  }
+ ]
+}

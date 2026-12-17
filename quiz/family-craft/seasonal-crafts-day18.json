@@ -1,0 +1,49 @@
+{
+ "page": "/family-craft/seasonal-crafts-day18.html",
+ "title": "一起做：季节手工",
+ "page_en": "/family-craft/seasonal-crafts-day18.en.html",
+ "title_en": "Make Together: Seasonal Crafts",
+ "src_hash": "a26d23025b84",
+ "questions": [
+  {
+   "id": "07f6c74fe1",
+   "question": "带孩子用捡来的树叶、花瓣拼贴画，一片叶子当耳朵、一排花瓣当太阳。从发展的角度，这个游戏主要在练什么？",
+   "options": [
+    "按颜色和大小给自然材料分类的能力，为以后学数学打基础",
+    "手指的精细动作，靠反复抹胶、按压来锻炼手眼协调",
+    "辨认不同植物的知识，让孩子记住常见树叶和花的名字",
+    "「以此代彼」的想象：让一样东西代表另一样东西，这是画画和讲故事的地基"
+   ],
+   "answer": 3,
+   "explanation": "拼贴画里叶子不再是叶子，而是耳朵、屋顶、鱼鳞，这种用一物代表另一物的象征想象被看作绘画和讲故事的基础。抹胶、按压确实动到了手，但不是这个游戏的落点，所以也不要求摆得像。",
+   "question_en": "Children make collages from found leaves and petals: a leaf becomes an ear, a row of petals becomes the sun. Developmentally, what is this game mainly exercising?",
+   "options_en": [
+    "Sorting natural materials by color and size, laying groundwork for later math",
+    "Fine motor control, building hand-eye coordination through repeated gluing and pressing",
+    "Plant knowledge, helping children remember the names of common leaves and flowers",
+    "Letting one thing stand for another, a kind of symbolic imagination that underlies drawing and storytelling"
+   ],
+   "explanation_en": "In the collage a leaf is no longer a leaf but an ear, a roof or a fish scale; this symbolic 'one thing stands for another' imagination is treated as the foundation of drawing and storytelling. Gluing and pressing do involve the hands, but that isn't the point, which is also why it needn't look realistic."
+  },
+  {
+   "id": "eb4d5a7c83",
+   "question": "带孩子在捡来的石头上彩绘小动物，哪种做法最符合「石头彩绘」的思路？",
+   "options": [
+    "先观察石头本来的形状像什么，再顺着形状画，比如扁圆的画成瓢虫",
+    "先想好要画的动物，再挑最光滑的圆石头当画布，这样什么图案都能画上去",
+    "尽量挑形状规整、大小一致的石头，方便做成整齐划一的一套",
+    "先给石头整体刷一层底色盖住原有纹理，再按图样精确描画"
+   ],
+   "answer": 0,
+   "explanation": "人天生会从随机形状里认出脸和动物，顺着已有形状去创作比从一张白纸起步更容易上手。所以要先看石头「像什么」，而不是硬把圆石头画成长颈鹿；盖底色、追求规整都是在抹掉这个现成的提示。",
+   "question_en": "When children paint little animals on found stones, which approach best fits the idea behind 'painted stone friends'?",
+   "options_en": [
+    "First look at what the stone's natural shape resembles, then paint along it, e.g. a flat round one becomes a ladybug",
+    "Decide on the animal first, then pick the smoothest round stone as a canvas, so any design can be painted on it",
+    "Pick stones of regular shape and uniform size so they make a neat, matching set",
+    "Cover the whole stone with a base coat to hide its texture, then paint precisely from a template"
+   ],
+   "explanation_en": "People naturally see faces and animals in random shapes, and building on an existing shape is easier than starting from a blank page. So first ask what the stone looks like rather than forcing a round stone into a giraffe; base coats and uniform stones erase exactly that ready-made cue."
+  }
+ ]
+}

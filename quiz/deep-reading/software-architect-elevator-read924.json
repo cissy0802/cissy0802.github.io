@@ -1,0 +1,69 @@
+{
+ "page": "/deep-reading/software-architect-elevator-read924.html",
+ "title": "《The Software Architect Elevator》— 好书精读 Read 924",
+ "page_en": "/deep-reading/software-architect-elevator-read924.en.html",
+ "title_en": "The Software Architect Elevator — Deep Read 924",
+ "src_hash": "5bce6d975e40",
+ "questions": [
+  {
+   "id": "a8f45a8422",
+   "question": "一家老牌企业为了加快数字化业务，又加了一道统一评审来降低风险，结果交付更慢了。按 Hohpe 的「规模经济 vs 速度经济」，问题出在：",
+   "options": [
+    "统一审批是赚规模经济钱的方式，拿它追速度经济，每次优化都拉长反馈周期",
+    "评审流程设计得还不够细，应该按业务线再多增加几个审批层级来把控上线质量",
+    "数字化业务本身不适合老企业，应当整体外包",
+    "员工抗拒变革，只要加强宣讲和考核就能提速"
+   ],
+   "answer": 0,
+   "explanation": "规模经济靠集中、批量、减少变体来摊薄成本，速度经济靠缩短从想法到反馈的周期赚钱，两者要求的组织结构正好相反。同一个「统一审批」在左栏是优点，在右栏就是病灶。老企业不是不努力，是在用赚 A 类钱的方式追 B 类钱。",
+   "question_en": "To speed up its digital business, a long-established company adds another unified review to reduce risk, and delivery slows further. Under Hohpe's 'economies of scale vs economies of speed', what went wrong?",
+   "options_en": [
+    "Unified approval is a way to earn economies of scale; chasing economies of speed with it lengthens the feedback cycle with each optimization",
+    "The review process isn't fine-grained enough; add several more approval layers per business line to control release quality",
+    "Digital business simply doesn't suit old companies and should be outsourced entirely",
+    "Employees resist change; more evangelism and performance reviews would speed things up"
+   ],
+   "explanation_en": "Economies of scale cut unit cost through centralization, batching and fewer variants; economies of speed earn money by shortening the idea-to-feedback cycle, and the two demand opposite organizational structures. The same 'unified approval' is a strength in one column and a disease in the other. The old company isn't lazy; it's chasing one kind of money with the methods for earning the other."
+  },
+  {
+   "id": "ab960e6911",
+   "question": "把架构的可扩展设计看作「期权」，什么情况下多花工期去买这份灵活性最划算？",
+   "options": [
+    "需求已经板上钉钉，提前做好抽象可以一劳永逸",
+    "团队工程师技术水平高，能把抽象层设计得足够优雅",
+    "这块业务的未来高度不确定，比如支付渠道、监管或合作方随时可能变",
+    "系统规模很大，任何部分都应该预留扩展能力"
+   ],
+   "answer": 2,
+   "explanation": "期权的价值随不确定性上升：未来越难预测，「可以晚点再决定」的权利越值钱。需求确定的地方多做的灵活性是买了一个永不行使的期权，纯亏复杂度和交付速度。判据是这块的未来有多不确定，而不是抽象好不好看。",
+   "question_en": "If you treat extensible architecture as buying an 'option', when is spending extra time on that flexibility most worth it?",
+   "options_en": [
+    "When requirements are settled, so building the abstraction now solves things once and for all",
+    "When the team's engineers are strong enough to make the abstraction layer elegant",
+    "When this area's future is highly uncertain, e.g. payment providers, regulation or partners could change at any time",
+    "When the system is large, so every part should have room to extend"
+   ],
+   "explanation_en": "An option's value rises with uncertainty: the harder the future is to predict, the more the right to decide later is worth. Extra flexibility where requirements are fixed is an option you'll never exercise, a pure loss in complexity and delivery speed. The test is how uncertain this area's future is, not how elegant the abstraction looks."
+  },
+  {
+   "id": "b942cf7ceb",
+   "question": "一个系统当前性能稳定、功能齐全，但任何改动都要牵动六个团队、排期三个月。按「架构师活在一阶导数里」，应该怎么评价它？",
+   "options": [
+    "架构健康，只是团队协作效率低，属于管理问题而非架构问题",
+    "架构不健康：它坏在「变不动」上，变化率已经接近零",
+    "架构健康：当前状态没问题，说明设计是成功的",
+    "无法评价：要等出了故障才能知道架构好坏"
+   ],
+   "answer": 1,
+   "explanation": "架构师关心的不是系统现在在哪，而是它变化得有多快：加功能要多久、换供应商动几个系统、故障多久恢复。一个「跑得挺好」的系统也可能是技术债重灾区，因为它的一阶导数早已归零。反过来，一个看起来土、但谁都能一天内安全上线改动的系统，架构其实很健康。",
+   "question_en": "A system is stable and feature-complete today, but any change involves six teams and a three-month schedule. Under 'architects live in the first derivative', how should it be judged?",
+   "options_en": [
+    "Healthy architecture; the team just collaborates poorly, which is a management problem, not an architectural one",
+    "Unhealthy: what's broken is its inability to change; its rate of change is near zero",
+    "Healthy: its current state is fine, which shows the design succeeded",
+    "Can't be judged: you only learn an architecture's quality when something fails"
+   ],
+   "explanation_en": "Architects care less about where a system is than how fast it can change: how long to add a feature, how many systems to touch to swap a vendor, how fast to recover from failure. A system that 'runs fine' can still be a tech-debt hotspot because its first derivative has gone to zero. Conversely, a plain-looking system where anyone can safely ship a change in a day has a healthy architecture."
+  }
+ ]
+}
