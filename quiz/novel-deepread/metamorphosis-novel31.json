@@ -1,0 +1,69 @@
+{
+ "page": "/novel-deepread/metamorphosis-novel31.html",
+ "title": "变形记 — 小说精读 No.31",
+ "page_en": "/novel-deepread/metamorphosis-novel31.en.html",
+ "title_en": "The Metamorphosis — Novels, Deep-Read No.31",
+ "src_hash": "bba4082d832c",
+ "questions": [
+  {
+   "id": "763f36a740",
+   "question": "《变形记》里格蕾特说「它必须走」，为什么说这句话的关键一步也是许多遗弃行为共用的一步？",
+   "options": [
+    "她不说「我们撑不住了」，而说「这不是他」，取消对方做人的资格，义务和愧疚一起消失",
+    "她公开承认自己照护到了极限，把一家人的困境原原本本全摆上桌面，于是遗弃显得情有可原",
+    "她用房客退租造成的经济损失来论证，把亲情问题换算成一道冷静的收支题",
+    "她把决定推给父亲来拍板，自己躲在家长权威后面，这样就不必为结果负责"
+   ],
+   "answer": 0,
+   "explanation": "文章区分两句话：「我撑不住了」承认的是自己的极限，责任和疼还在自己身上；「他已经不是他了」先把对方开除出人类，义务连同愧疚一起消失。格蕾特说的是后一句。经济压力确实存在，但她论证的落点是「这不是哥哥」，不是一笔收支账。",
+   "question_en": "When Grete declares \"it has to go\" in The Metamorphosis, why is her key move described as the step that many acts of abandonment share?",
+   "options_en": [
+    "Instead of saying \"we can't cope,\" she says \"this isn't him,\" stripping him of personhood so the duty and the guilt vanish together",
+    "She openly admits she has reached the limit of caregiving, laying the whole family's plight on the table so abandonment seems excusable",
+    "She argues from the money lost when the lodgers leave, turning a question of kinship into a cool profit-and-loss sum",
+    "She hands the decision to her father, sheltering behind his authority so she won't have to answer for the outcome"
+   ],
+   "explanation_en": "The essay separates two sentences. \"I can't go on\" admits your own limit, so the responsibility and the pain stay with you. \"He isn't him anymore\" first expels the other person from humanity, and the obligation disappears along with the guilt. Grete says the second. The money pressure is real, but her argument lands on \"this is not my brother,\" not on a balance sheet."
+  },
+  {
+   "id": "d65066b9a4",
+   "question": "格里高尔隔着门听到家里的真实账目：父亲破产后还留着本金，他交回的钱也攒下了一部分。这段揭示的要点是什么？",
+   "options": [
+    "家人一直刻意瞒着他藏钱，存心榨取他的劳动，这才是他悲剧的真正根源",
+    "家里其实很富裕，他变形后生活毫无影响，于是全家很快就不再需要他了",
+    "父亲为了还债才偷偷存钱，说明全家早就计划好要一起摆脱那位老板对全家的长期控制",
+    "那笔「非他不可」的债没那么非他不可，他的不可替代是他自己需要的一个故事"
+   ],
+   "answer": 3,
+   "explanation": "文章说，第一幕那句「再干五六年就自由了」读来像打气，现在读者知道那笔债从来没那么非他不可；最初的惊喜感激变成惯例，他还在按当初那份惊喜的价格出卖一生。文章并没说家人蓄意榨取他：钱够三个人过一两年，之后全家还得各自出去做事。",
+   "question_en": "Through the door, Gregor learns the family's real finances: his father kept some capital after the bankruptcy, and part of the money Gregor handed over was saved. What does this reveal?",
+   "options_en": [
+    "His family had deliberately hidden the money to exploit his labor, and that conspiracy is the real root of his tragedy",
+    "The family was actually wealthy, so his transformation changed nothing and they quickly stopped needing him",
+    "His father secretly saved to repay the debt, showing the family had long planned to escape the boss together",
+    "The debt that supposedly needed him never needed him so badly; his indispensability was a story he himself needed"
+   ],
+   "explanation_en": "The essay says Gregor's \"five or six more years and I'm free\" first reads like a tired man's pep talk; now we learn the debt was never so dependent on him. The family's early gratitude hardened into routine, and he kept selling his life at the price of that first surprise. The essay does not claim deliberate exploitation: the savings last a year or two, and then everyone has to go out to work."
+  },
+  {
+   "id": "e5d42809bb",
+   "question": "有一种读法认为格里高尔的变形是一场「罢工」：身体替他辞掉了痛恨的工作。对这一读法最有力的反驳是什么？",
+   "options": [
+    "这场罢工失败了，因为家人离开他的收入就活不下去，最后只能看着整个家败落",
+    "他在天花板上爬时明显很快乐，说明这其实是一场解放而非罢工，两种读法不能混为一谈",
+    "变形是父亲权威对他的惩罚，他毫无选择余地，所以谈不上任何意义上的罢工",
+    "他从没站到自己这边：仍按「别给家人添麻烦」的算法活着，最后自己同意了必须消失"
+   ],
+   "answer": 3,
+   "explanation": "文章的反驳是：罢工者从没提出任何要求。他变形后第一个念头是赶火车，最后一个念头是自己必须消失，中间一直在替家人着急。他换了个身体，继续做那个替家人着想的人，最后被说服去死。说家人离了他活不下去恰好说反了：他一停工，家里每个人都找到了事做。",
+   "question_en": "One reading treats Gregor's transformation as a \"strike\": his body quits the job he hates. What is the strongest rebuttal to this reading?",
+   "options_en": [
+    "The strike fails because the family cannot survive without his income, and the household simply falls apart",
+    "He is plainly happy crawling on the ceiling, which makes it liberation rather than a strike; the two readings must be kept apart",
+    "The transformation is a punishment imposed by his father's authority, so with no choice involved it cannot count as a strike",
+    "He never takes his own side: he keeps living by the rule of not burdening his family, and in the end he agrees he must disappear"
+   ],
+   "explanation_en": "The rebuttal: a striker who never makes a demand isn't striking. His first thought after the change is catching a train, his last is that he must vanish, and in between he worries about his family. He goes on being the same self-effacing son in a new body, and in the end he is persuaded to die. The claim that the family can't survive gets it backwards: once he stops, everyone else finds work."
+  }
+ ]
+}

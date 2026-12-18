@@ -1,0 +1,69 @@
+{
+ "page": "/novel-deepread/taipei-people-novel44.html",
+ "title": "台北人 — 小说精读 No.44",
+ "page_en": "/novel-deepread/taipei-people-novel44.en.html",
+ "title_en": "Taipei People — Deep Read No.44",
+ "src_hash": "32e659ec1330",
+ "questions": [
+  {
+   "id": "809b5632f2",
+   "question": "白先勇把〈永远的尹雪艳〉放在《台北人》第一篇。按全书的结构，尹雪艳这个「总也不老」的人物起什么作用？",
+   "options": [
+    "她是「从前」本身，像一只先立好的钟，后面所有人的老、病、死都拿她来量",
+    "她代表成功适应台北的一类人，和后面那些抱着过去不放的人形成对照",
+    "她是害死身边一个个男人的祸水，全书借她批判旧上海交际圈的道德败坏和奢靡",
+    "她是全书唯一的本省台湾人，用来反衬外省人在台北的格格不入和落寞"
+   ],
+   "answer": 0,
+   "explanation": "文章强调白先勇从不写她做了什么坏事，是别人替她定了性；她一身白、腔调不改，是一整套已经死掉的秩序的活体标本。放在第一篇等于先立一只钟：十四篇里的人疯的疯、死的死，只有她一寸没变。说她「成功适应」也不对：她不是适应了现在，是不受时间管辖。",
+   "question_en": "Pai Hsien-yung opens Taipei People with \"The Eternal Snow Beauty.\" In the book's structure, what role does the never-aging Yin Xueyan play?",
+   "options_en": [
+    "She is \"the past\" itself, a clock set up first against which everyone else's aging, sickness and death is measured",
+    "She represents those who adapted successfully to Taipei, in contrast to the later characters who cling to the past",
+    "She is the femme fatale who ruins man after man around her, used to condemn the moral decay of old Shanghai society",
+    "She is the book's only native Taiwanese character, highlighting how out of place the mainlanders are in Taipei"
+   ],
+   "explanation_en": "The essay stresses that Pai never shows her doing anything wrong; others pin the blame on her. Her white clothes and unchanged manner make her a living specimen of a dead order. Putting her first sets up a clock: everyone else goes mad, dies or remarries, while she alone stays the same. She hasn't \"adapted\" to the present either; time simply has no hold on her."
+  },
+  {
+   "id": "a7df1bdd4b",
+   "question": "〈一把青〉里朱青第一次丧夫要跟着去死，多年后情人又坠机，她连眉毛都不动。这一篇最关键的手法是什么？",
+   "options": [
+    "借一个不在场的旁观叙述人，把她怎么变的过程整段抽走，只并排摆出变化前后",
+    "由朱青本人事后回忆自述，坦白自己如何下定决心把过去彻底忘掉",
+    "深入朱青本人的意识流，让读者一步一步亲历她从崩溃走到麻木的全部内心变化过程",
+    "用大量篇幅细写她第一次丧夫后的悲恸，让第二次的平静显得格外刺眼"
+   ],
+   "answer": 0,
+   "explanation": "讲故事的是师娘，她没在场，小说就不写中间那些年，读者只拿到两张照片，自己去量那段距离；补出来的版本比写出来的更狠。全书唯一大幅进入人物内心的是〈游园惊梦〉，不是这篇；朱青第一次的崩溃也只写了几行。",
+   "question_en": "In \"A Handful of Green,\" Zhu Qing wants to die when her first husband is killed; years later another lover crashes and she doesn't bat an eye. What is the story's key technique?",
+   "options_en": [
+    "An outside narrator who wasn't there cuts out the whole process of change, setting only the before and after side by side",
+    "Zhu Qing's own retrospective narration, confessing how she resolved to forget the past completely",
+    "Stream of consciousness inside Zhu Qing, letting readers live through every step from breakdown to numbness",
+    "Long, detailed passages on her first grief, so that her later calm stands out all the more starkly"
+   ],
+   "explanation_en": "The narrator is an officer's wife who wasn't present, so the intervening years simply aren't written; readers get two snapshots and must measure the gap themselves, and the version they fill in is harsher than any written one. The only story that goes deep inside a character's mind is \"Wandering in the Garden, Waking from a Dream,\" not this one, and Zhu Qing's first breakdown takes only a few lines."
+  },
+  {
+   "id": "d77ec89e7b",
+   "question": "有人说《台北人》里的「回不去」本质是人人都有的时间问题：谁都回不去从前的自己，1949 只是极端版本。文章怎么看这个读法？",
+   "options": [
+    "它完全正确，政治因素只是故事的背景板，这本书真正写的是人人终究都会遇到的衰老与失去",
+    "它说明白先勇的答案是回到大陆，因为只有地理上回去，时间上的伤口才能愈合",
+    "它完全错误，书里的痛苦只有政治意义，任何普遍化的读法都是在替历史开脱",
+    "它让书有了普遍性，但不能拿来结账：卢先生接不回未婚妻是边界与卷款的人祸，不是岁月"
+   ],
+   "answer": 3,
+   "explanation": "文章承认这个读法给了书普遍性，但警告它会滑坡：把结构性伤害翻译成存在主义乡愁，具体责任就被稀释了。老实的答案是两样都真、必须分开算，「人终将失去一切」可以安慰人，不能用来结账。说它完全错误也不对，文章明说它是让这本书不只属于外省人的那条线。",
+   "question_en": "Some read the \"no going back\" in Taipei People as essentially a matter of time: no one can return to an earlier self, and 1949 is just an extreme case. How does the essay judge this reading?",
+   "options_en": [
+    "It is entirely right; politics is mere backdrop, and the book is really about the aging and loss everyone faces",
+    "It shows that Pai's answer is to return to the mainland, since only going back geographically can heal the wound of time",
+    "It is entirely wrong; the suffering in the book has only political meaning, and any universal reading excuses history",
+    "It gives the book universality, but cannot settle accounts: Mr. Lu's lost fiancée is due to a border and a swindle, not the passing years"
+   ],
+   "explanation_en": "The essay grants that this reading makes the book universal but warns of the slide: translating structural harm into existential nostalgia dilutes concrete responsibility. The honest answer is that both are true and must be counted separately; \"we all lose everything\" can console but cannot settle the bill. Calling it entirely wrong misses that the essay credits it with making the book more than a mainlanders' book."
+  }
+ ]
+}

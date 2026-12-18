@@ -1,0 +1,69 @@
+{
+ "page": "/cs-papers-deepread/computing-machinery-and-intelligence-paper47.html",
+ "title": "Computing Machinery and Intelligence（图灵测试）— IT 论文精读 Paper 47",
+ "page_en": "/cs-papers-deepread/computing-machinery-and-intelligence-paper47.en.html",
+ "title_en": "Computing Machinery and Intelligence (The Turing Test) — CS Papers Deep-Read Paper 47",
+ "src_hash": "ee825f822d18",
+ "questions": [
+  {
+   "id": "cc5f9d0926",
+   "question": "神经外科医生杰弗逊说，除非机器因为感受到情感而写诗、并且知道自己写了，否则不算思考。图灵怎么回应？",
+   "options": [
+    "这条标准完全正确，所以模仿游戏只测谈吐，从不声称机器会思考",
+    "这条标准推到底就是唯我论：我们同样无法确证别人有意识，却默认大家都在思考",
+    "意识是一种只属于灵魂的神秘现象，因此根本就不该被拿来讨论机器到底能不能思考",
+    "机器确实可以被编程去感受情感，所以这条标准迟早会被工程进步满足"
+   ],
+   "answer": 1,
+   "explanation": "图灵指出，照这个逻辑，要确认机器有意识就得变成那台机器，可确认别人有意识不也得变成别人？我们对人采取「大家都在思考」的礼貌约定，没理由独独苛求机器。他并不否认意识是个谜，只认为不必先解开这个谜才能回答测试里的问题，所以他也没有声称机器能被编程去「感受」。",
+   "question_en": "The neurosurgeon Jefferson argued that a machine doesn't think unless it writes a sonnet because it felt emotions, and knows that it wrote it. How does Turing respond?",
+   "options_en": [
+    "The standard is right, which is why the imitation game tests only conversation and never claims machines think",
+    "Pushed to its end, this standard is solipsism: we can't verify that other people are conscious either, yet we assume everyone thinks",
+    "Consciousness belongs to the soul alone, so it shouldn't enter discussion of whether machines can think",
+    "Machines can in fact be programmed to feel emotions, so engineering progress will eventually meet this standard"
+   ],
+   "explanation_en": "Turing notes that by this logic you'd have to become the machine to confirm its consciousness, but confirming another person's would likewise require becoming them. We extend people the polite convention that everyone thinks, so there's no reason to demand more of machines. He doesn't deny consciousness is a mystery; he holds that it needn't be solved to answer the test's question, and he never claims machines can be programmed to \"feel.\""
+  },
+  {
+   "id": "61948f6a4d",
+   "question": "洛夫莱斯夫人说分析机「不能创造任何新东西，只能做我们命令它做的事」，即机器不会带来惊喜。图灵的反驳要点是什么？",
+   "options": [
+    "洛夫莱斯说得对，所以图灵放弃了「机器能创造」，只坚持「机器能模仿」",
+    "只要在程序里加入足够多的随机数，机器的输出就能被认为是全新的原创",
+    "机器常让他吃惊；以为惊喜必有心智参与是错觉，惊喜往往只是我们没算到后果",
+    "机器的创造力取决于硬件速度，等计算机足够快时自然就会出现惊喜"
+   ],
+   "answer": 2,
+   "explanation": "图灵回应：机器常常让他吃惊，而「凡惊喜必有心智参与」本身就是错觉，惊喜往往只是我们没算到后果；机器完全可以做出连设计者都没预料的行为。他确实建议在学习机器里掺入随机成分，但那是学习方案的一部分，不是他对洛夫莱斯反对的回答。",
+   "question_en": "Lady Lovelace said the Analytical Engine \"has no pretensions to originate anything\" and can only do what we order it to, so it can't surprise us. What is the core of Turing's reply?",
+   "options_en": [
+    "Lovelace was right, so Turing dropped the claim that machines create and kept only that they imitate",
+    "Add enough random numbers to a program and its output can count as genuinely original",
+    "Machines surprise him often; the idea that surprise requires a creative mind is an illusion, since surprises usually come from consequences we failed to work out",
+    "A machine's creativity depends on hardware speed, so surprises will appear once computers are fast enough"
+   ],
+   "explanation_en": "Turing answers that machines frequently take him by surprise, and that \"surprise implies a mind\" is itself a fallacy; surprises usually reflect consequences we didn't calculate, and a machine can do things its designer never anticipated. He does suggest adding randomness to learning machines, but that belongs to his learning proposal, not his reply to Lovelace."
+  },
+  {
+   "id": "2e5bf792a3",
+   "question": "对图灵测试有一种批评：它测的是「像不像人」，而不是智能本身。下面哪一点最能说明这一批评？",
+   "options": [
+    "裁判都是普通人而不是专家，所以测试结果在统计上没有任何意义可言",
+    "一个远超人类却不像人的智能可能通不过，而机器反倒能靠装傻、故意打错字蒙混过关",
+    "测试只允许打字交流，所以测不出机器的计算速度，而速度才是智能的主要指标",
+    "测试只有五分钟，时间太短，裁判来不及问出足够难、足够深的数学问题"
+   ],
+   "answer": 1,
+   "explanation": "游戏奖励的是伪装成人乃至骗术：机器可以靠装傻、打错字、答非所问蒙混，这些和智能无关；反过来，不像人的超强智能可能被一眼认出来。这说明判据高度拟人化。只靠打字确实把智能压缩成了文字聊天，但这条批评说的是范围偏窄，和「速度才是智能」无关。",
+   "question_en": "One criticism holds that the Turing test measures human-likeness rather than intelligence itself. Which point best illustrates this criticism?",
+   "options_en": [
+    "Judges are ordinary people rather than experts, so the results have no statistical meaning at all",
+    "An intelligence far beyond humans but unlike them might fail, while a machine can pass by playing dumb or making deliberate typos",
+    "Restricting the test to typing means it can't measure computing speed, and speed is the main indicator of intelligence",
+    "Five minutes is too short for judges to pose sufficiently hard and deep mathematical questions"
+   ],
+   "explanation_en": "The game rewards passing as human, even deception: a machine can bluff with feigned ignorance, typos and evasions that have nothing to do with intelligence, while a superhuman but unhumanlike mind might be spotted at once. The criterion is deeply anthropomorphic. Typing-only does compress intelligence into text chat, but that criticism is about narrow scope, not about speed being intelligence."
+  }
+ ]
+}

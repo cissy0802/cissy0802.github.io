@@ -1,0 +1,69 @@
+{
+ "page": "/meta-knowledge/tech-philosophy-day21.html",
+ "title": "元知识详解：技术哲学与媒介 — Day 21",
+ "page_en": "/meta-knowledge/tech-philosophy-day21.en.html",
+ "title_en": "Meta Knowledge: Philosophy of Technology & Media — Day 21",
+ "src_hash": "748327250495",
+ "questions": [
+  {
+   "id": "7319e67c7c",
+   "question": "按「媒介即讯息」的观点，印刷术之所以重组了整个文明，主要原因是什么？",
+   "options": [
+    "它让书变得更便宜，于是更多人读到了更多有价值的内容，知识的总量随之大幅增长",
+    "它大量传播了《圣经》和科学著作，这些内容改变了无数读者的观念，从而一步步推动了社会变革",
+    "标准化拼写、私人默读、可累积比对的知识这些形式本身的副产品，与印的是什么内容无关",
+    "统治者和教会有意识地利用印刷术统一思想，系统地设计出了民族语言和现代科学"
+   ],
+   "answer": 2,
+   "explanation": "文章的要点是没有人「打算」用印刷术做这些：民族语言、个体内心与隐私观念、现代科学方法，都是媒介形式本身的副产品，印的是《圣经》还是色情小说毫无关系。把功劳记在传播的内容上，恰好是这个理论要纠正的「只盯内容」。",
+   "question_en": "According to \"the medium is the message,\" why did the printing press reorganize civilization?",
+   "options_en": [
+    "By making books cheaper, so more people read more valuable content and the total stock of knowledge grew sharply",
+    "By spreading the Bible and scientific works widely, content that changed countless readers' minds and drove social change",
+    "Through by-products of the form itself, such as standardized spelling, private silent reading and cumulative, comparable knowledge, regardless of what was printed",
+    "Because rulers and the church deliberately used print to unify thought, systematically engineering national languages and modern science"
+   ],
+   "explanation_en": "The point is that nobody intended these outcomes: national languages, the private inner self and modern scientific method were by-products of the medium's form, whether it printed Bibles or pornography. Crediting the content is exactly the content-fixation the theory corrects."
+  },
+  {
+   "id": "ebf555086b",
+   "question": "团队的报销系统里，大家总把「保存草稿」当成「提交」点，导致单据卡住。按可供性的思路，最该先做的是什么？",
+   "options": [
+    "改界面形态，让「提交」看起来就该被点、「保存」不再像提交，而不是靠说明去纠正",
+    "在月度会上点名提醒反复出错的人，让他们养成仔细核对的工作习惯",
+    "在按钮旁加一段醒目的文字提示，并给全员做一次培训，提醒大家点按钮之前仔细看清楚",
+    "保持界面不变，因为可供性是物体的固有属性，人迟早会适应现有的设计"
+   ],
+   "answer": 0,
+   "explanation": "诺曼门的教训是：人反复用错时，错的几乎从来不是人，而是形态发出了错误的可供性信号；把竖把手换成平板，不加任何文字，错误就消失了。可供性也不是物体的固有属性，而是环境与行动者之间的关系，所以设计要让正确的那个可供性自我显现。",
+   "question_en": "In a team's expense tool, people keep clicking \"Save draft\" thinking it submits, and claims get stuck. Following the idea of affordances, what should be done first?",
+   "options_en": [
+    "Change the interface's form so \"Submit\" looks like the thing to press and \"Save\" no longer resembles submitting, rather than correcting people with instructions",
+    "Name the repeat offenders at the monthly meeting so they develop the habit of double-checking",
+    "Add a prominent text warning next to the buttons and run a training session reminding everyone to read carefully before clicking",
+    "Leave the interface alone, since an affordance is an inherent property of an object and people will eventually adapt"
+   ],
+   "explanation_en": "The Norman door lesson: when people repeatedly misuse something, the fault is almost never the person but a form sending the wrong affordance signal; swap a pull handle for a push plate and errors vanish with no text at all. An affordance is a relation between environment and actor, not an inherent property, so design should let the right affordance announce itself."
+  },
+  {
+   "id": "a85bec4793",
+   "question": "构建 AI 决策系统时，面对「黑箱」问题，文章认为负责任的设计目标应该是什么？",
+   "options": [
+    "只要模型在技术上做到完全可解释，黑箱带来的权力问题就会随之消失",
+    "以商业机密为由不公开逻辑是合理的，真正的问题只在于模型太复杂、工程师也说不清",
+    "既然算法比人更客观，就应尽量减少人工干预，让系统的数学中立性充分发挥作用",
+    "不强求完美可解释，而是保留可问责的接口：谁能质询、谁能推翻、出错由谁负责"
+   ],
+   "answer": 3,
+   "explanation": "文章说黑箱分技术层和制度层，以商业机密为名拒绝公开的制度黑箱常常才是真正的问题；完美可解释往往做不到，关键是这三个问题有答案。认为算法更客观正是信用评分的陷阱：它把历史上的不平等学进去，再披上数学客观的外衣。",
+   "question_en": "When building AI decision systems that face the \"black box\" problem, what does the essay say the goal of responsible design should be?",
+   "options_en": [
+    "Making the model fully explainable on the technical level, after which the power problem of black boxes disappears on its own",
+    "Treating secrecy in the name of trade secrets as reasonable, since the real problem is only that models are too complex even for engineers",
+    "Minimizing human intervention, since algorithms are more objective than people, so the system's mathematical neutrality can work fully",
+    "Not perfect explainability, but accountability hooks: who can question a decision, who can overturn it, and who answers when it is wrong"
+   ],
+   "explanation_en": "The essay distinguishes a technical layer from an institutional one, and says institutional opacity behind \"trade secrets\" is often the real problem; perfect explainability is often impossible, so what matters is that those three questions have answers. Trusting algorithmic objectivity is the credit-score trap: historical inequality gets learned and then dressed up as neutral math."
+  }
+ ]
+}

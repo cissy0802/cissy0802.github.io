@@ -1,0 +1,69 @@
+{
+ "page": "/chapter-deepread/gaisdi-ch07-realistic-face-generation-book99.html",
+ "title": "生成式 AI 系统设计面试 第 7 章 · 真实人脸生成 — 专业书籍精读 Book 99",
+ "page_en": "/chapter-deepread/gaisdi-ch07-realistic-face-generation-book99.en.html",
+ "title_en": "Generative AI System Design Interview Ch 7 · Realistic Face Generation — Book Deep Read 99",
+ "src_hash": "2a453b82cf7e",
+ "questions": [
+  {
+   "id": "b6adce5256",
+   "question": "训练人脸生成模型时，如果直接用逐像素均方误差当目标，为什么会得到一张糊脸？",
+   "options": [
+    "真实人脸分布是多峰的，最小化均方误差的最优解是对所有可能取平均，结果谁都不像",
+    "模型容量太小，记不住毛孔和发丝这些高频细节，换更大的网络就能画清楚",
+    "均方误差的梯度太大，训练不稳定导致图像出现噪点，降低学习率就能解决",
+    "训练数据分辨率太低，只要换成 1024×1024 的高清照片，生成结果自然会变得清晰"
+   ],
+   "answer": 0,
+   "explanation": "同一个随机种子没有「本该」生成的那张脸，而面对侧脸、正脸、长发、光头这样多峰的分布，均方误差的最优解就是平均，平均一万张脸得到的是一团雾。这是目标函数本身的性质，堆模型或换高清数据都改变不了，所以 GAN 改成让另一个网络来学这把尺子。",
+   "question_en": "When training a face generator, why does using per-pixel mean squared error as the objective produce a blurry face?",
+   "options_en": [
+    "Real faces form a multimodal distribution, and the MSE-optimal answer averages over all possibilities, yielding a face that is no one",
+    "The model lacks capacity to memorize high-frequency details like pores and hair; a bigger network would render them sharply",
+    "MSE gradients are too large, making training unstable and noisy; lowering the learning rate fixes it",
+    "The training images are too low-resolution; switching to 1024×1024 photos would naturally make outputs sharp"
+   ],
+   "explanation_en": "No single face is what a given random seed \"should\" become, and over a multimodal distribution of profiles, frontal views, long hair and bald heads, the MSE optimum is the average, and averaging ten thousand faces gives a fog. This is a property of the objective, so neither a bigger model nor sharper data fixes it; hence GAN hands the measuring stick to another learned network."
+  },
+  {
+   "id": "1c7e14949b",
+   "question": "训练 GAN 时，生成器的 loss 一路下降。工程上该怎么理解这个信号？",
+   "options": [
+    "说明生成器画得越来越像真脸，loss 降到足够低时就可以停止训练、上线使用",
+    "说明训练已经收敛到全局最小值，生成器和判别器都不再需要继续更新",
+    "不能当质量进度条：它常常只说明判别器这一刻弱了，要靠定期出图和分布级指标判断",
+    "说明发生了判别器过拟合，应该立即停止训练，并且减少训练数据的数量"
+   ],
+   "answer": 2,
+   "explanation": "对抗训练找的是两个对手的均衡点，不是一个函数的最低点，像拔河而不是下山；生成器的 loss 降可能只是对手暂时变弱。所以 GAN 最反直觉的纪律是不看 loss 曲线，只看采样出图和 FID 这类指标。判别器过拟合多发生在数据太少时，对策是做判别器增强，不是减少数据。",
+   "question_en": "While training a GAN, the generator's loss keeps falling. How should an engineer read this signal?",
+   "options_en": [
+    "As evidence the generator is producing ever more realistic faces; once the loss is low enough, stop training and ship",
+    "As proof training has converged to the global minimum, so neither network needs further updates",
+    "Not as a quality progress bar: it often just means the discriminator is weak at the moment, so judge by periodic samples and distribution-level metrics",
+    "As a sign of discriminator overfitting, so training should stop immediately and the dataset should be shrunk"
+   ],
+   "explanation_en": "Adversarial training seeks an equilibrium between two opponents, not the minimum of one function; it's a tug-of-war, not a descent. A falling generator loss may only mean its opponent has weakened. Hence the counterintuitive rule: ignore the loss curve and rely on sampled images and metrics like FID. Discriminator overfitting arises with too little data, and the remedy is augmentation, not less data."
+  },
+  {
+   "id": "7ad718315d",
+   "question": "用 StyleGAN 生成合成人脸，作为下游人脸识别模型的训练数据。截断参数 ψ 应该怎么取？",
+   "options": [
+    "偏低，这样张张都真实好看，几乎不出怪图，下游模型的训练也最省心",
+    "ψ 只影响图片分辨率，和多样性无关，按 GPU 显存大小来设置就可以",
+    "取论文里 FID 最好的那个值，因为指标最优就意味着对任何产品都最优",
+    "偏高，换取对长尾人群的覆盖，接受废片率上升，再用自动筛选兜底"
+   ],
+   "answer": 3,
+   "explanation": "ψ 越低越靠近平均脸，出错少但人人像亲戚；合成训练数据要的恰恰是覆盖长尾，否则下游模型会偏。营销 demo 才适合低 ψ。论文刷 FID 的那个 ψ 未必是产品该用的 ψ，同一份权重换个 ψ 就是两种产品。",
+   "question_en": "You use StyleGAN to synthesize faces as training data for a downstream face-recognition model. How should the truncation parameter ψ be set?",
+   "options_en": [
+    "Lower, so every face looks real and clean with almost no artifacts, keeping downstream training simple",
+    "ψ only affects image resolution, not diversity, so set it according to available GPU memory",
+    "At whatever value gave the best FID in the paper, since the best metric means best for every product",
+    "Higher, to cover the long tail of people, accepting more rejects and relying on automatic filtering"
+   ],
+   "explanation_en": "Lower ψ pulls toward the average face: fewer artifacts, but everyone looks related. Synthetic training data needs long-tail coverage or the downstream model ends up biased; low ψ suits marketing demos. The ψ that tops a paper's FID is not necessarily the product's ψ; the same weights with a different ψ are two different products."
+  }
+ ]
+}

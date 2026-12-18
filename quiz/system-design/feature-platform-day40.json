@@ -1,0 +1,69 @@
+{
+ "page": "/system-design/feature-platform-day40.html",
+ "title": "Day 40 · 特征平台与 ML 基础设施 — System Design",
+ "page_en": "/system-design/feature-platform-day40.en.html",
+ "title_en": "Day 40 · Feature Platform & ML Infra — System Design",
+ "src_hash": "c94eb3cda5cc",
+ "questions": [
+  {
+   "id": "28ae1c3ad7",
+   "question": "为一批训练样本拼特征时，工程师图省事直接 join 了特征表里的当前值。会出什么问题？",
+   "options": [
+    "没有问题：特征的当前值最准确，用它训练出的模型效果反而会更好",
+    "特征过于陈旧：当前值比训练时刻更旧，模型学到的是过时的用户行为",
+    "标签泄漏：把标签时刻之后的信息喂给模型，线下指标虚高、上线后崩盘",
+    "特征表扫描太慢，训练作业耗时过长，需要换成内存 KV 来加速 join"
+   ],
+   "answer": 2,
+   "explanation": "样本的标签在 T 时刻产生，特征只能用 event_ts ≤ T 的最新值；直接取当前值等于把「未来」喂给了模型。正确做法是 point-in-time（as-of）join，对每个样本找 T 之前最近的一条。当前值比当时的值更新而不是更旧，所以说它「过于陈旧」把方向搞反了。",
+   "question_en": "When assembling features for training samples, an engineer takes a shortcut and joins the current values from the feature table. What goes wrong?",
+   "options_en": [
+    "Nothing: current values are the most accurate, so a model trained on them will perform even better",
+    "Staleness: current values are older than the training moment, so the model learns outdated user behavior",
+    "Label leakage: information from after the label time reaches the model, so offline metrics are inflated and production collapses",
+    "The table scan is too slow, so training runs too long and the join should move to an in-memory KV store"
+   ],
+   "explanation_en": "A label arises at time T, and features may only use the latest value with event_ts ≤ T; taking current values feeds the model the future. The fix is a point-in-time (as-of) join that finds, for each sample, the most recent value before T. Current values are newer, not older, than the label-time values, so \"staleness\" gets it backwards."
+  },
+  {
+   "id": "01475fcdd6",
+   "question": "团队想立刻用一个全新特征训练模型，但它在线上还没有任何日志。按文章的建议，怎么处理最稳妥？",
+   "options": [
+    "直接用离线回溯的数据长期迭代模型，回溯逻辑可以随时重跑，比等日志灵活",
+    "先离线回溯快速验证信号，同时立刻开始在线打日志，日志够了再切到日志训练定稿",
+    "把这个特征先上线给模型使用，观察线上效果，再决定要不要补做离线训练",
+    "只能等在线日志积累足够再训练，回溯出来的历史特征一律不可信，不该使用"
+   ],
+   "answer": 1,
+   "explanation": "想立刻训练只能 backfill，但回溯有隐藏风险：历史无法完美重建、批代码和在线口径可能不一致、幸存者偏差。所以务实策略是 backfill 探路、log-and-wait 定稿。长期用回溯版迭代，skew 会悄悄累积；一味等日志则冷启动太慢，白白耽误验证。",
+   "question_en": "A team wants to train on a brand-new feature right away, but it has no production logs yet. Per the essay, what is the soundest approach?",
+   "options_en": [
+    "Iterate long-term on backfilled data, since the backfill can be rerun anytime and is more flexible than waiting",
+    "Backfill offline to check for signal quickly, start logging online immediately, and switch to log-based training for the final version once logs accumulate",
+    "Ship the feature to the model in production first, observe live results, then decide whether offline training is needed",
+    "Wait until enough online logs accumulate; backfilled historical features are never trustworthy and shouldn't be used"
+   ],
+   "explanation_en": "Training immediately requires backfill, which carries hidden risks: history can't be perfectly reconstructed, batch logic may differ from online code, and survivorship bias creeps in. Hence: backfill to scout, log-and-wait to finalize. Iterating on backfill indefinitely lets skew accumulate silently; waiting only for logs makes the cold start needlessly slow."
+  },
+  {
+   "id": "244ea2e007",
+   "question": "外卖平台测试新的骑手调度模型，按用户随机分成实验组和对照组。得到的结论通常会怎样偏，该换什么设计？",
+   "options": [
+    "偏悲观：实验组用户太少，新模型的优势被统计噪声淹没；应扩大样本量重跑",
+    "偏乐观：用户会察觉自己在实验组而改变下单行为；应改成按请求随机分流",
+    "偏乐观：两组共享骑手池，实验组挤占了对照组运力；应改按城市×时间片切换实验",
+    "没有偏差：用户随机分组本身就保证了因果推断成立，只需跑够足够样本量即可"
+   ],
+   "answer": 2,
+   "explanation": "实验组和对照组抢同一个骑手池，新模型把运力调给实验组，等于从对照组「抢」来的，测到的差距被人为拉大，全量后收益会缩水甚至消失。用户随机分组只在单元之间互不干扰时才成立，双边市场违反了这一点；switchback 按城市×时间片整体切换，让供需闭合在实验单元内。",
+   "question_en": "A delivery platform tests a new courier-dispatch model by randomly splitting users into treatment and control. How is the result typically biased, and what design should replace it?",
+   "options_en": [
+    "Pessimistic: too few treatment users, so the model's advantage drowns in noise; rerun with a larger sample",
+    "Optimistic: users notice they're in treatment and change ordering behavior; randomize per request instead",
+    "Optimistic: both groups share the courier pool and treatment steals capacity from control; switch to a switchback design by city × time slice",
+    "Unbiased: user randomization itself guarantees valid causal inference, as long as the sample is large enough"
+   ],
+   "explanation_en": "Both groups draw on the same couriers, so capacity the new model routes to treatment is taken from control, artificially widening the gap; at full rollout the gain shrinks or vanishes. User randomization is valid only when units don't interfere, which a two-sided market violates. Switchback experiments flip whole city × time-slice units so supply and demand stay closed within each unit."
+  }
+ ]
+}

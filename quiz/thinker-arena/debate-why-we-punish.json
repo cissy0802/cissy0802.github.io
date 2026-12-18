@@ -1,0 +1,69 @@
+{
+ "page": "/thinker-arena/debate.html?d=why-we-punish",
+ "title": "辩论：惩罚坏人，是为了公道还是为了解气？",
+ "page_en": "/thinker-arena/debate.en.html?d=why-we-punish",
+ "title_en": "Do we punish wrongdoers for justice or for satisfaction?",
+ "src_hash": "a7792091a952",
+ "questions": [
+  {
+   "id": "32b1929814",
+   "question": "一位家长想让孩子不再拖延写作业。按「惩罚该不该靠解气」这场辩论最后的共识，哪种做法最站得住？",
+   "options": [
+    "偶尔抓到一次就重罚，罚得足够狠，孩子吓怕了以后自然就不敢再犯了",
+    "完全不设任何后果，只讲道理，因为任何惩罚都源于大人的报复心",
+    "按当天的心情灵活处理，心情好就放过，心情差就罚得重一点",
+    "事先讲清规矩，用最小但每次都兑现的后果，不在气头上宣布惩罚"
+   ],
+   "answer": 3,
+   "explanation": "辩论在两点上会合：确定胜于严厉，裁决者不能是正在气头上的人。被抓住的概率比刑罚轻重更能起作用，所以要小而必然、人人一样，并隔一晚再定。完全取消后果也不对：公共品实验显示没有惩罚合作会崩，共识是保留惩罚，只是不让解气当裁判。",
+   "question_en": "A parent wants a child to stop putting off homework. By the consensus this debate on punishment and revenge reached, which approach holds up best?",
+   "options_en": [
+    "Punish severely whenever you happen to catch it, harsh enough that fear stops it from happening again",
+    "Set no consequences at all and only reason with the child, since all punishment comes from adult vindictiveness",
+    "Decide case by case based on how the day went: let it slide when in a good mood, punish harder when not",
+    "State the rules in advance and apply a small consequence that is enforced every time, never announcing punishment while angry"
+   ],
+   "explanation_en": "The debate converged on two points: certainty beats severity, and the one deciding must not be the person who is angry. The odds of being caught deter more than harshness, so consequences should be small, certain and uniform, set after a night's cooling. Abolishing consequences is wrong too: public-goods experiments show cooperation collapses without punishment, so the consensus keeps punishment while removing anger from the judge's seat."
+  },
+  {
+   "id": "4cba6a594d",
+   "question": "修复式司法的随机试验发现，见过加害者、听到对方承认与道歉的受害者，事后的恐惧和报复念头明显更少。这说明被伤害的人常常真正想要的是什么？",
+   "options": [
+    "获得尽可能高额的经济赔偿作为补偿",
+    "看到加害者承受与自己同等的痛苦",
+    "让加害者从此永远离开自己的生活",
+    "被承认：这件事错了，错的不是我"
+   ],
+   "answer": 3,
+   "explanation": "辩论的总结指出，罚的人想要什么谈了一整场，被伤害的人想要什么却很少有人问；很多时候人要的不是对方痛，而是被承认。解气迟迟消不掉，常因为这一步从没发生。所以受伤的一方先想清楚自己要的是承认、赔偿还是保证，直接说出来，比等着看对方受罚更可能得到。",
+   "question_en": "Randomized trials of restorative justice found that victims who met their offender and heard an admission and apology afterward felt markedly less fear and desire for revenge. What does this suggest people who were harmed often really want?",
+   "options_en": [
+    "The largest possible financial compensation",
+    "To see the offender suffer as much as they did",
+    "For the offender to leave their life for good",
+    "Acknowledgment: this was wrong, and the fault was not mine"
+   ],
+   "explanation_en": "The summary notes the debate spent hours on what punishers want and barely asked what the harmed want; often it isn't the other's pain but acknowledgment. Lingering anger often persists because that step never happened. So the injured party should first work out whether they want acknowledgment, compensation or a guarantee, and say so directly, which is likelier to get it than waiting to watch a punishment."
+  },
+  {
+   "id": "9d166f6b00",
+   "question": "团队里有人反复甩锅。按这场辩论的结论，在决定怎么处置之前，最先该做的是什么？",
+   "options": [
+    "先查清这个人是不是天生就有问题，有问题就直接请走，免得浪费精力",
+    "先公开严厉处罚，让全队看到后果，其他问题等风头过了再慢慢处理",
+    "先私下劝受损的一方大度一点，向前看，避免矛盾进一步激化升级",
+    "说清要解决的是哪个问题：止害、补偿、确认责任还是降低再犯，再选对应的工具"
+   ],
+   "answer": 3,
+   "explanation": "结论指出惩罚常被要求同时完成四件不同的事，把它们捆成一个「让他受苦」的动作就会错配；团队甩锅需要的是修正流程，不同于伴侣失信或孩子违规。一个合格的后果应能说清保护谁、改变什么、何时结束。劝受损方「向前看」恰好跳过了对方需要的公开确认。",
+   "question_en": "Someone on a team keeps shifting blame onto others. By this debate's conclusion, what should come first before deciding how to respond?",
+   "options_en": [
+    "First find out whether the person is inherently a problem, and if so, remove them to avoid wasted effort",
+    "Impose a harsh, public punishment so the whole team sees the consequence, and deal with other issues once things calm down",
+    "Privately urge the wronged colleague to be magnanimous and move on, so the conflict doesn't escalate",
+    "Pin down which problem is being solved: stopping harm, compensating, establishing responsibility or reducing repeats, then pick the matching tool"
+   ],
+   "explanation_en": "The conclusion says punishment is often asked to do four different jobs, and bundling them into one act of making someone suffer mismatches tool and problem; a team's blame-shifting calls for fixing the process, unlike a partner's broken trust or a child's rule-breaking. A sound consequence can say whom it protects, what it changes and when it ends. Telling the wronged side to move on skips the public acknowledgment they need."
+  }
+ ]
+}

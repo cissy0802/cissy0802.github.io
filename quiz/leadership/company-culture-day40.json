@@ -1,0 +1,69 @@
+{
+ "page": "/leadership/company-culture-day40.html",
+ "title": "领导力 Day 40：公司文化建设",
+ "page_en": "/leadership/company-culture-day40.en.html",
+ "title_en": "Leadership Day 40: Building Company Culture",
+ "src_hash": "e6acc4e96bc9",
+ "questions": [
+  {
+   "id": "38aa65eb2e",
+   "question": "团队墙上写着「质量第一」，但上季度晋升的是连夜救火压下事故的人，默默根除这类事故的人无人提及。要真正改变团队文化，最有效的一步是什么？",
+   "options": [
+    "在晋升评审中公开表彰让事故不发生的人，并把理由写进可见的晋升文档",
+    "给救火的工程师降级或处分，让大家知道出事故的代价会算在个人头上",
+    "在全员大会上再讲一遍「我们重视质量和长期」，重新做一版价值观幻灯片",
+    "增加更细的事故复盘流程和 Jira 字段，用流程管控把质量要求固定下来"
+   ],
+   "answer": 0,
+   "explanation": "文章的命题是文化是被奖励和容忍的行为，不是墙上的价值观；晋升是最强的文化广播，改一次晋升决定比改一百遍幻灯片更能校准文化。再讲一遍只会让团队继续学到「救火上头条，防火没人看见」。加流程是文章点名的另一个错误：流程越重，ownership 常常越低。",
+   "question_en": "A team's wall says \"Quality first,\" but last quarter's promotion went to the engineer who fought a fire overnight, while the one who quietly eliminated such incidents went unmentioned. What is the most effective step to actually change the culture?",
+   "options_en": [
+    "In the promotion review, publicly recognize the person who prevents incidents and write that rationale into a visible promotion document",
+    "Demote or discipline the firefighting engineer so everyone knows incidents will be charged to individuals",
+    "Repeat at the all-hands that \"we value quality and the long term\" and produce a fresh values slide deck",
+    "Add a more detailed incident-review process and Jira fields so quality requirements are locked in by procedure"
+   ],
+   "explanation_en": "The essay's thesis: culture is what you reward and tolerate, not the values on the wall; promotions are the loudest broadcast, and changing one decision recalibrates culture more than a hundred slide revisions. Another speech just teaches the team again that firefighting makes headlines and prevention goes unseen. Adding process is another named mistake: heavier process often means less ownership."
+  },
+  {
+   "id": "9dbd645a71",
+   "question": "给团队写 operating principles 时，下面哪一条最符合「可执行的文化合同」的标准？",
+   "options": [
+    "我们始终坚持以客户为中心，持续追求卓越，并以开放的心态拥抱一切变化",
+    "默认异步，会议是最后手段：能写文档就不开会，没议程的会可以拒绝",
+    "我们重视诚信与透明，始终对团队、对公司、对用户保持坦诚相待",
+    "我们尊重每一位成员的意见，在充分沟通之后再共同做出最好的决定"
+   ],
+   "answer": 1,
+   "explanation": "合格的条目要能区分人、有合理的反例、可观察、有取舍、能设计成面试题。「默认异步」放弃了同步协作的便利，它的反面「同步优先」同样成立，会劝退一部分人。其余几条谁都会签字，帮不了你在两个候选人之间做选择，也不会让任何人不舒服，只是装饰。",
+   "question_en": "When writing a team's operating principles, which of these best meets the standard of an actionable culture contract?",
+   "options_en": [
+    "We stay customer-centric, keep pursuing excellence, and embrace all change with an open mind",
+    "Async by default, meetings as a last resort: if it can be a doc, it isn't a meeting, and meetings without an agenda can be declined",
+    "We value integrity and transparency and are always candid with the team, the company and our users",
+    "We respect every member's opinion and make the best decision together after thorough communication"
+   ],
+   "explanation_en": "A qualifying principle distinguishes people, has a reasonable opposite, is observable, involves a trade-off, and can be turned into an interview question. \"Async by default\" gives up the convenience of synchronous work, its opposite (\"sync first\") is equally defensible, and it will put some people off. The others are things anyone would sign; they can't help choose between two candidates or make anyone uncomfortable, so they're decoration."
+  },
+  {
+   "id": "757b8a7b30",
+   "question": "你一手带起来的团队要交给继任者。为了让坦诚、报忧无罪这套文化在你走后还活着，下面哪种做法最对路？",
+   "options": [
+    "要求继任者原样保留你定下的全部规则，不得修改，以免文化在换人后走样",
+    "交接前多办几次团建、多讲几次话，用你个人的影响力把文化刻进每个人心里",
+    "在交接文档里写满架构和 oncall 细节，文化方面相信继任者自然会延续下去",
+    "写下决策原则、把复盘等仪式做成不依赖你出席的固定环节，并点名文化活载体"
+   ],
+   "answer": 3,
+   "explanation": "靠个人魅力维持的文化是单点故障，要靠嵌入机制传承：写下决策原则、讲清起源故事、仪式制度化、点名 culture carrier。只交项目不交文化、以为文化会自动延续，都是文章点名的错误。要求继任者原样供奉也不对：新 leader 有权重塑，该交出去的是规则背后的判断，「怎么做」的修改权要真诚交出。",
+   "question_en": "A team you built is being handed to a successor. To keep its culture of candor and blameless bad-news reporting alive after you leave, which approach is most on target?",
+   "options_en": [
+    "Require the successor to keep all your rules exactly as they are, so the culture doesn't drift after the change",
+    "Hold extra team events and talks before leaving, using your personal influence to engrave the culture into everyone",
+    "Fill the handover document with architecture and on-call details, trusting the successor to carry the culture forward naturally",
+    "Write down the decision principles, make rituals like retrospectives run without you, and name the people who carry the culture"
+   ],
+   "explanation_en": "Culture held up by personal charisma is a single point of failure; it survives through embedding mechanisms: written decision principles, the origin story, institutionalized rituals and named culture carriers. Handing over projects but not culture, or assuming culture persists by itself, are named mistakes. Demanding the successor preserve everything is wrong too: a new leader may reshape it, so hand over the judgment behind the rules and genuinely let go of the how."
+  }
+ ]
+}

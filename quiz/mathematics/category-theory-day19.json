@@ -1,0 +1,69 @@
+{
+ "page": "/mathematics/category-theory-day19.html",
+ "title": "范畴论入门 · Day 19 — Mathematics",
+ "page_en": "/mathematics/category-theory-day19.en.html",
+ "title_en": "Category Theory · Day 19 — Mathematics",
+ "src_hash": "aa8da9d6889c",
+ "questions": [
+  {
+   "id": "4d32a6e860",
+   "question": "编译器可以把 list.map(f).map(g) 融合成一次遍历 list.map(g∘f)，而不改变程序语义。这依赖函子的哪条性质？",
+   "options": [
+    "态射复合满足结合律：括号怎么加都不改变最终的计算结果",
+    "自然性：变换对每种元素类型都用同一套逻辑，不看里面装了什么",
+    "保恒等：把恒等函数映过去仍是恒等函数，所以多遍历一次也不会有影响",
+    "保复合：先组合函数再搬运，与分别搬运后再组合，结果必然相同"
+   ],
+   "answer": 3,
+   "explanation": "函子要求 F(g∘f)=F(g)∘F(f)，落到代码里就是 map(g∘f)=map(g)∘map(f)，所以两次遍历可以安全地并成一次。结合律管的是同一个范畴里三支箭头怎么加括号，不涉及「搬运」前后是否一致。",
+   "question_en": "A compiler can fuse list.map(f).map(g) into a single traversal list.map(g∘f) without changing program meaning. Which property of functors makes this safe?",
+   "options_en": [
+    "Associativity of morphism composition: however the brackets are placed, the final result is unchanged",
+    "Naturality: the transformation uses the same logic for every element type, never inspecting what is inside",
+    "Preservation of identity: mapping the identity function yields the identity, so an extra traversal changes nothing",
+    "Preservation of composition: composing then mapping gives the same result as mapping each and then composing"
+   ],
+   "explanation_en": "A functor must satisfy F(g∘f)=F(g)∘F(f), which in code is map(g∘f)=map(g)∘map(f), so two passes can safely become one. Associativity concerns bracketing three arrows within one category, not whether mapping commutes with composition."
+  },
+  {
+   "id": "5ff9356b12",
+   "question": "有限维向量空间 V 和它的对偶 V* 维数相同、确实同构，却被说成「不自然」，而 V 与双重对偶 V** 的同构是「自然」的。区别在哪？",
+   "options": [
+    "V≅V* 必须人为选定一组基才能建立，V≅V** 不依赖任何选择，对所有空间一致成立",
+    "V≅V* 的映射不是线性的，V≅V** 是线性映射，所以只有后者算真正的同构",
+    "V 与 V* 只在维数相同时同构，V 与 V** 则在任何维数下都同构，适用面更广",
+    "V* 的元素是函数而 V 的元素是向量，类型不同的对象之间不能有自然同构"
+   ],
+   "answer": 0,
+   "explanation": "范畴论里的「自然」指变换不依赖人为选择，对每个对象、每支箭头都一致。V≅V* 必须先选基，换一组基映射就变了，所以不自然；V→V** 不用选任何东西就能写出来。两者都是线性同构，维数相同这一点也不是区别所在。",
+   "question_en": "A finite-dimensional vector space V is genuinely isomorphic to its dual V*, yet that isomorphism is called \"unnatural,\" while V ≅ V** (the double dual) is \"natural.\" What is the difference?",
+   "options_en": [
+    "V ≅ V* requires choosing a basis, whereas V ≅ V** involves no choice and holds uniformly for every space",
+    "The map V → V* is not linear while V → V** is, so only the latter is a true isomorphism",
+    "V and V* are isomorphic only when dimensions match, while V and V** are isomorphic in any dimension, so it applies more widely",
+    "Elements of V* are functions and elements of V are vectors, and objects of different kinds cannot be naturally isomorphic"
+   ],
+   "explanation_en": "In category theory, \"natural\" means the transformation involves no arbitrary choice and works uniformly across all objects and arrows. V ≅ V* needs a chosen basis, and a different basis gives a different map, so it is not natural; V → V** can be written down without choosing anything. Both are linear isomorphisms, and equal dimension is not the distinguishing point."
+  },
+  {
+   "id": "e1d8059d34",
+   "question": "范畴论用「万有性质」定义积：A×B 是任何同时映向 A 和 B 的对象都唯一经它中转的那个对象。为什么这样定义就够了，不必说它由什么构成？",
+   "options": [
+    "万有性质只是一种简写记号，真要证明定理时仍得回到具体的元素构造上去",
+    "所有范畴里的积在底层都是集合的笛卡尔积，构造早已确定，不必每次重复说明",
+    "积的构造在不同范畴里差别太大，无法统一，只好放弃描述构造、退而求其次",
+    "满足同一万有性质的对象在同构意义下唯一，所以「怎么造」无关紧要，「起什么作用」才是本质"
+   ],
+   "answer": 3,
+   "explanation": "万有性质只规定对象满足什么关系，而满足它的对象必然同构唯一，于是构造方式无关紧要；集合的笛卡尔积、群的直积、拓扑的乘积空间都由同一个定义覆盖。说「底层都是笛卡尔积」把方向搞反了：正是因为不依赖具体构造，这个定义才处处适用。",
+   "question_en": "Category theory defines the product A×B by a universal property: the object through which every object mapping to both A and B factors uniquely. Why is this enough, without saying what the product is built from?",
+   "options_en": [
+    "The universal property is just shorthand; proving real theorems still requires going back to an explicit construction from elements",
+    "Products in every category are Cartesian products of sets underneath, so the construction is already fixed and need not be restated",
+    "Constructions differ too much across categories to unify, so describing them is abandoned as a second-best compromise",
+    "Any objects satisfying the same universal property are unique up to isomorphism, so how it is built is irrelevant; what matters is the role it plays"
+   ],
+   "explanation_en": "A universal property specifies only relationships, and any object satisfying it is unique up to isomorphism, so construction does not matter; Cartesian products of sets, direct products of groups and product spaces in topology all fall under one definition. Saying everything is a Cartesian product underneath gets it backwards: the definition applies everywhere precisely because it does not depend on construction."
+  }
+ ]
+}

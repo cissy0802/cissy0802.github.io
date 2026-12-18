@@ -1,0 +1,69 @@
+{
+ "page": "/evolutionary-biology/origin-of-life-day11.html",
+ "title": "进化生物学 Day 11：生命的起源",
+ "page_en": "/evolutionary-biology/origin-of-life-day11.en.html",
+ "title_en": "Evolutionary Biology Day 11: The Origin of Life",
+ "src_hash": "553ec0242f70",
+ "questions": [
+  {
+   "id": "8beb4c77e6",
+   "question": "活细胞里，DNA 存着说明书，读取和复制它要靠蛋白质，蛋白质的图纸又写在 DNA 里。RNA 世界假说是怎么破开这个循环的？",
+   "options": [
+    "先有蛋白质随机拼出第一段 DNA，RNA 只是后来才加入的中间信使分子",
+    "RNA 能直接从米勒实验那样的放电反应中大量产生，零件问题因此自然解决",
+    "RNA 既能用序列存信息，又能折成形状催化反应，一个分子兼任两角就能自我维持",
+    "RNA 比 DNA 更稳定、不容易断裂，所以能在原始海洋里长期保存遗传信息"
+   ],
+   "answer": 2,
+   "explanation": "出路是把说明书和工人两个角色压回同一个分子身上：RNA 单股、能折叠，折出的形状能加快反应，同时序列本身就是信息。能自我剪接的 RNA 和以 RNA 为核心的核糖体是证据。RNA 的零件怎么在无生命环境中攒出来恰恰仍是敞着的坑；RNA 也正因为单股，不如 DNA 绷得稳。",
+   "question_en": "In living cells, DNA holds the instructions, reading and copying them takes proteins, and the proteins' blueprints are in DNA. How does the RNA world hypothesis break this loop?",
+   "options_en": [
+    "Proteins first randomly assembled the earliest DNA, and RNA joined later only as an intermediary messenger",
+    "RNA forms abundantly in spark-discharge reactions like Miller's, which solves the building-block problem",
+    "RNA can store information in its sequence and also fold into shapes that catalyze reactions, so one molecule playing both roles can sustain itself",
+    "RNA is more stable and less prone to breaking than DNA, so it could preserve genetic information in the early ocean"
+   ],
+   "explanation_en": "The way out is to collapse instructions and worker into one molecule: single-stranded RNA folds into shapes that speed up reactions, while its sequence is itself information. Self-splicing RNA and the RNA core of the ribosome are the evidence. How RNA's building blocks formed without life is exactly one of the open gaps, and being single-stranded makes RNA less stable than DNA, not more."
+  },
+  {
+   "id": "79b4ad4a17",
+   "question": "「代谢先行」派认为最先转起来的是一组互相喂料、能自持的化学反应。它面对的最硬的一道坎是什么？",
+   "options": [
+    "早期海洋里没有任何质子梯度，化学反应找不到可以利用的能量来源",
+    "深海黑烟囱温度太高、酸性太强，任何化学循环在那里恐怕都撑不过几分钟时间",
+    "它需要一种能完整复制自己的核酶来启动，而实验室至今还造不出来",
+    "没有可遗传的变异就没有选择：循环偶然转得好一点，也传不给下一个循环"
+   ],
+   "answer": 3,
+   "explanation": "一个化学循环再能自持，偶然转得好一点也传不给「下一个」，缺了自然选择最要命的一条，所以如今两派争的是交接点在哪。黑烟囱太烈是事实，但这一派看中的本来就是温和的碱性「失落之城」，那里孔壁两侧天然有质子梯度。缺自我复制的核酶是 RNA 世界的坑，不是这一派的。",
+   "question_en": "The metabolism-first camp holds that the first thing to turn over was a self-sustaining set of reactions feeding each other. What is its hardest hurdle?",
+   "options_en": [
+    "The early ocean had no proton gradients, so the reactions had no usable energy source",
+    "Deep-sea black smokers are too hot and acidic, so any chemical cycle there would last only minutes",
+    "It needs a fully self-replicating ribozyme to get started, which no lab has yet produced",
+    "Without heritable variation there's no selection: if a cycle happens to run better, it can't pass that on to the next cycle"
+   ],
+   "explanation_en": "However self-sustaining a cycle is, a lucky improvement can't be inherited by a \"next\" cycle, so the most crucial condition for natural selection is missing; the debate is now about the handover point. Black smokers are indeed too harsh, but this camp favors the milder alkaline Lost City field, whose pore walls carry a natural proton gradient. The missing self-replicating ribozyme is the RNA world's gap, not this camp's."
+  },
+  {
+   "id": "28729929f5",
+   "question": "有人质疑：如果生命真是从简单的化学自举而来，为什么找不到最早那些中间形态？按文章的类比，这为什么不构成有力的反驳？",
+   "options": [
+    "中间形态其实早已在陨石里找到，只是还没有被科学界广泛承认而已",
+    "中间形态都完好地保存在深海热液区里，只是人类至今还没有开展足够大规模的勘探",
+    "最早的生命体积太小，现有的显微镜和分析技术还观察不到它们",
+    "自举系统的最早一版一旦生出更好的替代品就失去存在理由，被抹掉是常规结局"
+   ],
+   "answer": 3,
+   "explanation": "就像第一个编译器：先手工搓一个又慢又丑的版本，用它翻译出更好的，几轮后最初那版就废弃了。在自举系统里，找不到中间形态是预期之内的；化学又不留化石。陨石里检出的只是氨基酸这类零件，不是中间形态，而零件从来不是这道题的难处。",
+   "question_en": "A skeptic asks: if life bootstrapped from simple chemistry, why can't we find the earliest intermediate forms? By the essay's analogy, why is this not a strong objection?",
+   "options_en": [
+    "Intermediate forms have already been found in meteorites; they just aren't yet widely accepted by scientists",
+    "The intermediates are preserved at deep-sea vents, but humans simply haven't explored them at scale",
+    "The earliest life was too small for current microscopes and analytical techniques to detect",
+    "In a self-bootstrapping system, the earliest version loses its reason to exist once it produces a better successor, so being erased is the normal outcome"
+   ],
+   "explanation_en": "Like the first compiler: a slow, ugly hand-built version translates a better one, and after a few rounds the original is discarded. In self-bootstrapping systems, missing intermediates are expected; chemistry also leaves no fossils. Meteorites yielded building blocks such as amino acids, not intermediates, and building blocks were never the hard part."
+  }
+ ]
+}

@@ -5548,6 +5548,140 @@
     "ab960e6911",
     "b942cf7ceb"
    ]
+  },
+  "/novel-deepread/metamorphosis-novel31.html": {
+   "t": "变形记 — 小说精读 No.31",
+   "f": "novel-deepread/metamorphosis-novel31.json",
+   "q": [
+    "763f36a740",
+    "d65066b9a4",
+    "e5d42809bb"
+   ]
+  },
+  "/mathematics/category-theory-day19.html": {
+   "t": "范畴论入门 · Day 19 — Mathematics",
+   "f": "mathematics/category-theory-day19.json",
+   "q": [
+    "4d32a6e860",
+    "5ff9356b12",
+    "e1d8059d34"
+   ]
+  },
+  "/novel-deepread/taipei-people-novel44.html": {
+   "t": "台北人 — 小说精读 No.44",
+   "f": "novel-deepread/taipei-people-novel44.json",
+   "q": [
+    "809b5632f2",
+    "a7df1bdd4b",
+    "d77ec89e7b"
+   ]
+  },
+  "/linguistics/mistakes-linguistics-has-made-day40.html": {
+   "t": "语言学犯过的错 — 语言学 Day 40",
+   "f": "linguistics/mistakes-linguistics-has-made-day40.json",
+   "q": [
+    "c8ec33a3de",
+    "3485e0f057",
+    "652bf9600f"
+   ]
+  },
+  "/meta-knowledge/tech-philosophy-day21.html": {
+   "t": "元知识详解：技术哲学与媒介 — Day 21",
+   "f": "meta-knowledge/tech-philosophy-day21.json",
+   "q": [
+    "7319e67c7c",
+    "ebf555086b",
+    "a85bec4793"
+   ]
+  },
+  "/chapter-deepread/gaisdi-ch07-realistic-face-generation-book99.html": {
+   "t": "生成式 AI 系统设计面试 第 7 章 · 真实人脸生成 — 专业书籍精读 Book 99",
+   "f": "chapter-deepread/gaisdi-ch07-realistic-face-generation-book99.json",
+   "q": [
+    "b6adce5256",
+    "1c7e14949b",
+    "7ad718315d"
+   ]
+  },
+  "/super-individual/harness-eng-day3.html": {
+   "t": "Day 3 · Harness Engineering — Super Individual",
+   "f": "super-individual/harness-eng-day3.json",
+   "q": [
+    "a1d6d72eb0",
+    "2d0897db62",
+    "ed49a17e1a"
+   ]
+  },
+  "/thinker-arena/debate.html?d=why-we-punish": {
+   "t": "辩论：惩罚坏人，是为了公道还是为了解气？",
+   "f": "thinker-arena/debate-why-we-punish.json",
+   "q": [
+    "32b1929814",
+    "4cba6a594d",
+    "9d166f6b00"
+   ]
+  },
+  "/leadership/company-culture-day40.html": {
+   "t": "领导力 Day 40：公司文化建设",
+   "f": "leadership/company-culture-day40.json",
+   "q": [
+    "38aa65eb2e",
+    "9dbd645a71",
+    "757b8a7b30"
+   ]
+  },
+  "/family-craft/body-movement-day28.html": {
+   "t": "一起做：身体与运动游戏",
+   "f": "family-craft/body-movement-day28.json",
+   "q": [
+    "26d47d4c6c",
+    "1925fac657"
+   ]
+  },
+  "/chapter-deepread/mlsdi-ch08-ad-click-prediction-book89.html": {
+   "t": "ML 系统设计面试 第 8 章 · 社交平台广告点击预测 — 专业书籍精读 Book 89",
+   "f": "chapter-deepread/mlsdi-ch08-ad-click-prediction-book89.json",
+   "q": [
+    "ef140d36bc",
+    "e6ab163c2f",
+    "c697f2afdf"
+   ]
+  },
+  "/system-design/feature-platform-day40.html": {
+   "t": "Day 40 · 特征平台与 ML 基础设施 — System Design",
+   "f": "system-design/feature-platform-day40.json",
+   "q": [
+    "28ae1c3ad7",
+    "01475fcdd6",
+    "244ea2e007"
+   ]
+  },
+  "/cs-papers-deepread/computing-machinery-and-intelligence-paper47.html": {
+   "t": "Computing Machinery and Intelligence（图灵测试）— IT 论文精读 Paper 47",
+   "f": "cs-papers-deepread/computing-machinery-and-intelligence-paper47.json",
+   "q": [
+    "cc5f9d0926",
+    "61948f6a4d",
+    "2e5bf792a3"
+   ]
+  },
+  "/deep-reading/elephant-in-the-brain-read995.html": {
+   "t": "《脑中的大象》",
+   "f": "deep-reading/elephant-in-the-brain-read995.json",
+   "q": [
+    "0581ff91e2",
+    "c8adcbe182",
+    "5c2339b0c8"
+   ]
+  },
+  "/evolutionary-biology/origin-of-life-day11.html": {
+   "t": "进化生物学 Day 11：生命的起源",
+   "f": "evolutionary-biology/origin-of-life-day11.json",
+   "q": [
+    "8beb4c77e6",
+    "79b4ad4a17",
+    "28729929f5"
+   ]
   }
  },
  "aliases": {

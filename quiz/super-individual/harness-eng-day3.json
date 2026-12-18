@@ -1,0 +1,69 @@
+{
+ "page": "/super-individual/harness-eng-day3.html",
+ "title": "Day 3 · Harness Engineering — Super Individual",
+ "page_en": "/super-individual/harness-eng-day3.en.html",
+ "title_en": "Day 3 · Harness Engineering — Super Individual",
+ "src_hash": "39f3ff407782",
+ "questions": [
+  {
+   "id": "a1d6d72eb0",
+   "question": "团队把 agent 换到更新的模型后表现反而下降，同一个 prompt 在 Claude Code 里却跑得很好。最可能的原因在哪？",
+   "options": [
+    "新模型的上下文窗口比旧模型小得多，任务步数一多就会忘掉前面做过的内容",
+    "harness 没跟上契约：旧解析器漏掉了新模型的工具调用输出形态",
+    "prompt 写得不够详细，需要补充更多示例和约束让新模型理解任务",
+    "新模型推理能力退化了，应该退回旧模型版本并等待下一次更新"
+   ],
+   "answer": 1,
+   "explanation": "文章的诊断表把「同一个 prompt 在 Claude Code 里好、在你脚本里不行」归为 harness 的锅；换新模型变差，通常是新模型工具调用风格变了，旧 harness 的 parser 没认出来。把一切归给模型强弱正是文章点名的失败模式；prompt 问题表现为选错工具、格式不稳，而不是换个运行环境就好了。",
+   "question_en": "After switching an agent to a newer model, performance drops, yet the same prompt works fine in Claude Code. Where is the problem most likely?",
+   "options_en": [
+    "The new model has a smaller context window than the old one and forgets earlier work on longer tasks",
+    "The harness fell behind the contract: the old parser misses the new model's tool-call output format",
+    "The prompt isn't detailed enough and needs more examples and constraints for the new model",
+    "The newer model's reasoning has regressed, so roll back to the old version and wait for the next release"
+   ],
+   "explanation_en": "The essay's diagnostic table files \"the same prompt works in Claude Code but not in your script\" under harness problems; when a newer model does worse, its tool-calling style has usually changed and the old parser doesn't recognize it. Blaming everything on model strength is the named failure mode; prompt problems look like wrong tool choice or unstable formats, not something fixed by changing the runtime."
+  },
+  {
+   "id": "2d0897db62",
+   "question": "自建 agent 时，想禁止 rm -rf、--no-verify 这类危险命令。文章主张怎么做，理由是什么？",
+   "options": [
+    "在 system prompt 里明确写上禁令并解释后果，模型理解了原因就会严格遵守",
+    "在 harness 层用 deny list 物理拦截，因为只写在 prompt 里，模型可以也偶尔会绕过",
+    "让模型执行前先自我检查命令是否危险，再由另一个 LLM 复核它的判断",
+    "干脆不给模型任何 shell 工具，只要工具够少，安全问题就自然不存在了"
+   ],
+   "answer": 1,
+   "explanation": "文章说 permission 是物理拦截而非 prompt 约束：deny list 在 harness 层判，模型说服不了；只在 prompt 里写「不要 rm」，模型可以、也偶尔会绕过。它把这比作尤利西斯契约：预先捆住将来那个会被说服的心智。工具少而正交是为了降低选错工具的概率，不是替代权限拦截。",
+   "question_en": "When building your own agent, you want to block dangerous commands like rm -rf or --no-verify. What does the essay recommend, and why?",
+   "options_en": [
+    "State the ban clearly in the system prompt and explain the consequences; once the model understands why, it will comply strictly",
+    "Block them physically with a deny list in the harness, because a prohibition in the prompt is something the model can, and occasionally will, get around",
+    "Have the model self-check whether a command is dangerous before running it, then have a second LLM review that judgment",
+    "Give the model no shell tools at all, since with few enough tools the security problem disappears on its own"
+   ],
+   "explanation_en": "The essay says permissions are physical interception, not prompt constraints: the deny list is checked in the harness, where the model can't argue its way past; a \"don't rm\" in the prompt can and occasionally will be bypassed. It likens this to a Ulysses contract, binding in advance a mind that might later be persuaded. Keeping tools few and orthogonal reduces wrong-tool errors; it doesn't replace permission gates."
+  },
+  {
+   "id": "ed49a17e1a",
+   "question": "需求是「读用户上传的 PDF，提取要点，生成一页摘要」。按《Building Effective Agents》的分类，该怎么做？",
+   "options": [
+    "造一个 agent，给它 read_pdf、summarize、save 三个工具，让模型自己决定步骤和停止时机",
+    "用多 agent 架构，一个负责读取、一个负责摘要、一个负责校对，彼此协商出最终版本",
+    "先上 agent 跑通，等发现它不稳定了，再逐步降级拆成固定流程，这样迭代最快",
+    "写成 prompt chain 工作流：代码提取文本、按长度分块并行摘要再汇总，控制流留在代码里"
+   ],
+   "answer": 3,
+   "explanation": "这个任务步骤固定、每步不依赖上一步的结果来决定走向，正是 workflow 的场景；控制流写在代码里更可预测、更便宜、更好 debug。升级成 agent 要三个信号同时出现：步数无法预知、下一步取决于上一步、最终输出能验证。多 agent 路线被 Cognition 复盘为踩坑：上下文漂移、决策不一致。",
+   "question_en": "The task: \"read a user-uploaded PDF, extract the key points, produce a one-page summary.\" Under the taxonomy in Building Effective Agents, how should it be built?",
+   "options_en": [
+    "As an agent with read_pdf, summarize and save tools, letting the model decide the steps and when to stop",
+    "As a multi-agent system with separate reader, summarizer and proofreader agents negotiating a final version",
+    "Start with an agent to get it working fast, then downgrade to a fixed pipeline once it proves unstable",
+    "As a prompt-chain workflow: code extracts the text, chunks long documents for parallel summaries, then synthesizes, with control flow kept in code"
+   ],
+   "explanation_en": "The steps are fixed and no step's direction depends on the previous result, which is exactly workflow territory; keeping control flow in code is more predictable, cheaper and easier to debug. Upgrading to an agent requires three signals together: unknown step count, each step depending on the last, and a verifiable output. Cognition's retrospective found multi-agent setups suffered context drift and inconsistent decisions."
+  }
+ ]
+}

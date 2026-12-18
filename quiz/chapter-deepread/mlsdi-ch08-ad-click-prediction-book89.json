@@ -1,0 +1,69 @@
+{
+ "page": "/chapter-deepread/mlsdi-ch08-ad-click-prediction-book89.html",
+ "title": "ML 系统设计面试 第 8 章 · 社交平台广告点击预测 — 专业书籍精读 Book 89",
+ "page_en": "/chapter-deepread/mlsdi-ch08-ad-click-prediction-book89.en.html",
+ "title_en": "ML System Design Interview Ch 8 · Ad Click Prediction — Chapter Deepread Book 89",
+ "src_hash": "0ef76f4a51d6",
+ "questions": [
+  {
+   "id": "ef140d36bc",
+   "question": "为什么广告点击预测必须做概率校准，而普通的内容推荐通常不需要？",
+   "options": [
+    "广告的点击率比内容推荐低得多，数值太小时模型容易出现数值精度问题",
+    "内容推荐用 pairwise 训练天然就是校准的，广告用 pointwise 才需要额外校准",
+    "广告主要求平台公开每条广告的点击率，不校准就会面临法律合规风险",
+    "广告按出价乘预测点击率排序计费，分数要进乘法，绝对值和顺序一样重要"
+   ],
+   "answer": 3,
+   "explanation": "广告位按 bid × pCTR 给，若把所有 pCTR 统一乘以 1.5，排序和 AUC 一点不变，但高出价低点击和低出价高点击广告之间的相对位置全乱了。判断要不要校准只问一句：下游是只比较这个分数，还是拿它做算术。pairwise 方法的输出根本不是概率，谈不上天然校准。",
+   "question_en": "Why must ad click prediction be probability-calibrated, when ordinary content recommendation usually needn't be?",
+   "options_en": [
+    "Ad CTRs are far lower than content CTRs, and such small values cause numerical precision problems in the model",
+    "Content recommenders trained pairwise are naturally calibrated, while ads trained pointwise need extra calibration",
+    "Advertisers require platforms to disclose each ad's CTR, so uncalibrated scores create legal compliance risk",
+    "Ads are ranked and billed by bid × predicted CTR, so the score enters a multiplication and its absolute value matters as much as its order"
+   ],
+   "explanation_en": "Slots go by bid × pCTR; scale every pCTR by 1.5 and ranking and AUC don't budge, yet high-bid/low-CTR and low-bid/high-CTR ads trade places incorrectly. The test is one question: does the downstream only compare the score, or do arithmetic with it? Pairwise methods don't output probabilities at all, so they're not \"naturally calibrated.\""
+  },
+  {
+   "id": "e6ab163c2f",
+   "question": "CTR 模型离线 AUC 很漂亮，上线后广告预算消耗却莫名翻倍。按这一章的经验，最该先查什么？",
+   "options": [
+    "训练时做了负采样却没按采样率把概率换算回去，预测被系统性抬高",
+    "特征交叉做得太多，模型过拟合了训练数据，需要减少交叉的阶数",
+    "持续学习的频率太低，模型跟不上广告池的变化，应改成近实时在线学习",
+    "AUC 还不够高，模型排序能力不足，应该换成更深的 DCN 或 DeepFM"
+   ],
+   "answer": 0,
+   "explanation": "负样本压倒性多，训练时按比例抽样负例会把输出系统性抬高；不修回去，排序和 AUC 照样好看，但每个数都偏高，乘进 bid 后钱就持续押错地方。这是书点名的最常见线上事故。AUC 对任何单调变换免疫，所以再追 AUC 解决不了校准问题。",
+   "question_en": "A CTR model shows excellent offline AUC, but after launch, ad budget spend inexplicably doubles. Based on this chapter, what should be checked first?",
+   "options_en": [
+    "Whether negative sampling was used in training without converting probabilities back by the sampling rate, inflating predictions systematically",
+    "Whether too many feature crosses caused overfitting, requiring a lower cross order",
+    "Whether continual learning runs too infrequently to track the ad pool, requiring near-real-time online learning",
+    "Whether AUC is still too low, meaning ranking is weak and a deeper DCN or DeepFM is needed"
+   ],
+   "explanation_en": "Negatives vastly outnumber positives, and subsampling them in training pushes outputs systematically upward; if not corrected, ranking and AUC still look fine, but every number is too high and money keeps going to the wrong ads once multiplied by bids. The book names this the most common production incident. AUC is immune to monotone transforms, so chasing AUC can't fix calibration."
+  },
+  {
+   "id": "c697f2afdf",
+   "question": "「上海 × 周三 23 点 × 某广告主」这样的组合在训练集里可能只出现过三次。FM 为什么仍能给这个组合一个有意义的交叉权重？",
+   "options": [
+    "它把稀有组合统统哈希进同一个桶，用桶的平均点击率来近似估计",
+    "它用决策树的根到叶路径来表示交叉，每条路径都能覆盖这种稀有组合",
+    "它给每个特征学一个嵌入，交叉权重取两向量内积，各向量在别处已被训练过",
+    "它为每一种特征组合都单独学一个权重，再靠海量数据把稀有组合也慢慢学出来"
+   ],
+   "answer": 2,
+   "explanation": "人工交叉给每个组合单配一维，稀有组合几乎学不到东西；FM 不给组合单学权重，而是让交叉权重等于两个特征嵌入的内积。即便两者从没共现，它们的向量各自在别的样本里被训练过，参数共享化解了稀疏。用树路径表示交叉的是 GBDT，而它恰恰不擅长高基数稀疏特征。",
+   "question_en": "A combination like \"Shanghai × Wednesday 11 p.m. × a given advertiser\" may appear only three times in training data. Why can FM still give it a meaningful interaction weight?",
+   "options_en": [
+    "It hashes all rare combinations into one bucket and approximates them with that bucket's average CTR",
+    "It represents interactions as decision-tree root-to-leaf paths, each of which can cover such rare combinations",
+    "It learns an embedding per feature and takes the cross weight as an inner product, and each vector has been trained elsewhere",
+    "It learns a separate weight for every feature combination and relies on large data to learn even rare ones"
+   ],
+   "explanation_en": "Manual crosses give each combination its own dimension, so rare ones learn almost nothing; FM instead sets the cross weight to the inner product of the two features' embeddings. Even if they never co-occurred, each vector was trained on other samples, so parameter sharing defeats sparsity. Tree paths as crosses describe GBDT, which is precisely weak on high-cardinality sparse features."
+  }
+ ]
+}

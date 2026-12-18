@@ -1,0 +1,69 @@
+{
+ "page": "/deep-reading/elephant-in-the-brain-read995.html",
+ "title": "《脑中的大象》",
+ "page_en": "/deep-reading/elephant-in-the-brain-read995.en.html",
+ "title_en": "The Elephant in the Brain",
+ "src_hash": "af3a0520a534",
+ "questions": [
+  {
+   "id": "0581ff91e2",
+   "question": "按《脑中的大象》引用的特里弗斯的理论，自欺为什么会被演化选中？",
+   "options": [
+    "真心相信体面理由的人讲得更自然坚定，被戳穿时也只是无心之失，更擅长骗别人",
+    "自欺是大脑偶尔出错的副产品，本身没有任何功能，只是一直没被淘汰掉",
+    "自欺能让人保持乐观、减轻日常的焦虑，心理更健康的个体因此能存活和繁衍得更好",
+    "人脑的计算能力有限，记不住全部真实动机，只好用简化的理由来代替"
+   ],
+   "answer": 0,
+   "explanation": "特里弗斯的论点是：知道自己在撒谎的人会紧张、露馅，被戳穿还要为「故意」受罚；真心相信的人讲得自然，被戳穿也显得无辜。所以自欺是为骗别人服务的。书由此把意识比作新闻发言人：负责对外解释，却未必知道决定的真实原因。乐观有益健康是另一种常见解释，不是这本书的论点。",
+   "question_en": "According to Trivers' theory as used in The Elephant in the Brain, why would self-deception be favored by evolution?",
+   "options_en": [
+    "Someone who sincerely believes their flattering reason speaks more naturally and, if caught, seems merely mistaken, so they deceive others better",
+    "It's a by-product of occasional brain errors with no function, which simply was never weeded out",
+    "Self-deception keeps people optimistic and less anxious, so psychologically healthier individuals survive and reproduce better",
+    "The brain's limited capacity can't hold all true motives, so it substitutes simplified reasons"
+   ],
+   "explanation_en": "Trivers' argument: a conscious liar gets nervous, leaks cues and is punished for intent when exposed; a sincere believer speaks smoothly and looks innocent if caught. Self-deception serves deceiving others. Hence the book's image of consciousness as a press secretary who explains decisions without necessarily knowing their real causes. \"Optimism is healthy\" is a different common explanation, not this book's."
+  },
+  {
+   "id": "c8adcbe182",
+   "question": "「羊皮纸效应」指读完大四拿到学位那一年带来的收入提升，远大于大一到大三任何一年。这为哪种观点提供了证据？",
+   "options": [
+    "文凭的价值很大一部分在于证明你能熬完它，而不在于学到了什么",
+    "收入提升主要来自毕业生的年龄增长和工作经验，与学历本身无关",
+    "大学最后一年的课程最难也最有用，真正的专业知识都集中在毕业那年",
+    "雇主只看学校名气，读哪个专业、学没学到东西对收入完全没有影响"
+   ],
+   "answer": 0,
+   "explanation": "知识是一年年攒的，不会在最后一年突然爆发；收入却在拿到证书那年跳涨，这正符合信号模型：雇主买的是「聪明、自律、守规矩」的证明。书也强调隐藏功能只是「部分」解释，学到的知识并非为零，所以说「学没学到完全无关」走得太远。",
+   "question_en": "The \"sheepskin effect\" is that the income boost from the final year that earns the degree far exceeds that of any earlier year. What view does this support?",
+   "options_en": [
+    "Much of a diploma's value lies in proving you could finish it, not in what you learned",
+    "The boost comes mainly from graduates being older and more experienced, unrelated to the credential",
+    "The final-year courses are the hardest and most useful, so real expertise is concentrated in that year",
+    "Employers look only at school prestige, and what you studied or learned has no effect on income at all"
+   ],
+   "explanation_en": "Knowledge accumulates year by year and doesn't spike in the last one, yet earnings jump the year the credential arrives, consistent with signaling: employers are buying proof of intelligence, conscientiousness and conformity. The book stresses hidden functions are only part of the story and learning isn't worthless, so \"has no effect at all\" goes too far."
+  },
+  {
+   "id": "5c2339b0c8",
+   "question": "你想推动身边的人把钱捐给真正有效的慈善项目。按《脑中的大象》的思路，哪种做法更可能奏效？",
+   "options": [
+    "向大家揭穿捐款背后的地位动机，让他们意识到自己捐款其实是为了面子",
+    "把各家机构的成本效益数据整理得更清楚，耐心说服大家理性计算效果",
+    "既然捐款大多是在表演，就不必费心推动，表演出来的善行本身并没有价值",
+    "让「捐得有效」本身变成值得被看见、值得炫耀的事，同时满足藏着的那个需求"
+   ],
+   "answer": 3,
+   "explanation": "书的推论是，只针对宣称功能的改革会被隐藏功能悄悄抵消；人们捐款时很少比较效果，更在意被看见、同伴压力和动人的故事。所以与其说服人计算，不如让有效捐赠也能满足那份需求。说善行没有价值是书明确反对的误读：动机混合，行为带来的好处也是真实的。",
+   "question_en": "You want people around you to give to genuinely effective charities. Following The Elephant in the Brain, which approach is more likely to work?",
+   "options_en": [
+    "Expose the status motive behind giving so people realize they donate to save face",
+    "Present each charity's cost-effectiveness data more clearly and patiently persuade people to calculate impact",
+    "Since giving is mostly a performance, don't bother; performed goodness has no real value",
+    "Make giving effectively itself something visible and worth showing off, so it also satisfies the hidden need"
+   ],
+   "explanation_en": "The book argues reforms aimed only at the stated function get quietly offset by the hidden one; donors rarely compare effectiveness and respond to visibility, peer pressure and vivid stories. So instead of persuading people to calculate, make effective giving satisfy that need too. Calling good deeds worthless is a misreading the book rejects: motives are mixed and the benefits are real."
+  }
+ ]
+}

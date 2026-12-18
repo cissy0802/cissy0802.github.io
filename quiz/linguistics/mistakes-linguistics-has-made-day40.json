@@ -1,0 +1,69 @@
+{
+ "page": "/linguistics/mistakes-linguistics-has-made-day40.html",
+ "title": "语言学犯过的错 — 语言学 Day 40",
+ "page_en": "/linguistics/mistakes-linguistics-has-made-day40.en.html",
+ "title_en": "Mistakes Linguistics Has Made — Linguistics Day 40",
+ "src_hash": "15f98ed6744d",
+ "questions": [
+  {
+   "id": "c8ec33a3de",
+   "question": "关于「因纽特人有一百个词说雪」，下面哪种判断最符合语言学后来的结论？",
+   "options": [
+    "数字是转述抄转述膨胀出来的，「几个词」本身也没法数；但语言在需要的地方分得更细，有跨语言的相关证据",
+    "传说已被彻底推翻，跨语言数据显示环境和词汇之间毫无关系，语言怎么切分世界纯属偶然",
+    "传说基本属实，只要把各种后缀形式都算上，因纽特语里说雪的词确实能轻松超过一百个",
+    "Boas 最初就记录了上百个雪词，后人只是在转述中把具体的数字说少了，并非夸大"
+   ],
+   "answer": 0,
+   "explanation": "Boas 原本只举了四个雪词根，是和英语水词并列的普通例子，数字在转述链里一路涨到一百；而多式综合语里一个词常等于一句话，按后缀算可以无限多，问题本身没法数。但 2016 年近三百门语言的数据显示，温暖地区更常用一个词同时指雪和冰，温和版本有相关性支持，所以「毫无关系」也不对。",
+   "question_en": "Regarding the claim that \"the Inuit have a hundred words for snow,\" which judgment best matches where linguistics ended up?",
+   "options_en": [
+    "The number swelled as retellings copied retellings, and \"words\" can't even be counted; but languages do divide finer where needed, with cross-linguistic correlational support",
+    "The legend is fully debunked: cross-linguistic data show no link at all between environment and vocabulary",
+    "The legend is basically true: count all the suffixed forms and Inuit snow words easily exceed one hundred",
+    "Boas originally recorded over a hundred snow words, and later retellings actually understated the number"
+   ],
+   "explanation_en": "Boas gave just four snow roots, an ordinary example set beside English water words; the count inflated to one hundred along a chain of retellings. In polysynthetic languages one word can equal a sentence, so counting by suffixed forms is endless and the question is ill-posed. But a 2016 study of nearly 300 languages found warmer-climate languages more often use one word for snow and ice, so the mild version has correlational support and \"no link at all\" is wrong too."
+  },
+  {
+   "id": "3485e0f057",
+   "question": "阅读科学大半是在英语上做的，而英语拼写极不规则。按 Share 的批评，这带来的主要扭曲是什么？",
+   "options": [
+    "英语拼写的不规则毫无好处，应该改成一字一音的拼法，这样才能和其他语言的研究对齐",
+    "英语是一门比芬兰语、西班牙语更难、也更落后的语言，因此英语孩子天生就比别人学得慢",
+    "英语拼写特有的难处被当成了阅读本身的难处，领域过度盯着念得准不准、连阶段模型都带着英语的形状",
+    "样本只要够大就不会出问题，英语研究的结论可以直接推广到世界上其他文字和语言"
+   ],
+   "answer": 2,
+   "explanation": "样本窄本身不一定出错，麻烦在于恰好挑中了一个离群的：英语孩子学认字比芬兰语等慢一倍多，领域却把这种难处当成阅读的普遍性质，冷落了默读、理解和流畅度。文章特意区分：拼写离群不等于语言更差，sign 和 signature 保留词族线索就是这种拼写的好处。",
+   "question_en": "Most reading science has been done on English, whose spelling is highly irregular. According to Share's critique, what is the main distortion this causes?",
+   "options_en": [
+    "English spelling irregularity has no benefits at all and should be reformed to one letter per sound so research can align",
+    "English is a harder and less developed language than Finnish or Spanish, so English-speaking children are innately slower learners",
+    "Difficulties peculiar to English spelling were mistaken for difficulties of reading itself, so the field fixated on decoding accuracy and even its stage models took on an English shape",
+    "As long as the sample is large, nothing goes wrong, and findings on English generalize directly to other scripts and languages"
+   ],
+   "explanation_en": "A narrow sample isn't automatically wrong; the trouble is picking an outlier. English first-graders learn to decode more than twice as slowly as Finnish ones, yet the field treated that difficulty as a property of reading in general, neglecting silent reading, comprehension and fluency. The essay also stresses that outlier spelling isn't an inferior language: sign and signature keep a visible family link."
+  },
+  {
+   "id": "652bf9600f",
+   "question": "十九世纪学者把孤立语、黏着语、屈折语排成演化阶梯，屈折语在顶点。下面哪一条事实最直接地拆掉了这张阶梯？",
+   "options": [
+    "汉语至今仍是孤立语，几千年都没有长出任何新的语法成分，证明它停在原地没有演化",
+    "英语从古英语的名词变格走向词形少变，照阶梯算是「退化」，却没人觉得莎士比亚的英语更低级",
+    "现代语言学放弃了孤立、黏着、屈折的三分法，认为这种按词的构造分类本身毫无用处",
+    "后来的统计显示屈折语的使用人口最多，说明它们确实是最适应环境、演化得最成功的语言"
+   ],
+   "answer": 1,
+   "explanation": "阶梯预设语言只会朝屈折方向「进步」，可英语一路走向孤立型，没人认为它变差了；田野调查也发现被称作原始的社会说着词形极繁复的语言。分类本身至今有用，出错的是排座次；汉语也在长出新零件，「了」就是从动词磨出来的。Lupyan 和 Dale 的统计方向正好相反：人口越多的语言词形往往越简单。",
+   "question_en": "Nineteenth-century scholars ranked isolating, agglutinating and inflecting languages as evolutionary stages, with inflection at the top. Which fact most directly demolishes that ladder?",
+   "options_en": [
+    "Chinese remains isolating and has grown no new grammatical elements in millennia, proving it never evolved",
+    "English moved from Old English case endings toward little inflection, a \"decline\" by the ladder's logic, yet no one thinks Shakespeare's English is inferior",
+    "Modern linguistics abandoned the isolating/agglutinating/inflecting split, judging such morphological classification useless",
+    "Later statistics showed inflecting languages have the most speakers, proving they are the best-adapted, most successful languages"
+   ],
+   "explanation_en": "The ladder assumes languages progress toward inflection, but English moved the other way and nobody calls it degenerate; fieldwork also found highly complex morphology in societies labeled primitive. The classification itself is still useful; the error was the ranking. Chinese is growing new grammar too, as le worn down from a verb shows. Lupyan and Dale found the opposite trend: languages with more speakers tend toward simpler inflection."
+  }
+ ]
+}
