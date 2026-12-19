@@ -1,0 +1,69 @@
+{
+ "page": "/super-individual/writing-skills-roundup-skill16.html",
+ "title": "Skill 16 · 写作类 Skills 榜单 — Super Individual",
+ "page_en": "/super-individual/writing-skills-roundup-skill16.en.html",
+ "title_en": "Skill 16 · Writing Skills Roundup — Super Individual",
+ "src_hash": "bc86db5e8ad1",
+ "questions": [
+  {
+   "id": "4acd20d16b",
+   "question": "按那期写作类 Skills 榜单的说法，写作类 skill 为什么争议最大、星数在这一类最不可信？",
+   "options": [
+    "写作类 skill 依赖特定的模型版本，换一个模型之后效果就完全不同了",
+    "写作类 skill 普遍代码质量差，装上之后经常运行报错",
+    "写作没有能机械判对错的依据，验收只剩「我觉得」，装机量更多反映传播",
+    "写作类 skill 大多是收费的，用户的评价因此格外偏激"
+   ],
+   "answer": 2,
+   "explanation": "办公类有「文件能不能打开」，编码类有「测试过不过」，写作类没有这样的 oracle。越能被机械验收的条目争议越小；在验收标准是「我觉得」的地方，星数只是传播量，同一份东西的 fork 可以差一千倍星。",
+   "question_en": "According to the writing-skills roundup, why are writing skills the most contested category, and why are star counts least trustworthy there?",
+   "options_en": [
+    "Writing skills depend on a specific model version and behave completely differently on another model",
+    "Writing skills generally have poor code quality and often throw errors once installed",
+    "Writing has no oracle to judge right from wrong; acceptance comes down to \"I feel,\" so installs mostly reflect reach",
+    "Most writing skills are paid, which makes user reviews especially extreme"
+   ],
+   "explanation_en": "Office tasks have \"does the file open,\" coding has \"do the tests pass,\" but writing has no such oracle. The more mechanically checkable an entry is, the less dispute it draws; where acceptance is \"I feel,\" stars measure only spread, and forks of the same thing can differ a thousandfold in stars."
+  },
+  {
+   "id": "b249d9e058",
+   "question": "在 API 文档、合同条款这类技术写作里常开一个「去 AI 腔」的减法型 skill（删副词、删「not X but Y」等），最大的风险是什么？",
+   "options": [
+    "技术文档篇幅太长，减法型 skill 会超出 token 上限而直接报错",
+    "它删掉的「仅」这类副词和对比结构，在技术文本里常常正是精确性本身",
+    "减法型 skill 只支持英文，用在中文技术文档上会完全不起作用",
+    "减法型 skill 会往文档里加入营销语气，让技术文档显得不专业"
+   ],
+   "answer": 1,
+   "explanation": "「这个参数仅在异步模式下生效」里的「仅」不是赘余，删了意思就变。减法型适合散文和营销文案，不适合技术写作，而触发机制不认这个区别，要靠你自己认。",
+   "question_en": "What is the biggest risk of leaving a subtractive \"remove AI-isms\" skill (cutting adverbs, \"not X but Y\" and so on) switched on for technical writing like API docs or contract clauses?",
+   "options_en": [
+    "Technical docs are so long that the skill exceeds its token limit and errors out",
+    "The adverbs like \"only\" and contrast structures it cuts are often the precision itself in technical text",
+    "Subtractive skills only support English and do nothing on technical docs in other languages",
+    "Subtractive skills inject a marketing tone that makes technical docs look unprofessional"
+   ],
+   "explanation_en": "In \"this parameter takes effect only in async mode,\" the \"only\" is not filler; cut it and the meaning changes. Subtractive skills suit prose and marketing copy, not technical writing, and the trigger mechanism cannot tell the difference, so you have to."
+  },
+  {
+   "id": "f7c9270cc7",
+   "question": "同时装上 stop-slop、blader/humanizer、humanize-writing 这几个同类写作 skill，会出现什么问题？",
+   "options": [
+    "几个 skill 会依次全部执行，把文本连改好几遍，最后严重失真",
+    "同类 skill 冲突时 Claude Code 会报错，并把它们全部自动禁用",
+    "同类 skill 会互相覆盖文件，最后只有最后装的那一个能被调用",
+    "几份描述抢同一个触发面，模型每次挑哪个你控制不了，文风每次都不一样"
+   ],
+   "answer": 3,
+   "explanation": "同类 skill 抢的是同一个触发面，模型每次都得挑一个，挑哪个不受你控制。冲突的表现不是报错，而是文风每次都不一样，所以同类只留一个。",
+   "question_en": "What goes wrong if you install several similar writing skills at once, such as stop-slop, blader/humanizer and humanize-writing?",
+   "options_en": [
+    "All of them run in sequence, rewriting the text several times over until it is badly distorted",
+    "Claude Code reports an error on the conflict and automatically disables them all",
+    "They overwrite each other's files, so only the last one installed can be called",
+    "Their descriptions compete for the same trigger, the model picks one each time beyond your control, and the style keeps changing"
+   ],
+   "explanation_en": "Similar skills compete for the same trigger surface; the model has to pick one each time, and you cannot control which. The conflict shows up not as an error but as a style that changes every time, so keep only one per category."
+  }
+ ]
+}

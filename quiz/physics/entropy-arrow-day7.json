@@ -1,0 +1,69 @@
+{
+ "page": "/physics/entropy-arrow-day7.html",
+ "title": "物理：熵与时间之箭 · Day 7",
+ "page_en": "/physics/entropy-arrow-day7.en.html",
+ "title_en": "Physics: Entropy & the Arrow of Time · Day 7",
+ "src_hash": "5caa7a5bc3f3",
+ "questions": [
+  {
+   "id": "d5b0bdb66a",
+   "question": "微观物理定律不区分时间方向。只靠「无序的排布比有序的多得多」，为什么还推不出时间之箭？",
+   "options": [
+    "朝过去推熵也会同样增加；还要加上宇宙过去处于极低熵这一初始条件",
+    "还缺观察者的记忆，正是人的记忆让熵从低处爬向高处",
+    "还缺一条能区分时间方向的基本力定律，它藏在已知方程之外的某处",
+    "还缺宇宙的膨胀：空间被不断拉大，这件事本身就规定了熵增加的方向"
+   ],
+   "answer": 0,
+   "explanation": "微观定律对称，按数数逻辑朝过去看熵也该更高，结果是两头高、中间低，没有方向。真正给出箭头的是「过去假设」：宇宙起点熵极低，熵才有唯一的爬升方向。记忆是熵增的后果，而不是来源。",
+   "question_en": "Microscopic laws do not distinguish the direction of time. Why can't \"disordered arrangements vastly outnumber ordered ones\" alone give us the arrow of time?",
+   "options_en": [
+    "Running it backward, entropy would rise toward the past too; you also need the universe to have started in very low entropy",
+    "It still lacks an observer's memory, which is what drives entropy from low to high",
+    "It still lacks a fundamental force law that picks out a time direction, hidden somewhere beyond the known equations",
+    "It still lacks cosmic expansion, since stretching space itself sets the direction of entropy increase"
+   ],
+   "explanation_en": "Because the laws are symmetric, the same counting says entropy should be higher toward the past as well, giving high at both ends and low in the middle, with no direction. The arrow comes from the Past Hypothesis: the universe began in very low entropy, so there is only one way to climb. Memory is a consequence of rising entropy, not its source."
+  },
+  {
+   "id": "7e14fb8456",
+   "question": "热力学第二定律和其他物理定律有什么根本不同？",
+   "options": [
+    "它只适用于开放系统，孤立系统的熵可以自由地上下涨落",
+    "它能从牛顿方程直接推导出来，和分子数目的多少无关",
+    "它是概率律：熵减并非不可能，只是概率小到实际上永远等不到",
+    "它是最严格的铁律：任何力学过程都被禁止让孤立系统的熵出现任何减少"
+   ],
+   "answer": 2,
+   "explanation": "第二定律没说熵绝不可能减少，只说减少的概率小到荒谬；它从「大数」中涌现，而不是刻在基本方程里，分子多到一定程度，「几乎必然」才硬得像铁律。它管的恰恰是孤立系统的总熵。",
+   "question_en": "What fundamentally sets the second law of thermodynamics apart from other physical laws?",
+   "options_en": [
+    "It applies only to open systems, while an isolated system's entropy fluctuates freely",
+    "It follows directly from Newton's equations, regardless of how many molecules there are",
+    "It is a law of probability: entropy decrease is not impossible, just too unlikely ever to be seen",
+    "It is the strictest law of all: every mechanical process is forbidden to lower an isolated system's entropy"
+   ],
+   "explanation_en": "The second law does not say entropy can never fall, only that the odds are absurdly small. It emerges from large numbers rather than being written into the fundamental equations; with enough molecules, \"almost certain\" becomes as hard as iron. And it is precisely about the total entropy of isolated systems."
+  },
+  {
+   "id": "9173418498",
+   "question": "生命、地球上的生物圈在自发地变得更有序。这为什么不违反熵增定律？",
+   "options": [
+    "生命的有序只是一次暂时的统计涨落，迟早会自己回落到无序",
+    "地球不是孤立系统：吸收低熵的阳光，向太空辐射高熵红外，总账熵仍在增",
+    "地球内部的放射性衰变不断降低熵，正好抵消了生命带来的熵增",
+    "生物体内的化学反应遵守另一套规律，生命系统本就不受第二定律约束，可以自发变有序"
+   ],
+   "answer": 1,
+   "explanation": "第二定律只管孤立系统的总熵。地球收进少量集中的高能光子、放出大量分散的低能光子，这笔差价供养了一切局部有序；把太阳、地球和深空一起算，熵在猛增。生命不是例外，而是宇宙更快制造熵的一条通道。",
+   "question_en": "Life and Earth's biosphere spontaneously become more ordered. Why doesn't this violate the law of increasing entropy?",
+   "options_en": [
+    "Life's order is just a temporary statistical fluctuation that will fall back into disorder on its own",
+    "Earth is not isolated: it takes in low-entropy sunlight and radiates high-entropy infrared, so total entropy still rises",
+    "Radioactive decay inside Earth keeps lowering entropy, exactly offsetting what life adds",
+    "Chemistry inside living things follows separate rules, so living systems are exempt from the second law"
+   ],
+   "explanation_en": "The second law governs only the total entropy of an isolated system. Earth takes in a few concentrated high-energy photons and sends out many dispersed low-energy ones; that difference pays for all local order. Counting Sun, Earth and deep space together, entropy is soaring. Life is not an exception but a faster channel for making entropy."
+  }
+ ]
+}

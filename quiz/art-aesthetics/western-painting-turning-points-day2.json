@@ -1,0 +1,69 @@
+{
+ "page": "/art-aesthetics/western-painting-turning-points-day2.html",
+ "title": "艺术与审美：西方绘画的转折",
+ "page_en": "/art-aesthetics/western-painting-turning-points-day2.en.html",
+ "title_en": "Art & Aesthetics: Turning Points in Western Painting",
+ "src_hash": "dd4e99cc3e3c",
+ "questions": [
+  {
+   "id": "6aee02df06",
+   "question": "中世纪绘画按重要性安排人物大小（神最大、凡人最小），而不用透视。下面哪种看法最符合对这一转折的理解？",
+   "options": [
+    "透视是 15 世纪初用数学发明的一种选择；中世纪不是画不好，而是不在乎这种逼真",
+    "中世纪其实早已掌握透视，只是因为颜料昂贵，仅在神像周围使用",
+    "透视是画家天生就会的直觉，中世纪只是因为宗教禁令把它压了下去",
+    "中世纪画家缺少观察能力，到了文艺复兴才学会如实描绘眼前的空间"
+   ],
+   "answer": 0,
+   "explanation": "透视由布鲁内莱斯基等人在 15 世纪初用数学「发明」出来，它假设一个固定的单一视点，是一种约定而非唯一正确的画法。中世纪按重要性排大小，是另一套关于什么值得表现的选择，不是技术落后。",
+   "question_en": "Medieval painting sized figures by importance (God largest, ordinary people smallest) rather than using perspective. Which view best fits how this turning point should be understood?",
+   "options_en": [
+    "Perspective was a mathematical invention of the early 1400s, a choice; medieval painters were not inept, they just did not care for that realism",
+    "Medieval painters had already mastered perspective but, with pigments so costly, used it only around holy figures",
+    "Perspective is a painter's innate intuition, which religious bans suppressed in the Middle Ages",
+    "Medieval painters lacked observational skill and only learned to depict space faithfully in the Renaissance"
+   ],
+   "explanation_en": "Perspective was \"invented\" mathematically by Brunelleschi and others in the early fifteenth century. It assumes one fixed viewpoint, so it is a convention, not the only right way to paint. Sizing by importance was a different choice about what deserves showing, not a technical failure."
+  },
+  {
+   "id": "b39bf4c61b",
+   "question": "印象派的画常显得松散、像没画完。这种「未完成感」应该怎么理解？",
+   "options": [
+    "是为了让画面显得古旧，迎合当时收藏家对老画的偏爱",
+    "是技术尚不成熟的结果，后来的画家才把这种粗糙一步步改得精细起来",
+    "是刻意的：要赶在光消失前捕捉那一瞬，就得画得快、画得松，松是为了更真",
+    "是在模仿照片的模糊效果，主动向刚出现的摄影术靠拢"
+   ],
+   "answer": 2,
+   "explanation": "学院派当年正是嘲笑它「没画完」。但印象派画的不是物体本身，而是此刻的光，要捕捉转瞬即逝的光，就必须画得快、画得松。照相术的出现反而逼着绘画去做相机做不到的事，而不是去模仿相机。",
+   "question_en": "Impressionist paintings often look loose, as if unfinished. How should that \"unfinished\" quality be understood?",
+   "options_en": [
+    "It makes the canvas look old, catering to collectors' taste for antique paintings",
+    "It reflects immature technique, which later painters gradually refined into something more polished",
+    "It is deliberate: to catch a moment of light before it vanishes you must paint fast and loose, and the looseness serves truth",
+    "It imitates the blur of photographs, deliberately moving toward the newly invented camera"
+   ],
+   "explanation_en": "The academy mocked it for exactly this. But the Impressionists painted not the object but the light of the moment, and fleeting light can only be caught by painting quickly and loosely. Photography pushed painting toward what a camera cannot do, not toward imitating it."
+  },
+  {
+   "id": "2f245fc957",
+   "question": "从塞尚到立体派，西方绘画在「看世界的方式」上最核心的变化是什么？",
+   "options": [
+    "不再追求结构与秩序，改用随意奔放的笔触，直接宣泄画家在某一瞬间的情绪",
+    "不再描绘任何具体对象，从一开始就只画纯粹的色块与线条",
+    "不再使用色彩，只用黑白灰来呈现物体的几何轮廓与体积",
+    "不再复制眼睛某一刻看到的，而是重建头脑理解的对象，打破单一固定视点"
+   ],
+   "answer": 3,
+   "explanation": "塞尚把自然看成块面、让静物视角对不齐，毕加索和布拉克把正面、侧面同时摊在一个平面上，质疑的是「一幅画必须从一个固定视点来画」这条铁律。立体派仍有对象、背后逻辑严密；完全放弃具体对象是后来的抽象。",
+   "question_en": "From Cézanne to Cubism, what was the core change in how Western painting saw the world?",
+   "options_en": [
+    "It abandoned structure and order for loose, free brushwork that vents the emotion of the moment",
+    "It stopped depicting any concrete object, painting pure blocks of color and line from the start",
+    "It gave up color, rendering objects' geometric contours and volume only in black, white and gray",
+    "It stopped copying what the eye sees in one instant and rebuilt the object as the mind understands it, breaking the single fixed viewpoint"
+   ],
+   "explanation_en": "Cézanne saw nature as planes and let his still-life angles disagree; Picasso and Braque laid front and side views on one surface. What they challenged was the rule that a picture must be painted from one fixed viewpoint. Cubism still has objects and a rigorous logic; abandoning objects entirely came later with abstraction."
+  }
+ ]
+}

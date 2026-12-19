@@ -1,0 +1,69 @@
+{
+ "page": "/blog-deepread/charity-wtf-blog7.html",
+ "title": "Charity Majors · charity.wtf — 你读代码，是读不出它到底干了什么的",
+ "page_en": "/blog-deepread/charity-wtf-blog7.en.html",
+ "title_en": "Charity Majors · charity.wtf — You Cannot Read Your Code And Know What It Does",
+ "src_hash": "bba4c611045e",
+ "questions": [
+  {
+   "id": "2a7d98eeb1",
+   "question": "Charity Majors 比较她前后两份工作：一家每周把工程师半夜叫醒两次，另一家一年不超过两次，而技术栈和人员都高度相似。她认为差别来自什么？",
+   "options": [
+    "后一家招到的工程师水平更高，写出的代码质量也明显好于前一家",
+    "后一家底层用的是更成熟的数据库，而前一家的数据库很年轻",
+    "后一家规模更小、流量更平稳，系统天然就更容易一直保持稳定",
+    "从写完一行代码到亲眼看见它在生产环境里干了什么，中间隔了多久"
+   ],
+   "answer": 3,
+   "explanation": "两家都是多租户平台、都用 Go 微服务、都用自研的年轻存储引擎，还有四个共同的开发者，所以不是技术栈、天分或运气。差别在反馈回路的长度：一家合并后 30 分钟内自动部署，问题多在告警前就被提交者亲眼看出来。",
+   "question_en": "Charity Majors compares two of her jobs: one woke engineers at night twice a week, the other at most twice a year, with very similar stacks and people. What does she say made the difference?",
+   "options_en": [
+    "The second company hired stronger engineers who wrote noticeably better code",
+    "The second company ran on a more mature database, while the first had a very young one",
+    "The second company was smaller with steadier traffic, so its systems were naturally more stable",
+    "How long it takes from writing a line of code to seeing with your own eyes what it does in production"
+   ],
+   "explanation_en": "Both were multi-tenant platforms running Go microservices on young, home-grown storage engines, even sharing four developers, so it was not stack, talent or luck. The difference was the length of the feedback loop: one auto-deployed within 30 minutes of merge, and most problems were spotted by the committer before any alert fired."
+  },
+  {
+   "id": "cb8d4c8599",
+   "question": "关于「周五别部署」，Charity Majors 的核心论点是什么？",
+   "options": [
+    "真正的代价是恐惧养成的习惯，如攒大包、隔天才发；改完就发反而更稳",
+    "周五部署风险确实高，但为了保护工程师的作息，仍值得一律禁止",
+    "周五禁发是好政策，只需再配一份覆盖各种情况的例外清单即可",
+    "部署越频繁错误越多，所以周五应集中修 bug，而不是发布新代码"
+   ],
+   "answer": 0,
+   "explanation": "她认为成本不在周五那天，而在为绕开恐惧养成的一切习惯：攒改动、调试混了多人改动的失败部署，以及合并后切到新项目时大脑迅速丢掉上下文。她的经验是改完就发时系统更稳；规则和例外清单是判断力的劣质替代品；部署频率与错误率是同向变好的。",
+   "question_en": "On \"don't deploy on Fridays,\" what is Charity Majors's core argument?",
+   "options_en": [
+    "The real cost is the habits fear breeds, like batching changes and shipping days later; shipping right after merge is more stable",
+    "Friday deploys really are risky, but protecting engineers' schedules makes a blanket ban worth it",
+    "A Friday freeze is good policy and just needs an exceptions list covering every situation",
+    "More frequent deploys mean more errors, so Fridays should be for fixing bugs, not shipping"
+   ],
+   "explanation_en": "She argues the cost is not Friday itself but every habit built to dodge the fear: batching, debugging failed deploys that mix many people's changes, and the brain dumping context once you switch to the next project. Her experience: systems were more stable when they shipped right after merge. Rules and exception lists are a poor substitute for judgment, and deploy frequency and error rate improve together."
+  },
+  {
+   "id": "f8ce549d42",
+   "question": "Charity Majors 把「指标、日志、链路追踪」三大支柱称为「可观测性 1.0」。她对「指标」的技术批评是什么？",
+   "options": [
+    "指标必须靠人工埋点，而日志能自动生成，所以应全部改用日志",
+    "写入时就把请求的其余上下文丢了，事后无法关联，只能提前猜要问什么",
+    "指标只能定时采样，必然漏掉持续时间很短的流量尖峰和异常",
+    "指标的数据量太大，存储成本远高于日志和链路追踪这两种数据"
+   ],
+   "answer": 1,
+   "explanation": "一个指标就是一个数字加几个标签，请求的其余上下文在写入那一刻被丢弃，事后无法把它和同一请求的其他数据关联，你只能提前猜自己将来想问的问题。她推崇的是把一个请求的全部信息存成一条宽的结构化事件，可以随时提出新问题。",
+   "question_en": "Charity Majors calls the \"three pillars\" of metrics, logs and traces \"observability 1.0.\" What is her technical criticism of metrics?",
+   "options_en": [
+    "Metrics require manual instrumentation while logs are automatic, so everything should move to logs",
+    "They discard the rest of the request's context at write time, so you cannot correlate later and must guess your questions in advance",
+    "Metrics can only be sampled periodically, so they inevitably miss short spikes and anomalies",
+    "Metrics produce so much data that they cost far more to store than logs or traces"
+   ],
+   "explanation_en": "A metric is a number plus a few tags; the rest of the request's context is thrown away the moment it is written, so you can never join it with other data from the same request and must guess future questions up front. She favors storing everything about a request as one wide structured event you can query any way later."
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "page": "/biographies/musk-day4.html",
+ "title": "人物传记 · Elon Musk · Day 4",
+ "page_en": "/biographies/musk-day4.en.html",
+ "title_en": "Biography · Elon Musk · Day 4",
+ "src_hash": "cb5028abaccb",
+ "questions": [
+  {
+   "id": "10fe48acb9",
+   "question": "2008 年底，SpaceX 和 Tesla 都濒临倒闭。按马斯克传记里的记述，他为什么把最后的钱在两家之间对半分？",
+   "options": [
+    "投资协议规定他必须同时给两家注资，否则就会失去对其中一家的控股权",
+    "他算出两家活下来的概率完全一样，所以平均分配在数学上才最公平",
+    "他想向外界证明自己能同时专注两件事，以此稳住投资人的信心",
+    "他判断全押一家可能两家都死，于是让两家都撑到外部资金赶来前的边缘"
+   ],
+   "answer": 3,
+   "explanation": "他的原话是：如果必须选，会全押一家，但那样可能两个都会死，所以对半分。他把生存拆成现金到账时间对资金消耗速度的方程，让两家都只差 30 天就活下来，等 NASA 合同和融资赶到。这是一次两头下注，不是认为两家胜算相等。",
+   "question_en": "At the end of 2008, SpaceX and Tesla were both near collapse. According to the biographies, why did Musk split his last money between them?",
+   "options_en": [
+    "An investment agreement required him to fund both or lose control",
+    "He calculated that both had exactly equal odds of survival, so an even split was mathematically fairest",
+    "He wanted to show he could focus on two things at once and so steady investor confidence",
+    "He judged that going all-in on one might kill both, so he kept both alive at the edge until outside money arrived"
+   ],
+   "explanation_en": "In his words: if he had to choose he would have put it all into one, but that probably would have killed both, so he split it. He framed survival as cash arrival time versus burn rate, keeping each company about 30 days from death until the NASA contract and the funding round landed. It was a hedge, not a belief that the odds were equal."
+  },
+  {
+   "id": "4a95bde36f",
+   "question": "马斯克常用的「算法五步」，正确的顺序是哪一个？",
+   "options": [
+    "先简化优化现有流程、再回头质疑要求，然后删除部件，最后加速和自动化",
+    "先质疑每个要求、再删除，然后简化优化、加速节拍，最后才自动化",
+    "先把重复流程自动化、再加速节拍，然后简化，最后删除多余部件",
+    "先加速节拍暴露瓶颈、再删除，然后质疑要求，最后简化和自动化"
+   ],
+   "answer": 1,
+   "explanation": "顺序是质疑要求、删除（删错了再加回 10%）、简化优化、加速、自动化，而且必须按这个顺序，倒过来做的人「都会破产」。直觉上常先去自动化或优化，可如果那个部件或流程本不该存在，优化它只是白费力气。",
+   "question_en": "What is the correct order of Musk's five-step \"algorithm\"?",
+   "options_en": [
+    "Simplify and optimize the current process, question requirements, delete, then accelerate and automate",
+    "Question every requirement, delete, then simplify and optimize, accelerate, and only last automate",
+    "Automate repetitive work, accelerate, then simplify, and finally delete unneeded parts",
+    "Accelerate to expose bottlenecks, delete, question requirements, then simplify and automate"
+   ],
+   "explanation_en": "The order is: question requirements, delete (add back 10% if you cut too much), simplify and optimize, accelerate, automate, and it must be in that order; those who reverse it \"go bankrupt.\" The instinct is to automate or optimize first, but optimizing a part or step that should not exist is wasted effort."
+  },
+  {
+   "id": "1d8e827782",
+   "question": "关于怎样读马斯克这样的人，那篇传记文章提出的「纪律」是什么？",
+   "options": [
+    "主要看他公开说的话，因为言论最能反映一个人的真实品格",
+    "先判定他整体上是英雄还是狂人，再据此去解读他做出的每一个决定",
+    "把他造的东西和他说的话分开记账，工程成就不替他的言论抵账",
+    "以工程成就为主要依据，造出过火箭的人，他说的话自然更可信"
+   ],
+   "answer": 2,
+   "explanation": "文章说：SpaceX 降低发射成本、Tesla 让电动车成为主流是事实，他在 X 上的言论、对家人的伤害、自动驾驶的落空承诺也是事实，两本账分开记、两者都看。造出的火箭不能替说错的话抵账，反过来言论也抹不掉工程成就。",
+   "question_en": "On how to read someone like Musk, what \"discipline\" does the biographical piece propose?",
+   "options_en": [
+    "Weigh mainly his public statements, since words best reveal a person's true character",
+    "First decide whether he is a hero or a madman overall, then read each decision in that light",
+    "Keep separate books for what he built and what he says; the engineering does not offset the words",
+    "Weigh mainly the engineering; a man who built rockets is naturally more credible when he speaks"
+   ],
+   "explanation_en": "The piece says SpaceX cutting launch costs and Tesla making EVs mainstream are facts, and so are his posts on X, the harm to his family and the unkept self-driving promises. Keep two ledgers and look at both: the rockets do not pay off the bad words, and the words do not erase the engineering."
+  }
+ ]
+}

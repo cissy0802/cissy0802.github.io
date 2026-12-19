@@ -1,0 +1,69 @@
+{
+ "page": "/evolutionary-biology/speciation-day24.html",
+ "title": "进化生物学 Day 24：物种形成",
+ "page_en": "/evolutionary-biology/speciation-day24.en.html",
+ "title_en": "Evolutionary Biology Day 24: Speciation",
+ "src_hash": "8c48bfe1263b",
+ "questions": [
+  {
+   "id": "4e0a16abb7",
+   "question": "同一批鸟，按「能否互相交配」数约一万种，按「形态和 DNA 上的独立分支」数接近一万八千种。这最能说明什么？",
+   "options": [
+    "物种完全是人编出来的，自然界里并不存在任何真实的分界结构",
+    "2016 年的研究发现了大量此前从未被人见过的新鸟类",
+    "生殖隔离标准已被证明是错的，学界应统一改用 DNA 标准",
+    "判据一换划分就变；含糊的是「种」这个词，灰区里的基因流等结构是真实可测的"
+   ],
+   "answer": 3,
+   "explanation": "数字差了将近一倍，却没有任何新发现，只是换了尺子。各种物种概念描的都是同一条独立往下走的世系，分歧在拿哪条线索当判据；但基因流强弱、杂交后代能否存活、求偶是否认得都能测，所以不能读成「物种是编出来的」。",
+   "question_en": "The same birds number about 10,000 species counted by interbreeding, but close to 18,000 counted by distinct lineages in form and DNA. What does this best show?",
+   "options_en": [
+    "Species are entirely made up, and nature contains no real dividing structure at all",
+    "The 2016 study discovered a large number of birds that no one had ever seen before",
+    "The interbreeding criterion has been proven wrong, so biologists should all switch to DNA",
+    "Change the criterion and the division changes; the vague part is the word \"species,\" while structure like gene flow is real and measurable"
+   ],
+   "explanation_en": "The count nearly doubled with nothing newly discovered, only a different ruler. All species concepts describe one separately evolving lineage and differ in which clue counts as the verdict. But gene flow, hybrid survival and mate recognition are all measurable, so this must not be read as \"species are made up.\""
+  },
+  {
+   "id": "2de1a3c968",
+   "question": "两群生物分开久了，杂交后代会不育。按那期物种形成文章的解释，这种不育通常是怎么来的？",
+   "options": [
+    "地理隔离让两群的染色体数目逐代减少，到最后在杂种里无法配对",
+    "两边各换了某个零件的新版本，各自内部都自洽，新版本在杂交后代里第一次碰面才卡住",
+    "两群为了避免把繁殖浪费在杂交上，各自主动演化出让杂种不育的机制",
+    "杂交后代总是继承双亲中较差的那一套基因，所以天生虚弱而不能生育"
+   ],
+   "answer": 1,
+   "explanation": "不育是副产品：两边的新版本从没在同一个身体里待过，杂种是它们的第一次碰面。没有任何一步是冲着「别让我们杂交」去的，把结果说成目的正是要避免的误读。出事的是两边新改动的配对，所以隔离会像滚雪球一样越积越快。",
+   "question_en": "When two populations have been apart long enough, their hybrids are sterile. According to the speciation piece, how does that sterility usually arise?",
+   "options_en": [
+    "Geographic isolation steadily reduces each population's chromosome number until they cannot pair in hybrids",
+    "Each side swaps in a new version of some part that works fine at home; the new versions first meet in a hybrid and jam",
+    "Each population actively evolves a mechanism making hybrids sterile, to avoid wasting reproduction on them",
+    "Hybrids always inherit the worse set of genes from their parents, so they are born weak and infertile"
+   ],
+   "explanation_en": "Sterility is a by-product: the two new versions have never shared a body, and the hybrid is their first meeting. No step aimed at preventing hybridization; stating the outcome as a purpose is exactly the misreading to avoid. Because trouble comes from pairings of new changes on each side, isolation snowballs."
+  },
+  {
+   "id": "763943e650",
+   "question": "欧洲的黑乌鸦和灰乌鸦外表一眼可分。2014 年比较两者全基因组，发现了什么？",
+   "options": [
+    "两者的基因组完全相同，羽色差异全是由环境和食物造成的",
+    "两者的基因组整体高度分化，杂交带里的鸟几乎交换不了任何基因",
+    "固定差异均匀分布在所有染色体上，说明分化是整体同步发生的",
+    "固定差异几乎全挤在一小段上，其余基因组在杂交带里几乎自由流动"
+   ],
+   "answer": 3,
+   "explanation": "八百多万个变异位点里只有 82 处固定差异，81 处挤在 18 号染色体不到两百万碱基的一段上，与羽毛色素和视觉有关。选择只按在这几个位点上，其余地方随便流，所以分化长在几个点上，而不是整体发生。",
+   "question_en": "Europe's carrion crow and hooded crow are easy to tell apart. What did a 2014 comparison of their whole genomes find?",
+   "options_en": [
+    "The genomes are identical, and the plumage difference comes entirely from environment and diet",
+    "The genomes are highly diverged overall, so birds in the hybrid zone can exchange almost no genes",
+    "Fixed differences are spread evenly across all chromosomes, showing divergence happens as a whole",
+    "Fixed differences are crammed into one small stretch, while the rest of the genome flows almost freely through the hybrid zone"
+   ],
+   "explanation_en": "Of over eight million variable sites, only 82 were fixed differences, and 81 sat in a stretch of under two million bases on chromosome 18, tied to feather pigment and vision. Selection presses on those few sites while the rest flows freely, so divergence grows at a few points rather than across the whole genome."
+  }
+ ]
+}

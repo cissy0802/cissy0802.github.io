@@ -1,0 +1,69 @@
+{
+ "page": "/chapter-deepread/contdelivery-ch07-commit-stage-book18.html",
+ "title": "持续交付 第 7 章 · 提交阶段 — 专业书籍精读 Book 18",
+ "page_en": "/chapter-deepread/contdelivery-ch07-commit-stage-book18.en.html",
+ "title_en": "Continuous Delivery Ch 7 · The Commit Stage — Book Deep Read 18",
+ "src_hash": "1a0efd549049",
+ "questions": [
+  {
+   "id": "96cabe5035",
+   "question": "《持续交付》说提交阶段应在十分钟内跑完。这个「十分钟」本质上是什么？",
+   "options": [
+    "一条关于人的约束：超过它，开发者就不再等结果，修复推迟、改动叠加",
+    "一个完整性要求：十分钟刚好够把全部测试跑一遍，确认这版能上线",
+    "一个机器性能指标：超时说明构建服务器配置不够，应该加硬件",
+    "一个成本上限：云端 CI 按十分钟为单位计费，超出之后费用会成倍增加"
+   ],
+   "answer": 0,
+   "explanation": "十分钟大致是人愿意站在原地等结果的极限。超过它，人就转去做下一件事，红灯亮时上面已叠了几个人的提交，批量随之变大。所以它是设计约束而不是性能指标；提交阶段也不求跑全部测试，只求最便宜地挡住明显的错。",
+   "question_en": "Continuous Delivery says the commit stage should finish within ten minutes. What, essentially, is that ten minutes?",
+   "options_en": [
+    "A constraint about people: beyond it developers stop waiting, fixes get deferred and changes pile up",
+    "A completeness requirement: ten minutes is just enough to run every test and confirm the build can ship",
+    "A machine performance metric: overruns mean the build servers are underpowered and need hardware",
+    "A cost ceiling: cloud CI bills in ten-minute blocks, so overruns multiply the bill"
+   ],
+   "explanation_en": "Ten minutes is roughly how long people will stand and wait for a result. Past that they move on, so by the time it goes red several people's commits are stacked on top and batches grow. It is a design constraint, not a performance metric, and the commit stage does not try to run every test, only to block the obvious failures cheaply."
+  },
+  {
+   "id": "14092048ad",
+   "question": "一次提交在提交阶段亮了绿灯。按《持续交付》第 7 章，这说明了什么？",
+   "options": [
+    "说明这版已经通过了全部必要的测试，可以直接部署到生产环境",
+    "说明数据库迁移和界面流程都已验证，只差最后的性能测试",
+    "说明代码覆盖率达标，被执行到的那部分代码已经测得很充分",
+    "只说明没有明显砸锅，不代表能上线，保真度更高的检查留给后面的阶段"
+   ],
+   "answer": 3,
+   "explanation": "提交阶段快，正因为它不碰真实数据库、网络和界面，所以绿灯只代表没有明显错误；能不能上线要靠后面又慢又贵的验收等阶段。覆盖率也只说明哪些代码被执行过，不说明测得好不好。",
+   "question_en": "A commit goes green in the commit stage. According to Chapter 7 of Continuous Delivery, what does that tell you?",
+   "options_en": [
+    "That the build has passed every necessary test and can go straight to production",
+    "That database migrations and UI flows are verified, leaving only performance tests",
+    "That coverage meets the bar, so the code that ran has been tested thoroughly",
+    "Only that nothing is obviously broken; it does not mean it can ship, as higher-fidelity checks come later"
+   ],
+   "explanation_en": "The commit stage is fast precisely because it avoids real databases, networks and UIs, so green only means no obvious failure; shippability depends on the slower, costlier stages after it. Coverage, too, only shows which code ran, not how well it was tested."
+  },
+  {
+   "id": "8cad10f60e",
+   "question": "团队的提交阶段已经跑到二十多分钟。按《持续交付》第 7 章的思路，下面哪种做法最不可取？",
+   "options": [
+    "把慢的数据库集成测试挪到次级阶段",
+    "按本次改动的影响范围只跑相关测试",
+    "干脆把时间预算放宽到三十分钟",
+    "把测试并行分片到多台机器上跑"
+   ],
+   "answer": 2,
+   "explanation": "并行、把慢测试往后挪、按影响范围选测都是正解，各有代价但守住了预算。放宽到三十分钟看着省事，人却不再等结果，整套持续集成的纪律随之瓦解，因为十分钟管的是人的行为，不是机器。",
+   "question_en": "A team's commit stage now takes over twenty minutes. Following Chapter 7 of Continuous Delivery, which response is least advisable?",
+   "options_en": [
+    "Move the slow database integration tests to a later stage",
+    "Run only the tests relevant to this change's impact",
+    "Simply relax the time budget to thirty minutes",
+    "Shard the tests to run in parallel on several machines"
+   ],
+   "explanation_en": "Parallelizing, pushing slow tests later and selecting tests by impact are all legitimate fixes; each has a cost but keeps the budget. Relaxing to thirty minutes looks easy, but people stop waiting and the whole CI discipline unravels, because the ten minutes governs human behavior, not machines."
+  }
+ ]
+}

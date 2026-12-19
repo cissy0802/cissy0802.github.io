@@ -1,0 +1,69 @@
+{
+ "page": "/novel-deepread/kokoro-novel121.html",
+ "title": "心 — 小说精读 No.121",
+ "page_en": "/novel-deepread/kokoro-novel121.en.html",
+ "title_en": "Kokoro — Novels, Deep-Read No.121",
+ "src_hash": "446bda362bd0",
+ "questions": [
+  {
+   "id": "0ea8a57342",
+   "question": "《心》里，先生在上野把「精神上没有上进心的人是蠢货」这句话说给 K 听。这一招为什么格外狠？",
+   "options": [
+    "这本是 K 自己的信条，先生一句假话不说，就让 K 的信仰替自己下手",
+    "先生用这句话暗示自己也爱小姐，委婉地劝 K 和他公平竞争",
+    "先生借这句话当场揭穿了 K 的虚伪，逼他承认自己爱上了小姐",
+    "这是先生一贯挂在嘴边的人生格言，他借机向 K 宣示自己比 K 更有上进心"
+   ],
+   "answer": 0,
+   "explanation": "这句话原是 K 在房州教训先生时说的，是 K 看不起别人的鞭子；先生原样还给他，只是复述 K 的信条，就用 K 最无法反驳的武器打倒了他。先生恰恰没有说出自己也爱小姐，所以谈不上劝他公平竞争。",
+   "question_en": "In Kokoro, at Ueno, Sensei says to K: \"Anyone with no spiritual aspiration is a fool.\" Why is this move so cruel?",
+   "options_en": [
+    "It was K's own creed; without telling a single lie, Sensei lets K's beliefs do the damage for him",
+    "It hints that Sensei loves the daughter too, gently urging K to compete fairly",
+    "It exposes K's hypocrisy on the spot and forces him to admit he loves the daughter",
+    "It is Sensei's own lifelong motto, used to show K that he is the more aspiring of the two"
+   ],
+   "explanation_en": "K said these words to Sensei at Boshu, as a lash for people he looked down on. Sensei simply hands them back, so K's own creed, which he cannot argue with, does the work. Sensei never reveals that he loves the daughter, so it is not an invitation to fair competition."
+  },
+  {
+   "id": "489d078bef",
+   "question": "《心》里 K 在上野说自己「也不是没有觉悟」。先生当时把这「觉悟」听成了什么，后来又明白它其实是什么？",
+   "options": [
+    "当时听成 K 要回寺院出家修行，后来才明白 K 只是想搬出东京",
+    "当时听成 K 决定放弃小姐，后来才知道 K 仍打算向房东太太提亲",
+    "当时听成 K 要豁出去追求小姐，后来才明白 K 准备的是去死",
+    "当时听成 K 在讥讽自己软弱，后来才明白 K 是在向自己道歉"
+   ],
+   "answer": 2,
+   "explanation": "先生把「觉悟」听成了宣战，慌忙抢先去提亲；K 死后他才明白，那是放下、是去死的决心，是一份遗言的草稿。正是这次误听，给了他抢先出手的理由。",
+   "question_en": "In Kokoro, K tells Sensei at Ueno that he is \"not without resolve.\" What did Sensei take that resolve to mean at the time, and what did he later realize it was?",
+   "options_en": [
+    "He took it as K's plan to return to the temple; later he saw K only meant to leave Tokyo",
+    "He took it as K giving up the daughter; later he learned K still meant to propose to her mother",
+    "He took it as K's resolve to go after the daughter; later he saw it was K's resolve to die",
+    "He took it as K mocking his weakness; later he saw K was apologizing to him"
+   ],
+   "explanation_en": "Sensei heard a declaration of war and rushed to propose first. Only after K's death did he understand it was a resolve to let go, to die: the draft of a farewell. That mishearing gave him his excuse to strike first."
+  },
+  {
+   "id": "14b96aea4e",
+   "question": "《心》前半部，先生对学生说：好人到紧要关头会变坏，让人变坏的是钱。读完遗书再回头看，这句话漏掉了谁？",
+   "options": [
+    "学生的父亲：他在病床上为家产和亲戚们反目",
+    "房东太太：她才是看中了他的家产、才爽快地把女儿许给他的人",
+    "K：K 为了钱瞒着养家改学别科，才落得断供",
+    "他自己：他变成坏人的那个紧要关头，跟钱毫无关系"
+   ],
+   "answer": 3,
+   "explanation": "先生说「钱」时想的是吞了他家产的叔叔。遗书写到后面他承认，他自己也在紧要关头变成了坏人，抢在 K 前面提亲，起因是爱和嫉妒，与钱无关。他怀疑房东太太看中家产，这只是他的疑心，书里没有证实。",
+   "question_en": "Early in Kokoro, Sensei tells the student that good people turn bad at the critical moment, and that what turns them is money. Read back after the testament, whom does that statement leave out?",
+   "options_en": [
+    "The student's father: on his sickbed he fell out with relatives over the estate",
+    "The landlady: she was the one who promised him her daughter for his inheritance",
+    "K: he secretly switched studies for money and was cut off for it",
+    "Himself: the critical moment when he turned bad had nothing to do with money"
+   ],
+   "explanation_en": "When Sensei said \"money\" he meant the uncle who swallowed his inheritance. The testament admits that he too turned bad at the critical moment, beating K to the proposal out of love and jealousy, with no money involved. His suspicion of the landlady's motives is only his own distrust, never confirmed."
+  }
+ ]
+}

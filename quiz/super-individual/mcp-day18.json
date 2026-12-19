@@ -1,0 +1,69 @@
+{
+ "page": "/super-individual/mcp-day18.html",
+ "title": "Day 18 · MCP — Super Individual",
+ "page_en": "/super-individual/mcp-day18.en.html",
+ "title_en": "Day 18 · MCP — Super Individual",
+ "src_hash": "53925f401f15",
+ "questions": [
+  {
+   "id": "10430d8d0a",
+   "question": "写一个 MCP server，要让模型能参考一份只读的配置文件。按 MCP 三种原语的「控制轴」，它最该做成什么？",
+   "options": [
+    "Tool 加权限审批：读配置和发邮件一样，都要先经过用户批准",
+    "Tool：让模型需要时自己去调用最灵活，把所有能力都做成 Tool 最省事",
+    "Resource：只读数据由应用决定注入，不占模型决策，也不用走工具审批",
+    "Prompt：配置属于模板，应该由用户每次手动触发才加载进来"
+   ],
+   "answer": 2,
+   "explanation": "三种原语区别在谁发起：Tool 由模型发起、适合有副作用的动作，Resource 由应用决定注入、适合只读数据，Prompt 由用户显式触发。把只读数据做成 Tool，模型要先「想到」去调，既浪费一次决策又给工具选择添噪声，还把零风险的读丢进了需要审批的通道。",
+   "question_en": "You are writing an MCP server and want the model to be able to consult a read-only config file. By the \"control axis\" of MCP's three primitives, what should it be?",
+   "options_en": [
+    "A Tool with a permission gate: reading config is like sending email and should need user approval",
+    "A Tool: letting the model call it when needed is most flexible, so making everything a Tool is simplest",
+    "A Resource: read-only data the app decides to inject, costing no model decision and needing no tool approval",
+    "A Prompt: config is a template, so the user should trigger loading it by hand each time"
+   ],
+   "explanation_en": "The primitives differ by who initiates: Tools are model-controlled and suit actions with side effects; Resources are application-controlled and suit read-only data; Prompts are user-triggered. Making read-only data a Tool means the model must remember to call it, wasting a decision and adding selection noise, and it pushes a zero-risk read into the approval channel."
+  },
+  {
+   "id": "56af2a5313",
+   "question": "一个用 stdio transport 运行的 MCP server，代码里随手写了一行 print(\"debug\")。最可能出什么问题？",
+   "options": [
+    "stdout 就是 JSON-RPC 通道，这行输出会被当成协议消息，静默损坏通信",
+    "print 的内容会被当成 tool 描述塞进模型的 context，白白浪费 token",
+    "stdio 模式不允许任何日志输出，连写到 stderr 也会被 client 拒收",
+    "print 会让子进程阻塞，client 以为 server 超时，于是反复重启它"
+   ],
+   "answer": 0,
+   "explanation": "stdio 模式下 client 靠 stdin/stdout 收发换行分隔的 JSON-RPC 消息，任何写到 stdout 的东西都会被当成消息，client 只报「invalid JSON」却查不到源头。日志应该一律走 stderr，stderr 恰恰是安全的出口。",
+   "question_en": "An MCP server running over stdio has a stray print(\"debug\") in its code. What is the most likely problem?",
+   "options_en": [
+    "stdout is the JSON-RPC channel, so the line is read as a protocol message and silently corrupts the stream",
+    "The printed text is inserted into the model's context as a tool description, wasting tokens",
+    "stdio mode allows no logging at all; even writes to stderr are rejected by the client",
+    "print blocks the subprocess, so the client thinks the server timed out and keeps restarting it"
+   ],
+   "explanation_en": "Over stdio, the client exchanges newline-delimited JSON-RPC messages via stdin and stdout, so anything written to stdout is parsed as a message; the client reports \"invalid JSON\" with no clue to the source. All logging should go to stderr, which is exactly the safe outlet."
+  },
+  {
+   "id": "d2ce42bec1",
+   "question": "「给 agent 多接几个 MCP server，它就会更强。」按那篇 MCP 工程文章，这句话对吗？",
+   "options": [
+    "对：工具越多，模型可选的就越丰富，只要 context 窗口够大就没有代价",
+    "不对：每多接一个，开场 token、选择难度和延迟都会涨，过了某个点就是净负",
+    "不对：MCP 协议规定一个 client 最多只能同时连接十个 server",
+    "对：tool 定义只在被调用时才加载，接再多 server 也几乎不占 context"
+   ],
+   "answer": 1,
+   "explanation": "多数 client 在开场就把所有 server 的全部 tool 定义灌进 context，这是与问题无关的固定开销；模型在 30 多个工具里也更容易选错。解法是只接当前任务需要的 server，以及按需发现工具的 progressive disclosure。",
+   "question_en": "\"Connect more MCP servers to an agent and it gets stronger.\" According to the MCP engineering piece, is that right?",
+   "options_en": [
+    "Yes: more tools give the model richer choices, and with a big enough context window there is no cost",
+    "No: each one adds up-front tokens, selection difficulty and latency, and past some point it is a net loss",
+    "No: the MCP protocol limits a client to at most ten simultaneous servers",
+    "Yes: tool definitions load only when called, so even many servers take almost no context"
+   ],
+   "explanation_en": "Most clients load every tool definition from every server into context at the start, a fixed cost unrelated to the question, and models pick wrong more often among 30-plus tools. The fix is to connect only what the task needs, and progressive disclosure: discovering tools on demand."
+  }
+ ]
+}

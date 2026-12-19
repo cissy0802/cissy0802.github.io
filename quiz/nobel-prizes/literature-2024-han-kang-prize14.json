@@ -1,0 +1,69 @@
+{
+ "page": "/nobel-prizes/literature-2024-han-kang-prize14.html",
+ "title": "2024 文学奖 · 把问题倒过来：死者能不能救活人 — 诺奖精读",
+ "page_en": "/nobel-prizes/literature-2024-han-kang-prize14.en.html",
+ "title_en": "2024 Literature · Turn the question around: can the dead save the living? — Nobel Prizes, Explained",
+ "src_hash": "270e331ee251",
+ "questions": [
+  {
+   "id": "db9a140455",
+   "question": "韩江写《少年来了》时读到夜校教师朴容准的日记，决定把原来的问题倒过来。倒过来之后的问题是什么？",
+   "options": [
+    "现在能修复过去吗？生者能拯救死者吗？",
+    "人为什么会对人施暴？国家为何掩盖真相？",
+    "过去能帮助现在吗？死者能拯救生者吗？",
+    "幸存者应该原谅吗？施暴者能被审判吗？"
+   ],
+   "answer": 2,
+   "explanation": "朴容准明知军队凌晨会回来，仍选择留守，日记里写着良心刺痛、想活下去。这让几乎放弃的韩江意识到，问题必须倒过来：不是生者去拯救死者，而是死者能否拯救生者。他最后时刻的选择，成了后来者校准自己的参照。",
+   "question_en": "While writing Human Acts, Han Kang read the diary of night-school teacher Park Yong-jun and decided to turn her original questions around. What did they become?",
+   "options_en": [
+    "Can the present repair the past? Can the living save the dead?",
+    "Why do humans do violence to humans? Why does the state hide the truth?",
+    "Can the past help the present? Can the dead save the living?",
+    "Should survivors forgive? Can the perpetrators be judged?"
+   ],
+   "explanation_en": "Park chose to stay though he knew the troops would return before dawn, writing that his conscience pained him and that he wished to live. That made Han Kang, close to giving up, see the questions had to be reversed: not whether the living can save the dead, but whether the dead can save the living. His final choice became a reference point for those who came after."
+  },
+  {
+   "id": "465903f680",
+   "question": "《少年来了》第一章用第二人称「你」来写十五岁的东浩。韩江本人给出的理由是什么？",
+   "options": [
+    "少年一被称作「你」，就从昏暗中醒来、走进现在时，光州不再只属于过去",
+    "第二人称反而拉开了距离，读者不必成为东浩，也能与他共情",
+    "第二人称是在模仿证词的口吻，让小说读起来像法庭记录",
+    "第二人称更便于翻译，能让英文读者更容易进入韩国历史"
+   ],
+   "answer": 0,
+   "explanation": "韩江说理由在韩语的时态里：书名最后一个词是现在时的「来」，被称作「你」，他就来到了现在，光州从此成为所有暴力与尊严并存之处的普通名词。「拉开距离反而能共情」是 NPR 书评的读法，不是作者本人的理由。",
+   "question_en": "The first chapter of Human Acts addresses fifteen-year-old Dong-ho as \"you.\" What reason did Han Kang herself give?",
+   "options_en": [
+    "Once the boy is called \"you,\" he wakes from the dark into the present tense, and Gwangju no longer belongs only to the past",
+    "The second person creates distance, so readers can empathize without having to become Dong-ho",
+    "The second person imitates the voice of testimony, so the novel reads like a court record",
+    "The second person is easier to translate, helping English readers enter Korean history"
+   ],
+   "explanation_en": "Han Kang located the reason in Korean tense: the title ends in the present-tense \"comes,\" and being called \"you\" brings him into the present, making Gwangju a common noun for every place where brutality and dignity coexist. \"Distance that enables empathy\" is the NPR reviewer's reading, not the author's own reason."
+  },
+  {
+   "id": "d98c8eaa09",
+   "question": "关于韩江的《素食者》，下面哪种理解最贴近诺奖委员会和作者本人的说法？",
+   "options": [
+    "它主要写光州屠杀，英惠是那场屠杀中幸存下来的一名市民",
+    "它追问人能否把暴力拒绝到底；书中不给简单解释，英惠几乎始终沉默",
+    "它是一篇明确的女性主义宣言，作者在书中逐条解释了英惠为何不再吃肉",
+    "它是一部倡导素食与动物权利的小说，借英惠展现吃素带来的转变"
+   ],
+   "answer": 1,
+   "explanation": "韩江说写这本书时她一直在问：人能否完全无辜、能把暴力拒绝到什么地步。委员会特意指出书里不提供简单解释，英惠的拒绝是突然的，她本人几乎沉默。所以它既不是讲吃素的书，也不是简单的女性主义宣言。",
+   "question_en": "Which reading of Han Kang's The Vegetarian comes closest to what the Nobel committee and the author herself said?",
+   "options_en": [
+    "It is mainly about the Gwangju massacre, with Yeong-hye as one of its surviving citizens",
+    "It asks whether a person can refuse violence completely; it offers no simple explanation, and Yeong-hye stays almost silent",
+    "It is an explicit feminist manifesto in which the author spells out Yeong-hye's motives point by point",
+    "It is a novel championing vegetarianism and animal rights, showing how going meatless transforms Yeong-hye"
+   ],
+   "explanation_en": "Han Kang said she kept asking whether anyone can be wholly innocent and how far violence can be refused. The committee stressed that the book offers no simple explanation: Yeong-hye's refusal is sudden and she is nearly silent. So it is neither a book about vegetarianism nor a simple feminist manifesto."
+  }
+ ]
+}

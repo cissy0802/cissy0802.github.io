@@ -1,0 +1,69 @@
+{
+ "page": "/thinker-arena/debate.html?d=outsource-or-build",
+ "title": "辩论：能外包的，都该外包出去吗？",
+ "page_en": "/thinker-arena/debate.en.html?d=outsource-or-build",
+ "title_en": "Should everything that can be outsourced be outsourced?",
+ "src_hash": "f89551e3eda5",
+ "questions": [
+  {
+   "id": "71b73da85c",
+   "question": "按「能外包的都该外包吗」这场辩论最一致的共识，判断一件事该不该外包，核心看什么？",
+   "options": [
+    "外包报价是否低于自己做的成本，只要外面更便宜就应该放心交出去",
+    "它是不是你的命门：专用、天天用、做久了会长成本事的，自己握着",
+    "它是否繁琐耗时，越是费力不讨好的事越应该优先外包",
+    "市场上做这件事的服务商多不多，供应商越多就越该放心地交出去"
+   ],
+   "answer": 1,
+   "explanation": "共识是外包与否取决于这件事是不是你的命门：通用、可替换、少发生的放心交出去；专用、天天用、会长成本事的自己握着。只比报价恰恰是辩论里反复警告的漏算；而繁琐的脏活，可能正是核心判断力长出来的地方。",
+   "question_en": "By the strongest consensus of the debate \"Should everything that can be outsourced be outsourced?\", what is the core test for whether to outsource something?",
+   "options_en": [
+    "Whether the outsourcing quote is below your own cost; if it is cheaper, hand it off",
+    "Whether it is your lifeline: specialized, daily, and the kind of thing that grows into your own skill stays in your hands",
+    "Whether it is tedious and time-consuming; the more thankless, the higher its priority to outsource",
+    "Whether many vendors offer it; the more suppliers there are, the safer it is to outsource"
+   ],
+   "explanation_en": "The consensus: it depends on whether the task is your lifeline. Generic, replaceable, infrequent work can go; specialized, daily work that grows into your skill should stay. Comparing only on price is the very miscalculation the debate warns about, and tedious grunt work may be exactly where core judgment grows."
+  },
+  {
+   "id": "8b78128d82",
+   "question": "外包辩论的结论指出：今天被当成边角料外包出去的事，常常正是明天的核心。据此，外包前还应多问哪一句？",
+   "options": [
+    "这件事是否已足够标准化，能写进一份完整的操作手册？",
+    "这件事是否源源不断地产生信息？若是，至少留一条直达自己的回路",
+    "这件事是否只占少量时间，省下的时间能否全部用来休息？",
+    "这件事的外包合同写得够不够厚，能否约束对方不随意涨价、拖延交付？"
+   ],
+   "answer": 1,
+   "explanation": "客服、售后、数据整理常被当作非核心交出去，可它们是听见用户抱怨、发现新需求的第一线；等这些信息变得要紧，已经没有自己人在听了。所以外包前要问它是否持续产生信息，若是就保留直达自己的回路。",
+   "question_en": "The outsourcing debate concludes that what gets outsourced today as peripheral often becomes tomorrow's core. Given that, what extra question should you ask before outsourcing?",
+   "options_en": [
+    "Is the task standardized enough to fit in a complete operations manual?",
+    "Does this task keep generating information? If so, keep at least one channel that comes straight back to you",
+    "Does it take only a little time, and can all the saved time go to rest?",
+    "Is the contract thick enough to stop the vendor from raising prices at will?"
+   ],
+   "explanation_en": "Customer service, after-sales and data cleanup are often handed off as non-core, yet they are the front line where you hear complaints and spot new needs; by the time that information matters, none of your own people are listening. So ask whether the task keeps producing information, and if it does, keep a direct line back to yourself."
+  },
+  {
+   "id": "c823d12ba1",
+   "question": "按外包辩论的结论，做外包决策时最容易漏算、因而应该新增的核心指标是什么？",
+   "options": [
+    "我能否在合同里写清所有可能的失误并约定赔偿",
+    "我能否让外包方全权负责验收，自己不再过问",
+    "我能否在可接受的时间和代价内接管、迁移或更换",
+    "我能否找到报价最低、口碑尚可的服务商并长期合作"
+   ],
+   "answer": 2,
+   "explanation": "最容易漏算的不是当期价格，而是回头路的成本：服务商停业、同事离职或 AI 出错时，数据拿不回、流程没人懂，便宜的安排会变成昂贵的锁定。可以交出工作量，但验收权、数据和退路要留在自己手里，所以把验收也交出去恰恰错了。",
+   "question_en": "By the outsourcing debate's conclusion, what core metric is most often missed and should be added to outsourcing decisions?",
+   "options_en": [
+    "Whether the contract can spell out every possible failure and its compensation",
+    "Whether the vendor can own acceptance entirely so I no longer need to check",
+    "Whether I can take it over, migrate or switch within acceptable time and cost",
+    "Whether I can find the cheapest decently reviewed vendor for a long partnership"
+   ],
+   "explanation_en": "What gets missed is not today's price but the cost of the way back: when a vendor folds, a colleague leaves or the AI fails, unrecoverable data and processes nobody understands turn a cheap arrangement into costly lock-in. Hand off the workload, but keep acceptance, data and an exit in your own hands, so handing off acceptance is exactly wrong."
+  }
+ ]
+}

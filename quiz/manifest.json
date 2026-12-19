@@ -5682,6 +5682,141 @@
     "79b4ad4a17",
     "28729929f5"
    ]
+  },
+  "/novel-deepread/kokoro-novel121.html": {
+   "t": "心 — 小说精读 No.121",
+   "f": "novel-deepread/kokoro-novel121.json",
+   "q": [
+    "0ea8a57342",
+    "489d078bef",
+    "14b96aea4e"
+   ]
+  },
+  "/thinker-arena/debate.html?d=hardship-and-growth": {
+   "t": "辩论：吃苦，是成长的必经之路吗？",
+   "f": "thinker-arena/debate-hardship-and-growth.json",
+   "q": [
+    "55698364ab",
+    "a262642ff1",
+    "205d6556da"
+   ]
+  },
+  "/ai-ml/pretraining-finetuning-day2.html": {
+   "t": "AI/ML 详解：预训练与微调 — Day 2",
+   "f": "ai-ml/pretraining-finetuning-day2.json",
+   "q": [
+    "fe804603a9",
+    "f036fd674e",
+    "7433a0af8d"
+   ]
+  },
+  "/biographies/musk-day4.html": {
+   "t": "人物传记 · Elon Musk · Day 4",
+   "f": "biographies/musk-day4.json",
+   "q": [
+    "10fe48acb9",
+    "4a95bde36f",
+    "1d8e827782"
+   ]
+  },
+  "/physics/entropy-arrow-day7.html": {
+   "t": "物理：熵与时间之箭 · Day 7",
+   "f": "physics/entropy-arrow-day7.json",
+   "q": [
+    "d5b0bdb66a",
+    "7e14fb8456",
+    "9173418498"
+   ]
+  },
+  "/art-aesthetics/western-painting-turning-points-day2.html": {
+   "t": "艺术与审美：西方绘画的转折",
+   "f": "art-aesthetics/western-painting-turning-points-day2.json",
+   "q": [
+    "6aee02df06",
+    "b39bf4c61b",
+    "2f245fc957"
+   ]
+  },
+  "/super-individual/mcp-day18.html": {
+   "t": "Day 18 · MCP — Super Individual",
+   "f": "super-individual/mcp-day18.json",
+   "q": [
+    "10430d8d0a",
+    "56af2a5313",
+    "d2ce42bec1"
+   ]
+  },
+  "/chapter-deepread/contdelivery-ch07-commit-stage-book18.html": {
+   "t": "持续交付 第 7 章 · 提交阶段 — 专业书籍精读 Book 18",
+   "f": "chapter-deepread/contdelivery-ch07-commit-stage-book18.json",
+   "q": [
+    "96cabe5035",
+    "14092048ad",
+    "8cad10f60e"
+   ]
+  },
+  "/nobel-prizes/literature-2024-han-kang-prize14.html": {
+   "t": "2024 文学奖 · 把问题倒过来：死者能不能救活人 — 诺奖精读",
+   "f": "nobel-prizes/literature-2024-han-kang-prize14.json",
+   "q": [
+    "db9a140455",
+    "465903f680",
+    "d98c8eaa09"
+   ]
+  },
+  "/evolutionary-biology/speciation-day24.html": {
+   "t": "进化生物学 Day 24：物种形成",
+   "f": "evolutionary-biology/speciation-day24.json",
+   "q": [
+    "4e0a16abb7",
+    "2de1a3c968",
+    "763943e650"
+   ]
+  },
+  "/thinker-arena/debate.html?d=outsource-or-build": {
+   "t": "辩论：能外包的，都该外包出去吗？",
+   "f": "thinker-arena/debate-outsource-or-build.json",
+   "q": [
+    "71b73da85c",
+    "8b78128d82",
+    "c823d12ba1"
+   ]
+  },
+  "/parenting/anger-aggression-day51.html": {
+   "t": "育儿与教育：愤怒与攻击行为 — Day 51",
+   "f": "parenting/anger-aggression-day51.json",
+   "q": [
+    "f58d8fa03a",
+    "a6be5fa661",
+    "ee85dc62ca"
+   ]
+  },
+  "/blog-deepread/charity-wtf-blog7.html": {
+   "t": "Charity Majors · charity.wtf — 你读代码，是读不出它到底干了什么的",
+   "f": "blog-deepread/charity-wtf-blog7.json",
+   "q": [
+    "2a7d98eeb1",
+    "cb8d4c8599",
+    "f8ce549d42"
+   ]
+  },
+  "/chapter-deepread/sre-digest02-organization-and-collaboration-book120.html": {
+   "t": "SRE 合辑 · SRE 的组织与协作 — 专业书籍精读 Book 120",
+   "f": "chapter-deepread/sre-digest02-organization-and-collaboration-book120.json",
+   "q": [
+    "b7f93d6a16",
+    "5e6b869fa8",
+    "9a863e9915"
+   ]
+  },
+  "/super-individual/writing-skills-roundup-skill16.html": {
+   "t": "Skill 16 · 写作类 Skills 榜单 — Super Individual",
+   "f": "super-individual/writing-skills-roundup-skill16.json",
+   "q": [
+    "4acd20d16b",
+    "b249d9e058",
+    "f7c9270cc7"
+   ]
   }
  },
  "aliases": {

@@ -1,0 +1,69 @@
+{
+ "page": "/ai-ml/pretraining-finetuning-day2.html",
+ "title": "AI/ML 详解：预训练与微调 — Day 2",
+ "page_en": "/ai-ml/pretraining-finetuning-day2.en.html",
+ "title_en": "AI/ML Deep Dive: Pre-training and Fine-tuning — Day 2",
+ "src_hash": "4ba1f1786120",
+ "questions": [
+  {
+   "id": "fe804603a9",
+   "question": "关于大语言模型的有监督微调（SFT），下面哪个说法最准确？",
+   "options": [
+    "它让人比较两份回答的优劣，先训出评分员模型，再让主模型刷分",
+    "它主要塑造输出的格式、口吻和指令遵循；会变的事实应交给 RAG",
+    "它换用了一个专门的新损失函数，因此能可靠地往模型里注入大量新知识",
+    "它在预训练之前先教会模型语法，之后的预训练再负责积累事实"
+   ],
+   "answer": 1,
+   "explanation": "SFT 用的损失和预训练一样，只是数据换成高质量指令-回答对；它教风格、格式和领域用语，事实错了模型反而说得更自信。会变的财报、新闻、内部文档应该用 RAG。比较两份回答、训评分员模型，那是 RLHF。",
+   "question_en": "Which statement about supervised fine-tuning (SFT) of a large language model is most accurate?",
+   "options_en": [
+    "It has humans compare two answers to train a rater model, then has the main model chase that score",
+    "It mainly shapes output format, tone and instruction-following; facts that change belong in RAG",
+    "It switches to a special new loss function, so it reliably injects large amounts of new knowledge",
+    "It teaches the model grammar before pre-training, which then accumulates the facts"
+   ],
+   "explanation_en": "SFT uses the same next-token loss as pre-training; only the data changes to curated instruction-response pairs. It teaches style, format and domain phrasing, and wrong facts in the data just make the model wrong more confidently. Changing facts like earnings, news and internal docs belong in RAG. Comparing answers to train a rater is RLHF."
+  },
+  {
+   "id": "f036fd674e",
+   "question": "在 RLHF 的 PPO 阶段，要加一个对偏离 SFT 模型的 KL 惩罚。它最主要防的是什么？",
+   "options": [
+    "主模型为刷高奖励模型的分，学出奇怪却得高分的话术，也就是奖励黑客",
+    "奖励模型给长回答打分过高，因此要直接压低奖励模型的输出",
+    "主模型和 SFT 模型靠得太近，学不出与之前截然不同、更讨喜的新风格",
+    "PPO 收敛太慢，主模型要很多步才能拿到奖励模型的最高分"
+   ],
+   "answer": 0,
+   "explanation": "KL 惩罚让主模型在追高分的同时不能偏离 SFT 模型太远；取 0 时模型会放飞自我，输出 RM 喜欢、人类却反感的套路。它约束的是主模型而不是奖励模型，取得太大则模型几乎不动，等于没训。",
+   "question_en": "In the PPO stage of RLHF, a KL penalty on drifting from the SFT model is added. What does it mainly guard against?",
+   "options_en": [
+    "The policy chasing the reward model's score with odd but high-scoring phrasing, i.e. reward hacking",
+    "The reward model over-scoring long answers, so its outputs must be pushed down",
+    "The policy staying too close to the SFT model to learn a strikingly new style",
+    "PPO converging too slowly, so the policy needs many steps to reach the top reward"
+   ],
+   "explanation_en": "The KL penalty lets the policy chase reward without straying far from the SFT model. At zero, the model drifts into tricks the reward model likes and people dislike. It constrains the policy, not the reward model, and set too high the model barely moves at all."
+  },
+  {
+   "id": "7433a0af8d",
+   "question": "DPO 常被称为「更便宜的 RLHF」。它最主要的局限是什么？",
+   "options": [
+    "它的训练仍然依赖 PPO，调参玄学、过程不稳定、规模一大就容易崩溃",
+    "它仍要先单独训练一个奖励模型，工程量其实比 RLHF 还要大",
+    "它只能用在预训练阶段，没法在 SFT 之后的模型上继续使用",
+    "它是离线的，只能学偏好数据里已有的「好」，无法边采样边探索新回答"
+   ],
+   "answer": 3,
+   "explanation": "DPO 跳过奖励模型和强化学习，直接用偏好对调参，训练像 SFT 一样稳定；代价是它离线，模型漂到数据没覆盖的区域就学不到反馈。在线 RL 可以不断采样新回答让奖励模型评分，上限更高。需要奖励模型和 PPO 的正是 RLHF。",
+   "question_en": "DPO is often called \"cheaper RLHF.\" What is its main limitation?",
+   "options_en": [
+    "Its training relies on PPO, which is finicky to tune, unstable and prone to collapse",
+    "It still needs a separately trained reward model, so it takes even more engineering than RLHF",
+    "It works only during pre-training and cannot be applied to a model after SFT",
+    "It is offline: it learns only the \"good\" already in the preference data and cannot explore by sampling new answers"
+   ],
+   "explanation_en": "DPO skips the reward model and RL, tuning directly on preference pairs, so it trains as stably as SFT. The cost is that it is offline: once the policy drifts beyond what the data covers, it gets no feedback. Online RL can keep sampling and scoring new answers, so its ceiling is higher. The reward model and PPO belong to RLHF."
+  }
+ ]
+}

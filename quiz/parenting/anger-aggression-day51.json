@@ -1,0 +1,69 @@
+{
+ "page": "/parenting/anger-aggression-day51.html",
+ "title": "育儿与教育：愤怒与攻击行为 — Day 51",
+ "page_en": "/parenting/anger-aggression-day51.en.html",
+ "title_en": "Parenting & Education: Anger & Aggression — Day 51",
+ "src_hash": "f798806279ec",
+ "questions": [
+  {
+   "id": "f58d8fa03a",
+   "question": "两三岁的孩子抢玩具时打人、咬人。按那期育儿文章的发展科学观点，该怎么看？",
+   "options": [
+    "这是缺乏关注造成的，只要多陪伴孩子，攻击行为很快就会自己消失",
+    "这说明孩子从环境里学到了攻击，应尽快找出是谁把他教坏的",
+    "这是正常发育：肢体攻击约在 2–3 岁达到峰值，孩子要学的是收手",
+    "这是性格缺陷的早期信号，越早严厉惩罚越容易纠正过来"
+   ],
+   "answer": 2,
+   "explanation": "大样本追踪显示肢体攻击并非随年龄上升，而是在约 2–3 岁达峰，之后随语言和前额叶发育下降。攻击不是学来的，而是需要被教会抑制，这要靠上千次重复，不会因陪伴立刻消失。当成人品问题去羞辱，反而更难改。",
+   "question_en": "A two- or three-year-old hits and bites over a toy. From the developmental-science view in the parenting piece, how should this be seen?",
+   "options_en": [
+    "It comes from lack of attention, and with more time together the aggression will stop at once",
+    "It shows the child picked up aggression from the environment, so find out quickly who taught it",
+    "It is normal development: physical aggression peaks around ages two to three, and the child's task is to learn to hold back",
+    "It is an early sign of a character flaw, and the earlier it is harshly punished the easier it is to fix"
+   ],
+   "explanation_en": "Large longitudinal studies show physical aggression does not rise with age; it peaks around two to three and then declines with language and prefrontal development. Aggression is not learned but has to be inhibited, which takes thousands of repetitions and does not vanish overnight. Shaming it as a character problem makes it harder to change."
+  },
+  {
+   "id": "a6be5fa661",
+   "question": "哥哥抢不到玩具，打了弟弟。按那期育儿文章的当下四步，家长的第一步应该是什么？",
+   "options": [
+    "先轻轻打哥哥一下，让他亲身体会被打有多疼",
+    "先转向被打的弟弟、照看他，不让攻击换来注意力",
+    "先严肃追问哥哥为什么打人，让他当场认识错误",
+    "先给哥哥讲清道理，趁事情刚发生时印象最深"
+   ],
+   "answer": 1,
+   "explanation": "顺序是先护受害者、平静制止、简短命名、事后教替代。冲上去先审问打人者，等于把注意力奖励给了攻击；打回去是在示范攻击；气头上讲道理孩子听不进，所以说教要留到平静之后。",
+   "question_en": "An older brother who can't get a toy hits his little brother. Under the parenting piece's four in-the-moment steps, what should the parent do first?",
+   "options_en": [
+    "Give the older brother a light smack so he feels how much hitting hurts",
+    "Turn to the younger brother and tend to him, so the hitting does not earn attention",
+    "Sternly ask the older brother why he hit, so he recognizes his mistake on the spot",
+    "Reason with the older brother right away, while the event is fresh in his mind"
+   ],
+   "explanation_en": "The order is: protect the one who was hurt, stop it calmly, name it briefly, and teach alternatives later. Rushing to interrogate the hitter rewards aggression with attention; hitting back models aggression; and lecturing mid-storm goes unheard, so teaching waits until things are calm."
+  },
+  {
+   "id": "ee85dc62ca",
+   "question": "有家长担心：孩子发火时去共情他的愤怒，会不会变成纵容打人？按那期育儿文章的回答，下面哪项最准确？",
+   "options": [
+    "会，所以孩子发火时应先禁止他生气，等他平静下来以后再去谈他的感受",
+    "不会，因为孩子一旦被共情就会自己停手，不必再给他立规矩",
+    "不会，只要同时接纳情绪、限制行为：我知道你气坏了，但我不会让你打人",
+    "会，所以只在孩子没动手时才共情，一旦动手就不再回应情绪"
+   ],
+   "answer": 2,
+   "explanation": "核心分界是生气可以、打人不可以，共情的是「你很气」，绝不是「所以你可以打」，两句话要一起说，温度和界限同时在场。直接压制情绪教出的是压抑而不是调节；只共情不立界才是纵容。",
+   "question_en": "A parent worries that empathizing with a child's anger will slide into condoning hitting. By the parenting piece's answer, which is most accurate?",
+   "options_en": [
+    "Yes, so when the child erupts, first forbid the anger and talk about feelings once he is calm",
+    "No, because once a child feels understood he stops on his own, so no rules are needed",
+    "No, as long as you accept the feeling and limit the behavior together: I know you're furious, but I won't let you hit",
+    "Yes, so empathize only when the child has not hit; once he hits, stop responding to the feeling"
+   ],
+   "explanation_en": "The core line is: anger is allowed, hitting is not. You empathize with \"you're angry,\" never with \"so you may hit,\" and say both sentences together so warmth and limits are present at once. Suppressing the feeling teaches suppression, not regulation; empathy without limits is what condoning looks like."
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "page": "/chapter-deepread/sre-digest02-organization-and-collaboration-book120.html",
+ "title": "SRE 合辑 · SRE 的组织与协作 — 专业书籍精读 Book 120",
+ "page_en": "/chapter-deepread/sre-digest02-organization-and-collaboration-book120.en.html",
+ "title_en": "SRE Digest · Organization and Collaboration — Book Deep-Read 120",
+ "src_hash": "554339d91f2e",
+ "questions": [
+  {
+   "id": "b7f93d6a16",
+   "question": "一个 SRE 团队人人都在处理工单和打断，项目毫无进展。按《SRE》第 29 章「极化时间」的做法，应该怎么排？",
+   "options": [
+    "在一段时间里让一个人百分之百接所有打断，其余人完全不被打扰",
+    "把所有打断转给团队经理去处理，工程师们只负责做项目",
+    "把打断按紧急程度排队，每周集中一天全员一起清空",
+    "每人每天固定留两小时处理打断，其余时间专注做项目，大家平摊这份负担"
+   ],
+   "answer": 0,
+   "explanation": "进入专注要爬坡，被打断一次就滑回坡底，真正的成本是重新爬坡。所以一个人要么全接打断、要么完全不被打扰，绝不半开着门；两人各被切碎一半，产出严格小于一人当门神、一人整天专注。平摊恰恰是在把每个人都切碎。",
+   "question_en": "Everyone on an SRE team is handling tickets and interruptions, and projects are stalled. Under the \"polarizing time\" practice of SRE Chapter 29, how should work be arranged?",
+   "options_en": [
+    "For a stretch of time, one person takes 100% of interruptions while everyone else is fully undisturbed",
+    "All interruptions go to the team manager, and engineers only work on projects",
+    "Interruptions are queued by urgency and the whole team clears them together one day a week",
+    "Everyone reserves two hours a day for interruptions and focuses on projects otherwise, sharing it evenly"
+   ],
+   "explanation_en": "Getting into focus is a climb, and one interruption slides you back down; the real cost is the re-climb. So a person is either fully on interruptions or fully protected, never half-open. Two people each half-fragmented produce strictly less than one gatekeeper plus one with an unbroken day; sharing evenly fragments everyone."
+  },
+  {
+   "id": "5e6b869fa8",
+   "question": "按《SRE》第 30 章，给一个陷入运维过载的团队派进一名嵌入式 SRE，他该怎么做？",
+   "options": [
+    "直接替团队重写告警规则和 SLO，写完后再交给团队维护",
+    "不替团队回工单，而是用引导性问题改变团队的判断，比如让他们自己删告警",
+    "作为额外人手接下团队积压的工单，让团队腾出时间去做那些工程改进",
+    "负责评估团队成员的绩效，向上级汇报导致运维过载的原因"
+   ],
+   "answer": 1,
+   "explanation": "嵌入式 SRE 是教练不是壮丁：拿上下文、示范好的复盘、解释推理，并问「这条告警不响，用户会发现吗」，让团队自己得出结论。他一旦替团队回工单，就会被当成临时增援，他一走一切复原。成功的判据是团队自己删掉了几条告警，而不是积压清了多少。",
+   "question_en": "Under SRE Chapter 30, an SRE is embedded in a team stuck in operational overload. What should that SRE do?",
+   "options_en": [
+    "Rewrite the team's alert rules and SLOs directly, then hand them over to be maintained",
+    "Not answer the team's tickets, but use leading questions to change its judgment, e.g. getting it to delete alerts itself",
+    "Act as extra hands, taking over the ticket backlog so the team has time for engineering work",
+    "Assess team members' performance and report the causes of overload to management"
+   ],
+   "explanation_en": "The embedded SRE is a coach, not extra labor: gather context, model a good postmortem, explain the reasoning, and ask \"if this alert never fired, would users notice?\" so the team reaches its own conclusions. Once the SRE starts working tickets, the team treats them as temporary help and everything reverts when they leave. Success means the team deleted alerts itself, not that the backlog shrank."
+  },
+  {
+   "id": "9a863e9915",
+   "question": "按《SRE》第 32 章，SRE 与开发团队的接洽模型最终走向哪里？",
+   "options": [
+    "把生产就绪做进框架和平台，新服务天生合格，评审本身变轻甚至消失",
+    "把生产就绪评审的清单写得更长更细，确保每个服务都被严格体检",
+    "让开发团队自己承担全部运维工作，彻底撤掉专门的 SRE 团队",
+    "给每个服务都配一名专属 SRE，从设计、上线到运维全程跟踪"
+   ],
+   "answer": 0,
+   "explanation": "第一代事后评审太晚、不可扩展；第二代早期介入让改动便宜一个数量级；第三代把监控、限流、可回滚等经验编码进框架，一次投入、全体复用。衡量成功的是有多少服务已经不需要 SRE 了；清单写得更长只会让它更快腐烂成橡皮图章。",
+   "question_en": "According to SRE Chapter 32, where does the engagement model between SRE and development teams ultimately lead?",
+   "options_en": [
+    "Building production readiness into frameworks and platforms, so new services are born compliant and the review shrinks or disappears",
+    "Making the production readiness review checklist longer and more detailed so every service gets a rigorous exam",
+    "Having development teams take on all operations themselves and disbanding the dedicated SRE team",
+    "Assigning a dedicated SRE to every service to follow it from design through launch and operations"
+   ],
+   "explanation_en": "The first generation, after-the-fact review, comes too late and does not scale; the second, early engagement, makes changes an order of magnitude cheaper; the third encodes monitoring, rate limiting and rollback into frameworks, built once and reused by all. Success is measured by how many services no longer need SRE; a longer checklist just rots into a rubber stamp faster."
+  }
+ ]
+}
