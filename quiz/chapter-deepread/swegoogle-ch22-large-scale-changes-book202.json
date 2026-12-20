@@ -1,0 +1,69 @@
+{
+ "page": "/chapter-deepread/swegoogle-ch22-large-scale-changes-book202.html",
+ "title": "Software Engineering at Google 第 22 章 · 大规模变更 — 专业书籍精读 Book 202",
+ "page_en": "/chapter-deepread/swegoogle-ch22-large-scale-changes-book202.en.html",
+ "title_en": "Software Engineering at Google Ch 22 · Large-Scale Changes — Book Deep-Read 202",
+ "src_hash": "4a3302b4eb7d",
+ "questions": [
+  {
+   "id": "97fd17ac0d",
+   "question": "要淘汰一个全公司都在用的旧库，为什么 Google 不采用「发通知，让各团队自己迁移」？",
+   "options": [
+    "集中迁移能把所有修改合成一次原子提交，从而彻底避免出现半新半旧的过渡期",
+    "各团队没有修改他人代码的权限，只能由基础设施团队代为提交",
+    "好处分散、没有团队有动力，新代码还照抄旧用法；须由旧系统的团队集中迁移",
+    "分散迁移推进得太快，会同时压垮持续集成和代码评审系统"
+   ],
+   "answer": 2,
+   "explanation": "Google 把这种做法叫作「无资金的强制令」：收益分散在全组织，没人愿意掏成本，这类自发迁移几乎做不完；懂行的人又集中在基础设施团队。集中迁移恰恰不是一次原子提交，而是成千上万片小改动。",
+   "question_en": "To retire an old library used across the company, why doesn't Google just announce it and let each team migrate?",
+   "options_en": [
+    "Centralised migration folds every edit into one atomic commit, avoiding a half-old, half-new period",
+    "Teams lack permission to change others' code, so the infrastructure team has to submit on their behalf",
+    "Benefits are diffuse, no team is motivated and new code copies old usage; the old system's owners must migrate centrally",
+    "Decentralised migration moves too fast and would overwhelm CI and code review at once"
+   ],
+   "explanation_en": "Google calls this an unfunded mandate: benefits are spread across the organisation, nobody wants to pay, so organic migrations almost never finish, and the expertise sits in the infrastructure team anyway. Central migration is precisely not one atomic commit but thousands of small shards."
+  },
+  {
+   "id": "c8fc70d761",
+   "question": "一个接口在超大代码库里被几十万处调用，现在要换成新接口。按《Software Engineering at Google》大规模变更一章，标准做法是？",
+   "options": [
+    "选一个周末冻结仓库，所有人停止提交，集中把调用方一次改完",
+    "写一次原子提交，把接口和所有调用方同时改完，避免出现过渡期",
+    "先让新旧接口可互换（如类型别名），再分批迁移调用方，最后删除旧接口",
+    "先删除旧接口，再根据编译报错逐个修复，失败的地方会自己暴露"
+   ],
+   "answer": 2,
+   "explanation": "scoped_ptr 迁移就是这样完成的：先把它变成 std::unique_ptr 的类型别名，再做文本替换，最后删别名。本章的核心判断是仓库和人越多，可行的原子提交越小；半新半旧的过渡期是要被设计出来的，不是要被避免的。",
+   "question_en": "An interface is called from hundreds of thousands of places in a huge codebase and must be replaced. Per the large-scale changes chapter of Software Engineering at Google, what is the standard approach?",
+   "options_en": [
+    "Freeze the repository for a weekend, stop all other commits and change every caller in one go",
+    "Land one atomic commit changing the interface and every caller together, so there's no transition period",
+    "Make old and new interchangeable first (e.g. a type alias), migrate callers in batches, then delete the old interface",
+    "Delete the old interface first and fix callers from the compile errors; the breakages reveal themselves"
+   ],
+   "explanation_en": "That's how the scoped_ptr migration was done: make it a type alias of std::unique_ptr, run the textual replacement, then remove the alias. The chapter's core point is that the more code and people there are, the smaller a feasible atomic commit becomes; the half-old, half-new period is designed in, not avoided."
+  },
+  {
+   "id": "658b074008",
+   "question": "Google 在自动提交大规模变更的切片时，会直接忽略最近 flaky 过的测试。这种做法成立的前提是什么？",
+   "options": [
+    "改动是语义保持、机器生成的窄重构，改动本身比最近 flaky 的测试更可信",
+    "大规模变更都由资深工程师逐行手写，出错的概率比测试误报更低",
+    "flaky 测试本来就没有任何价值，所以任何改动在提交时都可以安全地忽略它们",
+    "忽略后会立刻把这些测试从代码库删除，因而不存在漏检的回归"
+   ],
+   "answer": 0,
+   "explanation": "Google 的判断是：对语义保持、机器生成的改动，与其相信一个最近 flaky 的测试，不如相信改动本身；理论上会漏掉罕见回归，靠人沟通补救。书中明确提醒，照搬到手写的功能改动上就不成立。",
+   "question_en": "When automatically submitting shards of a large-scale change, Google ignores tests that have recently been flaky. What premise makes this acceptable?",
+   "options_en": [
+    "The changes are narrow, semantics-preserving, machine-generated refactors, so the change is more trustworthy than a recently flaky test",
+    "Large-scale changes are hand-written line by line by senior engineers, so errors are rarer than false alarms",
+    "Flaky tests have no value at all, so any change of any kind can safely ignore them at submit time",
+    "The ignored tests are immediately deleted from the codebase, so no regression can slip through"
+   ],
+   "explanation_en": "Google's judgement is that for semantics-preserving, machine-generated changes, it trusts the change more than a test that has recently flaked; this could in theory miss a rare regression, which is handled by talking it through. The book warns that it does not carry over to hand-written feature changes."
+  }
+ ]
+}

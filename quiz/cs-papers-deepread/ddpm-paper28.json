@@ -1,0 +1,69 @@
+{
+ "page": "/cs-papers-deepread/ddpm-paper28.html",
+ "title": "Denoising Diffusion Probabilistic Models（DDPM）— IT 论文精读 Paper 28",
+ "page_en": "/cs-papers-deepread/ddpm-paper28.en.html",
+ "title_en": "Denoising Diffusion Probabilistic Models (DDPM) — CS Papers Deep-Read Paper 28",
+ "src_hash": "5d4bcc590b9e",
+ "questions": [
+  {
+   "id": "64a939e07d",
+   "question": "DDPM 让扩散模型的画质第一次超过 GAN。论文最关键的一手改动是什么？",
+   "options": [
+    "把前向加噪过程也改成可学习的，让网络自己决定每步怎么加噪",
+    "引入一个判别器给每一步的去噪结果打分，用对抗训练逼出更清晰的细节",
+    "让网络预测每一步加进去的噪声，变分下界塌缩成普通的均方误差回归",
+    "让网络从纯噪声一步直接预测出原图，省去中间上千步的迭代"
+   ],
+   "answer": 2,
+   "explanation": "既然脏图由原图和噪声合成，真实后验均值就能改写成脏图和噪声的组合，于是干脆让网络猜噪声。训练变成一道有标准答案的回归题，没有对抗博弈，所以特别稳。前向链在 DDPM 里没有任何可学参数。",
+   "question_en": "DDPM was the first to make diffusion models beat GANs on image quality. What was the paper's key move?",
+   "options_en": [
+    "Making the forward noising process learnable, so the network decides how to add noise at each step",
+    "Adding a discriminator to score each denoising step, using adversarial training to force sharper detail",
+    "Having the network predict the noise added at each step, collapsing the variational bound into plain mean-squared-error regression",
+    "Having the network predict the clean image from pure noise in one step, skipping the thousand iterations"
+   ],
+   "explanation_en": "Since a noisy image is a mix of the original and noise, the true posterior mean can be rewritten in terms of the noisy image and the noise, so the network simply guesses the noise. Training becomes a regression with a known answer and no adversarial game, hence its stability. The forward chain in DDPM has no learnable parameters."
+  },
+  {
+   "id": "d8718587cc",
+   "question": "DDPM 用的简化损失 L_simple 丢掉了变分下界里随步数变化的权重。结果如何？",
+   "options": [
+    "似然指标略差，但网络把力气花在噪声重的难步上，生成的图明显更好",
+    "只影响训练速度，对似然和画质都没有可测量的影响",
+    "似然和画质同时变好，说明原来的下界推导本身存在错误",
+    "画质下降但似然变得更好，所以论文最终仍然按严格的下界来训练"
+   ],
+   "answer": 0,
+   "explanation": "L_simple 降低了几乎干净、只差细节的小步的权重。论文实测按严格下界训练似然更好看，按 L_simple 训练图好看得多；DDPM 的 3.75 bits/dim 也不比专攻似然的模型强。作者的解释是绝大部分比特花在人眼察觉不到的细节上，所以似然好不等于图好看。",
+   "question_en": "DDPM's simplified loss L_simple drops the step-dependent weights in the variational bound. What was the result?",
+   "options_en": [
+    "Likelihood got slightly worse, but the network focused on the hard, noisy steps and samples looked much better",
+    "It only affected training speed, with no measurable effect on likelihood or quality",
+    "Both likelihood and image quality improved, showing the original bound derivation was flawed",
+    "Image quality dropped but likelihood improved, so the paper ultimately trained on the strict bound"
+   ],
+   "explanation_en": "L_simple down-weights the small-t steps where the image is nearly clean and only details differ. The paper found that training on the strict bound gave better likelihood, while L_simple gave far better images, and DDPM's 3.75 bits/dim didn't beat likelihood-focused models. The authors explain that most bits go to details the eye barely notices, so good likelihood isn't the same as good-looking images."
+  },
+  {
+   "id": "b427db0cfc",
+   "question": "DDPM 的前向过程有 1000 步，训练时却不需要真的逐步加噪 1000 次。为什么？",
+   "options": [
+    "训练时只用最后一步的纯噪声，中间各步的数据根本不参与训练",
+    "每步都是强度固定的高斯噪声，任意步的脏图都能由原图用闭式公式一步算出",
+    "论文实际只取了很小的步数，1000 只是理论上的上限",
+    "网络在训练中学会了加噪，所以可以用网络直接生成任意步的脏图"
+   ],
+   "answer": 1,
+   "explanation": "x_t = √ᾱ_t·x₀ + √(1−ᾱ_t)·ε，所以训练时随机抽一个 t、抽一团噪声，就能直接造出脏图和它的标准答案。前向链没有可学参数，不是网络学出来的；T 确实取 1000，采样时才要一步步走，这也是 DDPM 最大的实用代价。",
+   "question_en": "DDPM's forward process has 1,000 steps, yet training never has to add noise 1,000 times in sequence. Why?",
+   "options_en": [
+    "Training only uses the pure noise at the final step; intermediate steps aren't involved at all",
+    "Each step adds Gaussian noise on a fixed schedule, so the noisy image at any step has a closed-form, one-shot formula",
+    "The paper actually uses very few steps; 1,000 is only a theoretical maximum",
+    "The network learns to add noise during training, so it can generate the noisy image for any step"
+   ],
+   "explanation_en": "x_t = √ᾱ_t·x₀ + √(1−ᾱ_t)·ε, so training draws a random t and a noise sample and builds the noisy image and its answer directly. The forward chain has no learned parameters; T really is 1,000, and it's sampling that must walk every step, DDPM's biggest practical cost."
+  }
+ ]
+}

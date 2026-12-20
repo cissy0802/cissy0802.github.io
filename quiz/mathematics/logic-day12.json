@@ -1,0 +1,69 @@
+{
+ "page": "/mathematics/logic-day12.html",
+ "title": "逻辑与证明 · Day 12 — Mathematics",
+ "page_en": "/mathematics/logic-day12.en.html",
+ "title_en": "Logic & Proof · Day 12 — Mathematics",
+ "src_hash": "00f1c9e60a3d",
+ "questions": [
+  {
+   "id": "a3cec748bd",
+   "question": "按命题逻辑的真值表，「如果 2+2=5，那么月亮是奶酪做的」这句话的真值是？",
+   "options": [
+    "假，因为前件和后件之间没有任何因果联系",
+    "没有真值，因为前件是一个错误的数学陈述",
+    "真，因为前件为假时，蕴含式恒为真",
+    "假，因为后件「月亮是奶酪做的」本身为假"
+   ],
+   "answer": 2,
+   "explanation": "蕴含被定义为 p→q ≡ ¬p∨q，前件为假时整句恒真，就像空承诺不算违约。日常的「如果……那么」带着因果含义，实质蕴含不管这个，这正是形式逻辑只看形式、不看内容的本性。",
+   "question_en": "By the truth table of propositional logic, what is the truth value of 'If 2+2=5, then the moon is made of cheese'?",
+   "options_en": [
+    "False, because there's no causal link between antecedent and consequent",
+    "It has no truth value, because the antecedent is an incorrect mathematical statement",
+    "True, because an implication with a false antecedent is always true",
+    "False, because the consequent 'the moon is made of cheese' is itself false"
+   ],
+   "explanation_en": "Implication is defined as p→q ≡ ¬p∨q, so a false antecedent makes the whole statement true, like an empty promise that can't be broken. Everyday 'if…then' carries causal meaning, but material implication ignores it, which shows formal logic deals in form, not content."
+  },
+  {
+   "id": "3bcfaaa93a",
+   "question": "在自然数中，∀x∃y(y>x) 与 ∃y∀x(y>x) 的真值分别是？",
+   "options": [
+    "两者都为真：它们用的是同一组量词和同一个谓词，只是书写的顺序不同",
+    "两者都假：自然数是无限的，任何关于「所有数」的断言都不成立",
+    "前者假，后者真：先写「存在」才能保证那个更大的数确实找得到",
+    "前者真，后者假：前者说每个数都有更大的数，后者说有一个最大的数"
+   ],
+   "answer": 3,
+   "explanation": "量词顺序决定含义：「对每个 x 都存在 y」允许 y 随 x 变化，「存在一个 y 对所有 x」要求一个固定的 y 比所有数都大，在自然数里不存在。连续与一致连续的差别，也只是两个量词换了位置。",
+   "question_en": "Over the natural numbers, what are the truth values of ∀x∃y(y>x) and ∃y∀x(y>x)?",
+   "options_en": [
+    "Both are true: they use the same quantifiers and predicate, just written in a different order",
+    "Both are false: the naturals are infinite, so no claim about 'all numbers' can hold",
+    "The first is false, the second true: writing 'exists' first guarantees the larger number can be found",
+    "The first is true, the second false: one says every number has a bigger one, the other that a biggest number exists"
+   ],
+   "explanation_en": "Quantifier order sets the meaning: 'for every x there is a y' lets y depend on x, while 'there is a y for all x' demands one fixed y larger than every number, which doesn't exist in the naturals. The gap between continuity and uniform continuity is likewise just two quantifiers swapping places."
+  },
+  {
+   "id": "e8c6876c46",
+   "question": "既然第二不完备定理说足够强的系统无法在内部证明自己一致，我们凭什么还相信算术不会出矛盾？",
+   "options": [
+    "第二不完备定理只适用于不含算术的弱系统，算术本身不受它限制",
+    "因为哥德尔句在标准模型中为假，所以不完备性并不真正威胁一致性",
+    "可以在更强的系统里证明它一致，但这只把信任上移一层，最终部分靠经验",
+    "算术系统其实可以在内部证明自身一致，只是这样的证明特别长"
+   ],
+   "answer": 2,
+   "explanation": "Gentzen 1936 年用超限归纳证明了算术一致，但用的是更强的原理，而最强的那一层始终无法自证。所以我们对一致性的信心有一部分是经验的：一个多世纪没有出现矛盾。第二定理恰恰适用于能表达基本算术的系统。",
+   "question_en": "If the second incompleteness theorem says a strong enough system can't prove its own consistency, why do we still trust that arithmetic is contradiction-free?",
+   "options_en": [
+    "The second theorem only applies to weak systems without arithmetic, so arithmetic is unaffected",
+    "The Gödel sentence is false in the standard model, so incompleteness doesn't really threaten consistency",
+    "Its consistency can be proved in a stronger system, but that only moves trust up a level; in the end it is partly empirical",
+    "Arithmetic can in fact prove its own consistency internally; the proof is just extremely long"
+   ],
+   "explanation_en": "Gentzen proved arithmetic consistent in 1936 using transfinite induction, a stronger principle, and the strongest layer can never certify itself. So our confidence is partly empirical: more than a century without a contradiction. The second theorem applies precisely to systems that can express basic arithmetic."
+  }
+ ]
+}

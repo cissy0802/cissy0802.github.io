@@ -1,0 +1,69 @@
+{
+ "page": "/thinker-arena/debate.html?d=duty-to-earth",
+ "title": "辩论：我们对地球（其他物种、后代）负有怎样的义务？——对尚未出生的人、对不会说话的物种，我们凭什么索取、又欠下什么；面对气候这类有科学共识却仍被怀疑的议题，该信到什么程度、做到什么程度：义务落在个人的日常，还是只能靠制度？",
+ "page_en": "/thinker-arena/debate.en.html?d=duty-to-earth",
+ "title_en": "What do we owe the Earth — other species, and the generations to come? By what right do we take from those not yet born and from species that cannot speak, and what do we owe them? On a question like climate, where a scientific consensus coexists with public doubt, how far should we trust it and how far must we act — does the duty land on personal daily life, or only on institutions?",
+ "src_hash": "341fb8734ca4",
+ "questions": [
+  {
+   "id": "4ae20729bf",
+   "question": "一个人想为气候和物种保护做点实事，精力有限。按「我们对地球负有什么义务」这场辩论的共识，最该把力气花在哪？",
+   "options": [
+    "多看灾难纪录片和最坏情景预测，用紧迫感逼自己一直坚持",
+    "从拒用吸管、自带购物袋这类日常小事做起，积少成多才是最可靠、也最长久的路",
+    "先动住、行、食这些大项，再用好投票、单位采购、养老金投向等能改规则的杠杆",
+    "先通过阅读和冥想培养对自然足够的敬畏，等内心准备好再行动"
+   ],
+   "answer": 2,
+   "explanation": "共识是把力气全压在个人琐碎习惯上是找错了落点：住、行、食通常占个人排放的七成以上，而在能立规则的那一层，一封具体的信胜过一年不用塑料袋。靠恐惧维持行动也被否定了，恐惧会习惯化，看得见的改善更能维持行为。",
+   "question_en": "Someone with limited energy wants to do something real for the climate and other species. By the consensus of the debate on our duties to the Earth, where should the effort go?",
+   "options_en": [
+    "Watch disaster documentaries and worst-case forecasts so urgency keeps you going",
+    "Start with small daily habits like refusing straws and carrying shopping bags; small steps add up most reliably",
+    "Tackle the big items first, housing, travel and food, then use levers that change rules: votes, workplace purchasing, pension choices",
+    "First build enough reverence for nature through reading and meditation, then act once ready inside"
+   ],
+   "explanation_en": "The consensus is that loading everything onto personal habits targets the wrong place: housing, travel and food are usually over 70% of personal emissions, and at the level where rules are made, one specific letter outweighs a year without plastic bags. Relying on fear was also rejected, since fear habituates and visible improvement sustains behaviour better."
+  },
+  {
+   "id": "5e74e4f3b6",
+   "question": "为了设立自然保护区迁走原住民，或为了电池矿挖开整条山谷。按这场关于地球义务的辩论的总结，这类冲突暴露了什么？",
+   "options": [
+    "说明对后代的义务并不存在，因为后代无法与我们缔约或提出抗议",
+    "「对未来的义务」混着同代分配、代际和对其他物种三笔账，应先问谁来付",
+    "说明这类问题只有技术解，只要找到更好的电池材料冲突就会消失",
+    "说明保护其他物种的义务应当优先于一切人类利益，冲突时让人让步"
+   ],
+   "answer": 1,
+   "explanation": "总结指出今天受害最重的是排放很少、也搬不走的人，那是分配问题；代际是另一笔；对物种的义务又常与前两笔冲突。三笔并成一句「义务」，每个方案听上去都成立，因为没人被指名买单，所以要先问这笔钱由谁付，再问该不该做。",
+   "question_en": "Indigenous people are evicted to create a nature reserve; a whole valley is dug up for a battery mine. By the summary of the debate on duties to the Earth, what do such conflicts expose?",
+   "options_en": [
+    "That duties to future generations don't exist, since they can't contract with us or protest",
+    "'Duty to the future' mixes three accounts, fairness among people alive now, between generations, and to other species, so first ask who pays",
+    "That these problems have only technical fixes; better battery materials would make the conflict vanish",
+    "That duties to other species should outrank all human interests, so people must yield when they clash"
+   ],
+   "explanation_en": "The summary notes that those hit hardest today emitted little and can't afford to move, which is a distribution problem; the intergenerational account is separate; duties to species often clash with both. Folding all three into one 'duty' makes every proposal sound right because nobody is named to pay, so ask first who foots the bill, then whether to do it."
+  },
+  {
+   "id": "c67dcb2c48",
+   "question": "一个小区想让居民持续节能，而不是热情三分钟。按这场关于地球义务的辩论的结论，更务实的做法是？",
+   "options": [
+    "发倡议书呼吁每户凭良心自觉节约，不设任何指标以免引起反感",
+    "定期组织观看气候灾难影片，用强烈的危机感维持大家的紧迫心",
+    "对超标住户公开点名批评，用羞耻感迫使大家不敢多用电",
+    "每月公开各楼用电并改掉默认设置，让责任看得见、可比较、可追问"
+   ],
+   "answer": 3,
+   "explanation": "结论认为气候行动常卡在缺少反馈闭环：人会为看得见、量得到、能复查的变化持续投入，所以要把义务变成可见指标、默认选项和集体承诺。恐惧会习惯化，还会让人回避信息；只靠良心呼吁则没有反馈，很快就疲了。",
+   "question_en": "A housing estate wants residents to keep saving energy rather than lose interest after a few days. By the conclusion of the debate on duties to the Earth, what is the more practical approach?",
+   "options_en": [
+    "Issue an appeal for each household to save voluntarily, setting no targets to avoid resentment",
+    "Hold regular screenings of climate-disaster films so a strong sense of crisis keeps people alert",
+    "Publicly name and criticise households that overuse, so shame keeps everyone in line",
+    "Publish each building's monthly power use and change default settings, so responsibility is visible, comparable and open to challenge"
+   ],
+   "explanation_en": "The conclusion says climate action usually stalls for lack of a feedback loop: people keep investing in changes they can see, measure and check, so duties should become visible metrics, defaults and collective commitments. Fear habituates and makes people avoid information; appeals to conscience alone give no feedback and soon wear out."
+  }
+ ]
+}

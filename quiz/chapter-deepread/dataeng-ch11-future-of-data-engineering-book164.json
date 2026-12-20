@@ -1,0 +1,69 @@
+{
+ "page": "/chapter-deepread/dataeng-ch11-future-of-data-engineering-book164.html",
+ "title": "Fundamentals of Data Engineering 第 11 章 · 数据工程的未来 — 专业书籍精读 Book 164",
+ "page_en": "/chapter-deepread/dataeng-ch11-future-of-data-engineering-book164.en.html",
+ "title_en": "Fundamentals of Data Engineering Ch 11 · The Future of Data Engineering — Book Deep-Read 164",
+ "src_hash": "20e201a4ec20",
+ "questions": [
+  {
+   "id": "03eed3df3f",
+   "question": "云上的托管和无服务器工具让大数据「傻瓜化」。按《Fundamentals of Data Engineering》最后一章的判断，数据工程师会怎样？",
+   "options": [
+    "运维苦活被收走，但生命周期和数据管理的活更多，重心移向质量、治理和业务",
+    "工作内容基本不变，只是每隔几年要学一套新工具来做同样的运维",
+    "价值转向自建和深度调优底层集群，用省下的云账单证明自己",
+    "岗位会逐渐消失，采集和转换都改由云厂商与业务分析师直接完成，不再需要专人"
+   ],
+   "answer": 0,
+   "explanation": "作者认为被自动化掉的是「伺候基础设施」，生成、存储、采集、转换、服务这条生命周期一个都不会消失，过去被嫌「太企业」的数据管理、DataOps 和治理反而成为主业。「岗位会消失」是本章开头就点名的误解。",
+   "question_en": "Managed and serverless cloud tools have made big data nearly push-button. By the judgement in the final chapter of Fundamentals of Data Engineering, what happens to data engineers?",
+   "options_en": [
+    "The ops drudgery goes away, but lifecycle and data-management work grows, shifting focus to quality, governance and business value",
+    "The work stays basically the same, just with a new toolset to learn every few years for the same ops",
+    "Their value shifts to self-hosting and deeply tuning clusters, justifying themselves by cutting cloud bills",
+    "The role fades out as cloud vendors and business analysts handle ingestion and transformation directly, with no specialist needed"
+   ],
+   "explanation_en": "The authors argue that what gets automated is babysitting infrastructure; the lifecycle of generation, storage, ingestion, transformation and serving doesn't go away, and the data management, DataOps and governance once dismissed as 'enterprisey' become the core job. 'The role will disappear' is the misconception the chapter names up front."
+  },
+  {
+   "id": "2cc1d4ea33",
+   "question": "一家公司搭新数据平台，纠结批处理还是流处理。《Fundamentals of Data Engineering》第 11 章给的判据是什么？",
+   "options": [
+    "看业务是否要在分钟级内据此行动；不需要就默认批处理，更便宜也好排错",
+    "数据量越大越该用流处理，批处理在 TB 级以上会撑不住",
+    "看团队是否熟悉 Kafka 一类的流式工具，熟悉就上流式架构，不熟悉就用批处理",
+    "实时数据栈是下一站，新平台应一步到位、全面采用流式架构"
+   ],
+   "answer": 0,
+   "explanation": "本章的判据是「新鲜度要求决定批还是流」：只有反欺诈、推荐这类确有秒级动作的场景才开流式链路。作者虽押注实时数据栈，但明确反对「实时一定比批好」，流式更贵、更难排错、人才更少。",
+   "question_en": "A company building a new data platform is torn between batch and streaming. What criterion does chapter 11 of Fundamentals of Data Engineering give?",
+   "options_en": [
+    "Whether the business must act on the data within minutes; if not, default to batch, which is cheaper and easier to debug",
+    "The bigger the data, the more you need streaming; batch breaks down beyond terabyte scale",
+    "Whether the team knows Kafka-style streaming tools: go streaming if they do, stick with batch if they don't",
+    "The live data stack is the next stage, so a new platform should go fully streaming from day one"
+   ],
+   "explanation_en": "The chapter's rule is that freshness requirements decide batch versus stream: open a streaming path only for cases like fraud detection or recommendations that truly act in seconds. Though the authors bet on the live data stack, they explicitly reject 'real-time is always better'; streaming costs more, is harder to debug and needs scarcer skills."
+  },
+  {
+   "id": "11776107a9",
+   "question": "一家公司担心被锁死在某一个查询引擎上。按《Fundamentals of Data Engineering》第 11 章「数据操作系统」的思路，该怎么做？",
+   "options": [
+    "数据落在对象存储，用开放文件格式和统一元数据目录，让引擎可以替换",
+    "给每个工具各自导出一份它最擅长读的格式，用哪个引擎就搬哪份",
+    "选一家全托管云数仓，托管服务替你运维，自然也就不存在锁定问题",
+    "全部改用自建开源栈，每一层都自己部署运维，才能彻底掌控"
+   ],
+   "answer": 0,
+   "explanation": "作者把对象存储比作文件系统、开放格式和目录比作系统调用、引擎比作应用：接口标准化后换引擎代价低，数据不必为每个工具再搬一次。「托管就没有锁定」被本章列为误区，托管省了运维，换来的是账单和迁移风险。",
+   "question_en": "A company worries about being locked into a single query engine. Following the 'data operating system' idea in chapter 11 of Fundamentals of Data Engineering, what should it do?",
+   "options_en": [
+    "Keep data in object storage with open file formats and a shared metadata catalog, so engines can be swapped",
+    "Export a separate copy in each tool's preferred format and move whichever copy the engine needs",
+    "Pick one fully managed cloud warehouse; since the vendor runs it, lock-in simply isn't an issue",
+    "Switch to a fully self-hosted open-source stack and run every layer yourself for total control"
+   ],
+   "explanation_en": "The authors liken object storage to a file system, open formats and catalogs to system calls, and engines to applications: with standard interfaces, swapping an engine is cheap and data needn't be moved for every tool. 'Managed means no lock-in' is listed as a misconception; managed services trade ops work for billing and migration risk."
+  }
+ ]
+}

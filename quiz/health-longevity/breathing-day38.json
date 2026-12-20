@@ -1,0 +1,69 @@
+{
+ "page": "/health-longevity/breathing-day38.html",
+ "title": "健康长寿 Day 38 — 呼吸的科学",
+ "page_en": "/health-longevity/breathing-day38.en.html",
+ "title_en": "Health & Longevity Day 38 — The Science of Breathing",
+ "src_hash": "5cbf9789e804",
+ "questions": [
+  {
+   "id": "ca627efec6",
+   "question": "想用呼吸法快速缓解焦虑，下列哪种做法抓住了关键？",
+   "options": [
+    "每次尽量用力大口深吸，让吸进肺里的空气越多越好",
+    "长时间屏住呼吸，等心跳慢下来再恢复正常",
+    "加快呼吸频率，多吸入氧气来压住心跳加速",
+    "放慢到每分钟约 6 次，并让呼气明显长于吸气"
+   ],
+   "answer": 3,
+   "explanation": "呼气时迷走神经活动增强、心率下降，约每分钟 6 次的节律还能把心率变异性推到最大，所以关键是「慢」和「长呼气」。用力大口吸是常见误区，吸太多会过度换气、排出过多二氧化碳，导致头晕手麻。",
+   "question_en": "To ease anxiety quickly with breathing, which approach captures what matters?",
+   "options_en": [
+    "Take the biggest, most forceful breaths you can, drawing in as much air as possible",
+    "Hold your breath for a long time until your heart slows, then resume",
+    "Breathe faster to take in more oxygen and counter the racing heart",
+    "Slow down to about six breaths a minute, with each exhale clearly longer than the inhale"
+   ],
+   "explanation_en": "Vagal activity rises and heart rate falls on the exhale, and around six breaths a minute pushes heart-rate variability to its peak, so the key is slow breathing with a long exhale. Forceful deep inhaling is the common mistake: it causes over-breathing, blows off too much CO2 and brings on dizziness and tingling hands."
+  },
+  {
+   "id": "9698ee6898",
+   "question": "一位马拉松跑者计划去高原徒步，认为自己体能好、以前也去过高原，所以不必特别安排。按文中的高原适应协议，问题在哪？",
+   "options": [
+    "只需白天少爬高；只要不在高处活动，晚上睡在哪个海拔并不重要",
+    "问题不大，体能好的人心肺储备足，主要该担心的是体能差的同伴",
+    "急性高原病的头号风险是上升速度，与体能无关，以往适应好也不保证这次",
+    "提前多跑几次长距离耐力训练，就能替代缓慢上升的适应过程"
+   ],
+   "answer": 2,
+   "explanation": "文章把上升速度列为头号风险因素：3000 米以上每日睡眠海拔升幅不超过 300–500 米，并且「爬高睡低」，白天可以上高，夜里回到较低处睡。「体能好、年轻就不会得」正是文中点名的误区。",
+   "question_en": "A marathon runner planning a high-altitude trek thinks no special pacing is needed, being fit and having been to altitude before. By the article's acclimatisation protocol, what's wrong?",
+   "options_en": [
+    "Just avoid climbing high by day; the altitude you sleep at doesn't really matter",
+    "Little is wrong: fit people have heart-lung reserve, and it's the less fit companions who should worry",
+    "The top risk for acute mountain sickness is ascent rate, not fitness, and past tolerance doesn't guarantee this trip",
+    "A few extra long endurance runs beforehand can replace a gradual ascent"
+   ],
+   "explanation_en": "The article names ascent rate as the leading risk factor: above 3,000 m, raise sleeping altitude by no more than 300–500 m a day, and 'climb high, sleep low', meaning you may go higher by day but sleep lower at night. 'Fit or young people don't get it' is a misconception the article calls out."
+  },
+  {
+   "id": "d71a7f8761",
+   "question": "一位从不吸烟、几十年在厨房烧柴火做饭的老人，最近爬两层楼就喘。按文中关于慢阻肺的说法，比较合理的判断是？",
+   "options": [
+    "属于高危人群，应做肺功能检查；不吸烟不等于没有风险",
+    "应先拍胸片，胸片正常就说明肺功能没有问题",
+    "症状不重就先观察，等出现持续咳痰再去检查也来得及",
+    "从不吸烟基本可以排除慢阻肺，多半是年纪大了体力下降"
+   ],
+   "answer": 0,
+   "explanation": "文中指出柴火、煤的厨房烟雾是独立风险，非吸烟女性的慢阻肺最易漏诊；金标准是肺功能检查，支气管扩张后 FEV₁/FVC 低于 0.70 提示气流受限。把爬楼气短归咎于变老，正是慢阻肺被长期忽视的方式。",
+   "question_en": "An older person who has never smoked but has cooked over wood fires for decades now gets breathless after two flights of stairs. By the article's account of COPD, what is the sensible judgement?",
+   "options_en": [
+    "They are high-risk and should get spirometry; never smoking doesn't mean no risk",
+    "Get a chest X-ray first; a normal film shows lung function is fine",
+    "Symptoms are mild, so wait and see; testing once a persistent cough appears is soon enough",
+    "Never smoking essentially rules out COPD; it's most likely just age and lower stamina"
+   ],
+   "explanation_en": "The article notes that wood or coal cooking smoke is an independent risk and COPD in non-smoking women is the most often missed; the gold standard is spirometry, with a post-bronchodilator FEV1/FVC below 0.70 indicating airflow limitation. Blaming breathlessness on age is exactly how COPD goes unnoticed."
+  }
+ ]
+}

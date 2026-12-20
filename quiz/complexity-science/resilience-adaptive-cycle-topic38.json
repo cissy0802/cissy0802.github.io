@@ -1,0 +1,69 @@
+{
+ "page": "/complexity-science/resilience-adaptive-cycle-topic38.html",
+ "title": "韧性与适应循环 — 稳的东西不一定扛得住 · 复杂性科学 T38",
+ "page_en": "/complexity-science/resilience-adaptive-cycle-topic38.en.html",
+ "title_en": "Resilience and the Adaptive Cycle — steady is not the same as sturdy · Complexity Science T38",
+ "src_hash": "ec413be41d42",
+ "questions": [
+  {
+   "id": "0d19fdabb5",
+   "question": "一家公司多年业绩平稳，每次出小故障都能很快恢复。按 Holling 对两种韧性的区分，这能说明什么？",
+   "options": [
+    "只说明恢复得快（工程韧性），不能说明它能扛住多大的冲击",
+    "说明它的生态韧性很高，遇到大冲击也不容易被推进另一种状态",
+    "说明它正处在重组期，约束少、新东西容易进来",
+    "说明它的冗余充足，即使面对共因失效也能保持运转"
+   ],
+   "answer": 0,
+   "explanation": "恢复速度取决于碗壁有多陡，能扛多大扰动取决于碗有多宽，两者可以背道而驰：又深又窄的碗每次体检都漂亮，稍一用力就翻出去。要测碗的宽度，只能主动施加一次接近极限的扰动，常态指标测不出来。",
+   "question_en": "A company has had steady results for years and recovers quickly from every minor failure. Under Holling's distinction between two kinds of resilience, what does this show?",
+   "options_en": [
+    "Only that it bounces back fast (engineering resilience), not how big a shock it can absorb",
+    "That its ecological resilience is high, so even a large shock is unlikely to tip it into another state",
+    "That it is in the reorganisation phase, with few constraints and room for newcomers",
+    "That it has ample redundancy and can keep running even under common-cause failure"
+   ],
+   "explanation_en": "Recovery speed depends on how steep the bowl's walls are; how large a shock it can take depends on how wide the bowl is, and the two can diverge: a deep, narrow bowl looks great at every check-up yet tips over with a firm push. Measuring the width requires deliberately applying a near-limit disturbance; routine metrics can't see it."
+  },
+  {
+   "id": "5ce6edefbc",
+   "question": "按 Holling 和 Gunderson 的适应循环，为什么组织往往在「最风光」的保持期最脆？",
+   "options": [
+    "保持期总是管理失误的结果，只要决策正确就能同时兼顾效率与韧性",
+    "砍冗余、专业化、压库存等每一步都合理，加起来却推高了连通度",
+    "保持期积累的潜力太少，遇到扰动时没有可调用的资源",
+    "保持期各部分互不相干，一处出事别处无法支援"
+   ],
+   "answer": 1,
+   "explanation": "文章的核心判断是效率和韧性是同一个旋钮的两头：让效率升高的动作逐条看都无可指摘，合起来就是提高连通度，所以保持期是把每一步都做对的结果，而不是失误。此时潜力最高，各部分互相锁死，而不是互不相干。",
+   "question_en": "In Holling and Gunderson's adaptive cycle, why are organisations often most fragile in the conservation phase, when they look most successful?",
+   "options_en": [
+    "The conservation phase always results from management error; with sound decisions you get efficiency and resilience together",
+    "Cutting slack, specialising and minimising inventory are each sensible, but together they raise connectedness",
+    "Too little potential has accumulated, so there are no resources to draw on when a shock hits",
+    "The parts are unconnected, so when one fails the others can't help"
+   ],
+   "explanation_en": "The article's core claim is that efficiency and resilience are two ends of one dial: each efficiency move is defensible on its own, but together they raise connectedness, so the K phase is the result of doing every step right, not of mistakes. Potential is at its peak then and parts are locked together, not disconnected."
+  },
+  {
+   "id": "b5c3116210",
+   "question": "一个系统有三份备份，来自同一供应商、读同一份配置、放在同一个机房。按文中对冗余的审计思路，应该怎么评估？",
+   "options": [
+    "三份可以按独立事件相乘，可用性已经很高，再加一份同型号的副本就会更加保险",
+    "问题主要在传播，应把系统切成弱耦合的模块，备份数量本身足够",
+    "只要定期做预告过的演练且都通过，就可以证明三份彼此独立",
+    "面对共因扰动，它的有效重数接近一；该数共因，并补上反应方式不同的单元"
+   ],
+   "answer": 3,
+   "explanation": "冗余挡的是单点失效，挡不住共因失效；同源同配置的三份在共因面前等于一份，法航 447 的三套同型号空速管同时堵塞就是例子。对付共因要靠响应多样性。把它们当独立事件相乘是系统性高估，独立性是被假设进去的。",
+   "question_en": "A system has three backups from the same vendor, reading the same configuration, in the same data centre. Following the article's approach to auditing redundancy, how should it be assessed?",
+   "options_en": [
+    "Treat the three as independent events and multiply; availability is already high, and one more identical copy makes it safer",
+    "The real issue is propagation; split the system into loosely coupled modules, as the number of backups is enough",
+    "As long as announced drills are run regularly and pass, that proves the three are independent",
+    "Against a common cause its effective multiplicity is close to one; count shared causes and add units that respond differently"
+   ],
+   "explanation_en": "Redundancy guards against single-point failure, not common-cause failure; three copies sharing a source and config count as one against a common cause, as Air France 447's three identical pitot tubes icing together showed. Common causes call for response diversity. Multiplying them as independent events is a systematic overestimate, since independence was assumed, not tested."
+  }
+ ]
+}

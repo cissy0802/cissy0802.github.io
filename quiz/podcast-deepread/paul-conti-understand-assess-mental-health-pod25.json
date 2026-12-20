@@ -1,0 +1,69 @@
+{
+ "page": "/podcast-deepread/paul-conti-understand-assess-mental-health-pod25.html",
+ "title": "Huberman Lab × Paul Conti — 一张越往上越简单的心智地图",
+ "page_en": "/podcast-deepread/paul-conti-understand-assess-mental-health-pod25.en.html",
+ "title_en": "Huberman Lab × Paul Conti — a map of the mind that gets simpler as you climb",
+ "src_hash": "5c53b051e4eb",
+ "questions": [
+  {
+   "id": "28a751ee59",
+   "question": "一个人走进天天上班的办公室，突然莫名心慌。按 Paul Conti「底层复杂、上层简单」的心智地图，他会怎么处理？",
+   "options": [
+    "直接练习顶层的能动感与感恩，底层的问题自然会随之慢慢消失",
+    "先用小剂量抗焦虑药把症状压下去，再看是否需要谈话",
+    "按标准方案开一个十次左右的认知行为疗法疗程即可",
+    "逐个排查体质、旧创伤、负面念头、回避习惯和对决策的影响"
+   ],
+   "answer": 3,
+   "explanation": "Conti 认为上层的「能动和感恩」很简单，但通往它的底层千差万别，所以要一个「柜子」一个「柜子」去查，而不是只开一张 CBT 单子。直接练顶层目标听起来省事，却跳过了真正出问题的那一层。",
+   "question_en": "Someone suddenly feels panic walking into the office they go to every day. Following Paul Conti's mental map, which is complex at the bottom and simple at the top, how would he approach it?",
+   "options_en": [
+    "Practise the top-level qualities of agency and gratitude directly; the lower-level problems will gradually fade on their own",
+    "Suppress the symptoms first with a low-dose anti-anxiety drug, then see whether talk therapy is needed",
+    "Prescribe a standard course of roughly ten CBT sessions and leave it at that",
+    "Check each 'cabinet' in turn: temperament, old trauma, negative thoughts, avoidance habits, effects on decisions"
+   ],
+   "explanation_en": "Conti says the top of the map, agency and gratitude, is simple, but the paths to it differ enormously underneath, so he checks cabinet by cabinet rather than writing one CBT prescription. Training the top-level goals directly sounds efficient but skips the layer where the problem actually lives."
+  },
+  {
+   "id": "190ac58822",
+   "question": "一个人在工作和理财上都很理性，却一次次走进几乎一模一样的伤害性关系。Paul Conti 会怎么看这一处反复？",
+   "options": [
+    "多半是运气不好碰上了坏人，不必过度解读背后的原因",
+    "说明此人整体判断力有缺陷，应当先做一次人格障碍方面的专业评估",
+    "只是一种习惯，定几条硬规则、靠意志力就能慢慢戒掉",
+    "那是藏宝图上的 X：往往在想靠这一次成功改写过去，值得深挖"
+   ],
+   "answer": 3,
+   "explanation": "Conti 的直觉是：在别处都理性、偏偏在一处反复出错，那一处一定藏着东西，常见的是想通过这一次的成功把过去改写过来，同时伴随否认。他明确不把它叫作病，所以「整体判断力有缺陷」恰好说反了。",
+   "question_en": "A person is rational about work and money, yet keeps entering almost identical harmful relationships. How would Paul Conti read this one repeated pattern?",
+   "options_en": [
+    "Most likely bad luck in meeting bad people; no need to read much into it",
+    "It shows a general flaw in judgement; a professional personality-disorder assessment should come first",
+    "It's just a habit that a few firm rules and willpower can gradually break",
+    "It's the X on a treasure map: often an attempt to rewrite the past by succeeding this time, worth digging into"
+   ],
+   "explanation_en": "Conti's intuition is that when someone is rational everywhere except one spot where they err repeatedly, something is buried there, often a wish to rewrite the past by getting it right this time, sustained by denial. He explicitly calls it human nature rather than illness, so 'a general flaw in judgement' gets it backwards."
+  },
+  {
+   "id": "b7923ba9a9",
+   "question": "有人说「保险只给 10 次认知行为疗法，想改变信念注定失败」。Cuijpers 等人 2013 年对成人抑郁心理治疗试验的元回归，结论更接近哪一项？",
+   "options": [
+    "疗程少于 16 次的治疗几乎无效，次数是决定疗效的首要因素",
+    "疗程次数与频率都和疗效无关，起作用的只是治疗关系本身",
+    "疗程次数与疗效关联很弱，频率更重要，每周两次优于每周一次",
+    "短程治疗起效快，但一年后的复发率明显高于长程治疗"
+   ],
+   "answer": 2,
+   "explanation": "这项元回归发现，控制其他因素后疗程次数与疗效的关联不再显著，真正有影响的是频率。所以「十次注定失败」站不住；不过这些试验测的是抑郁症状，不是深层信念。",
+   "question_en": "Someone claims that 'insurance only covers 10 CBT sessions, so changing beliefs is guaranteed to fail.' Which is closest to what Cuijpers et al.'s 2013 meta-regression of adult depression psychotherapy trials found?",
+   "options_en": [
+    "Courses under 16 sessions were nearly useless; session count was the main driver of outcome",
+    "Neither session count nor frequency mattered; only the therapeutic relationship did",
+    "Number of sessions was only weakly related to outcome; frequency mattered more, with twice weekly beating once weekly",
+    "Short courses worked faster but had clearly higher relapse rates after a year"
+   ],
+   "explanation_en": "The meta-regression found that once other factors were controlled, the link between session count and outcome was no longer significant; what mattered was frequency. So 'guaranteed to fail' doesn't hold, though the trials measured depressive symptoms, not deep beliefs."
+  }
+ ]
+}

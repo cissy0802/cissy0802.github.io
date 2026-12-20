@@ -5817,6 +5817,141 @@
     "b249d9e058",
     "f7c9270cc7"
    ]
+  },
+  "/podcast-deepread/paul-conti-understand-assess-mental-health-pod25.html": {
+   "t": "Huberman Lab × Paul Conti — 一张越往上越简单的心智地图",
+   "f": "podcast-deepread/paul-conti-understand-assess-mental-health-pod25.json",
+   "q": [
+    "28a751ee59",
+    "190ac58822",
+    "b7923ba9a9"
+   ]
+  },
+  "/thinker-arena/debate.html?d=gifts-and-obligations": {
+   "t": "辩论：人情往来，是纽带还是负担？",
+   "f": "thinker-arena/debate-gifts-and-obligations.json",
+   "q": [
+    "b83b495c7b",
+    "9714b74381",
+    "b4c866b1f0"
+   ]
+  },
+  "/chapter-deepread/dataeng-ch11-future-of-data-engineering-book164.html": {
+   "t": "Fundamentals of Data Engineering 第 11 章 · 数据工程的未来 — 专业书籍精读 Book 164",
+   "f": "chapter-deepread/dataeng-ch11-future-of-data-engineering-book164.json",
+   "q": [
+    "03eed3df3f",
+    "2cc1d4ea33",
+    "11776107a9"
+   ]
+  },
+  "/health-longevity/breathing-day38.html": {
+   "t": "健康长寿 Day 38 — 呼吸的科学",
+   "f": "health-longevity/breathing-day38.json",
+   "q": [
+    "ca627efec6",
+    "9698ee6898",
+    "d71a7f8761"
+   ]
+  },
+  "/chapter-deepread/swegoogle-ch22-large-scale-changes-book202.html": {
+   "t": "Software Engineering at Google 第 22 章 · 大规模变更 — 专业书籍精读 Book 202",
+   "f": "chapter-deepread/swegoogle-ch22-large-scale-changes-book202.json",
+   "q": [
+    "97fd17ac0d",
+    "c8fc70d761",
+    "658b074008"
+   ]
+  },
+  "/history/wwii-day2.html": {
+   "t": "历史：二战决定性时刻 — Day 2",
+   "f": "history/wwii-day2.json",
+   "q": [
+    "3e3c915490",
+    "7d1ad1cf2c",
+    "6c75da444a"
+   ]
+  },
+  "/psychology/memory-reconstruction-day44.html": {
+   "t": "心理学 Day 44：记忆的重构 — 你记得的，有一半是现在的你拼出来的",
+   "f": "psychology/memory-reconstruction-day44.json",
+   "q": [
+    "6ae8dc3b4b",
+    "6093a4ff95",
+    "0c17b8abe2"
+   ]
+  },
+  "/complexity-science/resilience-adaptive-cycle-topic38.html": {
+   "t": "韧性与适应循环 — 稳的东西不一定扛得住 · 复杂性科学 T38",
+   "f": "complexity-science/resilience-adaptive-cycle-topic38.json",
+   "q": [
+    "0d19fdabb5",
+    "5ce6edefbc",
+    "b5c3116210"
+   ]
+  },
+  "/nobel-prizes/medicine-2022-ancient-genomes-prize21.html": {
+   "t": "2022 生理学或医学奖 · 你的基因组里，住着已经灭绝的亲戚 — 诺奖精读",
+   "f": "nobel-prizes/medicine-2022-ancient-genomes-prize21.json",
+   "q": [
+    "5572806661",
+    "32b1cc9cdf",
+    "a908025736"
+   ]
+  },
+  "/leadership/mentor-sponsor-day44.html": {
+   "t": "领导力 Day 44：Mentor 与 Sponsor",
+   "f": "leadership/mentor-sponsor-day44.json",
+   "q": [
+    "2584ef79f5",
+    "ae1a46bfd4",
+    "6e881145e5"
+   ]
+  },
+  "/novel-deepread/scarlet-letter-novel137.html": {
+   "t": "红字 — 小说精读 No.137",
+   "f": "novel-deepread/scarlet-letter-novel137.json",
+   "q": [
+    "1f7152e2b6",
+    "196e5494a8",
+    "bcc1597a85"
+   ]
+  },
+  "/mathematics/logic-day12.html": {
+   "t": "逻辑与证明 · Day 12 — Mathematics",
+   "f": "mathematics/logic-day12.json",
+   "q": [
+    "a3cec748bd",
+    "3bcfaaa93a",
+    "e8c6876c46"
+   ]
+  },
+  "/thinker-arena/debate.html?d=duty-to-earth": {
+   "t": "辩论：我们对地球（其他物种、后代）负有怎样的义务？——对尚未出生的人、对不会说话的物种，我们凭什么索取、又欠下什么；面对气候这类有科学共识却仍被怀疑的议题，该信到什么程度、做到什么程度：义务落在个人的日常，还是只能靠制度？",
+   "f": "thinker-arena/debate-duty-to-earth.json",
+   "q": [
+    "4ae20729bf",
+    "5e74e4f3b6",
+    "c67dcb2c48"
+   ]
+  },
+  "/cs-papers-deepread/ddpm-paper28.html": {
+   "t": "Denoising Diffusion Probabilistic Models（DDPM）— IT 论文精读 Paper 28",
+   "f": "cs-papers-deepread/ddpm-paper28.json",
+   "q": [
+    "64a939e07d",
+    "d8718587cc",
+    "b427db0cfc"
+   ]
+  },
+  "/investing/philip-fisher-day34.html": {
+   "t": "投资经典：Philip Fisher 成长投资 — Day 34",
+   "f": "investing/philip-fisher-day34.json",
+   "q": [
+    "730c8d5fa6",
+    "f17ba65324",
+    "97be2f0795"
+   ]
   }
  },
  "aliases": {

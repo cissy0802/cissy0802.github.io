@@ -1,0 +1,69 @@
+{
+ "page": "/history/wwii-day2.html",
+ "title": "历史：二战决定性时刻 — Day 2",
+ "page_en": "/history/wwii-day2.en.html",
+ "title_en": "History: Decisive Moments of WWII — Day 2",
+ "src_hash": "2c126a04fcf8",
+ "questions": [
+  {
+   "id": "3e3c915490",
+   "question": "按 Craig Symonds 的看法，中途岛海战对日本海军真正不可逆的损失是什么？",
+   "options": [
+    "中途岛周边海域的制海权，以及此后的西进路线",
+    "四艘主力航母本身，因为日本工业造不出同等级的新舰",
+    "一批训练周期长达两年、短期内无法补充的顶级飞行员",
+    "被美方破译后被迫整体废弃的 JN-25 海军密码体系"
+   ],
+   "answer": 2,
+   "explanation": "Symonds 认为关键不在 4 艘航母，而在 110 名飞行员：日本海军航空兵的训练周期是 2 年，美军只要 9 个月，从那天起时间倒向美国。航母是最显眼的损失，所以它是最诱人的错项。",
+   "question_en": "According to Craig Symonds, what was the Japanese navy's truly irreversible loss at Midway?",
+   "options_en": [
+    "Command of the seas around Midway and the westward route beyond it",
+    "The four fleet carriers themselves, since Japanese industry couldn't build equivalent ships",
+    "A cadre of elite pilots whose two-year training meant they couldn't be replaced quickly",
+    "The JN-25 naval code system, which had to be scrapped after US codebreakers cracked it"
+   ],
+   "explanation_en": "Symonds argues the key wasn't the four carriers but the 110 pilots: Japanese naval aviators took two years to train against nine months for Americans, so from that day time favoured the US. The carriers are the most visible loss, which is why they make the most tempting wrong answer."
+  },
+  {
+   "id": "7d1ad1cf2c",
+   "question": "中途岛海战中，美军鱼雷机中队 VT-8 几乎全军覆没。按 Parshall 和 Tully 的复盘，这场牺牲为何反而影响了战局？",
+   "options": [
+    "它的鱼雷重创了日军航母的动力，使舰队失去机动能力",
+    "它把零式战机拖到了低空，俯冲轰炸机得以在高空无干扰地俯冲",
+    "它迫使南云忠一放弃攻击中途岛，转而换装鱼雷",
+    "它为美军侦察机赢得时间，第一次报告了日军航母位置"
+   ],
+   "answer": 1,
+   "explanation": "VT-8 低空来袭，把日军护航的零式战机吸引下来，于是 SBD 俯冲轰炸机在约 6000 米高度没有拦截，5 分钟内击中三艘航母。鱼雷机自己几乎没有命中，是「屋顶」而不是那把锤子。",
+   "question_en": "At Midway, the US torpedo squadron VT-8 was almost entirely wiped out. In Parshall and Tully's reconstruction, why did that sacrifice still shape the battle?",
+   "options_en": [
+    "Its torpedoes crippled the propulsion of the Japanese carriers, leaving the fleet unable to manoeuvre",
+    "It pulled the Zero fighters down low, letting dive bombers attack unopposed from high altitude",
+    "It forced Nagumo to abandon striking Midway and rearm with torpedoes",
+    "It bought time for US scouts, who then made the first report of the carriers' position"
+   ],
+   "explanation_en": "VT-8's low-level attack drew the Japanese Zero escort down, so the SBD dive bombers came in at around 6,000 m unopposed and hit three carriers within five minutes. The torpedo planes scored essentially no hits themselves; they were the 'roof', not the hammer."
+  },
+  {
+   "id": "6c75da444a",
+   "question": "关于日本 1945 年 8 月为何投降，被引用最多的长谷川毅「三角」模型怎么说？",
+   "options": [
+    "日本高层 7 月已决定投降，只是在等待一个体面的时机",
+    "原子弹、苏联参战、美国默许保留天皇制三者缺一不可",
+    "苏联对日宣战才是唯一决定因素，原子弹实际是冲着莫斯科去的",
+    "两颗原子弹本身就足以迫使日本投降，其他因素只是背景"
+   ],
+   "answer": 1,
+   "explanation": "长谷川毅的模型把三股力量并列：原子弹、苏联参战、美国默许保留天皇制，缺一不可。「苏联参战才是关键、原子弹对准莫斯科」是 Alperovitz 一派的修正主义观点；正统派引用的截获电报也显示，8 月 6 日前日本高层并没有投降共识。",
+   "question_en": "On why Japan surrendered in August 1945, what does Tsuyoshi Hasegawa's widely cited 'triangle' model say?",
+   "options_en": [
+    "Japan's leaders had decided to surrender in July and were only waiting for a dignified moment",
+    "The atomic bombs, Soviet entry into the war and tacit US acceptance of the emperor were all indispensable",
+    "Soviet entry was the sole decisive factor; the bombs were really aimed at Moscow",
+    "The two atomic bombs alone were enough to force surrender; other factors were background"
+   ],
+   "explanation_en": "Hasegawa sets three forces side by side, the bombs, Soviet entry and tacit US acceptance of the emperor, with none dispensable. 'Soviet entry was what mattered, the bombs were aimed at Moscow' is the revisionist view of Alperovitz's school, and the intercepts cited by orthodox historians show no consensus on surrender among Japan's leaders before 6 August."
+  }
+ ]
+}

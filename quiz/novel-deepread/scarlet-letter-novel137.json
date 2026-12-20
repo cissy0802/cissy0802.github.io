@@ -1,0 +1,69 @@
+{
+ "page": "/novel-deepread/scarlet-letter-novel137.html",
+ "title": "红字 — 小说精读 No.137",
+ "page_en": "/novel-deepread/scarlet-letter-novel137.en.html",
+ "title_en": "The Scarlet Letter — Novels, Deep-Read No.137",
+ "src_hash": "5d2dc6c1f878",
+ "questions": [
+  {
+   "id": "1f7152e2b6",
+   "question": "按这篇对《红字》的解读，推动此后七年悲剧的真正「引信」是什么？",
+   "options": [
+    "清教法庭判她终身佩戴 A 字，这一判决过于严酷",
+    "珠儿越长越像牧师，全城人很快猜到了孩子的父亲",
+    "海丝特与牧师之间的私情本身，以及这桩私情在整个殖民地引起的公愤",
+    "丈夫选择隐藏身份、海丝特又发誓替他保密，造成了秘密的不对称"
+   ],
+   "answer": 3,
+   "explanation": "解读指出私情在第一页之前就结束了，孩子和字母都摆在阳光下；真正的引信是人群边那根竖在唇边的手指和监狱里那个誓言。从此痛苦不再来自罪，而来自谁知道什么，握着最多信息的恰恰是要报复的人。",
+   "question_en": "In this reading of The Scarlet Letter, what is the real 'fuse' driving the seven-year tragedy?",
+   "options_en": [
+    "The Puritan court's sentence that she wear the A for life, which was excessively harsh",
+    "Pearl growing to resemble the minister, so the town soon guessed who her father was",
+    "Hester's affair with the minister itself and the public outrage it caused in the colony",
+    "The husband's choice to hide his identity and Hester's vow to keep his secret, creating an asymmetry of secrets"
+   ],
+   "explanation_en": "The reading notes that the affair is over before page one and the child and letter are already in plain view; the real fuse is the finger raised to the lips at the edge of the crowd and the vow in the prison. From then on, suffering comes not from the sin but from who knows what, and the one holding the most information is the one bent on revenge."
+  },
+  {
+   "id": "196e5494a8",
+   "question": "《红字》全书从未写出「通奸」一词。这篇解读认为这样处理那个字母 A 有什么效果？",
+   "options": [
+    "让小说避开了当时的出版审查，代价是象征意义变得模糊不清",
+    "它不断被重新填写：艺术品、天使、能干、纹章，惩罚者管不住它的意思",
+    "说明海丝特其实是无辜的，霍桑暗示那桩罪从未真正发生过",
+    "让 A 始终只代表耻辱这一种意思，读者无法从中读出任何别的含义"
+   ],
+   "answer": 1,
+   "explanation": "解读把这称作全书最隐秘的抗议：A 没被定义，于是金线把它绣成艺术品，流星让它成了「天使」，七年善行让它成了「能干」，墓碑上又成了纹章。这和霍桑「多重选择」的手法一致，写的正是一个人人都在读符号的社会。",
+   "question_en": "The Scarlet Letter never once uses the word 'adultery'. What effect does this reading say that has on the letter A?",
+   "options_en": [
+    "It let the novel slip past censors of the day, at the cost of making the symbol vague",
+    "It keeps being refilled, as artwork, Angel, Able, heraldry; the punishers can't control what it means",
+    "It implies Hester was innocent and that Hawthorne hints the sin never actually happened",
+    "It keeps the A meaning only shame, so readers can't find any other sense in it"
+   ],
+   "explanation_en": "The reading calls this the book's most covert protest: because the A is never defined, gold thread turns it into art, a meteor makes it 'Angel', seven years of good works make it 'Able', and the tombstone makes it heraldry. This fits Hawthorne's 'multiple choice' method and his portrait of a society where everyone reads signs."
+  },
+  {
+   "id": "bcc1597a85",
+   "question": "在《红字》里，哪一种罪被写成比私情更黑？",
+   "options": [
+    "冷冰冰地把别人的心当矿去挖、七年慢慢折磨一个人的报复",
+    "清教徒社会对一个女人当众示众、终身羞辱的审判",
+    "牧师在讲坛上用「我是最卑劣的罪人」这样的真话来撒谎",
+    "海丝特在森林里扔掉字母，打算带着孩子逃往欧洲"
+   ],
+   "answer": 0,
+   "explanation": "森林里牧师说，那个老人的报复比他们的罪更黑，因为它冷冰冰地侵犯了一颗人心的神圣；这也是霍桑一贯的「冷的智识」母题。齐灵渥斯越挖越像魔鬼，所以「不是你的灵魂」最后指向的是他自己。",
+   "question_en": "In The Scarlet Letter, which sin is portrayed as darker than the affair itself?",
+   "options_en": [
+    "A revenge that coldly mines another person's heart and slowly tortures him for seven years",
+    "The Puritan community's judgement putting a woman on public display and shaming her for life",
+    "The minister lying with the truth by calling himself 'the vilest of sinners' from the pulpit",
+    "Hester throwing away the letter in the forest and planning to flee to Europe with her child"
+   ],
+   "explanation_en": "In the forest the minister says the old man's revenge is blacker than their sin, because it coldly violated the sanctity of a human heart; it is Hawthorne's recurring theme of cold intellect. The deeper Chillingworth digs the more devilish he becomes, so 'not thy soul' finally points to his own."
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "page": "/nobel-prizes/medicine-2022-ancient-genomes-prize21.html",
+ "title": "2022 生理学或医学奖 · 你的基因组里，住着已经灭绝的亲戚 — 诺奖精读",
+ "page_en": "/nobel-prizes/medicine-2022-ancient-genomes-prize21.en.html",
+ "title_en": "2022 Physiology or Medicine · Extinct relatives live on in your genome — Nobel Prizes, Explained",
+ "src_hash": "67c48c18a2e1",
+ "questions": [
+  {
+   "id": "5572806661",
+   "question": "1997 年对尼安德特人线粒体 DNA 的研究得出「他们没有给现代人留下 DNA」，后来只对了一半。主要原因是？",
+   "options": [
+    "线粒体只沿母系遗传，看不到父系那一半，母系线也可能偶然中断",
+    "那批样本被研究人员的 DNA 污染，测出来的其实是现代人序列",
+    "线粒体序列太短，当时的仪器无法与现代人做可靠比对",
+    "后来发现那块 1856 年的骨头并不属于尼安德特人"
+   ],
+   "answer": 0,
+   "explanation": "线粒体结论本身没错，只是在结构上看不见父系：携带它的女性若只生儿子，这条线就断了。2010 年的核基因组才显示非洲以外的人有一两个百分点来自尼安德特人。1997 年的结果做过独立实验室重复，并不是污染。",
+   "question_en": "A 1997 study of Neanderthal mitochondrial DNA concluded they left no DNA in modern humans, which later proved only half right. Why?",
+   "options_en": [
+    "Mitochondria pass only through the maternal line, so they miss the paternal half, and a maternal line can die out by chance",
+    "The samples were contaminated by researchers' DNA, so the sequence was actually modern human",
+    "The mitochondrial sequence was too short for the equipment of the day to compare reliably with modern humans",
+    "The 1856 bone later turned out not to be Neanderthal at all"
+   ],
+   "explanation_en": "The mitochondrial result wasn't wrong; it just structurally can't see the paternal side: if the women carrying it had only sons, the line ended. The 2010 nuclear genome showed that people outside Africa carry one or two per cent Neanderthal DNA. The 1997 result had been replicated by an independent lab, so contamination wasn't the issue."
+  },
+  {
+   "id": "32b1cc9cdf",
+   "question": "2010 年的尼安德特人基因组草图显示，他们与欧洲人和东亚人一样近，且都比与非洲人更近。最简单的解释是？",
+   "options": [
+    "非洲人群从未与任何古人类混血，所以基因组最「纯」",
+    "混血发生在智人刚走出非洲、尚未分散各地时，地点很可能在中东",
+    "混血主要发生在欧洲，后来通过迁徙把这些片段带到了东亚",
+    "欧洲人和东亚人的祖先分别在各自地区与尼安德特人多次独立混血"
+   ],
+   "answer": 1,
+   "explanation": "如果混血发生在分化之前，所有非洲以外人群都会继承相近的份额，这正是数据的样子。「非洲人更纯」被文章明确否定：西非人群里有推断出的「幽灵」古人类成分，只是还缺参照基因组。",
+   "question_en": "The 2010 Neanderthal draft genome showed Neanderthals were equally close to Europeans and East Asians, and closer to both than to Africans. What is the simplest explanation?",
+   "options_en": [
+    "African populations never mixed with any archaic humans, so their genomes are the 'purest'",
+    "Interbreeding happened soon after modern humans left Africa, before they spread out, probably in the Middle East",
+    "Interbreeding happened mainly in Europe, and migrants later carried the segments to East Asia",
+    "The ancestors of Europeans and East Asians each interbred with Neanderthals several times in their own regions"
+   ],
+   "explanation_en": "If the mixing happened before the split, every non-African population would inherit a similar share, which is what the data show. 'Africans are purer' is explicitly rejected: West African populations carry an inferred 'ghost' archaic component for which no reference genome exists yet."
+  },
+  {
+   "id": "a908025736",
+   "question": "消费级基因检测显示你的「尼安德特变异」比配偶多不少。按遗传学家 Iain Mathieson 的解释，这说明什么？",
+   "options": [
+    "说明你更可能携带新冠重症风险片段，应尽早做专门检测",
+    "几乎说明不了什么：报告数的是已知变异的个数，不是祖源比例",
+    "说明你们来自不同大洲的祖源人群，混血历史完全不同",
+    "说明你的祖先与尼安德特人混血更多，你的祖源比例明显更高"
+   ],
+   "answer": 1,
+   "explanation": "这类报告数的是你携带约 1400 个已知尼安德特变异中的多少个。Mathieson 粗算，同一祖源的人之间真实比例只差约 0.1 个百分点，与估计单个人时的统计误差差不多大。",
+   "question_en": "A consumer DNA test says you have noticeably more 'Neanderthal variants' than your spouse. According to geneticist Iain Mathieson, what does this tell you?",
+   "options_en": [
+    "You are more likely to carry the severe-COVID risk segment and should get a dedicated test",
+    "Almost nothing: the report counts known variants you carry, not your ancestry proportion",
+    "You descend from populations on different continents with entirely different mixing histories",
+    "Your ancestors interbred more with Neanderthals, so your ancestry share is clearly higher"
+   ],
+   "explanation_en": "These reports count how many of roughly 1,400 known Neanderthal variants you carry. Mathieson estimates that real proportions among people of the same ancestry differ by only about 0.1 percentage points, about the size of the statistical error in estimating one person."
+  }
+ ]
+}

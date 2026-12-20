@@ -1,0 +1,69 @@
+{
+ "page": "/leadership/mentor-sponsor-day44.html",
+ "title": "领导力 Day 44：Mentor 与 Sponsor",
+ "page_en": "/leadership/mentor-sponsor-day44.en.html",
+ "title_en": "Leadership Day 44: Mentors & Sponsors",
+ "src_hash": "403d1a48312a",
+ "questions": [
+  {
+   "id": "2584ef79f5",
+   "question": "一位工程师有三位每月一起喝咖啡、都很看好她的前辈，却始终升不上去。要判断她缺的是不是 sponsor，最该问哪个问题？",
+   "options": [
+    "她和这几位前辈的私人关系是否足够亲近、彼此之间的信任度够不够高",
+    "她是否还需要再多找几位不同领域的前辈来指导她",
+    "上次晋升评审时，有没有人在她缺席时点了她的名、举出她的战绩",
+    "这几位前辈给她的职业建议是否足够具体、可执行"
+   ],
+   "answer": 2,
+   "explanation": "Mentor 对你说话，花的是时间；sponsor 在你不在场的房间替你说话，花的是政治资本。建议再多也不会自动变成提拔；sponsor 押注的是战绩，不一定要感情好。",
+   "question_en": "An engineer has three senior people who meet her monthly for coffee and rate her highly, yet she never gets promoted. To tell whether what she lacks is a sponsor, which question matters most?",
+   "options_en": [
+    "Whether her personal relationships with these seniors are close enough, and whether there's enough mutual trust",
+    "Does she need to find a few more seniors from other fields to mentor her?",
+    "At the last promotion review, did anyone name her and cite her results while she wasn't in the room?",
+    "Is the career advice these seniors give her specific and actionable enough?"
+   ],
+   "explanation_en": "A mentor talks to you and spends time; a sponsor talks about you in rooms you're not in and spends political capital. More advice never turns into promotion by itself, and a sponsor bets on your track record, so closeness isn't required."
+  },
+  {
+   "id": "ae1a46bfd4",
+   "question": "你希望隔壁组一位有影响力的总监成为你的 sponsor。按文中「sponsor 是挣来的」原则，比较好的路径是？",
+   "options": [
+    "先给他有用的价值，交付让他亲眼看到、可归因到你的成果，并说清你想去哪",
+    "选一位和你私交最好的领导重点经营，把赌注集中押在这一个人身上",
+    "写一封诚恳的邮件，正式请他担任你的 sponsor，并约定每月沟通一次",
+    "低调把手头的事做到最好，不必邀功，是金子总会被有权的人看见"
+   ],
+   "answer": 0,
+   "explanation": "Sponsorship 是投资不是慈善，sponsor 押注在能让他显得有眼光的人身上，所以要先交付可见、可归因的成果，并说出你的目标：他没法替你争一个他不知道你想要的机会。押单一靠山既脆弱，也像派系依附。",
+   "question_en": "You want an influential director in a neighbouring team to become your sponsor. Under the article's principle that sponsors are earned, what is the better path?",
+   "options_en": [
+    "Offer useful value first, deliver results he sees and can attribute to you, and tell him where you want to go",
+    "Focus on the one leader you're personally closest to and put all your bets on them",
+    "Write a sincere email formally asking him to be your sponsor, with a monthly check-in",
+    "Quietly do excellent work without seeking credit; talent will eventually be noticed by people with power"
+   ],
+   "explanation_en": "Sponsorship is an investment, not charity; sponsors back people who make them look discerning. So deliver visible, attributable results and say what you're aiming for, since nobody can fight for an opportunity they don't know you want. Betting on a single patron is fragile and looks like factional loyalty."
+  },
+  {
+   "id": "6e881145e5",
+   "question": "晋升季前，你的 sponsor 说「我会在会上帮你说话」。按文中的建议，你接下来最该做什么？",
+   "options": [
+    "请他多讲你的努力和态度，评审更看重一个人是否踏实勤奋",
+    "真诚道谢，把发挥空间留给他，免得自己主动提供材料显得自夸",
+    "交给他一句可转述的定位和几条可引用的量化战绩，让他直接拿去用",
+    "再去找一位 sponsor 同样说一遍，多一个人发言总会更保险"
+   ],
+   "answer": 2,
+   "explanation": "什么都不给，他在会上只能泛泛说一句「这人挺不错、很努力」，扛不住任何反驳。喂弹药不是自夸，而是降低替你背书者的风险，把他的活从「替你组织论据」降到「念出你写好的话」。",
+   "question_en": "Before promotion season, your sponsor says, 'I'll speak up for you in the meeting.' Following the article's advice, what should you do next?",
+   "options_en": [
+    "Ask him to stress your effort and attitude, since reviewers mostly value diligence",
+    "Thank him warmly and leave the rest to him, since offering material yourself would look like bragging",
+    "Hand him a one-line positioning statement and a few quotable, quantified wins he can use directly",
+    "Ask a second sponsor to say the same thing, since another voice is always safer"
+   ],
+   "explanation_en": "Give him nothing and all he can say is 'good person, works hard', which collapses under any pushback. Arming your sponsor isn't bragging; it lowers the risk for the person vouching for you, turning his job from building your case into reading out what you prepared."
+  }
+ ]
+}

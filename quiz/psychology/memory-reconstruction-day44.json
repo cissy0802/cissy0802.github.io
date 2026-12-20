@@ -1,0 +1,69 @@
+{
+ "page": "/psychology/memory-reconstruction-day44.html",
+ "title": "心理学 Day 44：记忆的重构 — 你记得的，有一半是现在的你拼出来的",
+ "page_en": "/psychology/memory-reconstruction-day44.en.html",
+ "title_en": "Psychology Day 44: The Reconstruction of Memory — Half of What You Remember, You Built Just Now",
+ "src_hash": "eb4003a68560",
+ "questions": [
+  {
+   "id": "6ae8dc3b4b",
+   "question": "人们对得知重大事件那一刻的「闪光灯记忆」往往极其笃定。挑战者号和 9·11 的追踪研究发现了什么？",
+   "options": [
+    "情绪唤起会把当时的细节完整地封存下来，所以它们比普通记忆要准确得多",
+    "核心情节会随时间严重失真，外围细节反而保持得相当稳定",
+    "这类记忆开头就是错的，此后再也不会发生任何变化",
+    "鲜活度和信心都很高，准确度却和普通记忆差不多，外围细节照样漂移"
+   ],
+   "answer": 3,
+   "explanation": "Neisser 与 Harsch 发现 2.5 年后近半细节被改写，有人连自己当时在哪都记错了，信心评分却极高。情绪增强的是「记得很牢」的主观感受和核心情节，不是外围细节的准确，所以鲜活不等于准确。",
+   "question_en": "People are often supremely confident in 'flashbulb memories' of learning about a major event. What did follow-up studies of the Challenger explosion and 9/11 find?",
+   "options_en": [
+    "Emotional arousal seals details intact, so they are far more accurate than ordinary memories",
+    "The core story distorts badly over time, while the peripheral details stay quite stable",
+    "These memories are wrong from the start but never change afterwards",
+    "Vividness and confidence stay high, but accuracy is no better than ordinary memory and peripheral details drift"
+   ],
+   "explanation_en": "Neisser and Harsch found nearly half the details rewritten after two and a half years, some people misremembering even where they were, yet confidence stayed very high. Emotion strengthens the feeling of remembering and the core gist, not the accuracy of peripheral detail, so vivid isn't the same as accurate."
+  },
+  {
+   "id": "6093a4ff95",
+   "question": "警方想降低目击者列队指认时的误认风险。下列哪种做法最符合文中介绍的改革思路？",
+   "options": [
+    "请几位目击者先一起回忆，对齐成一份更完整的描述",
+    "让一排人同时站出来，请目击者挑出其中最像的那一位",
+    "主持人也不知道谁是嫌疑人，并在指认当场记录目击者的信心",
+    "指认后及时告诉目击者「你选对了」，免得他出庭时动摇"
+   ],
+   "answer": 2,
+   "explanation": "改革包括双盲主持、当场记录初始信心、事后不反馈、逐一呈现、陪衬者合理相似。一句「你选对了」会把犹豫变成「百分百确定」；同时列队容易让人「谁最像就选谁」；几人互相对齐会造出一个被污染的共同版本。",
+   "question_en": "Police want to reduce misidentification in eyewitness line-ups. Which practice best fits the reforms described?",
+   "options_en": [
+    "Have several witnesses recall together first to align on a fuller description",
+    "Present everyone at once and ask the witness to pick whoever looks most like the culprit",
+    "The administrator doesn't know who the suspect is, and the witness's confidence is recorded on the spot",
+    "Tell the witness 'you picked the right one' right away so they won't waver in court"
+   ],
+   "explanation_en": "The reforms include double-blind administration, recording initial confidence immediately with no feedback afterwards, sequential presentation, and plausible fillers. 'You picked the right one' turns hesitation into certainty; simultaneous line-ups invite choosing whoever looks closest; witnesses aligning with each other produce one contaminated shared version."
+  },
+  {
+   "id": "0c17b8abe2",
+   "question": "回想一段童年往事时，你在画面里「看见了自己」，像旁观者一样。这说明了什么？",
+   "options": [
+    "说明这段记忆印象特别深刻，保存得比第一人称视角的记忆更加完整",
+    "说明它属于闪光灯记忆，细节准确度通常比普通记忆更高",
+    "说明这件事很可能根本没发生过，只是梦或别人讲的故事",
+    "这段记忆几乎一定被重构过，因为当时你不可能从身体外面看自己"
+   ],
+   "answer": 3,
+   "explanation": "旁观视角本身就是重建的痕迹：原始经历只能是第一人称，画面里出现自己，说明大脑用图式补全了场景。但这不等于事情没发生，重构的是画面，不一定是事件本身；清晰度和准确度是两回事。",
+   "question_en": "When you recall a childhood episode, you 'see yourself' in the scene, as an onlooker would. What does this indicate?",
+   "options_en": [
+    "The memory made an especially deep impression and is better preserved than first-person ones",
+    "It is a flashbulb memory, which usually has more accurate details than ordinary memories",
+    "The event most likely never happened and is just a dream or a story someone told you",
+    "The memory has almost certainly been reconstructed, since you couldn't have seen yourself from outside your body"
+   ],
+   "explanation_en": "The observer view is itself a mark of reconstruction: the original experience could only be first-person, so seeing yourself means the brain filled in the scene from a schema. That doesn't mean the event didn't happen; what was rebuilt is the image, not necessarily the event. Clarity and accuracy are different things."
+  }
+ ]
+}

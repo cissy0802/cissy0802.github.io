@@ -1,0 +1,69 @@
+{
+ "page": "/investing/philip-fisher-day34.html",
+ "title": "投资经典：Philip Fisher 成长投资 — Day 34",
+ "page_en": "/investing/philip-fisher-day34.en.html",
+ "title_en": "Investing Classics: Philip Fisher & Growth Investing — Day 34",
+ "src_hash": "edba1399ecaf",
+ "questions": [
+  {
+   "id": "730c8d5fa6",
+   "question": "你持有的一家公司两年涨了三倍，估值看着偏高，但基本面和你买入时的判断都没变。按 Philip Fisher 的卖出原则，应该怎么做？",
+   "options": [
+    "继续持有：涨太多不是卖出理由，只有判断被证伪、基本面恶化或有明显更好的机会才卖",
+    "设一个比当前价低两成的止损线，跌破就卖出，以防利润回吐",
+    "卖出一半落袋为安，既锁定已有的利润又保留继续上涨的空间，这是成长投资的标准做法",
+    "全部卖出，等股价回落到合理区间再买回来，用波段放大复利"
+   ],
+   "answer": 0,
+   "explanation": "Fisher 只承认三个卖出理由，明确排除股价涨得「太高」和「落袋为安」。真正卓越的成长企业极其稀有，卖出等于拿确定的税负和再选择的风险去换一个未必更好的标的；为价格上涨而卖，卖掉的是复利本身。",
+   "question_en": "A company you own has tripled in two years and looks pricey, but its fundamentals and your original thesis are unchanged. Under Philip Fisher's selling rules, what should you do?",
+   "options_en": [
+    "Keep holding: rising a lot isn't a reason; sell only if the thesis is disproved, fundamentals worsen or a clearly better opportunity appears",
+    "Set a stop-loss 20% below the current price and sell if it's breached, to protect the gains",
+    "Sell half to lock in gains while keeping upside; that's the standard practice in growth investing",
+    "Sell it all and buy back after it falls to a reasonable range, using swings to boost compounding"
+   ],
+   "explanation_en": "Fisher accepted only three reasons to sell and explicitly excluded a price that's 'too high' and the urge to take profits. Truly outstanding growth companies are rare, and selling trades certain taxes and the risk of choosing again for something that may be no better; selling because the price rose sells the compounding itself."
+  },
+  {
+   "id": "f17ba65324",
+   "question": "用 Fisher 的闲聊法（scuttlebutt）调研一家公司，哪种信号最可信？",
+   "options": [
+    "大量散户投资者在网上论坛形成的一致看好意见",
+    "通过前员工打听到的、尚未公开的下季度订单数据",
+    "管理层在路演和业绩说明会上，对公司竞争优势所做的那些详细而坦诚的陈述",
+    "多类独立信源交叉印证，尤其是连竞争对手都不得不承认它最强的那一点"
+   ],
+   "answer": 3,
+   "explanation": "闲聊法的关键是横截面的交叉印证，对手被迫承认的一句比任何路演都可信，因为它不利于说话人自己。管理层是最可能被包装的信源；打听未公开的重大信息则越过了合法边界，2010–2012 年美国专家网络内幕交易案就是前车之鉴。",
+   "question_en": "Researching a company with Fisher's scuttlebutt method, which signal is most credible?",
+   "options_en": [
+    "A strong bullish consensus among retail investors on online forums",
+    "Unreleased next-quarter order figures obtained through former employees",
+    "Management's detailed and candid account of the company's competitive advantages at roadshows and earnings calls",
+    "Cross-checking across several independent kinds of sources, especially a strength even competitors are forced to admit"
+   ],
+   "explanation_en": "Scuttlebutt rests on cross-checking a cross-section of views, and a rival's grudging admission beats any roadshow because it cuts against the speaker's own interest. Management is the source most likely to spin; seeking material non-public information crosses the legal line, as the 2010–2012 US expert-network insider-trading cases showed."
+  },
+  {
+   "id": "97be2f0795",
+   "question": "「漂亮 50」那批优质成长股在 1972 年以五十到九十倍市盈率被追捧，1973–74 年跌去七到九成。按文章，它给 Fisher 式长持的教训是？",
+   "options": [
+    "长持救不了错误的买入价：公司质量为真，估值也可能已透支未来",
+    "这些公司本身质量就不行，Fisher 的质量标准根本识别不出卓越企业",
+    "优质成长股终将涨回来，只要坚持持有足够久就不会亏损",
+    "成长投资已经过时，应完全改回只买便宜烟蒂股的格雷厄姆路线"
+   ],
+   "answer": 0,
+   "explanation": "Fisher 的前提是「买入时功课做对且价格合理」，他的方法擅长识别好公司，却不天然回答好价格，这正是格雷厄姆安全边际要补的一课。文章没有否定那些公司的质量，也不主张退回纯烟蒂股，而是两端标准都不能放水。",
+   "question_en": "The 'Nifty Fifty' quality growth stocks were bid up to 50–90 times earnings in 1972 and fell 70–90% in 1973–74. By the article, what lesson does this hold for Fisher-style long-term holding?",
+   "options_en": [
+    "Holding long can't rescue a bad entry price: a company can be genuinely good and still be priced past its future",
+    "These companies were never high quality, showing Fisher's criteria can't identify outstanding businesses",
+    "Quality growth stocks always come back, so holding long enough means you can't lose",
+    "Growth investing is obsolete; return entirely to Graham's cheap 'cigar-butt' approach"
+   ],
+   "explanation_en": "Fisher's premise was that the homework is done right and the price is reasonable; his method is good at spotting great companies but doesn't by itself answer what a good price is, which is the lesson Graham's margin of safety supplies. The article doesn't deny those companies' quality or urge a retreat to cigar butts; neither standard should be relaxed."
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "page": "/thinker-arena/debate.html?d=gifts-and-obligations",
+ "title": "辩论：人情往来，是纽带还是负担？",
+ "page_en": "/thinker-arena/debate.en.html?d=gifts-and-obligations",
+ "title_en": "Is the give-and-take of favours a bond or a burden?",
+ "src_hash": "4807156fe059",
+ "questions": [
+  {
+   "id": "b83b495c7b",
+   "question": "一个人为了不欠人情，买菜叫跑腿、搬家找平台、有问题问 AI，从不麻烦邻居和朋友。按这场关于人情的辩论的结论，该怎么看？",
+   "options": [
+    "这可能才是今天更常见的病：零往来会让关系枯掉，开口求小忙本身也是一份信任",
+    "关键在心态：只要心里不记账，有没有实际往来其实并不重要",
+    "做法没问题，只要逢年过节按行情随礼，就能维持住需要的关系",
+    "这是减负的理想状态：一点不欠，关系就最干净，也最不会因为彼此计较而慢慢变冷"
+   ],
+   "answer": 0,
+   "explanation": "结论指出全场都在谈怎么少欠，却忽略了另一头：太怕欠会让关系因零往来而枯死，急难时发现没人欠你、你也没欠谁。开口求一点小帮助，等于告诉对方「我信得过你」。「一点不欠最干净」正是被点名的那种误区。",
+   "question_en": "To avoid owing anyone, a person uses delivery apps for groceries, hires movers through platforms and asks AI instead of neighbours or friends. By the conclusion of this debate on social obligations, how should this be seen?",
+   "options_en": [
+    "It may be today's more common ailment: zero exchange lets ties wither, and asking a small favour is itself a gift of trust",
+    "What matters is attitude: if you keep no ledger in your heart, actual exchange is beside the point",
+    "It's fine as long as they give the going rate at festivals; that maintains the relationships that matter",
+    "It is the ideal of a lighter load: owing nothing keeps relationships cleanest and stops them cooling over score-keeping"
+   ],
+   "explanation_en": "The conclusion notes that everyone talked about owing less and ignored the other end: fearing debt lets ties die of zero contact, until in a crisis nobody owes you and you owe nobody. Asking a small favour tells the other person 'I trust you'. 'Owing nothing is cleanest' is exactly the trap it names."
+  },
+  {
+   "id": "9714b74381",
+   "question": "很多人最累的不是花了多少钱，而是每次邀请都要纠结「该不该去、给多少」。按这场人情辩论的结论，减负的关键是什么？",
+   "options": [
+    "提前定好稳定、可预告、对谁都一样的个人规则，如预算上限和不借钱随礼",
+    "每次按与对方的亲疏远近临场判断，给出最贴合这段关系的数目",
+    "把每一笔往来都记清楚，确保对等回礼，这样谁也不吃亏，也就不必每次再纠结",
+    "跟着所在圈子的行情走，免得被人看成不重视对方、伤了感情"
+   ],
+   "answer": 0,
+   "explanation": "结论认为减负不靠把账算得更精，而靠一套事先说好的规则：它把拒绝从「我不重视你」改写成「我一向这样做」，也让最会施压的人无法不断抬高标准。临场按亲疏判断，恰恰让每次邀请都变成一场新的道德考试。",
+   "question_en": "For many people the exhausting part isn't the money but agonising over every invitation: whether to go, how much to give. By this debate's conclusion, what is the key to lightening the load?",
+   "options_en": [
+    "Set stable, announced, same-for-everyone personal rules in advance, such as a budget cap and never borrowing to give gifts",
+    "Judge each case on the spot by closeness, giving the amount that best fits that relationship",
+    "Keep exact records of every exchange and reciprocate equally, so nobody loses out and there's nothing to agonise over",
+    "Follow the going rate in your circle so nobody thinks you don't value them"
+   ],
+   "explanation_en": "The conclusion holds that relief comes not from keeping sharper accounts but from rules stated ahead of time: they turn a refusal from 'I don't value you' into 'this is what I always do', and stop the pushiest people from ratcheting up the standard. Judging case by case is what turns every invitation into a fresh moral exam."
+  },
+  {
+   "id": "b4c866b1f0",
+   "question": "传统人情可以「隔段时间、换个样子慢慢还」，今天却常变成当场结清的高额份子钱。辩论结论对这种变化的结构性解释是？",
+   "options": [
+    "收入水平普遍上涨，礼金也跟着一路水涨船高，于是同样的礼数显得格外沉重难当",
+    "大家心里执着于账本和回报，只要换一种心态，负担就会自然消失",
+    "现代人比过去更自私、更爱计较，人情味变淡后只剩下金钱这一种表达",
+    "长期往来的礼仪被搬到高流动的短期关系里，没有未来，只好当场用现金买断"
+   ],
+   "answer": 3,
+   "explanation": "结论把它称作结构性错配：「慢慢还」的前提是几代人住在同一个村子、谁也跑不了；跳槽和迁居让交集缩短到两三年，时间缓冲失效，人们只能当场用现金买断确定性，社交软件又让大量失联的半熟人随时递来请柬。归因于心态或人变自私，都没抓住这个机制。",
+   "question_en": "Traditional favours could be repaid 'later and in a different form', yet today they often become large cash gifts settled on the spot. What structural explanation does the debate's conclusion give?",
+   "options_en": [
+    "Incomes have risen across the board, pushing gift amounts up so that the very same customs now feel far heavier",
+    "People cling to ledgers and returns in their minds; change the mindset and the burden disappears",
+    "People are more selfish and calculating than before; as warmth fades, money is the only expression left",
+    "Rituals built for long-term ties are applied to short-lived, high-mobility relationships, so with no shared future people buy certainty in cash"
+   ],
+   "explanation_en": "The conclusion calls it a structural mismatch: 'repay slowly' assumed families living in one village for generations. Job-hopping and moving shrink overlaps to two or three years, the time buffer stops working, and people settle in cash on the spot, while social apps let hundreds of lapsed half-acquaintances send invitations. Blaming mindset or selfishness misses this mechanism."
+  }
+ ]
+}
