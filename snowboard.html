@@ -1,0 +1,2366 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>单板换刃全坡度交互图解 · Regular / Goofy</title>
+  <meta name="description" content="单板滑雪进阶交互图解（支持右脚在前 Goofy / 左脚在前 Regular 一键切换）：窄平道微立刃、蓝道/黑道立刃角、提前换刃、斜向引申、前6后4双体重秤、雪鞋鞋舌与固定器背板透视。" />
+  <style>
+    :root {
+      --background: #f8fafc;
+      --card: #ffffff;
+      --foreground: #0f172a;
+      --muted-foreground: #475569;
+      --border: #e2e8f0;
+      --card-border: #e2e8f0;
+      --primary: #4f46e5;
+      --primary-foreground: #ffffff;
+      --chart-1: #0284c7;
+      --chart-2: #ea580c;
+      --error: #dc2626;
+      --success: #16a34a;
+      --warning: #ca8a04;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) {
+        --background: #0b0f17;
+        --card: #131926;
+        --foreground: #f1f5f9;
+        --muted-foreground: #94a3b8;
+        --border: #232d42;
+        --card-border: #1e2738;
+        --primary: #6366f1;
+        --primary-foreground: #ffffff;
+        --chart-1: #38bdf8;
+        --chart-2: #fb923c;
+        --error: #f87171;
+        --success: #4ade80;
+        --warning: #facc15;
+      }
+    }
+
+    :root[data-theme="dark"] {
+      --background: #0b0f17;
+      --card: #131926;
+      --foreground: #f1f5f9;
+      --muted-foreground: #94a3b8;
+      --border: #232d42;
+      --card-border: #1e2738;
+      --primary: #6366f1;
+      --primary-foreground: #ffffff;
+      --chart-1: #38bdf8;
+      --chart-2: #fb923c;
+      --error: #f87171;
+      --success: #4ade80;
+      --warning: #facc15;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 0;
+      background: var(--background);
+      color: var(--foreground);
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", Roboto, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      line-height: 1.5;
+    }
+
+    .container {
+      max-width: 1060px;
+      margin: 0 auto;
+      padding: 14px 14px 40px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      user-select: none;
+    }
+    @media (min-width: 640px) {
+      .container { padding: 20px 20px 48px; gap: 14px; }
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 14px;
+    }
+
+    .row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .row-start {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+    .divider-top {
+      padding-top: 10px;
+      margin-top: 10px;
+      border-top: 1px solid var(--card-border);
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 17px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+    @media (min-width: 640px) { h1 { font-size: 19px; } }
+    h2 {
+      margin: 0;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    @media (min-width: 640px) { h2 { font-size: 14px; } }
+
+    .subtitle {
+      margin: 3px 0 0;
+      font-size: 12px;
+      color: var(--muted-foreground);
+    }
+    .muted { color: var(--muted-foreground); }
+    .c-toe { color: var(--chart-1); font-weight: 600; }
+    .c-heel { color: var(--chart-2); font-weight: 600; }
+    .c-hip { color: var(--error); font-weight: 600; }
+    .c-ok { color: var(--success); font-weight: 600; }
+    .text-xs { font-size: 12px; }
+
+    .top-nav {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 12px;
+    }
+    .nav-link {
+      color: var(--muted-foreground);
+      text-decoration: none;
+      padding: 4px 10px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      transition: opacity 0.15s;
+    }
+    .nav-link:hover { color: var(--foreground); opacity: 0.9; }
+
+    .stance-pill {
+      display: inline-flex;
+      padding: 2px;
+      border-radius: 9px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      gap: 2px;
+    }
+    .stance-pill button {
+      border: none;
+      background: transparent;
+      padding: 4px 10px;
+      border-radius: 7px;
+    }
+    .stance-pill button.active {
+      background: var(--primary);
+      color: var(--primary-foreground);
+    }
+
+    button {
+      font-family: inherit;
+      font-size: 12px;
+      border-radius: 8px;
+      padding: 6px 11px;
+      border: 1px solid var(--border);
+      background: var(--background);
+      color: var(--muted-foreground);
+      cursor: pointer;
+      transition: opacity 0.15s, border-color 0.15s, color 0.15s;
+      white-space: nowrap;
+    }
+    button:hover { opacity: 0.92; color: var(--foreground); }
+    button.active {
+      background: var(--primary);
+      color: var(--primary-foreground);
+      border-color: var(--primary);
+      font-weight: 600;
+    }
+    button.btn-sm { padding: 4px 9px; border-radius: 6px; }
+    button.btn-play {
+      background: var(--primary);
+      color: var(--primary-foreground);
+      border-color: var(--primary);
+      font-weight: 600;
+      min-width: 56px;
+    }
+    button.btn-speed {
+      color: var(--foreground);
+      font-variant-numeric: tabular-nums;
+    }
+    button.btn-danger {
+      border-color: var(--error);
+      color: var(--error);
+      font-weight: 600;
+    }
+
+    .scrubber-wrap {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex: 1;
+      min-width: 170px;
+    }
+    input[type="range"] {
+      width: 100%;
+      accent-color: var(--primary);
+      cursor: pointer;
+    }
+
+    .specs-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+    }
+    @media (min-width: 640px) {
+      .specs-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    }
+    .spec-box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 8px 12px;
+      font-size: 12px;
+    }
+    .spec-val {
+      font-weight: 600;
+      color: var(--foreground);
+      margin-top: 2px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .coach-banner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .coach-left {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      flex: 1;
+      min-width: 0;
+    }
+    .badge {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      background: var(--primary);
+      color: var(--primary-foreground);
+      white-space: nowrap;
+    }
+    .coach-desc {
+      margin: 0;
+      font-size: 13px;
+      color: var(--foreground);
+      line-height: 1.45;
+    }
+    .readout {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 12px;
+      font-variant-numeric: tabular-nums;
+      padding: 3px 8px;
+      border-radius: 6px;
+      background: var(--background);
+      border: 1px solid var(--card-border);
+      color: var(--muted-foreground);
+      white-space: nowrap;
+    }
+
+    .main-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 12px;
+      align-items: stretch;
+    }
+    @media (min-width: 820px) {
+      .main-grid {
+        grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+        gap: 14px;
+      }
+    }
+    .col-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      min-width: 0;
+    }
+    @media (min-width: 820px) { .col-stack { gap: 14px; } }
+    .panel-grow {
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+    .panel-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      margin-bottom: 6px;
+    }
+    canvas {
+      width: 100%;
+      display: block;
+    }
+
+    .cheat-sheet { user-select: text; }
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      margin-top: 8px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+      min-width: 460px;
+    }
+    th, td {
+      text-align: left;
+      padding: 8px 10px;
+      border-bottom: 1px solid var(--card-border);
+    }
+    th {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--muted-foreground);
+      background: var(--background);
+    }
+    tr:last-child td { border-bottom: none; }
+    .tips-row {
+      display: grid;
+      grid-template-columns: repeat(1, minmax(0, 1fr));
+      gap: 8px;
+      margin-top: 10px;
+      padding-top: 10px;
+      border-top: 1px solid var(--card-border);
+      font-size: 12px;
+      color: var(--muted-foreground);
+    }
+    @media (min-width: 640px) {
+      .tips-row { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    }
+    .tip-pill {
+      background: var(--background);
+      border: 1px solid var(--card-border);
+      border-radius: 8px;
+      padding: 8px 10px;
+      line-height: 1.5;
+    }
+    .tip-pill strong { color: var(--foreground); }
+  </style>
+</head>
+<body data-pagefind-ignore>
+  <div class="container">
+
+    <!-- Top Navigation Bar + Stance Switcher -->
+    <div class="top-nav">
+      <a class="nav-link" href="/index.zh.html">← 返回 Hub</a>
+      <div class="group">
+        <div class="stance-pill" role="group" aria-label="站姿切换">
+          <button data-stance="goofy" type="button" class="stance-btn active">右脚在前 (Goofy)</button>
+          <button data-stance="regular" type="button" class="stance-btn">左脚在前 (Regular)</button>
+        </div>
+        <button id="btnTheme" type="button" class="btn-sm">切深/浅色</button>
+      </div>
+    </div>
+
+    <!-- Header + Slope & Technique Controls -->
+    <header class="card">
+      <div class="row-start">
+        <div>
+          <h1 id="pageTitle">单板换刃全坡度交互图解 · 右脚在前（Goofy）</h1>
+          <p id="pageSub" class="subtitle">
+            五视角实时同步：<span class="c-toe">左 = 前刃（压鞋舌）</span> · <span class="c-heel">右 = 后刃（勾脚踝+靠背板）</span> · <span class="c-hip">● = 胯部位置</span>
+          </p>
+        </div>
+
+        <div class="group">
+          <span class="text-xs muted">坡度：</span>
+          <button data-slope="flat" type="button" class="slope-btn">窄平道 (5°)</button>
+          <button data-slope="blue" type="button" class="slope-btn active">蓝道中坡 (15°)</button>
+          <button data-slope="steep" type="button" class="slope-btn">陡蓝/黑道 (25°)</button>
+        </div>
+      </div>
+
+      <!-- Timing & Form Mode Row -->
+      <div class="row divider-top">
+        <div class="group">
+          <span class="text-xs muted">时机/姿势：</span>
+          <button data-mode="early" type="button" class="mode-btn active">✓ 提前换刃 + 胯过板</button>
+          <button data-mode="late" type="button" class="mode-btn">⏱ 晚换刃（坐后脚搓雪）</button>
+          <button data-mode="mistake" type="button" class="mode-btn">✗ 误区：只弯腰撅屁股</button>
+        </div>
+
+        <div class="group">
+          <button id="btnPlay" type="button" class="btn-play">暂停</button>
+          <button id="btnSpeed" type="button" class="btn-speed">0.5× 慢放</button>
+        </div>
+      </div>
+
+      <!-- Scrubber + 4 Key-Frame Quick Jump Buttons -->
+      <div class="row divider-top">
+        <div class="scrubber-wrap">
+          <span class="text-xs muted" style="white-space:nowrap;">拖动逐帧看</span>
+          <input id="scrubber" type="range" min="0" max="1000" value="240" />
+        </div>
+        <div class="group">
+          <button id="jump1" data-jump="0.06" type="button" class="jump-btn btn-sm">① 勾脚踝靠背板</button>
+          <button id="jump2" data-jump="0.24" type="button" class="jump-btn btn-sm">② 引申+右脚压鞋舌</button>
+          <button id="jump3" data-jump="0.305" type="button" class="jump-btn btn-sm">③ 胯过板+左脚跟上</button>
+          <button id="jump4" data-jump="0.53" type="button" class="jump-btn btn-sm">④ 过滚落线蹲稳前刃</button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Slope Specs Comparison Bar -->
+    <section class="specs-grid">
+      <div class="spec-box">
+        <div class="muted">目标立刃角</div>
+        <div id="specEdge" class="spec-val">28°–35°（中立刃走弯）</div>
+      </div>
+      <div class="spec-box">
+        <div id="specLagLabel" class="muted">右→左脚时间差</div>
+        <div id="specLag" class="spec-val">~0.20s（流畅半拍）</div>
+      </div>
+      <div class="spec-box">
+        <div class="muted">前后脚配重建议</div>
+        <div id="specWeight" class="spec-val">入弯 64% → 弯中 55%</div>
+      </div>
+      <div class="spec-box">
+        <div class="muted">换刃时机 &amp; 引申</div>
+        <div id="specTiming" class="spec-val">滚落线前标准斜向引申</div>
+      </div>
+    </section>
+
+    <!-- Live Coach Explanation Banner -->
+    <section class="card coach-banner">
+      <div class="coach-left">
+        <span id="stepBadge" class="badge">② 引申 + 右脚先压鞋舌（哒）</span>
+        <p id="stepDesc" class="coach-desc">
+          还没到滚落线就开始斜向上伸展释放背板压力，前脚吃 60% 重心先压鞋舌切入前刃。
+        </p>
+      </div>
+      <span id="twistReadout" class="readout">立刃 0° · 前脚 60% · 扭转差 0°</span>
+    </section>
+
+    <!-- Main 4-Panel Grid -->
+    <main class="main-grid">
+
+      <!-- Left Column: Top-Down Path + Side-View 60/40 Weight Scales -->
+      <div class="col-stack">
+        <section class="card panel-grow">
+          <div class="panel-head">
+            <h2 id="topTitle">1. 俯视：蓝道中坡（15°）轨迹与换刃</h2>
+            <span id="topStance" class="text-xs muted">右脚在前 ↓</span>
+          </div>
+          <div style="flex:1; min-height:290px;">
+            <canvas id="cvTop"></canvas>
+          </div>
+        </section>
+
+        <section class="card">
+          <div class="panel-head">
+            <h2>4. 侧面：前 6 后 4 配重（双体重秤）</h2>
+            <button id="btnForceBack" type="button" class="btn-sm">对比：误坐后脚</button>
+          </div>
+          <div>
+            <canvas id="cvWeight"></canvas>
+          </div>
+        </section>
+      </div>
+
+      <!-- Right Column: Rear Silhouette + Front/Back Foot Cross Sections -->
+      <div class="col-stack">
+        <section class="card panel-grow">
+          <div class="panel-head">
+            <h2>2. 正后方视角：立刃角 + 胯部过板 + 压鞋舌/靠背板</h2>
+            <span id="rearStatus" class="text-xs muted">胯在后刃侧</span>
+          </div>
+          <div style="flex:1;">
+            <canvas id="cvRear"></canvas>
+          </div>
+        </section>
+
+        <section class="card">
+          <div class="panel-head">
+            <h2 id="feetTitle">3. 脚下断面：右脚先动、左脚跟上（拧毛巾）</h2>
+            <span id="feetSub" class="text-xs muted">目标立刃 32° · 差约 0.20s</span>
+          </div>
+          <div>
+            <canvas id="cvFeet"></canvas>
+          </div>
+        </section>
+      </div>
+
+    </main>
+
+    <!-- Panel 5: Full-Width Zoomed Boot & Binding Anatomy -->
+    <section class="card">
+      <div class="panel-head">
+        <div class="group">
+          <h2 id="bootTitle">5. 雪鞋与固定器透视（右脚放大）：小腿 · 脚踝 · 鞋舌 · 背板</h2>
+          <span id="bootSub" class="text-xs muted">前刃压鞋舌 · 后刃勾脚踝+靠背板</span>
+        </div>
+        <button id="btnTiptoe" type="button" class="btn-sm">对比：误区踮脚尖</button>
+      </div>
+      <div>
+        <canvas id="cvBoot"></canvas>
+      </div>
+    </section>
+
+    <!-- On-Snow Pocket Cheat Sheet -->
+    <section class="card cheat-sheet">
+      <h2 id="cheatTitle">缆车速查：前刃 vs 后刃身体发力对照表（右脚在前 · Goofy）</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>部位</th>
+              <th id="thToe" class="c-toe">前刃（脚尖侧 · 左侧）</th>
+              <th id="thHeel" class="c-heel">后刃（脚跟侧 · 右侧）</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>省力杠杆</strong></td>
+              <td><strong>小腿前侧顶紧雪鞋鞋舌</strong></td>
+              <td><strong>小腿肚靠紧固定器背板（Highback）</strong></td>
+            </tr>
+            <tr>
+              <td><strong>脚踝与脚掌</strong></td>
+              <td>前脚掌平贴鞋底压实，<strong>绝不踮脚尖</strong></td>
+              <td><strong>勾脚踝</strong>（整个前脚掌连脚背上抬，不是只抠脚趾）</td>
+            </tr>
+            <tr>
+              <td><strong>膝盖与胯部</strong></td>
+              <td>收屁股、皮带扣（肚脐）往前顶过雪板</td>
+              <td>屈膝像<strong>坐高脚凳</strong>往脚跟侧微坐（不是蹲马桶）</td>
+            </tr>
+            <tr>
+              <td><strong>腰背姿势</strong></td>
+              <td>背挺直，不弯腰鞠躬撅屁股</td>
+              <td>背挺直，不往前弓背折腰</td>
+            </tr>
+            <tr>
+              <td><strong>一句口诀</strong></td>
+              <td><strong class="c-toe">挺背收屁股，顶胯压鞋舌</strong></td>
+              <td><strong class="c-heel">挺背坐高凳，勾脚踝靠背板</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="tips-row">
+        <div id="tipFlat" class="tip-pill">
+          <strong>窄平道止摔铁律：</strong>永远不整板放平，保持 10°–15° 微立刃画极窄 S；右脚先动、左脚晚约 0.35s 像摇椅一样滚过 0°。
+        </div>
+        <div id="tipWeight" class="tip-pill">
+          <strong>前后脚配重（前6后4）：</strong>右脚（前脚）是方向盘，把胯部顺着雪板朝右脚轻移 3–5cm，板头压实才听话，别害怕坐回左脚。
+        </div>
+        <div id="tipCore" class="tip-pill">
+          <strong>进阶底层三件事：</strong>① 胯部真过板 ② 右脚先动扭板 ③ 换刃别等刹停（滚落线前提前启动）。引申是节奏脚手架，陡坡反而不必大跳。
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <script>
+    const cvTop = document.getElementById('cvTop');
+    const cvRear = document.getElementById('cvRear');
+    const cvFeet = document.getElementById('cvFeet');
+    const cvWeight = document.getElementById('cvWeight');
+    const cvBoot = document.getElementById('cvBoot');
+    const ctxTop = cvTop.getContext('2d');
+    const ctxRear = cvRear.getContext('2d');
+    const ctxFeet = cvFeet.getContext('2d');
+    const ctxWeight = cvWeight.getContext('2d');
+    const ctxBoot = cvBoot.getContext('2d');
+
+    const stanceBtns = document.querySelectorAll('.stance-btn');
+    const slopeBtns = document.querySelectorAll('.slope-btn');
+    const modeBtns = document.querySelectorAll('.mode-btn');
+    const jumpBtns = document.querySelectorAll('.jump-btn');
+    const btnPlay = document.getElementById('btnPlay');
+    const btnSpeed = document.getElementById('btnSpeed');
+    const btnForceBack = document.getElementById('btnForceBack');
+    const btnTiptoe = document.getElementById('btnTiptoe');
+    const btnTheme = document.getElementById('btnTheme');
+    const scrubber = document.getElementById('scrubber');
+
+    const pageTitle = document.getElementById('pageTitle');
+    const pageSub = document.getElementById('pageSub');
+    const jump2 = document.getElementById('jump2');
+    const jump3 = document.getElementById('jump3');
+    const specEdge = document.getElementById('specEdge');
+    const specLagLabel = document.getElementById('specLagLabel');
+    const specLag = document.getElementById('specLag');
+    const specWeight = document.getElementById('specWeight');
+    const specTiming = document.getElementById('specTiming');
+    const stepBadge = document.getElementById('stepBadge');
+    const stepDesc = document.getElementById('stepDesc');
+    const twistReadout = document.getElementById('twistReadout');
+    const topTitle = document.getElementById('topTitle');
+    const topStance = document.getElementById('topStance');
+    const rearStatus = document.getElementById('rearStatus');
+    const feetTitle = document.getElementById('feetTitle');
+    const feetSub = document.getElementById('feetSub');
+    const bootTitle = document.getElementById('bootTitle');
+    const bootSub = document.getElementById('bootSub');
+    const cheatTitle = document.getElementById('cheatTitle');
+    const thToe = document.getElementById('thToe');
+    const thHeel = document.getElementById('thHeel');
+    const tipFlat = document.getElementById('tipFlat');
+    const tipWeight = document.getElementById('tipWeight');
+    const tipCore = document.getElementById('tipCore');
+
+    // Theme management
+    function isDarkTheme() {
+      const explicit = document.documentElement.getAttribute('data-theme');
+      if (explicit === 'dark') return true;
+      if (explicit === 'light') return false;
+      return window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+    }
+    function syncThemeBtn() {
+      btnTheme.textContent = isDarkTheme() ? '☀ 切浅色' : '☾ 切深色';
+    }
+    btnTheme.addEventListener('click', () => {
+      document.documentElement.setAttribute('data-theme', isDarkTheme() ? 'light' : 'dark');
+      syncThemeBtn();
+      drawAll();
+    });
+    if (window.matchMedia) {
+      window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => {
+        syncThemeBtn();
+        drawAll();
+      });
+    }
+    syncThemeBtn();
+
+    // =========================================================================
+    // STANCE STATE: 'goofy' (右脚在前) | 'regular' (左脚在前)
+    //   Goofy   (dir = +1): LEFT = 前刃(脚尖/鞋舌), RIGHT = 后刃(脚跟/背板)
+    //   Regular (dir = -1): LEFT = 后刃(脚跟/背板), RIGHT = 前刃(脚尖/鞋舌)
+    // =========================================================================
+    const urlStance = new URLSearchParams(window.location.search).get('stance');
+    let stance = urlStance === 'regular' ? 'regular' : 'goofy';
+
+    function getStanceMeta() {
+      const isReg = stance === 'regular';
+      return {
+        isReg,
+        dir: isReg ? -1 : 1,
+        F: isReg ? '左脚' : '右脚',
+        B: isReg ? '右脚' : '左脚',
+        label: isReg ? '左脚在前（Regular）' : '右脚在前（Goofy）',
+        toeSide: isReg ? '右侧' : '左侧',
+        heelSide: isReg ? '左侧' : '右侧',
+        toeArrow: isReg ? '右上方' : '左上方',
+        heelArrow: isReg ? '左上方' : '右上方'
+      };
+    }
+
+    const SLOPES = {
+      flat: {
+        name: '窄平道',
+        slopeDeg: 5,
+        maxEdge: 14,
+        lag: 0.065,
+        lagSec: '0.35s',
+        ampRatio: 0.48,
+        headingScale: 0.26,
+        extAmp: 0.50,
+        corridorRatio: 0.34,
+        baseFrontPct: 60,
+        specEdge: '10°–15°（微立刃防卡）',
+        specLag: '~0.35s（柔缓拧板）',
+        specTiming: '微斜即换 · 轻柔微引申'
+      },
+      blue: {
+        name: '蓝道中坡',
+        slopeDeg: 15,
+        maxEdge: 32,
+        lag: 0.038,
+        lagSec: '0.20s',
+        ampRatio: 0.76,
+        headingScale: 0.64,
+        extAmp: 1.0,
+        corridorRatio: 0.43,
+        baseFrontPct: 58,
+        specEdge: '28°–35°（中立刃走弯）',
+        specLag: '~0.20s（流畅半拍）',
+        specTiming: '滚落线前标准斜向引申'
+      },
+      steep: {
+        name: '陡蓝/黑道',
+        slopeDeg: 25,
+        maxEdge: 46,
+        lag: 0.022,
+        lagSec: '0.12s',
+        ampRatio: 0.84,
+        headingScale: 0.96,
+        extAmp: 0.74,
+        corridorRatio: 0.45,
+        baseFrontPct: 62,
+        specEdge: '42°–50°（深立刃控速）',
+        specLag: '~0.12s（干脆切刃）',
+        specTiming: '尽早换刃 · 紧凑斜过忌高跳'
+      }
+    };
+
+    let slopeKey = 'blue';
+    let mode = 'early';
+    let forceBackWeight = false;
+    let forceTiptoe = false;
+    let playing = true;
+    const SPEEDS = [0.3, 0.5, 1.0];
+    const SPEED_LABELS = ['0.3× 超慢', '0.5× 慢放', '1× 正常'];
+    let speedIdx = 1;
+    let u = 0.23;
+    let lastTs = null;
+    const BASE_CYCLE_SEC = 5.6;
+
+    // =========================================================================
+    // CANONICAL BIOMECHANICS (Goofy sign convention internally, mirrored by dir!)
+    //   negative deg = Toe edge (前刃 · 压鞋舌)
+    //   positive deg = Heel edge (后刃 · 勾脚踝+靠背板)
+    // =========================================================================
+
+    function smoothstep(e0, e1, x) {
+      const t = Math.max(0, Math.min(1, (x - e0) / (e1 - e0)));
+      return t * t * (3 - 2 * t);
+    }
+
+    function getShiftCenter() {
+      return mode === 'late' ? 0.43 : 0.26;
+    }
+
+    function edgeAngleAt(phase) {
+      const S = SLOPES[slopeKey];
+      const maxD = S.maxEdge;
+      const p = ((phase % 1) + 1) % 1;
+      const c1 = getShiftCenter();
+      const c2 = (c1 + 0.5) % 1;
+      const halfW = mode === 'late' ? 0.045 : 0.07;
+
+      function wrapDist(a, b) {
+        let d = a - b;
+        if (d > 0.5) d -= 1;
+        if (d < -0.5) d += 1;
+        return d;
+      }
+      const d1 = wrapDist(p, c1);
+      const d2 = wrapDist(p, c2);
+
+      if (Math.abs(d1) <= halfW) return maxD - 2 * maxD * smoothstep(-halfW, halfW, d1);
+      if (Math.abs(d2) <= halfW) return -maxD + 2 * maxD * smoothstep(-halfW, halfW, d2);
+      const rel = ((p - c1) % 1 + 1) % 1;
+      return rel < 0.5 ? -maxD : maxD;
+    }
+
+    function getFrontDeg(p) { return edgeAngleAt(p); }
+    function getBackDeg(p) {
+      const S = SLOPES[slopeKey];
+      const lag = mode === 'late' ? S.lag * 0.4 : S.lag;
+      return edgeAngleAt(p - lag);
+    }
+
+    function getBodyHeight(p) {
+      const S = SLOPES[slopeKey];
+      const c1 = getShiftCenter();
+      const raw = 0.5 + 0.5 * Math.cos(4 * Math.PI * (p - c1));
+      return 0.15 + raw * 0.85 * S.extAmp;
+    }
+
+    function getHipT(p) {
+      const S = SLOPES[slopeKey];
+      const lead = mode === 'early' ? 0.022 : -0.015;
+      return edgeAngleAt(p + lead) / S.maxEdge;
+    }
+
+    function getPathX(p) {
+      const base = Math.sin(2 * Math.PI * (p - 0.28));
+      if (mode === 'late') return Math.tanh(base * 1.65) / Math.tanh(1.65);
+      return base;
+    }
+
+    function getPathHeading(p) {
+      const S = SLOPES[slopeKey];
+      const eps = 0.004;
+      const dx = (getPathX(p + eps) - getPathX(p - eps)) / (2 * eps);
+      let h = Math.atan2(dx * 0.14 * S.headingScale, 1);
+      if (mode === 'late') {
+        const pp = ((p % 1) + 1) % 1;
+        const skid1 = Math.exp(-Math.pow((pp - 0.35) / 0.065, 2));
+        const skid2 = Math.exp(-Math.pow((pp - 0.85) / 0.065, 2));
+        h += skid1 * 0.38 - skid2 * 0.38;
+      }
+      return h;
+    }
+
+    function isSkiddingLate(p) {
+      if (mode !== 'late') return false;
+      const pp = ((p % 1) + 1) % 1;
+      return (pp > 0.27 && pp < 0.41) || (pp > 0.77 && pp < 0.91);
+    }
+
+    function getFrontWeightPct(p) {
+      if (forceBackWeight) return 32;
+      const S = SLOPES[slopeKey];
+      const pp = ((p % 1) + 1) % 1;
+      if (mode === 'late') {
+        const skid = Math.exp(-Math.pow((pp - 0.34) / 0.09, 2)) + Math.exp(-Math.pow((pp - 0.84) / 0.09, 2));
+        return Math.round(48 - Math.min(1, skid) * 16);
+      }
+      const c1 = getShiftCenter();
+      const c2 = (c1 + 0.5) % 1;
+      const initPulse = Math.exp(-Math.pow((pp - c1) / 0.09, 2)) + Math.exp(-Math.pow((pp - c2) / 0.09, 2));
+      return Math.round((S.baseFrontPct - 3) + Math.min(1, initPulse) * 8);
+    }
+
+    function getTheme() {
+      const s = getComputedStyle(document.documentElement);
+      const dark = isDarkTheme();
+      const v = (k, fb) => (s.getPropertyValue(k) || '').trim() || fb;
+      return {
+        isLight: !dark,
+        fg: v('--foreground', dark ? '#f1f5f9' : '#0f172a'),
+        muted: v('--muted-foreground', dark ? '#94a3b8' : '#475569'),
+        border: v('--card-border', dark ? '#232d42' : '#e2e8f0'),
+        bg: v('--background', dark ? '#0b0f17' : '#f8fafc'),
+        toe: v('--chart-1', dark ? '#38bdf8' : '#0284c7'),
+        heel: v('--chart-2', dark ? '#fb923c' : '#ea580c'),
+        hip: v('--error', dark ? '#f87171' : '#dc2626'),
+        ok: v('--success', dark ? '#4ade80' : '#16a34a'),
+        warn: v('--warning', dark ? '#facc15' : '#ca8a04'),
+        accent: v('--primary', dark ? '#6366f1' : '#4f46e5')
+      };
+    }
+
+    function sizeCanvas(canvas, ctx, heightPx) {
+      const w = Math.max(240, Math.floor(canvas.parentElement.getBoundingClientRect().width));
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      canvas.width = Math.floor(w * dpr);
+      canvas.height = Math.floor(heightPx * dpr);
+      canvas.style.height = heightPx + 'px';
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    }
+
+    function resizeAll() {
+      const wide = window.innerWidth >= 820;
+      sizeCanvas(cvTop, ctxTop, wide ? 330 : 290);
+      sizeCanvas(cvWeight, ctxWeight, 178);
+      sizeCanvas(cvRear, ctxRear, wide ? 318 : 286);
+      sizeCanvas(cvFeet, ctxFeet, 154);
+      sizeCanvas(cvBoot, ctxBoot, 240);
+      drawAll();
+    }
+
+    function refreshStaticUI() {
+      const S = SLOPES[slopeKey];
+      const M = getStanceMeta();
+
+      stanceBtns.forEach(b => b.classList.toggle('active', b.dataset.stance === stance));
+      slopeBtns.forEach(b => b.classList.toggle('active', b.dataset.slope === slopeKey));
+      modeBtns.forEach(b => b.classList.toggle('active', b.dataset.mode === mode));
+
+      pageTitle.textContent = `单板换刃全坡度交互图解 · ${M.label}`;
+      pageSub.innerHTML = M.isReg
+        ? '五视角实时同步：<span class="c-heel">左 = 后刃（勾脚踝+靠背板）</span> · <span class="c-toe">右 = 前刃（压鞋舌）</span> · <span class="c-hip">● = 胯部位置</span>'
+        : '五视角实时同步：<span class="c-toe">左 = 前刃（压鞋舌）</span> · <span class="c-heel">右 = 后刃（勾脚踝+靠背板）</span> · <span class="c-hip">● = 胯部位置</span>';
+
+      jump2.textContent = `② 引申+${M.F}压鞋舌`;
+      jump3.textContent = `③ 胯过板+${M.B}跟上`;
+
+      specEdge.textContent = S.specEdge;
+      specLagLabel.textContent = `${M.F}→${M.B}时间差`;
+      specLag.textContent = S.specLag;
+      specWeight.textContent = slopeKey === 'flat'
+        ? `稳压${M.F} 60% / ${M.B} 40%`
+        : (slopeKey === 'steep' ? `更敢压${M.F} 65%（防后坐）` : `入弯${M.F} 64% → 弯中 55%`);
+      specTiming.textContent = S.specTiming;
+
+      topTitle.textContent = `1. 俯视：${S.name}（${S.slopeDeg}°）轨迹与换刃`;
+      topStance.textContent = `${M.F}在前 ↓`;
+      feetTitle.textContent = `3. 脚下断面：${M.F}先动、${M.B}跟上（拧毛巾）`;
+      feetSub.textContent = `目标立刃 ${S.maxEdge}° · ${M.F}→${M.B}差约 ${S.lagSec}`;
+      bootTitle.textContent = `5. 雪鞋与固定器透视（${M.F}放大）：小腿 · 脚踝 · 鞋舌 · 背板`;
+
+      cheatTitle.textContent = `缆车速查：前刃 vs 后刃身体发力对照表（${M.label}）`;
+      thToe.textContent = `前刃（脚尖侧 · ${M.toeSide}）`;
+      thHeel.textContent = `后刃（脚跟侧 · ${M.heelSide}）`;
+      tipFlat.innerHTML = `<strong>窄平道止摔铁律：</strong>永远不整板放平，保持 10°–15° 微立刃画极窄 S；${M.F}先动、${M.B}晚约 0.35s 像摇椅一样滚过 0°。`;
+      tipWeight.innerHTML = `<strong>前后脚配重（前6后4）：</strong>${M.F}（前脚）是方向盘，把胯部顺着雪板朝${M.F}轻移 3–5cm，板头压实才听话，别害怕坐回${M.B}。`;
+      tipCore.innerHTML = `<strong>进阶底层三件事：</strong>① 胯部真过板 ② ${M.F}先动扭板 ③ 换刃别等刹停（滚落线前提前启动）。引申是节奏脚手架，陡坡反而不必大跳。`;
+
+      btnForceBack.textContent = forceBackWeight ? '✓ 恢复前6后4' : '对比：误坐后脚';
+      btnForceBack.classList.toggle('btn-danger', forceBackWeight);
+      btnTiptoe.textContent = forceTiptoe ? '✓ 恢复正常压鞋舌' : '对比：误区踮脚尖';
+      btnTiptoe.classList.toggle('btn-danger', forceTiptoe);
+    }
+
+    function updateCoachText(frontDeg, backDeg, hipT, frontPct) {
+      const S = SLOPES[slopeKey];
+      const M = getStanceMeta();
+      const diff = Math.abs(frontDeg - backDeg);
+      const curEdge = Math.abs((frontDeg + backDeg) / 2);
+      twistReadout.textContent = `立刃 ${curEdge.toFixed(0)}° · ${M.F} ${frontPct}% · 扭转差 ${diff.toFixed(0)}°`;
+
+      const p = ((u % 1) + 1) % 1;
+      let badge = '';
+      let desc = '';
+      let badgeBg = 'var(--primary)';
+
+      if (forceBackWeight) {
+        badge = `✗ 对比：误坐后脚（${M.F}32/${M.B}68）`;
+        badgeBg = 'var(--error)';
+        desc = `看左下角侧面图：胯部缩回${M.B}（板尾），${M.F}板头发轻打飘，方向盘失灵——换刃只能硬甩后腿！`;
+      } else if (mode === 'mistake' && p >= 0.24 && p < 0.72) {
+        badge = '✗ 误区：弯腰撅屁股';
+        badgeBg = 'var(--error)';
+        desc = `换${M.toeSide}前刃时只弯腰探头、屁股留在${M.heelSide}，小腿压不住鞋舌，立刃角从 ${S.maxEdge}° 塌到不足一半！`;
+      } else if (mode === 'late' && isSkiddingLate(p)) {
+        badge = '⏱ 晚换刃：坐后脚搓雪刹车';
+        badgeBg = 'var(--warning)';
+        desc = `错过提前换刃窗口，重心坐回${M.B}（后脚 ${100 - frontPct}%）横板搓雪减速，待会儿贴近滚落线只能仓促甩板。`;
+      } else if (mode === 'late' && ((p >= 0.41 && p < 0.51) || (p >= 0.91 || p < 0.01))) {
+        badge = '⏱ 仓促换刃（贴近滚落线）';
+        badgeBg = 'var(--warning)';
+        desc = '拖到快指山下（滚落线）才硬翻刃，板子刚换过来就迎来最大重力加速，很容易发慌再急刹。';
+      } else if (p >= 0.19 && p < 0.275) {
+        badge = `② 引申 + ${M.F}先压鞋舌（哒）`;
+        desc = `滚落线前斜向${M.toeArrow}起立松开背板！胯部压向${M.F}（前脚 ${frontPct}%），${M.F}先压鞋舌滚过 0° 切向${M.toeSide}前刃，${M.B}仍在后刃托底。`;
+      } else if (p >= 0.275 && p < 0.38) {
+        badge = `③ 胯过板 + ${M.B}跟上（哒）`;
+        desc = `收屁股、皮带扣抢在滚落线前跨过中线来到${M.toeSide}！${M.B}晚约 ${S.lagSec} 跟上压鞋舌，全程无整板放平卡刃。`;
+      } else if (p >= 0.38 && p < 0.69) {
+        badge = '④ 过滚落线蹲稳前刃（压鞋舌）';
+        desc = `挺背收屁股、小腿稳压鞋舌吃住 ${S.maxEdge}°（脚底平贴不踮脚），顺势屈膝吸收过滚落线的加速，弯形流畅！`;
+      } else if (p >= 0.69 && p < 0.775) {
+        badge = `② 引申 + ${M.F}先勾脚踝（哒）`;
+        desc = `还没横停就斜向${M.heelArrow}柔和伸展松开鞋舌，保持${M.F} ${frontPct}% 主导，${M.F}先勾脚踝（整个前脚掌抬起）并靠向背板。`;
+      } else if (p >= 0.775 && p < 0.88) {
+        badge = `③ 胯回过板 + ${M.B}跟上（哒）`;
+        desc = `胯部像坐高脚凳跨回雪板${M.heelSide}，${M.B}晚约 ${S.lagSec} 跟上靠住背板，在下一个滚落线前完成切换。`;
+      } else {
+        badge = '① 蹲稳后刃（勾脚踝·靠背板）';
+        desc = `${S.name}上挺背微坐高脚凳、小腿肚靠实固定器背板扛体重、脚踝自然勾住抬起前脚掌稳住 ${S.maxEdge}°，省力不抽筋。`;
+      }
+
+      stepBadge.textContent = badge;
+      stepBadge.style.background = badgeBg;
+      stepDesc.textContent = desc;
+
+      if (mode === 'mistake' && hipT < -0.15) {
+        rearStatus.textContent = `✗ 屁股留在${M.heelSide}，小腿压不住鞋舌！`;
+        rearStatus.style.color = 'var(--error)';
+      } else if (Math.abs(hipT) < 0.24) {
+        rearStatus.textContent = '★ 胯部斜向越过中线（提前换刃）';
+        rearStatus.style.color = 'var(--success)';
+      } else if (hipT < 0) {
+        rearStatus.textContent = `✓ 前刃 ${Math.abs(frontDeg).toFixed(0)}° · 收屁股压鞋舌`;
+        rearStatus.style.color = 'var(--chart-1)';
+      } else {
+        rearStatus.textContent = `后刃 ${Math.abs(frontDeg).toFixed(0)}° · 勾脚踝靠背板`;
+        rearStatus.style.color = 'var(--chart-2)';
+      }
+
+      const activeIdx = (p >= 0.19 && p < 0.275) ? 1
+        : (p >= 0.275 && p < 0.39) ? 2
+        : (p >= 0.39 && p < 0.69) ? 3 : 0;
+      jumpBtns.forEach((b, idx) => {
+        b.style.borderColor = idx === activeIdx ? 'var(--primary)' : 'var(--border)';
+        b.style.color = idx === activeIdx ? 'var(--foreground)' : 'var(--muted-foreground)';
+        b.style.fontWeight = idx === activeIdx ? '600' : '400';
+      });
+    }
+
+    // =========================================================================
+    // VIEW 1: TOP-DOWN SLOPE (Mirrored cleanly by M.dir!)
+    // =========================================================================
+    function drawTop(C, frontDeg, backDeg, hipT, frontPct) {
+      const S = SLOPES[slopeKey];
+      const M = getStanceMeta();
+      const d = M.dir;
+      const W = cvTop.clientWidth;
+      const H = cvTop.clientHeight;
+      ctxTop.clearRect(0, 0, W, H);
+
+      const cx = W / 2;
+      const corridorHalf = Math.min(W * S.corridorRatio, 132);
+
+      ctxTop.font = '600 12px system-ui, -apple-system, sans-serif';
+      ctxTop.textAlign = 'left';
+      ctxTop.fillStyle = M.isReg ? C.heel : C.toe;
+      ctxTop.fillText(M.isReg ? '← 后刃（靠背板）' : '← 前刃（压鞋舌）', 6, 15);
+      ctxTop.textAlign = 'right';
+      ctxTop.fillStyle = M.isReg ? C.toe : C.heel;
+      ctxTop.fillText(M.isReg ? '前刃（压鞋舌） →' : '后刃（靠背板） →', W - 6, 15);
+
+      ctxTop.strokeStyle = C.border;
+      ctxTop.lineWidth = 1.6;
+      ctxTop.setLineDash([6, 6]);
+      ctxTop.beginPath();
+      ctxTop.moveTo(cx - corridorHalf, 26);
+      ctxTop.lineTo(cx - corridorHalf, H - 22);
+      ctxTop.moveTo(cx + corridorHalf, 26);
+      ctxTop.lineTo(cx + corridorHalf, H - 22);
+      ctxTop.stroke();
+      ctxTop.setLineDash([]);
+
+      const scrollPx = (u * (280 + S.slopeDeg * 7)) % 42;
+      ctxTop.fillStyle = C.muted;
+      ctxTop.globalAlpha = 0.28;
+      for (let ty = 30 - scrollPx; ty < H - 24; ty += 42) {
+        if (ty < 28) continue;
+        ctxTop.fillRect(cx - corridorHalf - 6, ty, 4, 2.5);
+        ctxTop.fillRect(cx + corridorHalf + 2, ty, 4, 2.5);
+      }
+      ctxTop.globalAlpha = 1;
+
+      const boardY = H * 0.54;
+      const amp = corridorHalf * S.ampRatio;
+      const pxPerCycle = Math.min(260, H * 0.80);
+
+      for (let i = -85; i <= 65; i++) {
+        const dp = i * 0.008;
+        const p1 = u + dp;
+        const p2 = u + dp + 0.008;
+        const y1 = boardY + dp * pxPerCycle;
+        const y2 = boardY + (dp + 0.008) * pxPerCycle;
+        if (y2 < 28 || y1 > H - 22) continue;
+
+        const x1 = cx + d * getPathX(p1) * amp;
+        const x2 = cx + d * getPathX(p2) * amp;
+        const avgDeg = (getFrontDeg(p1) + getBackDeg(p1)) / 2;
+
+        if (isSkiddingLate(p1)) {
+          ctxTop.strokeStyle = C.muted;
+          ctxTop.globalAlpha = dp > 0 ? 0.14 : 0.30;
+          ctxTop.lineWidth = 12;
+          ctxTop.beginPath();
+          ctxTop.moveTo(x1, y1);
+          ctxTop.lineTo(x2, y2);
+          ctxTop.stroke();
+        }
+
+        ctxTop.strokeStyle = avgDeg < 0 ? C.toe : C.heel;
+        ctxTop.globalAlpha = dp > 0 ? 0.24 : 0.82;
+        ctxTop.lineWidth = dp > 0 ? 2.5 : (2.6 + S.maxEdge * 0.045);
+        ctxTop.beginPath();
+        ctxTop.moveTo(x1, y1);
+        ctxTop.lineTo(x2, y2);
+        ctxTop.stroke();
+      }
+      ctxTop.globalAlpha = 1;
+
+      const cShift = getShiftCenter();
+      for (let cycleOffset = -1; cycleOffset <= 1; cycleOffset++) {
+        [0.03, 0.53].forEach(fp => {
+          const dp = (fp + cycleOffset) - u;
+          const y = boardY + dp * pxPerCycle;
+          if (y < 36 || y > H - 28) return;
+          const x = cx + d * getPathX(fp) * amp;
+
+          ctxTop.save();
+          ctxTop.strokeStyle = C.muted;
+          ctxTop.globalAlpha = 0.42;
+          ctxTop.setLineDash([3, 3]);
+          ctxTop.beginPath();
+          ctxTop.moveTo(cx - corridorHalf + 4, y);
+          ctxTop.lineTo(cx + corridorHalf - 4, y);
+          ctxTop.stroke();
+          ctxTop.setLineDash([]);
+          ctxTop.globalAlpha = 0.9;
+
+          ctxTop.font = '12px system-ui, -apple-system, sans-serif';
+          ctxTop.fillStyle = C.muted;
+          ctxTop.textAlign = x > cx ? 'left' : 'right';
+          ctxTop.fillText('▼ 滚落线', x > cx ? cx - corridorHalf + 6 : cx + corridorHalf - 6, y - 4);
+          ctxTop.restore();
+        });
+
+        [cShift, (cShift + 0.5) % 1].forEach(ep => {
+          const dp = (ep + cycleOffset) - u;
+          const y = boardY + dp * pxPerCycle;
+          if (y < 36 || y > H - 28) return;
+          const x = cx + d * getPathX(ep) * amp;
+
+          ctxTop.save();
+          ctxTop.fillStyle = mode === 'late' ? C.warn : C.ok;
+          ctxTop.beginPath();
+          ctxTop.arc(x, y, 4.8, 0, Math.PI * 2);
+          ctxTop.fill();
+
+          ctxTop.font = '600 12px system-ui, -apple-system, sans-serif';
+          ctxTop.textAlign = x >= cx ? 'left' : 'right';
+          const tag = mode === 'late' ? '⏱ 晚换刃' : '★ 提前换刃';
+          const tx = Math.max(44, Math.min(W - 44, x + (x >= cx ? 9 : -9)));
+          ctxTop.fillText(tag, tx, y + 4);
+          ctxTop.restore();
+        });
+      }
+
+      const bx = cx + d * getPathX(u) * amp;
+      const heading = d * getPathHeading(u);
+      const bLen = 82;
+      const bWid = 22;
+
+      ctxTop.save();
+      ctxTop.translate(bx, boardY);
+      ctxTop.rotate(-heading);
+
+      ctxTop.beginPath();
+      ctxTop.roundRect(-bWid / 2, -bLen / 2, bWid, bLen, 10);
+      ctxTop.fillStyle = C.isLight ? '#e2e8f0' : '#1e293b';
+      ctxTop.fill();
+      ctxTop.strokeStyle = C.border;
+      ctxTop.lineWidth = 1.5;
+      ctxTop.stroke();
+
+      if (Math.abs(frontDeg) > 1.5) {
+        const sx = d * (frontDeg < 0 ? -bWid / 2 : bWid / 2);
+        ctxTop.strokeStyle = frontDeg < 0 ? C.toe : C.heel;
+        ctxTop.lineWidth = 4.5;
+        ctxTop.lineCap = 'round';
+        ctxTop.beginPath();
+        ctxTop.moveTo(sx, 0);
+        ctxTop.lineTo(sx, bLen / 2 - 6);
+        ctxTop.stroke();
+      }
+      if (Math.abs(backDeg) > 1.5) {
+        const sx = d * (backDeg < 0 ? -bWid / 2 : bWid / 2);
+        ctxTop.strokeStyle = backDeg < 0 ? C.toe : C.heel;
+        ctxTop.lineWidth = 4.5;
+        ctxTop.lineCap = 'round';
+        ctxTop.beginPath();
+        ctxTop.moveTo(sx, -bLen / 2 + 6);
+        ctxTop.lineTo(sx, 0);
+        ctxTop.stroke();
+      }
+
+      ctxTop.strokeStyle = C.fg;
+      ctxTop.lineWidth = 1.8;
+      ctxTop.beginPath();
+      ctxTop.roundRect(-8, -22, 16, 8, 3);
+      ctxTop.roundRect(-8, 14, 16, 8, 3);
+      ctxTop.stroke();
+
+      ctxTop.fillStyle = C.fg;
+      ctxTop.beginPath();
+      ctxTop.moveTo(0, bLen / 2 + 7);
+      ctxTop.lineTo(-4.8, bLen / 2 + 1);
+      ctxTop.lineTo(4.8, bLen / 2 + 1);
+      ctxTop.closePath();
+      ctxTop.fill();
+
+      const rawHipX = (mode === 'mistake' && hipT < 0)
+        ? (10 + Math.abs(hipT) * 6)
+        : hipT * (14 + S.maxEdge * 0.22);
+      const hipLocalX = d * rawHipX;
+      const hipLocalY = ((frontPct - 50) / 25) * 16;
+
+      ctxTop.fillStyle = C.hip;
+      ctxTop.beginPath();
+      ctxTop.arc(hipLocalX, hipLocalY, 6, 0, Math.PI * 2);
+      ctxTop.fill();
+      ctxTop.strokeStyle = C.isLight ? '#ffffff' : '#0b0f17';
+      ctxTop.lineWidth = 1.8;
+      ctxTop.stroke();
+      ctxTop.restore();
+
+      ctxTop.font = '600 12px system-ui, -apple-system, sans-serif';
+      const side = bx > cx ? -1 : 1;
+      const lx = bx + side * 24;
+      ctxTop.textAlign = side > 0 ? 'left' : 'right';
+      ctxTop.fillStyle = C.muted;
+      ctxTop.fillText(`${M.B}(后)`, lx, boardY - 18);
+      ctxTop.fillStyle = C.hip;
+      ctxTop.fillText('● 胯部', lx, boardY + 4);
+      ctxTop.fillStyle = C.fg;
+      ctxTop.fillText(`${M.F}(前)`, lx, boardY + 26);
+
+      ctxTop.font = '12px system-ui, -apple-system, sans-serif';
+      ctxTop.fillStyle = C.muted;
+      ctxTop.textAlign = 'center';
+      ctxTop.fillText(
+        mode === 'late'
+          ? '灰带 = 横板搓雪刹车（胯部偏后脚）'
+          : `红点偏向${M.F}(前)且抢先跨过雪板`,
+        cx, H - 5
+      );
+    }
+
+    // =========================================================================
+    // VIEW 4: SIDE-VIEW 60/40 WEIGHT SCALES (Left foot on left, Right foot on right!)
+    // =========================================================================
+    function drawWeightScaleBox(cx, y, pct, label, isHeavier, isBad, C) {
+      const bw = 96;
+      const bh = 30;
+      ctxWeight.save();
+      ctxWeight.beginPath();
+      ctxWeight.roundRect(cx - bw / 2, y, bw, bh, 6);
+      ctxWeight.fillStyle = C.bg;
+      ctxWeight.fill();
+      ctxWeight.strokeStyle = isBad ? C.hip : (isHeavier ? C.ok : C.border);
+      ctxWeight.lineWidth = isHeavier ? 1.8 : 1;
+      ctxWeight.stroke();
+
+      const barW = (bw - 12) * (pct / 100);
+      ctxWeight.fillStyle = isBad ? C.hip : (isHeavier ? C.ok : C.muted);
+      ctxWeight.globalAlpha = 0.22;
+      ctxWeight.beginPath();
+      ctxWeight.roundRect(cx - bw / 2 + 6, y + bh - 7, bw - 12, 3.5, 2);
+      ctxWeight.fill();
+      ctxWeight.globalAlpha = 0.92;
+      ctxWeight.beginPath();
+      ctxWeight.roundRect(cx - bw / 2 + 6, y + bh - 7, barW, 3.5, 2);
+      ctxWeight.fill();
+      ctxWeight.globalAlpha = 1;
+
+      ctxWeight.font = '600 12px system-ui, -apple-system, sans-serif';
+      ctxWeight.fillStyle = isBad ? C.hip : (isHeavier ? C.fg : C.muted);
+      ctxWeight.textAlign = 'center';
+      ctxWeight.fillText(`${label} ${pct}%`, cx, y + 16);
+      ctxWeight.restore();
+    }
+
+    function drawWeight(C, frontPct, bodyH) {
+      const M = getStanceMeta();
+      const W = cvWeight.clientWidth;
+      const H = cvWeight.clientHeight;
+      ctxWeight.clearRect(0, 0, W, H);
+
+      const backPct = 100 - frontPct;
+      // Left foot is ALWAYS drawn on the left; Right foot on the right!
+      // Goofy (右脚前): s > 0 shifts RIGHT toward 右脚; Regular (左脚前): s < 0 shifts LEFT toward 左脚!
+      const s = M.dir * ((frontPct - 50) / 25);
+      const leftPct = M.isReg ? frontPct : backPct;
+      const rightPct = M.isReg ? backPct : frontPct;
+
+      const cx = W * 0.50;
+      const boardY = H - 46;
+      const boardHalf = Math.min(104, W * 0.34);
+      const leftFootX = cx - boardHalf * 0.48;
+      const rightFootX = cx + boardHalf * 0.48;
+
+      ctxWeight.font = '600 12px system-ui, -apple-system, sans-serif';
+      if (M.isReg) {
+        ctxWeight.textAlign = 'left';
+        ctxWeight.fillStyle = frontPct >= 54 ? C.ok : C.hip;
+        ctxWeight.fillText(frontPct >= 54 ? '← 板头压实 ✓' : '← 板头发飘 ✗', 4, 14);
+        ctxWeight.textAlign = 'right';
+        ctxWeight.fillStyle = C.muted;
+        ctxWeight.fillText('板尾(右脚) →', W - 4, 14);
+      } else {
+        ctxWeight.textAlign = 'left';
+        ctxWeight.fillStyle = C.muted;
+        ctxWeight.fillText('← 板尾(左脚)', 4, 14);
+        ctxWeight.textAlign = 'right';
+        ctxWeight.fillStyle = frontPct >= 54 ? C.ok : C.hip;
+        ctxWeight.fillText(frontPct >= 54 ? '板头压实 ✓ →' : '板头发飘 ✗ →', W - 4, 14);
+      }
+
+      ctxWeight.strokeStyle = C.border;
+      ctxWeight.lineWidth = 1.5;
+      ctxWeight.beginPath();
+      ctxWeight.moveTo(8, boardY + 4);
+      ctxWeight.lineTo(W - 8, boardY + 4);
+      ctxWeight.stroke();
+
+      ctxWeight.save();
+      ctxWeight.strokeStyle = C.fg;
+      ctxWeight.lineWidth = 5.5;
+      ctxWeight.lineCap = 'round';
+      ctxWeight.beginPath();
+      ctxWeight.moveTo(cx - boardHalf - 6, boardY - 3);
+      ctxWeight.lineTo(cx - boardHalf + 6, boardY + 1);
+      ctxWeight.lineTo(cx + boardHalf - 6, boardY + 1);
+      ctxWeight.lineTo(cx + boardHalf + 6, boardY - 3);
+      ctxWeight.stroke();
+      ctxWeight.restore();
+
+      const hipX = cx + s * (boardHalf * 0.36);
+      const hipY = boardY - (56 + bodyH * 14);
+      const leftKneeX = leftFootX + (hipX - leftFootX) * 0.45 - 5;
+      const leftKneeY = boardY - (28 + bodyH * 6) + Math.max(0, -s) * 3;
+      const rightKneeX = rightFootX + (hipX - rightFootX) * 0.45 + 5;
+      const rightKneeY = boardY - (28 + bodyH * 6) + Math.max(0, s) * 3;
+      const shX = hipX + s * 3;
+      const shY = hipY - 34;
+      const headX = shX;
+      const headY = shY - 11;
+
+      ctxWeight.save();
+      ctxWeight.strokeStyle = C.hip;
+      ctxWeight.globalAlpha = 0.55;
+      ctxWeight.lineWidth = 1.5;
+      ctxWeight.setLineDash([3, 3]);
+      ctxWeight.beginPath();
+      ctxWeight.moveTo(hipX, hipY + 7);
+      ctxWeight.lineTo(hipX, boardY + 1);
+      ctxWeight.stroke();
+      ctxWeight.setLineDash([]);
+      ctxWeight.fillStyle = C.hip;
+      ctxWeight.globalAlpha = 1;
+      ctxWeight.beginPath();
+      ctxWeight.arc(hipX, boardY + 1, 3.5, 0, Math.PI * 2);
+      ctxWeight.fill();
+      ctxWeight.restore();
+
+      ctxWeight.save();
+      ctxWeight.strokeStyle = C.fg;
+      ctxWeight.lineCap = 'round';
+      ctxWeight.lineJoin = 'round';
+      ctxWeight.lineWidth = 4.5;
+
+      ctxWeight.beginPath();
+      ctxWeight.moveTo(leftFootX, boardY - 2);
+      ctxWeight.lineTo(leftKneeX, leftKneeY);
+      ctxWeight.lineTo(hipX, hipY);
+      ctxWeight.stroke();
+
+      ctxWeight.beginPath();
+      ctxWeight.moveTo(rightFootX, boardY - 2);
+      ctxWeight.lineTo(rightKneeX, rightKneeY);
+      ctxWeight.lineTo(hipX, hipY);
+      ctxWeight.stroke();
+
+      ctxWeight.lineWidth = 5.5;
+      ctxWeight.beginPath();
+      ctxWeight.moveTo(hipX, hipY);
+      ctxWeight.lineTo(shX, shY);
+      ctxWeight.stroke();
+
+      ctxWeight.lineWidth = 3.5;
+      ctxWeight.beginPath();
+      ctxWeight.moveTo(shX - 18, shY + 10);
+      ctxWeight.lineTo(shX, shY + 3);
+      ctxWeight.lineTo(shX + 18, shY + 10);
+      ctxWeight.stroke();
+
+      ctxWeight.fillStyle = C.fg;
+      ctxWeight.beginPath();
+      ctxWeight.arc(headX, headY, 8.5, 0, Math.PI * 2);
+      ctxWeight.fill();
+
+      ctxWeight.fillStyle = C.hip;
+      ctxWeight.beginPath();
+      ctxWeight.arc(hipX, hipY, 6.5, 0, Math.PI * 2);
+      ctxWeight.fill();
+      ctxWeight.strokeStyle = C.isLight ? '#ffffff' : '#0b0f17';
+      ctxWeight.lineWidth = 1.8;
+      ctxWeight.stroke();
+
+      ctxWeight.font = '600 12px system-ui, -apple-system, sans-serif';
+      ctxWeight.fillStyle = C.hip;
+      ctxWeight.textAlign = s >= 0 ? 'left' : 'right';
+      ctxWeight.fillText('胯部', hipX + (s >= 0 ? 10 : -10), hipY + 4);
+      ctxWeight.restore();
+
+      const leftIsFront = M.isReg;
+      drawWeightScaleBox(
+        leftFootX, boardY + 11, leftPct,
+        leftIsFront ? '左脚(前)' : '左脚',
+        leftIsFront ? leftPct >= 54 : leftPct > 55,
+        !leftIsFront && leftPct > 55, C
+      );
+      drawWeightScaleBox(
+        rightFootX, boardY + 11, rightPct,
+        leftIsFront ? '右脚' : '右脚(前)',
+        leftIsFront ? rightPct > 55 : rightPct >= 54,
+        leftIsFront && rightPct > 55, C
+      );
+    }
+
+    // =========================================================================
+    // VIEW 2: REAR-VIEW HIPS + BOOT CUES + EXTENSION WAVE (Mirrored by M.dir!)
+    // =========================================================================
+    function computeRearPose(hipT, bodyH, isMistake, cx, groundY, maxEdge, dir) {
+      const boardY = groundY - 8;
+      const rawDeg = (isMistake && hipT < 0)
+        ? hipT * Math.min(13, maxEdge * 0.36)
+        : hipT * maxEdge;
+      const boardDeg = dir * rawDeg;
+
+      const ankleX = cx;
+      const ankleY = boardY - 7;
+      const latScale = 44 + maxEdge * 0.72;
+      const kneeLat = 20 + maxEdge * 0.36;
+
+      const kneeOffset = (isMistake && hipT < 0) ? hipT * 14 : hipT * kneeLat;
+      const kneeX = cx + dir * kneeOffset;
+      const kneeY = ankleY - (38 + bodyH * 14);
+
+      let hipOffset, hipY;
+      if (isMistake && hipT < 0) {
+        hipOffset = 14 + Math.abs(hipT) * 12;
+        hipY = kneeY - (38 + bodyH * 10);
+      } else {
+        hipOffset = hipT * latScale;
+        hipY = kneeY - (38 + bodyH * 20);
+      }
+      const hipX = cx + dir * hipOffset;
+
+      let shX, shY;
+      if (isMistake && hipT < 0) {
+        shX = hipX + dir * (-12 - Math.abs(hipT) * 54);
+        shY = hipY - 48 + Math.abs(hipT) * 16;
+      } else {
+        shX = hipX + dir * (hipT * (8 + maxEdge * 0.08));
+        shY = hipY - 50;
+      }
+
+      const headX = shX + (shX - hipX) * 0.24;
+      const headY = shY - 15;
+      return { boardY, boardDeg, rawDeg, ankleX, ankleY, kneeX, kneeY, hipX, hipY, shX, shY, headX, headY };
+    }
+
+    function drawRear(C, hipT, bodyH) {
+      const S = SLOPES[slopeKey];
+      const M = getStanceMeta();
+      const d = M.dir;
+      const W = cvRear.clientWidth;
+      const H = cvRear.clientHeight;
+      ctxRear.clearRect(0, 0, W, H);
+
+      const waveH = 54;
+      const groundY = H - waveH - 24;
+      const cx = W * 0.45;
+      const isMistake = mode === 'mistake';
+      const pose = computeRearPose(hipT, bodyH, isMistake, cx, groundY, S.maxEdge, d);
+
+      ctxRear.save();
+      ctxRear.strokeStyle = C.border;
+      ctxRear.lineWidth = 1.4;
+      ctxRear.setLineDash([5, 4]);
+      ctxRear.beginPath();
+      ctxRear.moveTo(cx, 16);
+      ctxRear.lineTo(cx, groundY);
+      ctxRear.stroke();
+      ctxRear.setLineDash([]);
+      ctxRear.font = '12px system-ui, -apple-system, sans-serif';
+      ctxRear.fillStyle = C.muted;
+      ctxRear.textAlign = 'center';
+      ctxRear.fillText('雪板中线', cx, 12);
+      ctxRear.restore();
+
+      ctxRear.font = '600 12px system-ui, -apple-system, sans-serif';
+      if (M.isReg) {
+        ctxRear.textAlign = 'left';
+        ctxRear.fillStyle = hipT > 0.15 ? C.heel : C.muted;
+        ctxRear.fillText('← 后刃（靠背板）', 10, 14);
+        ctxRear.textAlign = 'right';
+        ctxRear.fillStyle = hipT < -0.15 ? C.toe : C.muted;
+        ctxRear.fillText('前刃（压鞋舌） →', W - 86, 14);
+      } else {
+        ctxRear.textAlign = 'left';
+        ctxRear.fillStyle = hipT < -0.15 ? C.toe : C.muted;
+        ctxRear.fillText('← 前刃（压鞋舌）', 10, 14);
+        ctxRear.textAlign = 'right';
+        ctxRear.fillStyle = hipT > 0.15 ? C.heel : C.muted;
+        ctxRear.fillText('后刃（靠背板） →', W - 86, 14);
+      }
+
+      ctxRear.strokeStyle = C.border;
+      ctxRear.lineWidth = 2;
+      ctxRear.beginPath();
+      ctxRear.moveTo(14, groundY);
+      ctxRear.lineTo(W - 86, groundY);
+      ctxRear.stroke();
+
+      ctxRear.save();
+      ctxRear.beginPath();
+      for (let i = 0; i <= 40; i++) {
+        const st = -1 + (2 * i) / 40;
+        const sh = 0.15 + (1 - st * st) * 0.85 * S.extAmp;
+        const sp = computeRearPose(st, sh, isMistake, cx, groundY, S.maxEdge, d);
+        if (i === 0) ctxRear.moveTo(sp.hipX, sp.hipY);
+        else ctxRear.lineTo(sp.hipX, sp.hipY);
+      }
+      ctxRear.strokeStyle = isMistake ? C.hip : C.ok;
+      ctxRear.globalAlpha = 0.36;
+      ctxRear.lineWidth = 2.8;
+      ctxRear.setLineDash([4, 4]);
+      ctxRear.stroke();
+      ctxRear.setLineDash([]);
+      ctxRear.restore();
+
+      const bLen = 76;
+      const rad = (pose.boardDeg * Math.PI) / 180;
+      const isToe = pose.rawDeg < -1.5;
+      const isHeel = pose.rawDeg > 1.5;
+      const bColor = isToe ? C.toe : isHeel ? C.heel : C.fg;
+      const absDeg = Math.abs(pose.boardDeg);
+      const leftEdgeDown = pose.boardDeg < -1.5;
+
+      if (absDeg > 3) {
+        ctxRear.save();
+        const pivotX = leftEdgeDown ? cx - (bLen / 2) * Math.cos(rad) : cx + (bLen / 2) * Math.cos(rad);
+        const pivotY = groundY - 2;
+        const wedgeR = 46;
+
+        ctxRear.beginPath();
+        ctxRear.moveTo(pivotX, pivotY);
+        if (leftEdgeDown) ctxRear.arc(pivotX, pivotY, wedgeR, -Math.abs(rad), 0, false);
+        else ctxRear.arc(pivotX, pivotY, wedgeR, Math.PI, Math.PI + Math.abs(rad), false);
+        ctxRear.closePath();
+        ctxRear.fillStyle = bColor;
+        ctxRear.globalAlpha = 0.18;
+        ctxRear.fill();
+
+        ctxRear.globalAlpha = 1;
+        ctxRear.font = '600 12px ui-monospace, SFMono-Regular, monospace';
+        ctxRear.fillStyle = bColor;
+        ctxRear.textAlign = leftEdgeDown ? 'left' : 'right';
+        ctxRear.fillText(`${absDeg.toFixed(0)}°`, leftEdgeDown ? pivotX + wedgeR + 4 : pivotX - wedgeR - 4, pivotY - 4);
+        ctxRear.restore();
+      }
+
+      ctxRear.save();
+      const liftY = Math.abs(Math.sin(rad)) * (bLen * 0.48);
+      ctxRear.translate(cx, pose.boardY - liftY);
+      ctxRear.rotate(rad);
+      ctxRear.lineWidth = 7;
+      ctxRear.lineCap = 'round';
+      ctxRear.strokeStyle = bColor;
+      ctxRear.beginPath();
+      ctxRear.moveTo(-bLen / 2, 0);
+      ctxRear.lineTo(bLen / 2, 0);
+      ctxRear.stroke();
+      ctxRear.restore();
+
+      ctxRear.save();
+      ctxRear.strokeStyle = C.hip;
+      ctxRear.globalAlpha = 0.52;
+      ctxRear.lineWidth = 1.6;
+      ctxRear.setLineDash([4, 3]);
+      ctxRear.beginPath();
+      ctxRear.moveTo(pose.hipX, pose.hipY + 8);
+      ctxRear.lineTo(pose.hipX, groundY);
+      ctxRear.stroke();
+      ctxRear.setLineDash([]);
+
+      ctxRear.fillStyle = C.hip;
+      ctxRear.globalAlpha = 1;
+      ctxRear.beginPath();
+      ctxRear.moveTo(pose.hipX, groundY);
+      ctxRear.lineTo(pose.hipX - 4.5, groundY - 7);
+      ctxRear.lineTo(pose.hipX + 4.5, groundY - 7);
+      ctxRear.closePath();
+      ctxRear.fill();
+
+      const clampedX = Math.max(36, Math.min(W - 110, pose.hipX));
+      ctxRear.font = '600 12px system-ui, -apple-system, sans-serif';
+      ctxRear.textAlign = 'center';
+      ctxRear.fillText('胯部落点', clampedX, groundY + 16);
+      ctxRear.restore();
+
+      ctxRear.save();
+      ctxRear.lineCap = 'round';
+      ctxRear.lineJoin = 'round';
+      ctxRear.strokeStyle = C.fg;
+      ctxRear.lineWidth = 5;
+      ctxRear.beginPath();
+      ctxRear.moveTo(pose.ankleX, pose.ankleY);
+      ctxRear.lineTo(pose.kneeX, pose.kneeY);
+      ctxRear.lineTo(pose.hipX, pose.hipY);
+      ctxRear.stroke();
+
+      ctxRear.lineWidth = 6;
+      ctxRear.beginPath();
+      ctxRear.moveTo(pose.hipX, pose.hipY);
+      ctxRear.lineTo(pose.shX, pose.shY);
+      ctxRear.stroke();
+
+      ctxRear.fillStyle = C.fg;
+      ctxRear.beginPath();
+      ctxRear.arc(pose.headX, pose.headY, 10.5, 0, Math.PI * 2);
+      ctxRear.fill();
+      ctxRear.fillStyle = C.toe;
+      ctxRear.beginPath();
+      // Visor on LEFT for Goofy, RIGHT for Regular!
+      ctxRear.roundRect(M.isReg ? pose.headX + 3 : pose.headX - 11.5, pose.headY - 3.5, 8.5, 5.5, 2);
+      ctxRear.fill();
+
+      // Boot pressure label beside shin
+      const shinX = (pose.ankleX + pose.kneeX) / 2;
+      const shinY = (pose.ankleY + pose.kneeY) / 2;
+      if (isToe && !isMistake) {
+        ctxRear.font = '600 12px system-ui, -apple-system, sans-serif';
+        ctxRear.fillStyle = C.toe;
+        ctxRear.textAlign = M.isReg ? 'left' : 'right';
+        ctxRear.fillText(M.isReg ? '压鞋舌 →' : '← 压鞋舌', shinX + (M.isReg ? 10 : -10), shinY + 3);
+      } else if (isHeel) {
+        ctxRear.font = '600 12px system-ui, -apple-system, sans-serif';
+        ctxRear.fillStyle = C.heel;
+        ctxRear.textAlign = M.isReg ? 'right' : 'left';
+        ctxRear.fillText(M.isReg ? '← 靠背板' : '靠背板 →', shinX + (M.isReg ? -10 : 10), shinY + 3);
+      }
+
+      const pNorm = ((u % 1) + 1) % 1;
+      const c1 = getShiftCenter();
+      const c2 = (c1 + 0.5) % 1;
+      const nearC1 = Math.abs(pNorm - c1) < 0.08;
+      const nearC2 = Math.abs(pNorm - c2) < 0.08 || Math.abs(pNorm - (c2 + 1)) < 0.08;
+      if (!isMistake && (nearC1 || nearC2)) {
+        const dirX = d * (nearC1 ? -1 : 1);
+        const ax1 = pose.hipX;
+        const ay1 = pose.hipY;
+        const ax2 = ax1 + dirX * 32;
+        const ay2 = ay1 - (14 + S.extAmp * 12);
+
+        ctxRear.save();
+        ctxRear.strokeStyle = C.ok;
+        ctxRear.fillStyle = C.ok;
+        ctxRear.lineWidth = 2.6;
+        ctxRear.beginPath();
+        ctxRear.moveTo(ax1, ay1);
+        ctxRear.lineTo(ax2, ay2);
+        ctxRear.stroke();
+
+        const ang = Math.atan2(ay2 - ay1, ax2 - ax1);
+        ctxRear.beginPath();
+        ctxRear.moveTo(ax2, ay2);
+        ctxRear.lineTo(ax2 - 8 * Math.cos(ang - 0.45), ay2 - 8 * Math.sin(ang - 0.45));
+        ctxRear.lineTo(ax2 - 8 * Math.cos(ang + 0.45), ay2 - 8 * Math.sin(ang + 0.45));
+        ctxRear.closePath();
+        ctxRear.fill();
+
+        ctxRear.font = '600 12px system-ui, -apple-system, sans-serif';
+        ctxRear.textAlign = dirX < 0 ? 'right' : 'left';
+        ctxRear.fillText('斜向引申', ax2 + dirX * 4, ay2 - 2);
+        ctxRear.restore();
+      }
+
+      ctxRear.fillStyle = C.hip;
+      ctxRear.beginPath();
+      ctxRear.arc(pose.hipX, pose.hipY, 8.5, 0, Math.PI * 2);
+      ctxRear.fill();
+      ctxRear.strokeStyle = C.isLight ? '#ffffff' : '#0b0f17';
+      ctxRear.lineWidth = 2;
+      ctxRear.stroke();
+
+      ctxRear.font = '600 12px system-ui, -apple-system, sans-serif';
+      ctxRear.fillStyle = C.hip;
+      const lblRight = pose.hipX >= cx;
+      ctxRear.textAlign = lblRight ? 'left' : 'right';
+      ctxRear.fillText('胯部', pose.hipX + (lblRight ? 13 : -13), pose.hipY + 4);
+      ctxRear.restore();
+
+      const mx = W - 44;
+      const mTop = 26;
+      const mBot = groundY - 8;
+      const mH = mBot - mTop;
+
+      ctxRear.save();
+      ctxRear.font = '600 12px system-ui, -apple-system, sans-serif';
+      ctxRear.textAlign = 'center';
+      ctxRear.fillStyle = bodyH > 0.55 ? C.accent : C.muted;
+      ctxRear.fillText('↑ 引申', mx, 16);
+      ctxRear.fillStyle = bodyH < 0.35 ? C.fg : C.muted;
+      ctxRear.fillText('↓ 下蹲', mx, groundY + 16);
+
+      ctxRear.strokeStyle = C.border;
+      ctxRear.lineWidth = 6;
+      ctxRear.lineCap = 'round';
+      ctxRear.beginPath();
+      ctxRear.moveTo(mx, mTop);
+      ctxRear.lineTo(mx, mBot);
+      ctxRear.stroke();
+
+      const my = mBot - bodyH * mH;
+      ctxRear.fillStyle = C.accent;
+      ctxRear.beginPath();
+      ctxRear.arc(mx, my, 6, 0, Math.PI * 2);
+      ctxRear.fill();
+      ctxRear.strokeStyle = C.isLight ? '#ffffff' : '#0b0f17';
+      ctxRear.lineWidth = 2;
+      ctxRear.stroke();
+      ctxRear.restore();
+
+      const wTop = H - waveH + 6;
+      const wBot = H - 16;
+      const wL = 14;
+      const wR = W - 14;
+      const wW = wR - wL;
+      const wH = Math.max(20, wBot - wTop);
+
+      ctxRear.save();
+      ctxRear.strokeStyle = C.border;
+      ctxRear.lineWidth = 1;
+      ctxRear.beginPath();
+      ctxRear.moveTo(wL, wTop - 6);
+      ctxRear.lineTo(wR, wTop - 6);
+      ctxRear.stroke();
+
+      [0.03, 0.53].forEach(fp => {
+        const fx = wL + fp * wW;
+        ctxRear.strokeStyle = C.muted;
+        ctxRear.globalAlpha = 0.32;
+        ctxRear.setLineDash([2, 2]);
+        ctxRear.beginPath();
+        ctxRear.moveTo(fx, wTop);
+        ctxRear.lineTo(fx, wBot);
+        ctxRear.stroke();
+        ctxRear.setLineDash([]);
+        ctxRear.globalAlpha = 0.85;
+        ctxRear.font = '12px system-ui, -apple-system, sans-serif';
+        ctxRear.fillStyle = C.muted;
+        ctxRear.textAlign = 'center';
+        if (fp > 0.2) ctxRear.fillText('过滚落线蹲稳', fx, H - 2);
+      });
+
+      ctxRear.beginPath();
+      for (let i = 0; i <= 100; i++) {
+        const px = i / 100;
+        const hv = getBodyHeight(px);
+        const x = wL + px * wW;
+        const y = wBot - hv * wH;
+        if (i === 0) ctxRear.moveTo(x, y);
+        else ctxRear.lineTo(x, y);
+      }
+      ctxRear.strokeStyle = C.accent;
+      ctxRear.lineWidth = 2.2;
+      ctxRear.stroke();
+
+      [c1, c2].forEach((cp, idx) => {
+        const cxm = wL + cp * wW;
+        const cym = wBot - getBodyHeight(cp) * wH;
+        ctxRear.fillStyle = idx === 0 ? C.toe : C.heel;
+        ctxRear.beginPath();
+        ctxRear.arc(cxm, cym, 3.5, 0, Math.PI * 2);
+        ctxRear.fill();
+        ctxRear.font = '12px system-ui, -apple-system, sans-serif';
+        ctxRear.textAlign = 'center';
+        ctxRear.fillText(idx === 0 ? (mode === 'late' ? '晚换前刃' : '提前换前刃') : (mode === 'late' ? '晚换后刃' : '提前换后刃'), cxm, H - 2);
+      });
+
+      const curX = wL + u * wW;
+      const curY = wBot - bodyH * wH;
+      ctxRear.fillStyle = C.accent;
+      ctxRear.beginPath();
+      ctxRear.arc(curX, curY, 5.2, 0, Math.PI * 2);
+      ctxRear.fill();
+      ctxRear.strokeStyle = C.isLight ? '#ffffff' : '#0b0f17';
+      ctxRear.lineWidth = 1.8;
+      ctxRear.stroke();
+      ctxRear.restore();
+    }
+
+    // =========================================================================
+    // VIEW 3: FRONT FOOT VS BACK FOOT CROSS-SECTIONS (Mirrored by M.dir!)
+    // =========================================================================
+    function drawOneFoot(cx, cy, boxW, rawAngleDeg, title, subTag, C, M) {
+      const boardLen = Math.min(boxW * 0.54, 92);
+      const visDeg = M.dir * rawAngleDeg;
+      const rad = (visDeg * Math.PI) / 180;
+      const isToe = rawAngleDeg < -1.5;
+      const isHeel = rawAngleDeg > 1.5;
+      const col = isToe ? C.toe : isHeel ? C.heel : C.fg;
+      const absDeg = Math.abs(rawAngleDeg);
+      const leftEdgeDown = visDeg < -1.5;
+
+      ctxFeet.save();
+      ctxFeet.font = '600 13px system-ui, -apple-system, sans-serif';
+      ctxFeet.fillStyle = C.fg;
+      ctxFeet.textAlign = 'center';
+      ctxFeet.fillText(title, cx, 16);
+
+      ctxFeet.font = '600 12px ui-monospace, SFMono-Regular, monospace';
+      const nearFlat = absDeg < 2.2;
+      ctxFeet.fillStyle = nearFlat ? C.fg : col;
+      ctxFeet.fillText(
+        nearFlat ? '0° 瞬时穿过' : `${isToe ? '前刃 ' : '后刃 '}${absDeg.toFixed(0)}°`,
+        cx, 35
+      );
+
+      const snowY = cy + 28;
+      ctxFeet.strokeStyle = C.border;
+      ctxFeet.lineWidth = 1.6;
+      ctxFeet.setLineDash([4, 4]);
+      ctxFeet.beginPath();
+      ctxFeet.moveTo(cx - boxW * 0.44, snowY);
+      ctxFeet.lineTo(cx + boxW * 0.44, snowY);
+      ctxFeet.stroke();
+      ctxFeet.setLineDash([]);
+
+      if (absDeg > 3) {
+        const pivotX = leftEdgeDown ? cx - (boardLen / 2) * Math.cos(rad) : cx + (boardLen / 2) * Math.cos(rad);
+        const pivotY = snowY - 2;
+        const rWedge = 36;
+        ctxFeet.beginPath();
+        ctxFeet.moveTo(pivotX, pivotY);
+        if (leftEdgeDown) ctxFeet.arc(pivotX, pivotY, rWedge, -Math.abs(rad), 0, false);
+        else ctxFeet.arc(pivotX, pivotY, rWedge, Math.PI, Math.PI + Math.abs(rad), false);
+        ctxFeet.closePath();
+        ctxFeet.fillStyle = col;
+        ctxFeet.globalAlpha = 0.18;
+        ctxFeet.fill();
+        ctxFeet.globalAlpha = 1;
+      }
+
+      ctxFeet.font = '12px system-ui, -apple-system, sans-serif';
+      if (M.isReg) {
+        ctxFeet.textAlign = 'left';
+        ctxFeet.fillStyle = isHeel ? C.heel : C.muted;
+        ctxFeet.fillText('后刃', cx - boxW * 0.44, snowY + 16);
+        ctxFeet.textAlign = 'right';
+        ctxFeet.fillStyle = isToe ? C.toe : C.muted;
+        ctxFeet.fillText('前刃', cx + boxW * 0.44, snowY + 16);
+      } else {
+        ctxFeet.textAlign = 'left';
+        ctxFeet.fillStyle = isToe ? C.toe : C.muted;
+        ctxFeet.fillText('前刃', cx - boxW * 0.44, snowY + 16);
+        ctxFeet.textAlign = 'right';
+        ctxFeet.fillStyle = isHeel ? C.heel : C.muted;
+        ctxFeet.fillText('后刃', cx + boxW * 0.44, snowY + 16);
+      }
+
+      if (subTag) {
+        ctxFeet.textAlign = 'center';
+        ctxFeet.fillStyle = C.ok;
+        ctxFeet.font = '600 12px system-ui, -apple-system, sans-serif';
+        ctxFeet.fillText(subTag, cx, snowY + 16);
+      }
+
+      const liftY = Math.abs(Math.sin(rad)) * (boardLen * 0.48);
+      ctxFeet.translate(cx, snowY - 4 - liftY);
+      ctxFeet.rotate(rad);
+
+      ctxFeet.lineWidth = 7.5;
+      ctxFeet.lineCap = 'round';
+      ctxFeet.strokeStyle = col;
+      ctxFeet.beginPath();
+      ctxFeet.moveTo(-boardLen / 2, 0);
+      ctxFeet.lineTo(boardLen / 2, 0);
+      ctxFeet.stroke();
+
+      if (isToe || isHeel) {
+        ctxFeet.fillStyle = col;
+        ctxFeet.beginPath();
+        ctxFeet.arc(leftEdgeDown ? -boardLen / 2 : boardLen / 2, 2.5, 4.5, 0, Math.PI * 2);
+        ctxFeet.fill();
+      }
+      ctxFeet.restore();
+    }
+
+    function drawFeet(C, frontDeg, backDeg) {
+      const S = SLOPES[slopeKey];
+      const M = getStanceMeta();
+      const W = cvFeet.clientWidth;
+      const H = cvFeet.clientHeight;
+      ctxFeet.clearRect(0, 0, W, H);
+
+      const effFront = (mode === 'mistake' && frontDeg < 0) ? frontDeg * 0.36 : frontDeg;
+      const effBack = (mode === 'mistake' && backDeg < 0) ? backDeg * 0.36 : backDeg;
+      const diff = Math.abs(effFront - effBack);
+      const isTwisting = diff > 3.5;
+      const halfW = W / 2;
+      const cy = H * 0.62;
+
+      drawOneFoot(halfW * 0.47, cy, halfW * 0.9, effFront, `${M.F}（前脚 · 先动）`, isTwisting ? '先过 0°!' : '', C, M);
+      drawOneFoot(halfW * 1.53, cy, halfW * 0.9, effBack, `${M.B}（后脚 · 跟上）`, isTwisting ? `晚 ${S.lagSec}` : '', C, M);
+
+      ctxFeet.save();
+      ctxFeet.textAlign = 'center';
+      ctxFeet.font = '600 12px system-ui, -apple-system, sans-serif';
+      ctxFeet.fillStyle = isTwisting ? C.ok : C.muted;
+      ctxFeet.fillText(isTwisting ? '拧板传导 →' : '同步吃稳', halfW, cy + 12);
+      ctxFeet.restore();
+    }
+
+    // =========================================================================
+    // VIEW 5: LIVE-SYNCED ZOOMED BOOT & BINDING ANATOMY (Mirrored by scale(dir,1)!)
+    // =========================================================================
+    function drawBootArrow(x1, y1, x2, y2, color, lw = 2.5) {
+      ctxBoot.save();
+      ctxBoot.strokeStyle = color;
+      ctxBoot.fillStyle = color;
+      ctxBoot.lineWidth = lw;
+      ctxBoot.lineCap = 'round';
+      ctxBoot.beginPath();
+      ctxBoot.moveTo(x1, y1);
+      ctxBoot.lineTo(x2, y2);
+      ctxBoot.stroke();
+      const ang = Math.atan2(y2 - y1, x2 - x1);
+      ctxBoot.beginPath();
+      ctxBoot.moveTo(x2, y2);
+      ctxBoot.lineTo(x2 - 8 * Math.cos(ang - 0.45), y2 - 8 * Math.sin(ang - 0.45));
+      ctxBoot.lineTo(x2 - 8 * Math.cos(ang + 0.45), y2 - 8 * Math.sin(ang + 0.45));
+      ctxBoot.closePath();
+      ctxBoot.fill();
+      ctxBoot.restore();
+    }
+
+    function drawBoot(C, frontDeg) {
+      const S = SLOPES[slopeKey];
+      const M = getStanceMeta();
+      const d = M.dir; // +1 Goofy (Toe left), -1 Regular (Toe right)
+      const W = cvBoot.clientWidth;
+      const H = cvBoot.clientHeight;
+      ctxBoot.clearRect(0, 0, W, H);
+
+      const cx = W * 0.5;
+      const groundY = H - 24;
+
+      const norm = Math.max(-1, Math.min(1, frontDeg / S.maxEdge));
+      const badTip = forceTiptoe && norm < -0.15;
+      const badHip = mode === 'mistake' && norm < -0.15;
+      const jitter = badTip ? Math.sin(performance.now() * 0.025) * 1.3 : 0;
+
+      // Local angle (canonical Goofy frame: negative = Toe edge down, positive = Heel edge down)
+      const localDeg = (badTip || badHip)
+        ? Math.max(-11, frontDeg * 0.36) + jitter
+        : Math.max(-26, Math.min(26, frontDeg * 0.72));
+      const localRad = (localDeg * Math.PI) / 180;
+
+      const isToe = frontDeg < -2;
+      const isHeel = frontDeg > 2;
+      const edgeCol = (badTip || badHip) ? C.hip : (isToe ? C.toe : isHeel ? C.heel : C.fg);
+
+      if (badTip) {
+        bootSub.textContent = '✗ 踮脚尖误区：脚跟悬空、鞋舌空着没借力、小腿易抽筋';
+        bootSub.style.color = 'var(--error)';
+      } else if (badHip) {
+        bootSub.textContent = '✗ 撅屁股误区：重心没过来，小腿顶不紧鞋舌';
+        bootSub.style.color = 'var(--error)';
+      } else if (isToe) {
+        bootSub.textContent = '✓ 前刃：小腿顶紧鞋舌，脚底平贴鞋底（绝不踮脚）';
+        bootSub.style.color = 'var(--chart-1)';
+      } else if (isHeel) {
+        bootSub.textContent = '✓ 后刃：勾脚踝抬前脚掌（微调）+ 小腿肚靠背板（扛体重）';
+        bootSub.style.color = 'var(--chart-2)';
+      } else {
+        bootSub.textContent = '0° 瞬时换刃：松开旧侧，平稳切入另一侧杠杆';
+        bootSub.style.color = 'var(--muted-foreground)';
+      }
+
+      ctxBoot.font = '600 12px system-ui, -apple-system, sans-serif';
+      if (M.isReg) {
+        ctxBoot.textAlign = 'left';
+        ctxBoot.fillStyle = isHeel ? C.heel : C.muted;
+        ctxBoot.fillText('← 后刃（脚跟 / 背板侧）', 10, 16);
+        ctxBoot.textAlign = 'right';
+        ctxBoot.fillStyle = isToe ? edgeCol : C.muted;
+        ctxBoot.fillText('前刃（脚尖 / 鞋舌侧） →', W - 10, 16);
+      } else {
+        ctxBoot.textAlign = 'left';
+        ctxBoot.fillStyle = isToe ? edgeCol : C.muted;
+        ctxBoot.fillText('← 前刃（脚尖 / 鞋舌侧）', 10, 16);
+        ctxBoot.textAlign = 'right';
+        ctxBoot.fillStyle = isHeel ? C.heel : C.muted;
+        ctxBoot.fillText('后刃（脚跟 / 背板侧） →', W - 10, 16);
+      }
+
+      ctxBoot.strokeStyle = C.border;
+      ctxBoot.lineWidth = 2;
+      ctxBoot.beginPath();
+      ctxBoot.moveTo(14, groundY);
+      ctxBoot.lineTo(W - 14, groundY);
+      ctxBoot.stroke();
+
+      const boardHalf = 82;
+      const liftY = Math.abs(Math.sin(localRad)) * boardHalf;
+      const boardCX = cx;
+      const boardCY = groundY - 5 - liftY;
+
+      // Exact world transform matching translate(boardCX, boardCY) -> scale(d, 1) -> rotate(localRad)
+      function toWorld(lx, ly) {
+        const cos = Math.cos(localRad);
+        const sin = Math.sin(localRad);
+        const rx = lx * cos - ly * sin;
+        const ry = lx * sin + ly * cos;
+        return { x: boardCX + d * rx, y: boardCY + ry };
+      }
+
+      const tongueAmt = (isToe && !badTip && !badHip) ? Math.min(1, Math.abs(norm)) : 0;
+      const highbackAmt = isHeel ? Math.min(1, Math.abs(norm)) : 0;
+      const heelLift = badTip ? 1 : 0;
+      const ankleFlex = highbackAmt;
+      const shinTilt = badTip
+        ? 0.04
+        : (badHip ? -0.05 : (isToe ? -0.26 * tongueAmt : 0.22 * highbackAmt));
+
+      ctxBoot.save();
+      ctxBoot.translate(boardCX, boardCY);
+      ctxBoot.scale(d, 1);
+      ctxBoot.rotate(localRad);
+
+      ctxBoot.lineWidth = 8;
+      ctxBoot.lineCap = 'round';
+      ctxBoot.strokeStyle = edgeCol;
+      ctxBoot.beginPath();
+      ctxBoot.moveTo(-boardHalf, 0);
+      ctxBoot.lineTo(boardHalf, 0);
+      ctxBoot.stroke();
+
+      if (isToe || isHeel) {
+        ctxBoot.fillStyle = edgeCol;
+        ctxBoot.beginPath();
+        ctxBoot.arc(isToe ? -boardHalf : boardHalf, 3, 4.5, 0, Math.PI * 2);
+        ctxBoot.fill();
+      }
+
+      ctxBoot.fillStyle = C.isLight ? '#475569' : '#64748b';
+      ctxBoot.beginPath();
+      ctxBoot.roundRect(-55, -12, 112, 9, 3);
+      ctxBoot.fill();
+
+      ctxBoot.save();
+      ctxBoot.lineCap = 'round';
+      ctxBoot.beginPath();
+      ctxBoot.moveTo(53, -10);
+      ctxBoot.quadraticCurveTo(55, -52, 42, -102);
+      ctxBoot.strokeStyle = highbackAmt > 0.35 ? C.heel : (C.isLight ? '#475569' : '#64748b');
+      ctxBoot.lineWidth = highbackAmt > 0.35 ? 10 : 8;
+      ctxBoot.stroke();
+      if (highbackAmt > 0.25) {
+        ctxBoot.strokeStyle = C.heel;
+        ctxBoot.globalAlpha = 0.26;
+        ctxBoot.lineWidth = 17;
+        ctxBoot.beginPath();
+        ctxBoot.moveTo(50, -36);
+        ctxBoot.quadraticCurveTo(49, -66, 43, -94);
+        ctxBoot.stroke();
+        ctxBoot.globalAlpha = 1;
+      }
+      ctxBoot.restore();
+
+      ctxBoot.save();
+      ctxBoot.beginPath();
+      ctxBoot.moveTo(-57, -13);
+      ctxBoot.quadraticCurveTo(-65, -24, -55, -34);
+      ctxBoot.lineTo(-24, -40);
+      ctxBoot.lineTo(-25, -94);
+      ctxBoot.lineTo(35, -92);
+      ctxBoot.quadraticCurveTo(46, -52, 45, -13);
+      ctxBoot.closePath();
+      ctxBoot.fillStyle = C.isLight ? 'rgba(15,23,42,0.06)' : 'rgba(241,245,249,0.08)';
+      ctxBoot.fill();
+      ctxBoot.strokeStyle = C.muted;
+      ctxBoot.lineWidth = 1.8;
+      ctxBoot.stroke();
+      ctxBoot.restore();
+
+      ctxBoot.save();
+      ctxBoot.lineCap = 'round';
+      ctxBoot.beginPath();
+      ctxBoot.moveTo(-25, -39);
+      ctxBoot.quadraticCurveTo(-28, -66, -24, -100);
+      ctxBoot.strokeStyle = tongueAmt > 0.35 ? C.toe : (C.isLight ? '#475569' : '#94a3b8');
+      ctxBoot.lineWidth = tongueAmt > 0.35 ? 9 : 7;
+      ctxBoot.stroke();
+      if (tongueAmt > 0.25) {
+        ctxBoot.strokeStyle = C.toe;
+        ctxBoot.globalAlpha = 0.26;
+        ctxBoot.lineWidth = 17;
+        ctxBoot.beginPath();
+        ctxBoot.moveTo(-26, -45);
+        ctxBoot.quadraticCurveTo(-28, -70, -24, -94);
+        ctxBoot.stroke();
+        ctxBoot.globalAlpha = 1;
+      }
+      ctxBoot.restore();
+
+      const ankleX = 12 - heelLift * 6;
+      const ankleY = -30 - heelLift * 14;
+      const heelX = 34 - heelLift * 8;
+      const heelY = -17 - heelLift * 18;
+      const ballX = -28;
+      const ballY = -17 - ankleFlex * 7;
+      const toeX = -51;
+      const toeY = -19 - ankleFlex * 13 + (badTip ? 3 : 0);
+
+      const shinLen = 108;
+      const shinTopX = ankleX + Math.sin(shinTilt) * shinLen;
+      const shinTopY = ankleY - Math.cos(shinTilt) * shinLen;
+
+      ctxBoot.save();
+      ctxBoot.lineCap = 'round';
+      ctxBoot.lineJoin = 'round';
+      const dxS = shinTopX - ankleX;
+      const dyS = shinTopY - ankleY;
+      const lenS = Math.hypot(dxS, dyS) || 1;
+      const nx = -dyS / lenS;
+      const ny = dxS / lenS;
+
+      ctxBoot.beginPath();
+      ctxBoot.moveTo(ankleX - nx * 12, ankleY - ny * 12);
+      ctxBoot.lineTo(shinTopX - nx * 15, shinTopY - ny * 15);
+      ctxBoot.lineTo(shinTopX + nx * 17, shinTopY + ny * 17);
+      ctxBoot.quadraticCurveTo(
+        ankleX + dxS * 0.58 + nx * 25,
+        ankleY + dyS * 0.58 + ny * 25,
+        ankleX + nx * 13,
+        ankleY + ny * 13
+      );
+      ctxBoot.closePath();
+      ctxBoot.fillStyle = C.isLight ? 'rgba(79,70,229,0.16)' : 'rgba(129,140,248,0.22)';
+      ctxBoot.fill();
+      ctxBoot.strokeStyle = C.fg;
+      ctxBoot.lineWidth = 2.1;
+      ctxBoot.stroke();
+
+      ctxBoot.beginPath();
+      ctxBoot.moveTo(ankleX - 9, ankleY + 2);
+      ctxBoot.lineTo(toeX, toeY - 7);
+      ctxBoot.quadraticCurveTo(toeX - 5, toeY, toeX + 3, toeY + 3);
+      ctxBoot.lineTo(ballX, ballY + 2);
+      ctxBoot.lineTo(heelX, heelY + 2);
+      ctxBoot.quadraticCurveTo(heelX + 8, heelY - 4, ankleX + 10, ankleY + 2);
+      ctxBoot.closePath();
+      ctxBoot.fillStyle = C.isLight ? 'rgba(79,70,229,0.20)' : 'rgba(129,140,248,0.28)';
+      ctxBoot.fill();
+      ctxBoot.strokeStyle = C.fg;
+      ctxBoot.lineWidth = 2;
+      ctxBoot.stroke();
+
+      ctxBoot.fillStyle = highbackAmt > 0.45 ? C.heel : C.fg;
+      ctxBoot.beginPath();
+      ctxBoot.arc(ankleX, ankleY, highbackAmt > 0.45 ? 5 : 3.5, 0, Math.PI * 2);
+      ctxBoot.fill();
+
+      ctxBoot.strokeStyle = C.isLight ? '#334155' : '#cbd5e1';
+      ctxBoot.lineWidth = 4.2;
+      ctxBoot.globalAlpha = 0.7;
+      ctxBoot.beginPath();
+      ctxBoot.moveTo(-28, -36);
+      ctxBoot.quadraticCurveTo(-8, -34, 8, -14);
+      ctxBoot.moveTo(-55, -24);
+      ctxBoot.quadraticCurveTo(-47, -19, -39, -13);
+      ctxBoot.stroke();
+      ctxBoot.globalAlpha = 1;
+
+      if (tongueAmt > 0.45) {
+        drawBootArrow(-2, -72, -22, -72, C.toe, 2.7);
+        drawBootArrow(-45, -40, -74, -8, C.toe, 2.5);
+      } else if (highbackAmt > 0.45) {
+        drawBootArrow(26, -70, 45, -70, C.heel, 2.7);
+        ctxBoot.save();
+        ctxBoot.strokeStyle = C.heel;
+        ctxBoot.fillStyle = C.heel;
+        ctxBoot.lineWidth = 2.3;
+        ctxBoot.beginPath();
+        ctxBoot.arc(ankleX - 2, ankleY - 2, 21, Math.PI * 0.96, Math.PI * 1.42, false);
+        ctxBoot.stroke();
+        const ax = ankleX - 2 + 21 * Math.cos(Math.PI * 1.42);
+        const ay = ankleY - 2 + 21 * Math.sin(Math.PI * 1.42);
+        ctxBoot.beginPath();
+        ctxBoot.moveTo(ax + 4, ay - 2);
+        ctxBoot.lineTo(ax - 5, ay - 3);
+        ctxBoot.lineTo(ax - 1, ay + 5);
+        ctxBoot.closePath();
+        ctxBoot.fill();
+        ctxBoot.restore();
+        drawBootArrow(-35, -18, -35, -34, C.heel, 2.1);
+        drawBootArrow(52, -38, 76, -8, C.heel, 2.5);
+      } else if (badTip || badHip) {
+        ctxBoot.strokeStyle = C.hip;
+        ctxBoot.lineWidth = 2;
+        ctxBoot.setLineDash([3, 2]);
+        ctxBoot.beginPath();
+        ctxBoot.moveTo(-21, -74);
+        ctxBoot.lineTo(-2, -74);
+        ctxBoot.stroke();
+        ctxBoot.setLineDash([]);
+        if (badTip) drawBootArrow(30, -14, 30, -32, C.hip, 2.3);
+      }
+      ctxBoot.restore();
+      ctxBoot.restore();
+
+      // Unrotated horizontal labels positioned cleanly on the correct left/right sides!
+      const ptTongue = toWorld(-30, -74);
+      const ptBack = toWorld(50, -74);
+      const ptShin = toWorld(10, -118);
+      const ptFoot = toWorld(-26, -18);
+
+      ctxBoot.save();
+      ctxBoot.font = '600 12px system-ui, -apple-system, sans-serif';
+
+      // Label: 鞋舌 (on left for Goofy, right for Regular)
+      const tOut = -d; // -1 left, +1 right
+      const tEndX = Math.max(16, Math.min(W - 16, ptTongue.x + tOut * 28));
+      ctxBoot.strokeStyle = tongueAmt > 0.45 ? C.toe : C.border;
+      ctxBoot.lineWidth = 1.2;
+      ctxBoot.beginPath();
+      ctxBoot.moveTo(ptTongue.x + tOut * 4, ptTongue.y);
+      ctxBoot.lineTo(tEndX, ptTongue.y);
+      ctxBoot.stroke();
+      ctxBoot.textAlign = tOut < 0 ? 'right' : 'left';
+      ctxBoot.fillStyle = (badTip || badHip) ? C.hip : (tongueAmt > 0.45 ? C.toe : C.fg);
+      ctxBoot.fillText(
+        (badTip || badHip) ? '鞋舌(没压实!)' : (tongueAmt > 0.45 ? '鞋舌(顶紧!)' : '鞋舌'),
+        tEndX + tOut * 4, ptTongue.y + 4
+      );
+
+      // Label: 固定器背板 (on right for Goofy, left for Regular)
+      const bOut = d;
+      const bEndX = Math.max(16, Math.min(W - 16, ptBack.x + bOut * 26));
+      ctxBoot.strokeStyle = highbackAmt > 0.45 ? C.heel : C.border;
+      ctxBoot.beginPath();
+      ctxBoot.moveTo(ptBack.x + bOut * 5, ptBack.y);
+      ctxBoot.lineTo(bEndX, ptBack.y);
+      ctxBoot.stroke();
+      ctxBoot.textAlign = bOut > 0 ? 'left' : 'right';
+      ctxBoot.fillStyle = highbackAmt > 0.45 ? C.heel : C.fg;
+      ctxBoot.fillText(
+        highbackAmt > 0.45 ? '背板(靠紧!)' : '固定器背板',
+        bEndX + bOut * 4, ptBack.y + 4
+      );
+
+      // Label: 小腿
+      ctxBoot.textAlign = 'center';
+      ctxBoot.fillStyle = C.fg;
+      ctxBoot.fillText('小腿', ptShin.x, Math.max(30, ptShin.y - 4));
+
+      // Foot / Ankle / Heel status cue
+      if (badTip) {
+        const ptHeel = toWorld(38, -22);
+        ctxBoot.fillStyle = C.hip;
+        ctxBoot.textAlign = bOut > 0 ? 'left' : 'right';
+        ctxBoot.fillText('脚跟悬空(踮脚!)', ptHeel.x + bOut * 16, ptHeel.y + 6);
+      } else if (highbackAmt > 0.45) {
+        ctxBoot.fillStyle = C.heel;
+        ctxBoot.textAlign = tOut < 0 ? 'right' : 'left';
+        ctxBoot.fillText('勾脚踝(抬前脚掌) ↑', ptFoot.x + tOut * 28, ptFoot.y - 6);
+      } else if (tongueAmt > 0.45) {
+        ctxBoot.fillStyle = C.ok;
+        ctxBoot.textAlign = tOut < 0 ? 'right' : 'left';
+        ctxBoot.fillText('脚底平贴鞋底 ✓', ptFoot.x + tOut * 30, ptFoot.y + 6);
+      }
+
+      ctxBoot.font = '12px system-ui, -apple-system, sans-serif';
+      ctxBoot.fillStyle = C.muted;
+      ctxBoot.textAlign = 'center';
+      ctxBoot.fillText(`雪面 · 实时同步${M.F}（前脚）鞋内发力与杠杆传导`, cx, H - 6);
+      ctxBoot.restore();
+    }
+
+    function drawAll() {
+      const C = getTheme();
+      const frontDeg = getFrontDeg(u);
+      const backDeg = getBackDeg(u);
+      const bodyH = getBodyHeight(u);
+      const hipT = getHipT(u);
+      const frontPct = getFrontWeightPct(u);
+
+      updateCoachText(frontDeg, backDeg, hipT, frontPct);
+      drawTop(C, frontDeg, backDeg, hipT, frontPct);
+      drawWeight(C, frontPct, bodyH);
+      drawRear(C, hipT, bodyH);
+      drawFeet(C, frontDeg, backDeg);
+      drawBoot(C, frontDeg);
+    }
+
+    function tick(ts) {
+      if (lastTs !== null && playing) {
+        const dt = Math.min(0.05, (ts - lastTs) / 1000);
+        u = (u + (dt * SPEEDS[speedIdx]) / BASE_CYCLE_SEC) % 1;
+        scrubber.value = Math.round(u * 1000);
+      }
+      lastTs = ts;
+      drawAll();
+      requestAnimationFrame(tick);
+    }
+
+    stanceBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        stance = btn.dataset.stance;
+        refreshStaticUI();
+        drawAll();
+      });
+    });
+
+    slopeBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        slopeKey = btn.dataset.slope;
+        refreshStaticUI();
+        drawAll();
+      });
+    });
+
+    modeBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        mode = btn.dataset.mode;
+        if (mode === 'early') {
+          forceBackWeight = false;
+          forceTiptoe = false;
+        }
+        refreshStaticUI();
+        drawAll();
+      });
+    });
+
+    btnForceBack.addEventListener('click', () => {
+      forceBackWeight = !forceBackWeight;
+      refreshStaticUI();
+      drawAll();
+    });
+
+    btnTiptoe.addEventListener('click', () => {
+      forceTiptoe = !forceTiptoe;
+      refreshStaticUI();
+      drawAll();
+    });
+
+    btnPlay.addEventListener('click', () => {
+      playing = !playing;
+      btnPlay.textContent = playing ? '暂停' : '播放';
+    });
+
+    btnSpeed.addEventListener('click', () => {
+      speedIdx = (speedIdx + 1) % SPEEDS.length;
+      btnSpeed.textContent = SPEED_LABELS[speedIdx];
+    });
+
+    scrubber.addEventListener('input', () => {
+      playing = false;
+      btnPlay.textContent = '播放';
+      u = Number(scrubber.value) / 1000;
+      drawAll();
+    });
+
+    jumpBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        playing = false;
+        btnPlay.textContent = '播放';
+        u = Number(btn.dataset.jump);
+        scrubber.value = Math.round(u * 1000);
+        drawAll();
+      });
+    });
+
+    window.addEventListener('resize', resizeAll);
+    refreshStaticUI();
+    resizeAll();
+    requestAnimationFrame(tick);
+  </script>
+</body>
+</html>
