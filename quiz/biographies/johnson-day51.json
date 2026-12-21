@@ -1,0 +1,69 @@
+{
+ "page": "/biographies/johnson-day51.html",
+ "title": "人物传记 · 凯瑟琳·约翰逊 · Day 51",
+ "page_en": "/biographies/johnson-day51.en.html",
+ "title_en": "Biographies · Katherine Johnson · Day 51",
+ "src_hash": "ad7e5b326a77",
+ "questions": [
+  {
+   "id": "955b6ea20a",
+   "question": "1962 年格伦点名要凯瑟琳·约翰逊手工复核 IBM 7090 算出的轨道。文章认为她当时的不可替代性来自哪里？",
+   "options": [
+    "在机器已经强到必须用、还没强到能被信任的窗口期，她能用一条完全独立的路径复现机器的结论",
+    "她熟悉 IBM 7090 的程序代码，能逐行找出机器计算流程中隐藏的编程错误",
+    "她是飞行研究部唯一有研究生学位的数学家，因此拥有签字确认轨道的资格",
+    "她手算比 IBM 7090 更快也更准，在发射前紧张的时限内总能比机器更早交出可用的结果"
+   ],
+   "answer": 0,
+   "explanation": "她用台式计算器花了一天半，比机器慢得多；价值在于独立验证，像 N 版本编程那样靠「错法不同」抓出共模故障。她恰恰没有研究生学位，这个窗口在 1970 年代机器被信任后就关上了。",
+   "question_en": "In 1962 John Glenn asked for Katherine Johnson by name to hand-check the IBM 7090's orbital numbers. Where does the article locate her irreplaceability at that moment?",
+   "options_en": [
+    "In a window when computers were too powerful not to use but not yet trusted, she could reproduce the machine's results along a completely independent path",
+    "She knew the IBM 7090's program code and could find hidden programming errors in its calculations line by line",
+    "She was the only mathematician in Flight Research with a graduate degree, which gave her authority to sign off on trajectories",
+    "She calculated faster and more accurately than the IBM 7090, delivering results ahead of the machine under launch deadlines"
+   ],
+   "explanation_en": "Working with a desktop calculator she took a day and a half — far slower than the machine; her value was independent verification, like N-version programming catching common-mode faults through different failure paths. She actually had no graduate degree, and the window closed in the 1970s once machines were trusted."
+  },
+  {
+   "id": "4b99329614",
+   "question": "1960 年约翰逊坚持以共同作者身份在技术报告上署名。文章为什么说这不是虚名？",
+   "options": [
+    "在 NASA，署名报告是唯一被制度记账的贡献，其余工作一律计入「组」",
+    "只有署名报告才会被交给宇航员和任务指挥使用，没署名的计算不能用于真实飞行",
+    "署名之后她的计算结果不再需要别人复核，可以直接作为任务的最终依据",
+    "署名报告让她因此晋升进管理层，从「算题的人」变成了可以独立立项的负责人"
+   ],
+   "answer": 0,
+   "explanation": "文章的判断是：制度只认归属的痕迹，留在「组」里等于没留；这份署名后来也是她「被指名」的凭据之一。但她 33 年都没进管理层，所以把署名理解成晋升通道是错的。",
+   "question_en": "In 1960 Johnson insisted on co-authorship of a technical report. Why does the article say this was no vanity?",
+   "options_en": [
+    "At NASA, authored reports were the only contributions the institution recorded; everything else was credited to 'the group'",
+    "Only authored reports were passed to astronauts and mission control; unsigned calculations couldn't be used for real flights",
+    "Once her name was on it, her results no longer needed anyone else's check and could serve directly as the mission's final basis",
+    "The authored report got her promoted into management, turning her from someone who ran numbers into a lead who could start projects"
+   ],
+   "explanation_en": "The article's point is that institutions only count traces of attribution — work left with 'the group' leaves no record — and this authorship later helped make her the one asked for by name. But she never entered management in 33 years, so reading authorship as a promotion path is wrong."
+  },
+  {
+   "id": "cd6a5f2adc",
+   "question": "约翰逊多次说「我没感觉到隔离，因为大家都在做研究」。文章从这句话得出什么推论？",
+   "options": [
+    "这说明兰利的种族隔离实际上并不严重，电影出于戏剧效果夸大了当时的处境",
+    "这说明她出于职业考虑刻意掩盖了自己受到的歧视，她的口述证词因此不可信",
+    "个人的适应与结构的失败可以同时为真：一个人穿过系统的经验，不能当作系统可被穿过的证据",
+    "这说明只要个人能力足够突出，制度性的障碍终究会在实际工作中自然消失"
+   ],
+   "answer": 2,
+   "explanation": "把注意力收缩到手上的题是高压下有效的生存策略，但也让她看不见系统层面的事实：她个人穿过去了，制度一寸没动，几百位同事仍然无名。这句话后来被用来论证障碍没那么高，恰恰是文章警惕的误用。",
+   "question_en": "Johnson often said, 'I didn't feel the segregation, because everyone was doing research.' What inference does the article draw?",
+   "options_en": [
+    "It shows segregation at Langley wasn't actually severe and the film exaggerated conditions for dramatic effect",
+    "It shows she deliberately concealed the discrimination she faced for career reasons, making her testimony unreliable",
+    "Personal adaptation and structural failure can both be true: one person's passage through a system isn't evidence that the system can be passed through",
+    "It shows that if individual talent is outstanding enough, institutional barriers eventually dissolve in day-to-day work"
+   ],
+   "explanation_en": "Narrowing attention to the problem at hand was an effective survival strategy under pressure, but it hid systemic facts: she got through, the institution didn't budge, and hundreds of colleagues stayed nameless. Using her line to argue the barriers weren't high is exactly the misuse the article warns against."
+  }
+ ]
+}

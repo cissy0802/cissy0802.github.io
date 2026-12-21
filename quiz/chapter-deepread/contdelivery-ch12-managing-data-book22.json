@@ -1,0 +1,69 @@
+{
+ "page": "/chapter-deepread/contdelivery-ch12-managing-data-book22.html",
+ "title": "持续交付 第 12 章 · 管理数据 — 专业书籍精读 Book 22",
+ "page_en": "/chapter-deepread/contdelivery-ch12-managing-data-book22.en.html",
+ "title_en": "Continuous Delivery Ch 12 · Managing Data — Book Deep Read 22",
+ "src_hash": "2e1e742f3497",
+ "questions": [
+  {
+   "id": "d2f93b74b7",
+   "question": "团队给每个数据库迁移都配了反向的 down 脚本，于是认为「随时可以回滚」。按《持续交付》第 12 章，这个判断错在哪？",
+   "options": [
+    "down 脚本撤得回结构、撤不回信息，被删列加回来是空的，而且它几乎从未被测试；可回滚性来自非破坏性迁移与兼容窗口",
+    "错在 down 脚本应与应用一起回滚，只要旧版应用和 down 脚本同时部署，就能保证新旧结构兼容",
+    "没错，只要每个迁移都配了正确的 down 脚本，回滚就是分钟级、无损的操作，这正是本章推荐的默认方案",
+    "错在 down 脚本执行太慢，应改用迁移前备份、出事后恢复，这样既不会丢数据也能更快恢复服务"
+   ],
+   "answer": 0,
+   "explanation": "down 脚本几乎从不在流水线上运行，出事那刻才第一次跑；即便跑通，删掉的列也只能加回一个空列。恢复备份会丢掉备份点之后的全部写入且要数小时。本章默认解是让 schema 同时兼容新旧应用，回滚时数据库什么都不用做。",
+   "question_en": "A team pairs every database migration with a reverse 'down' script and concludes they can always roll back. Per Chapter 12 of Continuous Delivery, what's wrong with this?",
+   "options_en": [
+    "A down script can restore structure but not information — a dropped column comes back empty — and it's almost never tested; rollback-ability comes from non-destructive migrations and a compatibility window",
+    "Down scripts must be rolled back alongside the app; deploying the old app and the down script together guarantees old and new schemas stay compatible",
+    "Nothing — as long as each migration has a correct down script, rollback is a fast, lossless operation, which is the chapter's recommended default",
+    "Down scripts are too slow; take a backup before migrating and restore on failure instead, which loses no data and recovers service faster"
+   ],
+   "explanation_en": "Down scripts almost never run in the pipeline, so the first run is during the incident — and even then a dropped column returns empty. Restoring a backup loses every write since the backup and takes hours. The chapter's default is a schema compatible with both app versions, so rolling back requires nothing on the database side."
+  },
+  {
+   "id": "4175f831b7",
+   "question": "想把一张生产表的列 addr 改名为 address，而线上应用不能停机。按本章的做法应当怎样做？",
+   "options": [
+    "同时发布新版应用与改名迁移即可，若需回滚，旧版应用会自动适配新的列名",
+    "把改名当成破坏性变更：先加新列、双写、回填后切读，隔几个发布周期确认无访问再删旧列",
+    "改名只是元数据操作，几乎没有风险，可以和新版应用放在同一次部署里一起直接完成，省去多次上线",
+    "先删除旧列再加新列，这样能避免双写带来的额外写放大，迁移脚本也更简洁"
+   ],
+   "answer": 1,
+   "explanation": "在数据库看来改名等于删加，旧版应用会当场找不到列，回滚就是全站故障。扩展-收缩把它拆成分开上线、各自可退的几小步，唯一不可逆的删除推迟到新路径被真实流量验证之后。",
+   "question_en": "You want to rename a production column from addr to address without downtime. What does the chapter prescribe?",
+   "options_en": [
+    "Ship the new app and the rename migration together; if you roll back, the old app will adapt to the new column name automatically",
+    "Treat the rename as a destructive change: add the new column, dual-write, backfill, switch reads, then drop the old one several releases later once it sees no access",
+    "A rename is just a metadata operation with little risk, so do it in the same deployment as the new app version and skip the multiple releases",
+    "Drop the old column first and then add the new one, avoiding the write amplification of dual writes and keeping the script simpler"
+   ],
+   "explanation_en": "To the database a rename is a drop plus an add, so the old app instantly can't find the column and a rollback becomes an outage. Expand-contract splits it into separately deployed, individually reversible steps, deferring the only irreversible drop until real traffic has validated the new path."
+  },
+  {
+   "id": "14cbd9ee85",
+   "question": "关于验收测试的数据，有人提议「把生产库整个拷到测试环境，再做脱敏，就最真实了」。按本章的观点？",
+   "options": [
+    "可行，但要让测试按固定顺序执行，后面的测试复用前面测试留下的数据，以控制数据量",
+    "可行：脱敏后的生产数据既真实又合规，是本章推荐的测试数据策略，只需定期刷新避免过时",
+    "脱敏只解决了隐私，库仍然太大拖慢反馈、没人拥有易互相污染、还带着历史脏数据；应让每个测试经应用 API 造自己的最小数据集",
+    "不可行，主要因为拷贝过程会锁住生产库，只要改在夜间低峰期拷贝，就可以采用"
+   ],
+   "answer": 2,
+   "explanation": "本章列了拷生产库的四条致命理由：太大、含个人数据、无人拥有、会腐化，脱敏只解决其中一条。推荐的是测试隔离：每个测试用独有键造最小数据，尽量通过应用 API 造；测试排序被明确反对，因为无法并行、无法单独重跑。",
+   "question_en": "For acceptance-test data, someone proposes copying the whole production database to the test environment and anonymizing it — 'that's the most realistic.' What does the chapter say?",
+   "options_en": [
+    "It works, but tests should run in a fixed order so later tests reuse data left by earlier ones, keeping volume under control",
+    "It works: anonymized production data is realistic and compliant, the chapter's recommended strategy, as long as it's refreshed periodically",
+    "Anonymization fixes only privacy: the copy is still too big and slows feedback, owned by no one so tests trample each other, and full of legacy dirty data; each test should create its own minimal data through the app's API",
+    "It doesn't work, mainly because copying locks the production database — copy during the overnight low-traffic window and it's fine"
+   ],
+   "explanation_en": "The chapter lists four fatal problems with copying production: too large, contains personal data, unowned, and it rots — anonymization addresses only one. It recommends test isolation, with each test building minimal data under unique keys, ideally via the app's API; test ordering is explicitly rejected because it prevents parallel runs and individual reruns."
+  }
+ ]
+}

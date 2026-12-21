@@ -1,0 +1,69 @@
+{
+ "page": "/deep-reading/staff-engineers-path-read919.html",
+ "title": "《The Staff Engineer's Path》— 好书精读 Read 919",
+ "page_en": "/deep-reading/staff-engineers-path-read919.en.html",
+ "title_en": "The Staff Engineer's Path — Deep Reading 919",
+ "src_hash": "89d510570117",
+ "questions": [
+  {
+   "id": "ad9a48521c",
+   "question": "几个团队反复争论优先级，每次都吵不出结果，而且没人能用一句话说清整个组织一年后要达到什么状态。按 Tanya Reilly 的「三张地图」，最缺的是哪张？",
+   "options": [
+    "飞行高度：大家在不同高度上说话，需要先对齐讨论的抽象层级",
+    "地形图：不了解组织里不成文的阻力和过节，计划才会一再走进沼泽",
+    "藏宝图：没有共同的终点，所有优先级讨论都没有裁判，只剩嗓门比赛",
+    "定位图：各团队把自己那格的要事误当成公司的要事，需要先把镜头拉远"
+   ],
+   "answer": 2,
+   "explanation": "藏宝图回答「一年后、三年后好的样子长什么样」，它缺失时优先级争论没有共同目的地可当裁判。作者的经验是，大多数「技术分歧」其实是第三张图缺失，人们却花几周在辩论定位问题。",
+   "question_en": "Several teams keep arguing over priorities without resolution, and nobody can state in one sentence where the whole organization should be in a year. In Tanya Reilly's 'three maps,' which map is most missing?",
+   "options_en": [
+    "Altitude: people are talking at different heights and must first align the level of abstraction",
+    "The topographic map: without knowing the unwritten resistance and old feuds, plans keep marching into swamps",
+    "The treasure map: with no shared destination, every priority debate lacks a referee and becomes a shouting match",
+    "The locator map: each team mistakes what matters in its own square for what matters to the company and needs to zoom out"
+   ],
+   "explanation_en": "The treasure map answers what good looks like in one or three years; without it, priority fights have no common destination to adjudicate them. The author's experience is that most 'technical disagreements' are really a missing third map, while people spend weeks arguing the first."
+  },
+  {
+   "id": "5e955d20b1",
+   "question": "Tanya Reilly 认为真正改变一个人职业轨迹的多半是「保荐」而不是「指导」。两者的关键区别是什么？",
+   "options": [
+    "保荐是公司正式指派的导师关系，指导是同事之间自发的非正式交流，因而后者更难长期持续",
+    "指导着眼长期的职业规划，保荐着眼眼前的具体技术问题，所以保荐见效更快",
+    "保荐需要经理授权才能进行，所以没有下属的 Staff 工程师通常只能提供指导",
+    "保荐是拿自己的信誉担保，把有风险、有曝光度的机会交给别人；指导是给建议，几乎不担风险"
+   ],
+   "answer": 3,
+   "explanation": "区别在谁承担风险：指导是零成本的善意，保荐是把自己的筹码押在别人身上，比如让对方去做向高层的汇报。建议人人给得起，机会只有手上有筹码的人给得了，而 Staff 恰恰第一次有了筹码，并不需要经理授权。",
+   "question_en": "Tanya Reilly argues that sponsorship, more than mentorship, is what usually changes someone's career trajectory. What is the key difference between them?",
+   "options_en": [
+    "Sponsorship is a formal mentor relationship assigned by the company, while mentorship is informal peer exchange that's harder to sustain",
+    "Mentorship targets long-term career planning while sponsorship targets immediate technical problems, so sponsorship pays off faster",
+    "Sponsorship requires a manager's authorization, so Staff engineers without reports can usually only mentor",
+    "Sponsorship stakes your own credibility to hand someone a risky, visible opportunity; mentorship gives advice and costs almost nothing"
+   ],
+   "explanation_en": "The difference is who bears the risk: mentorship is costless goodwill, while sponsorship puts your own chips on someone else — say, letting them present to leadership. Anyone can give advice, but only people holding chips can give opportunities, and Staff engineers have those chips for the first time — no manager sign-off needed."
+  },
+  {
+   "id": "7e5e4a14bf",
+   "question": "一份技术战略文档写着「我们要提升系统稳定性、加快交付速度、改善开发者体验」。按 Reilly 引用的「战略内核」，它最根本的问题是什么？",
+   "options": [
+    "目标定得太多太散，应当只保留其中最重要的一个，集中资源推进",
+    "只写了战略却没写愿景，应当先描绘清楚终点是什么样子，再去规划通往终点的路线",
+    "缺少量化指标和截止日期，因此无法在季度末衡量完成情况",
+    "跳过了诊断，直接列出谁都不反对的目标，没说该放弃什么"
+   ],
+   "answer": 3,
+   "explanation": "真战略要有诊断、指导方针和一组连贯行动，坏战略的标志正是缺了诊断、直接跳到一串目标。这三句话没人反对，也不会改变任何人明天的行为，因为它没说放弃什么；只砍到一个目标或补上指标，诊断依然缺席。",
+   "question_en": "A technical strategy doc says: 'We will improve system stability, ship faster, and improve developer experience.' Using the 'kernel of strategy' Reilly cites, what is its most fundamental flaw?",
+   "options_en": [
+    "It has too many scattered goals and should keep only the single most important one to focus resources",
+    "It describes a strategy but no vision, and should first spell out what the destination looks like before planning the route there",
+    "It lacks quantified metrics and deadlines, so completion can't be measured at quarter's end",
+    "It skips the diagnosis and jumps to goals nobody would oppose, saying nothing about what to give up"
+   ],
+   "explanation_en": "Real strategy needs a diagnosis, a guiding policy, and coherent actions; the hallmark of bad strategy is skipping the diagnosis and jumping to a list of goals. These three lines offend no one and change no one's behavior tomorrow because they say nothing about what to give up — cutting to one goal or adding metrics still leaves the diagnosis missing."
+  }
+ ]
+}

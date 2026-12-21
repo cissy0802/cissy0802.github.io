@@ -1,0 +1,69 @@
+{
+ "page": "/psychology/animal-comparative-day53.html",
+ "title": "心理学 Day 53：动物与比较心理 — 在拟人化与拟人否认之间",
+ "page_en": "/psychology/animal-comparative-day53.en.html",
+ "title_en": "Psychology Day 53: Animal & Comparative Psychology — Between Anthropomorphism and Anthropodenial",
+ "src_hash": "1028c71f9c90",
+ "questions": [
+  {
+   "id": "9d6790f69a",
+   "question": "研究者面对黑猩猩是否有某种主观感受时说：「主观体验不可知，所以不谈。」按 de Waal 的观点，这种姿态的问题是什么？",
+   "options": [
+    "问题只在于缺乏数据，只要等神经科学发展到能直接读取主观体验，就应恢复讨论",
+    "这是「拟人化」的一种变体，把人类对未知的谨慎态度错误地投射到了动物的心智上",
+    "这是摩根法则的正确应用，能用低阶过程解释的就不该归因于高阶，因而是唯一稳妥的科学姿态",
+    "这是「拟人否认」：对亲缘极近的物种，一概判为不可知等于默认「没有」，同样是无证据的强主张，主张不连续的一方才需要举证"
+   ],
+   "answer": 3,
+   "explanation": "de Waal 认为拟人否认以谨慎的姿态做出了同样无证据的强主张，还把伦理问题伪装成认识论问题。摩根法则是必要纪律，但被行为主义扩张成「一切内在状态都不可谈」；正确做法是以亲缘与神经同源为先验，再用可推翻的实验逐条检验。",
+   "question_en": "Asked whether chimpanzees have a certain subjective feeling, a researcher says: 'Subjective experience is unknowable, so we won't discuss it.' What's wrong with this stance, according to de Waal?",
+   "options_en": [
+    "The only problem is missing data; once neuroscience can read subjective experience directly, the discussion should resume",
+    "It's a variant of anthropomorphism, wrongly projecting human caution about the unknown onto animal minds",
+    "It's a correct application of Morgan's Canon — don't attribute to higher processes what lower ones explain — and so the only safe scientific stance",
+    "It's 'anthropodenial': for very closely related species, declaring it unknowable amounts to assuming 'no,' an equally unsupported strong claim — the burden of proof lies with whoever asserts discontinuity"
+   ],
+   "explanation_en": "De Waal argues anthropodenial makes an equally unsupported strong claim under the guise of caution, disguising an ethical question as an epistemological one. Morgan's Canon is a needed discipline, but behaviorism stretched it into 'no inner states may be discussed'; the right approach treats kinship and neural homology as priors and tests them with falsifiable experiments."
+  },
+  {
+   "id": "73b707f459",
+   "question": "狗通常通不过视觉镜像自我识别测试，但在「嗅觉镜子」实验里，它们对被改动过的自身气味探究更久。文章由此得出什么结论？",
+   "options": [
+    "狗没有自我意识，它们对改动气味的兴趣只是面对陌生刺激时的普通探究反应，与自我无关",
+    "狗的自我识别能力介于有无之间，因此两种测试的结果应当取平均来判断",
+    "镜像测试预设了视觉主导，用错了感官通道；狗从前没通过，问题在测试，不在狗",
+    "镜像测试本身没有问题，只是狗的视力太差，看不清镜中的细节"
+   ],
+   "answer": 2,
+   "explanation": "Horowitz 的嗅觉镜子把测试换到狗的主导感官上，结果显示出对自身气味变化的特别关注。文章借此提醒：用错通道测心智会测错，就像用「会不会在会上表达」评估思考质量，会筛掉通道不匹配的人。",
+   "question_en": "Dogs usually fail the visual mirror self-recognition test, but in an 'olfactory mirror' study they investigated their own altered scent longer. What does the article conclude?",
+   "options_en": [
+    "Dogs lack self-awareness; their interest in the altered scent is just ordinary curiosity toward an unfamiliar stimulus, unrelated to self",
+    "Dogs' self-recognition falls between having and lacking it, so the two tests' results should be averaged",
+    "The mirror test presumes vision is dominant and uses the wrong sensory channel; dogs' past failures reflect the test, not the dogs",
+    "The mirror test is fine; dogs simply have poor eyesight and can't make out details in the mirror"
+   ],
+   "explanation_en": "Horowitz's olfactory mirror moved the test into dogs' dominant sense and found special attention to changes in their own scent. The article uses it as a warning: testing minds through the wrong channel gives wrong answers, just as judging thinking by who speaks up in meetings filters out people whose channel doesn't match."
+  },
+  {
+   "id": "8bcb57a92b",
+   "question": "对语言模型说「它想要……」，和对动物做类似的心智归因，文章认为两者是什么关系？",
+   "options": [
+    "模型更有理由被拟人化，因为它直接用人类语言表达，相似性比动物行为更明确",
+    "结构相似、先验相反：动物有神经同源支撑「相似机制产生相似体验」，模型的相似性在输出层而非机制层",
+    "是完全相同的错误：两者都只是把人类概念投射到非人对象上，都应一律避免任何心智描述",
+    "两者都不该归因，而且应以「只是统计」或「只是本能」为由拒绝一切功能性描述"
+   ],
+   "answer": 1,
+   "explanation": "对动物，进化亲缘与神经同源给了真实的先验；模型的类人输出来自对人类语料的拟合，没有这个先验。文章也提醒，以「只是统计」拒绝一切功能性描述会漏掉真实的能力差异，判据是有没有独立于表面表现的机制证据。",
+   "question_en": "How does the article relate saying a language model 'wants' something to making similar mental attributions to animals?",
+   "options_en": [
+    "Models have more claim to anthropomorphism, since they speak human language directly and their resemblance is clearer than animal behavior",
+    "Similar in structure, opposite in priors: animals have neural homology supporting 'similar mechanisms, similar experience,' while a model's resemblance lies in its outputs, not its mechanisms",
+    "They're the identical error: both project human concepts onto non-humans, and any mental description of either should be avoided",
+    "Neither deserves attribution, and both warrant rejecting every functional description as 'just statistics' or 'just instinct'"
+   ],
+   "explanation_en": "For animals, evolutionary kinship and neural homology supply a real prior; a model's humanlike output comes from fitting human text and lacks that prior. The article also warns that dismissing all functional description as 'just statistics' misses real capability differences — the test is mechanistic evidence independent of surface behavior."
+  }
+ ]
+}

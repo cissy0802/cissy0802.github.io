@@ -1,0 +1,69 @@
+{
+ "page": "/writing/writing-habit-day25.html",
+ "title": "写作与表达：创造习惯 — Day 25",
+ "page_en": "/writing/writing-habit-day25.en.html",
+ "title_en": "Writing & Expression: Building the Habit — Day 25",
+ "src_hash": "4e5a3ce76097",
+ "questions": [
+  {
+   "id": "7156af8dff",
+   "question": "关于创作者的拖延，Pressfield 的「阻力」说与心理学「拖延即情绪调节」的观点，最关键的不同在哪里？",
+   "options": [
+    "心理学认为拖延主要源于懒惰与自律不足，Pressfield 认为它源于对任务的恐惧",
+    "心理学把拖延看作方向不对的信号，Pressfield 则认为任何拖延都该硬上",
+    "两者都承认拖延是在躲开任务带来的不适，但心理学不认为恐惧越大就说明事情越重要",
+    "两者都认为恐惧强度与事情分量成正比，只是心理学主张靠奖励而不是纪律来应对"
+   ],
+   "answer": 2,
+   "explanation": "心理学把拖延看成拿长期目标换短期心情，这和「阻力以恐惧的形式出现」对得上；分歧只在于心理学不接受「越怕越重要」这条推论。把心理学说成「懒惰论」是混淆，Pressfield 恰恰强调拖延不是懒。",
+   "question_en": "On creative procrastination, what is the key difference between Pressfield's idea of 'Resistance' and the psychological view of procrastination as emotion regulation?",
+   "options_en": [
+    "Psychology attributes procrastination mainly to laziness and weak self-control, while Pressfield attributes it to fear of the task",
+    "Psychology treats procrastination as a sign you're headed the wrong way, while Pressfield says every delay should be pushed through",
+    "Both see procrastination as avoiding the discomfort a task brings, but psychology does not hold that greater fear means the task matters more",
+    "Both hold that fear scales with a task's importance; psychology just prefers rewards over discipline as the remedy"
+   ],
+   "explanation_en": "Psychology frames procrastination as trading long-term goals for short-term mood, which fits 'Resistance is experienced as fear'; the split is that psychology rejects the inference that more fear signals more importance. Calling the psychological view a 'laziness' account is a mix-up — Pressfield himself insists procrastination isn't laziness."
+  },
+  {
+   "id": "471fd68052",
+   "question": "按编舞家 Twyla Tharp「每天清晨叫同一辆出租车」的仪式思路，想养成晨写习惯的人最该做什么？",
+   "options": [
+    "把目标定为每天必须写完一篇完整文章，用公开承诺给自己施加压力",
+    "每天动笔前先酝酿情绪、调整好心态，等真正进入状态再开始，以免写出低质量的内容",
+    "固定一个简单的启动动作，比如倒同一杯咖啡，让它成为「开始写」的信号",
+    "每次写完给自己一个奖励，让大脑把写作本身和愉悦感联系起来"
+   ],
+   "answer": 2,
+   "explanation": "Tharp 的真正触发器不是健身而是「叫车」这个动作：仪式一启动，后面自动展开，不必每次重新征用意志力。等状态、靠承诺施压都是在押注意志力，正是这套思路要绕开的。",
+   "question_en": "Following choreographer Twyla Tharp's ritual of hailing the same cab every morning, what should someone trying to build a morning writing habit focus on?",
+   "options_en": [
+    "Commit to finishing one complete essay every day and announce it publicly to create pressure",
+    "Warm up emotionally and get into the right frame of mind before each session, starting only once truly in the mood, to avoid low-quality work",
+    "Fix one simple starting action, like pouring the same cup of coffee, so it becomes the cue that writing begins",
+    "Reward yourself after every session so the brain links writing itself with pleasure"
+   ],
+   "explanation_en": "Tharp's real trigger wasn't the gym but the act of calling the cab: once the ritual starts, the rest unfolds without summoning willpower each time. Waiting for the mood or leaning on public pressure both bet on willpower, which is exactly what this approach routes around."
+  },
+  {
+   "id": "688e7655fb",
+   "question": "「数量孕育质量」和「慢工出细活」看似矛盾，文章怎样调和两者？",
+   "options": [
+    "它们管不同阶段：日常练习靠数量积累手感和判断力，利害高的正式定稿再集中打磨",
+    "数量法则只适合新手，一旦手艺成熟就应当整体转向少而精的写法",
+    "日更的稿子也应当每篇都打磨到可以发布的水平，否则数量只会固化坏习惯、拉低标准",
+    "两者不必调和：好作品来自灵感，数量只能提高速度，不能提高质量"
+   ],
+   "answer": 0,
+   "explanation": "文章说数量是练功阶段的法则，精雕是交付阶段的法则，高手两者兼用：日更负责变强，定稿负责变好。「数量只是新手阶段」的说法把阶段之分误读成水平之分，而熟练者同样靠日常练习喂养能力。",
+   "question_en": "'Quantity breeds quality' seems to clash with 'fine work takes time.' How does the article reconcile them?",
+   "options_en": [
+    "They govern different stages: daily practice builds feel and judgment through volume, while high-stakes final pieces get concentrated polishing",
+    "The quantity rule only suits beginners; once skilled, a writer should switch wholesale to writing less but better",
+    "Every daily draft should still be polished to publishable standard, or volume just entrenches bad habits and lowers your standards",
+    "They can't be reconciled: good work comes from inspiration, and volume improves speed but not quality"
+   ],
+   "explanation_en": "The article treats quantity as the law of the training stage and polishing as the law of the delivery stage; skilled writers use both — daily writing makes you stronger, final drafts make the piece better. Reading it as 'quantity is for beginners' confuses stage with skill level, since experts keep feeding their ability through daily practice."
+  }
+ ]
+}

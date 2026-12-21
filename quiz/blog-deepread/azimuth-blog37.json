@@ -1,0 +1,69 @@
+{
+ "page": "/blog-deepread/azimuth-blog37.html",
+ "title": "John Baez · Azimuth — 不同学科在偷偷重写同一套方程，数学家的活是把它们认出来",
+ "page_en": "/blog-deepread/azimuth-blog37.en.html",
+ "title_en": "John Baez · Azimuth — Different sciences keep rewriting the same equations; a mathematician's job is to recognize them",
+ "src_hash": "3e20ee6e3505",
+ "questions": [
+  {
+   "id": "6625110afc",
+   "question": "John Baez 在 2012 年发现，经典力学的哈密顿方程与热力学的麦克斯韦关系是什么关系？",
+   "options": [
+    "两者只是形式上相似，Baez 最终证明这种相似是巧合，不存在共同的推导",
+    "麦克斯韦关系是哈密顿方程在高温极限下的近似，只在大量粒子的统计平均中才成立",
+    "换掉变量名后，哈密顿方程就是前两条麦克斯韦关系，推导方法也一样",
+    "哈密顿方程可以由麦克斯韦关系经过统计平均导出，但反过来不行，因此热力学比力学更基本"
+   ],
+   "answer": 2,
+   "explanation": "Baez 把位置对应熵、动量对应温度、时间对应体积、能量对应压强，换完名字哈密顿方程就变成前两条麦克斯韦关系，而且两边用的是同一条微积分常识。他希望这让人多喜欢一点麦克斯韦关系，而不是少喜欢一点哈密顿方程。",
+   "question_en": "In 2012 John Baez realized something about how Hamilton's equations in classical mechanics relate to the Maxwell relations in thermodynamics. What was it?",
+   "options_en": [
+    "They are only superficially similar; Baez ultimately showed the resemblance is a coincidence with no shared derivation",
+    "The Maxwell relations are a high-temperature approximation of Hamilton's equations, valid only as statistical averages over many particles",
+    "After renaming variables, Hamilton's equations are exactly the first two Maxwell relations, derived the same way",
+    "Hamilton's equations can be derived from the Maxwell relations by statistical averaging, but not the reverse, so thermodynamics is more fundamental than mechanics"
+   ],
+   "explanation_en": "Baez maps position to entropy, momentum to temperature, time to volume, and energy to pressure; after renaming, Hamilton's equations become the first two Maxwell relations, and both rest on the same calculus fact. He hoped this would make people like the Maxwell relations more, not Hamilton's equations less."
+  },
+  {
+   "id": "e96a0c9b9b",
+   "question": "Baez 想给费曼路径积分找一个类似「最大熵原理」的来历，但振幅是复数、无法比大小。他是怎样绕过这个障碍的？",
+   "options": [
+    "不求最大值，而是求驻点：把熵公式里的概率换成振幅定义「量熵」，在期望作用量固定下求它的驻点，结果正是费曼公式",
+    "把普朗克常数直接当作真实温度代入玻尔兹曼分布，经过解析延拓就得到了费曼的路径求和公式",
+    "改为比较振幅的模：让振幅模平方构成的熵取最大值，再把相位作为额外约束补回去，结果近似于费曼公式",
+    "从实验测得的干涉数据反推出每条路径的振幅，再拟合出一个与费曼公式等价的经验最大化原理"
+   ],
+   "answer": 0,
+   "explanation": "他的撬棍是：大自然「求最小」时常常只是找到一阶导数为零的驻点，而驻点对复函数照样有意义。用拉格朗日乘子求量熵的驻点，得到的正是费曼路径求和，乘子恰为 1/(iħ)；他也坦白复对数分支等问题仍令人不安。",
+   "question_en": "Baez wanted a 'maximum entropy'-style origin for Feynman's path integral, but amplitudes are complex and can't be ordered. How did he get around this?",
+   "options_en": [
+    "He looked for a stationary point instead of a maximum: replacing probabilities with amplitudes in the entropy formula to define 'quantropy,' then finding its stationary point at fixed expected action, which yields Feynman's formula",
+    "He plugged Planck's constant directly into the Boltzmann distribution as a real temperature, and analytic continuation produced the path sum",
+    "He compared magnitudes instead: maximizing an entropy built from squared amplitudes, then restoring phases as an extra constraint, which approximates Feynman's formula",
+    "He inferred each path's amplitude from measured interference data and fitted an empirical maximization principle equivalent to Feynman's formula"
+   ],
+   "explanation_en": "His lever: when nature 'minimizes,' it often just finds a point where the first derivative vanishes, and stationary points make sense for complex functions. Using Lagrange multipliers on quantropy gives exactly the Feynman sum, with multiplier 1/(iħ) — though he flagged lingering worries like branches of the complex logarithm."
+  },
+  {
+   "id": "54a58bf478",
+   "question": "Baez 怎样定义熵？",
+   "options": [
+    "系统中已经无法再用来做功的那部分能量，它随时间单调增加，衡量的是能量品质的下降",
+    "我们对一个情境不知道、但原则上可以知道的信息量；他从不说熵是「无序」",
+    "关于系统原则上永远无法获知的那部分信息，因此熵只能估算、无法通过学习减少",
+    "系统的无序程度：分子排列越混乱、越难以预测，熵就越高，这也是第二定律的含义"
+   ],
+   "answer": 1,
+   "explanation": "他在《什么是熵？》前言里说，熵是我们不知道、但原则上可以学到的信息量，并围绕「室温常压氢气每个分子约 23 比特」这个谜题展开；他特意声明从不说熵是无序。「原则上永远无法获知」恰好把关键限定说反了。",
+   "question_en": "How does Baez define entropy?",
+   "options_en": [
+    "The part of a system's energy no longer available to do work, which rises over time and measures declining energy quality",
+    "The amount of information about a situation that we don't know but could in principle learn — and he deliberately never calls entropy 'disorder'",
+    "The information about a system that can never be known even in principle, so entropy can only be estimated and never reduced by learning",
+    "A system's degree of disorder: the messier and less predictable the molecular arrangement, the higher the entropy, which is what the second law means"
+   ],
+   "explanation_en": "In the preface to What is Entropy? he defines it as the information we don't know but could in principle learn, built around the puzzle of why hydrogen at room temperature and pressure holds about 23 bits per molecule; he stresses he never calls entropy disorder. 'Unknowable even in principle' flips the key qualifier."
+  }
+ ]
+}

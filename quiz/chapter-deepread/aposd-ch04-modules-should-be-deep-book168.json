@@ -1,0 +1,69 @@
+{
+ "page": "/chapter-deepread/aposd-ch04-modules-should-be-deep-book168.html",
+ "title": "A Philosophy of Software Design 第 4 章 · 模块要「深」 — 专业书籍精读 Book 168",
+ "page_en": "/chapter-deepread/aposd-ch04-modules-should-be-deep-book168.en.html",
+ "title_en": "A Philosophy of Software Design Ch 4 · Modules Should Be Deep — Book Deep-Read 168",
+ "src_hash": "d85886c685fa",
+ "questions": [
+  {
+   "id": "9cffd7a68b",
+   "question": "一个方法只有两个参数，但要求「必须先初始化、不能并发调用、用完要手动清理」。按 Ousterhout 的深模块框架，该怎么评价它的接口？",
+   "options": [
+    "只要把这些约束都写进注释，它就从浅模块变成了深模块",
+    "它属于假抽象，因为它把太多不重要的细节暴露给了使用者",
+    "接口其实很重：调用顺序、并发约束、副作用等签名写不出的部分也是接口成本",
+    "接口很轻：签名只有两个参数，这些额外约束都属于实现细节，使用者不必计入接口成本"
+   ],
+   "answer": 2,
+   "explanation": "接口包括形式部分（签名）和非形式部分（行为、调用约束、副作用），非形式部分往往更大，只能靠注释写清、编译器不检查。写进注释只是让成本可见，并不减少成本；「假抽象」指的是漏掉重要细节，不是塞进多余细节。",
+   "question_en": "A method takes only two parameters but requires that you initialize first, never call it concurrently, and clean up manually afterward. In Ousterhout's deep-module framework, how heavy is its interface?",
+   "options_en": [
+    "Once those constraints are documented in comments, it goes from shallow to deep",
+    "It's a false abstraction, because it exposes too many unimportant details to users",
+    "Actually heavy: call ordering, concurrency constraints, and side effects that the signature can't express are part of the interface cost",
+    "Light: the signature has only two parameters, and the extra constraints are implementation details users needn't count toward interface cost"
+   ],
+   "explanation_en": "An interface has a formal part (the signature) and an informal part (behavior, usage constraints, side effects); the informal part is often larger, lives only in comments, and isn't compiler-checked. Documenting it makes the cost visible but doesn't shrink it, and a 'false abstraction' means omitting important details, not exposing extra ones."
+  },
+  {
+   "id": "4bf61a58d2",
+   "question": "团队规定「方法超过 20 行就必须拆分」。按 Ousterhout 的观点，评审拆分时真正该问什么？",
+   "options": [
+    "拆出部分的接口是否比实现简单得多，拆完后使用者要知道的东西是否变少",
+    "拆出来的小方法能否被其他模块复用，复用的地方越多，拆分就越值得",
+    "行数门槛是否合适，深模块意味着实现足够长，所以门槛应放宽到五十行左右",
+    "拆出来的每个方法是否都只承担一项职责，单一职责满足了，系统复杂度自然下降"
+   ],
+   "answer": 0,
+   "explanation": "Ousterhout 认为长度本身不是问题，为小而小会造出一堆浅方法，使接口总量暴增。判据是深度：新模块应让使用者要知道的东西变少。「深」是功能相对接口的比值，不是代码长，所以单纯放宽行数也没抓住要点。",
+   "question_en": "A team rule says any method over 20 lines must be split. From Ousterhout's perspective, what should a reviewer actually ask about a split?",
+   "options_en": [
+    "Whether each extracted piece's interface is much simpler than its implementation, and whether users now need to know less",
+    "Whether the small extracted methods can be reused by other modules — the more reuse, the more worthwhile the split",
+    "Whether the threshold is right — deep modules have long implementations, so it should be relaxed to around fifty lines",
+    "Whether each extracted method has exactly one responsibility — once that holds, overall complexity falls on its own"
+   ],
+   "explanation_en": "Ousterhout says length itself isn't the problem; splitting for smallness yields piles of shallow methods and balloons the total interface. The test is depth: a new module should reduce what users must know. Depth is functionality relative to interface, not code length, so just loosening the line limit misses the point."
+  },
+  {
+   "id": "f96983485d",
+   "question": "Ousterhout 拿 Java 读文件要叠 FileInputStream、BufferedInputStream、ObjectInputStream 三个类当反例。他批评的核心是什么？",
+   "options": [
+    "他认为可叠加的流设计本身就是错的，应当改成一个包揽全部功能、不可再拆分的大类，彻底取消组合",
+    "他不否认可组合的价值，批评的是几乎人人都要的缓冲没有成为默认，常见用法被迫自己拼几个类",
+    "他批评这三个类各自的实现太长太复杂，应当把每个类再拆成更小的部分",
+    "他认为缓冲属于不重要的细节，应当完全藏起来，连关闭它的办法都不该提供"
+   ],
+   "answer": 1,
+   "explanation": "Ousterhout 的原则是让最常见的用法最简单：缓冲该是默认，真不要的人再提供关掉的办法。他承认分层流带来的自由组合，病根在常见情况被迫承担组合的成本、漏一层还不报错。",
+   "question_en": "Ousterhout cites Java's file reading — stacking FileInputStream, BufferedInputStream, and ObjectInputStream — as a cautionary example. What is his core complaint?",
+   "options_en": [
+    "He thinks stackable stream design is wrong in itself and should be replaced by one monolithic class that does everything, doing away with composition entirely",
+    "He doesn't deny the value of composability; the problem is that buffering, which nearly everyone wants, isn't the default, so the common case must assemble several classes",
+    "He objects that each of the three classes has too long and complex an implementation and should be split further",
+    "He thinks buffering is an unimportant detail that should be hidden completely, with no way even to turn it off"
+   ],
+   "explanation_en": "His principle is to make the common case as simple as possible: buffering should be the default, with a way to turn it off for those who truly don't want it. He grants that layered streams enable free composition; the real flaw is that the common case pays the cost of composition, and forgetting a layer fails silently."
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "page": "/chapter-deepread/swegoogle-ch23-continuous-integration-book203.html",
+ "title": "Software Engineering at Google 第 23 章 · 持续集成 — 专业书籍精读 Book 203",
+ "page_en": "/chapter-deepread/swegoogle-ch23-continuous-integration-book203.en.html",
+ "title_en": "Software Engineering at Google Ch 23 · Continuous Integration — Book Deep-Read 203",
+ "src_hash": "8934c844d9e3",
+ "questions": [
+  {
+   "id": "00bf57616f",
+   "question": "既然 bug 发现得越早越便宜，Google 为什么不把全部测试都放进提交前检查（presubmit）？",
+   "options": [
+    "因为提交前检查的结果无法审计留档，只有挂在发布候选上的测试结果才能满足合规要求，所以大测试必须后移",
+    "因为大测试放在提交前检查里覆盖率反而更低，只有在提交后的发布候选上运行才能测到完整的配置组合与依赖",
+    "全跑太贵，工程师要等几小时；会被无关的 flaky 测试冤枉；并发提交的「空中相撞」也挡不住，所以只放快而可靠的测试，靠提交后测试和回滚兜底",
+    "因为 Google 优先节省机器成本，大测试集中在夜间批量跑最省钱，工程师多等一会儿对生产力影响不大"
+   ],
+   "answer": 2,
+   "explanation": "书里给了三个原因：太贵（等待时间的生产力损失远超机器成本）、被 flaky 冤枉、空中相撞在 Google 规模下几乎每天发生。经验上过了快测的改动 95% 以上能通过其余测试，于是乐观放行，配 Build Cop 和一键回滚。",
+   "question_en": "If bugs are cheaper the earlier they're caught, why doesn't Google put every test into presubmit?",
+   "options_en": [
+    "Presubmit results can't be audited or archived; only results attached to release candidates satisfy compliance, so large tests must move later",
+    "Large tests actually yield lower coverage in presubmit; only running them on release candidates after submission exercises the full mix of configs and dependencies",
+    "Running everything is too costly — engineers would wait hours; unrelated flaky tests would block them; and mid-air collisions between concurrent commits slip through anyway — so presubmit holds only fast, reliable tests, backed by post-submit testing and rollbacks",
+    "Google prioritizes saving machine cost, batching large tests overnight is cheapest, and a longer wait barely affects engineer productivity"
+   ],
+   "explanation_en": "The book gives three reasons: cost (lost productivity from waiting far exceeds machine cost), false blame from flaky tests, and mid-air collisions that happen almost daily at Google's scale. Since over 95% of changes passing fast tests pass the rest, Google integrates optimistically, backed by a Build Cop and one-click rollback."
+  },
+  {
+   "id": "1385418d4a",
+   "question": "某团队的规定是「最新 CI 结果不绿，谁都不许提交」。按「CI 就是告警」的视角，这条规定该怎么看？",
+   "options": [
+    "是对的：任何测试失败都意味着真正的不变量被破坏，必须冻结提交直到全绿，否则坏改动会在仓库里层层叠加",
+    "大概是错的：失败要先查清，但根因已明、显然不影响生产时还拦住所有提交不合理，追求 100% 全绿就像追求 100% 可用一样昂贵",
+    "是对的，但只适用于小仓库；大仓库应改为允许失败测试自动重试，直到通过为止再放行提交",
+    "是错的，因为失败的测试应当被立即删除，只有删掉才能让套件保持绿色、不再阻塞后续提交"
+   ],
+   "answer": 1,
+   "explanation": "把 CI 当成左移的告警，就能借用 SRE 的错误预算思路：flaky 测试等于误报，不可行动就不该告警。书里说这条冻结政策「大概是错的」，还主张更宽容地接受禁用失败测试，但禁用要挂 bug 号可追踪，而不是直接删掉。",
+   "question_en": "A team's rule is 'if the latest CI run isn't green, nobody may submit.' Viewing CI as alerting, how should this rule be judged?",
+   "options_en": [
+    "Right: any test failure means a real invariant is broken, so submits must freeze until green, or bad changes pile up in the repo",
+    "Probably wrong: failures must be investigated, but blocking all submits once the root cause is known and clearly harmless to production makes no sense — chasing 100% green is as costly as chasing 100% uptime",
+    "Right, but only for small repos; large repos should let failing tests auto-retry until they pass before allowing submits",
+    "Wrong, because failing tests should be deleted immediately — only deletion keeps the suite green and stops it blocking later submits"
+   ],
+   "explanation_en": "Treating CI as shifted-left alerting lets you borrow SRE's error-budget thinking: a flaky test is a false page, and non-actionable signals shouldn't alert. The book calls this freeze policy 'probably wrong' and favors accepting test disables more readily — but with a tracked bug, not outright deletion."
+  },
+  {
+   "id": "3a10dd521c",
+   "question": "用「录制回放」做密闭测试时，缓存命中的分寸为什么难拿捏？",
+   "options": [
+    "命中多少不影响结果，录制回放能彻底消除 flaky，代价只是录制文件占用的存储空间",
+    "命中太多会误报，测试被旧录制冤枉；命中太少会漏报，真实后端的问题被忽略",
+    "命中越多保真度越高，唯一的代价是需要连接真实后端，因此无法用于提交前检查",
+    "命中太多会漏报，该失败的测试通过了；命中太少会误报，得不断更新录制，常常卡住提交"
+   ],
+   "answer": 3,
+   "explanation": "录制回放把真实后端的响应录下来在密闭环境回放：回放得太多，代码改动导致的真实失败被旧录制掩盖（漏报）；回放得太少，又频繁走到需要重新录制的路径（误报）。把两个方向说反是最常见的混淆。",
+   "question_en": "When using record/replay for hermetic tests, why is it hard to tune how often the cache is hit?",
+   "options_en": [
+    "Hit rate doesn't affect results; record/replay eliminates flakiness entirely and only costs storage for the recordings",
+    "Too many hits cause false positives as stale recordings blame good code; too few cause false negatives as real backend issues are missed",
+    "More hits always mean higher fidelity; the only cost is needing a live backend, which rules it out for presubmit",
+    "Too many hits cause false negatives — tests that should fail pass; too few cause false positives — recordings need constant refreshing and often block submits"
+   ],
+   "explanation_en": "Record/replay captures real backend responses and replays them hermetically: replay too much and real failures from code changes are masked by old recordings (false negatives); replay too little and you keep hitting paths that need re-recording (false positives). Swapping the two directions is the most common mix-up."
+  }
+ ]
+}

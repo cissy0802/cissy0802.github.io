@@ -5952,6 +5952,141 @@
     "f17ba65324",
     "97be2f0795"
    ]
+  },
+  "/writing/writing-habit-day25.html": {
+   "t": "写作与表达：创造习惯 — Day 25",
+   "f": "writing/writing-habit-day25.json",
+   "q": [
+    "7156af8dff",
+    "471fd68052",
+    "688e7655fb"
+   ]
+  },
+  "/chapter-deepread/swegoogle-ch20-static-analysis-book200.html": {
+   "t": "Software Engineering at Google 第 20 章 · 静态分析 — 专业书籍精读 Book 200",
+   "f": "chapter-deepread/swegoogle-ch20-static-analysis-book200.json",
+   "q": [
+    "78883873b2",
+    "18c292f111",
+    "447591f11f"
+   ]
+  },
+  "/chapter-deepread/aposd-ch04-modules-should-be-deep-book168.html": {
+   "t": "A Philosophy of Software Design 第 4 章 · 模块要「深」 — 专业书籍精读 Book 168",
+   "f": "chapter-deepread/aposd-ch04-modules-should-be-deep-book168.json",
+   "q": [
+    "9cffd7a68b",
+    "4bf61a58d2",
+    "f96983485d"
+   ]
+  },
+  "/deep-reading/staff-engineers-path-read919.html": {
+   "t": "《The Staff Engineer's Path》— 好书精读 Read 919",
+   "f": "deep-reading/staff-engineers-path-read919.json",
+   "q": [
+    "ad9a48521c",
+    "5e955d20b1",
+    "7e5e4a14bf"
+   ]
+  },
+  "/cs-papers-deepread/pivot-tracing-paper71.html": {
+   "t": "Pivot Tracing（动态因果监控）— IT 论文精读 Paper 71",
+   "f": "cs-papers-deepread/pivot-tracing-paper71.json",
+   "q": [
+    "e40363bfb4",
+    "b21f1b8dc3",
+    "97d7f95afa"
+   ]
+  },
+  "/chapter-deepread/swegoogle-ch23-continuous-integration-book203.html": {
+   "t": "Software Engineering at Google 第 23 章 · 持续集成 — 专业书籍精读 Book 203",
+   "f": "chapter-deepread/swegoogle-ch23-continuous-integration-book203.json",
+   "q": [
+    "00bf57616f",
+    "1385418d4a",
+    "3a10dd521c"
+   ]
+  },
+  "/blog-deepread/azimuth-blog37.html": {
+   "t": "John Baez · Azimuth — 不同学科在偷偷重写同一套方程，数学家的活是把它们认出来",
+   "f": "blog-deepread/azimuth-blog37.json",
+   "q": [
+    "6625110afc",
+    "e96a0c9b9b",
+    "54a58bf478"
+   ]
+  },
+  "/complexity-science/ref-polya-urn.html": {
+   "t": "波利亚罐子 · 参考库 · 复杂性科学",
+   "f": "complexity-science/ref-polya-urn.json",
+   "q": [
+    "22f4941a65",
+    "f422ec99cc",
+    "e4e7ecfa0d"
+   ]
+  },
+  "/super-individual/agent-design-day5.html": {
+   "t": "Day 5 · Agent Design Patterns — Super Individual",
+   "f": "super-individual/agent-design-day5.json",
+   "q": [
+    "5a082ca30b",
+    "974163b519",
+    "cc4a94413b"
+   ]
+  },
+  "/biographies/johnson-day51.html": {
+   "t": "人物传记 · 凯瑟琳·约翰逊 · Day 51",
+   "f": "biographies/johnson-day51.json",
+   "q": [
+    "955b6ea20a",
+    "4b99329614",
+    "cd6a5f2adc"
+   ]
+  },
+  "/chapter-deepread/contdelivery-ch12-managing-data-book22.html": {
+   "t": "持续交付 第 12 章 · 管理数据 — 专业书籍精读 Book 22",
+   "f": "chapter-deepread/contdelivery-ch12-managing-data-book22.json",
+   "q": [
+    "d2f93b74b7",
+    "4175f831b7",
+    "14cbd9ee85"
+   ]
+  },
+  "/super-individual/tool-use-day4.html": {
+   "t": "Day 4 · Tool Use & Function Calling — Super Individual",
+   "f": "super-individual/tool-use-day4.json",
+   "q": [
+    "d549d5332c",
+    "0ac2dfd4da",
+    "8e0e87b3b1"
+   ]
+  },
+  "/history/education-day47.html": {
+   "t": "历史：教育的历史 — Day 47",
+   "f": "history/education-day47.json",
+   "q": [
+    "0af257918c",
+    "4d7cd7102b",
+    "13be788a4e"
+   ]
+  },
+  "/psychology/animal-comparative-day53.html": {
+   "t": "心理学 Day 53：动物与比较心理 — 在拟人化与拟人否认之间",
+   "f": "psychology/animal-comparative-day53.json",
+   "q": [
+    "9d6790f69a",
+    "73b707f459",
+    "8bcb57a92b"
+   ]
+  },
+  "/thinker-arena/debate.html?d=change-self-or-change-place": {
+   "t": "辩论：该磨自己，还是换个地方？",
+   "f": "thinker-arena/debate-change-self-or-change-place.json",
+   "q": [
+    "526dfb0db1",
+    "44404d5bfd",
+    "4dd92ce2ce"
+   ]
   }
  },
  "aliases": {

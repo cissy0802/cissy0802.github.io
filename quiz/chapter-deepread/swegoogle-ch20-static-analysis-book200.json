@@ -1,0 +1,69 @@
+{
+ "page": "/chapter-deepread/swegoogle-ch20-static-analysis-book200.html",
+ "title": "Software Engineering at Google 第 20 章 · 静态分析 — 专业书籍精读 Book 200",
+ "page_en": "/chapter-deepread/swegoogle-ch20-static-analysis-book200.en.html",
+ "title_en": "Software Engineering at Google Ch 20 · Static Analysis — Book Deep-Read 200",
+ "src_hash": "140cd4980b3a",
+ "questions": [
+  {
+   "id": "78883873b2",
+   "question": "按 Google 对静态分析「有效误报」的定义，下列哪种情况不算有效误报？",
+   "options": [
+    "分析器其实判错了，但开发者觉得照提示改完更清楚，乐意去改",
+    "分析器指出的问题真实存在但无关紧要，开发者看完后直接略过",
+    "分析器判断在技术上完全正确，但提示语让人看不懂，开发者没有任何动作",
+    "分析器判断正确，开发者也认同，但因为是稳定的旧代码而决定不修"
+   ],
+   "answer": 0,
+   "explanation": "有效误报以用户是否采取正向动作来定义，与规则在逻辑上对不对无关。分析器判错但开发者乐意改（如把 contains 改成更清楚的写法）不算误报；反过来技术上正确却看不懂、不重要、没人动手的，都算。",
+   "question_en": "Under Google's definition of an 'effective false positive' in static analysis, which of these is NOT one?",
+   "options_en": [
+    "The analyzer is actually wrong, but the developer finds the suggested change makes the code clearer and happily applies it",
+    "The flagged issue is real but trivial, and the developer skims past it",
+    "The finding is technically correct, but the message is confusing and the developer takes no action",
+    "The finding is correct and the developer agrees, but chooses not to fix it because it's stable legacy code"
+   ],
+   "explanation_en": "An effective false positive is defined by whether the user takes positive action, not by whether the rule is logically right. A wrong finding the developer gladly acts on (like switching contains to a clearer call) doesn't count; a correct finding that is confusing, unimportant, or ignored does."
+  },
+  {
+   "id": "18c292f111",
+   "question": "Google 的静态分析平台删掉了个人屏蔽分析器、调置信度的设置后，立刻收到「结果好烦」的抱怨。团队怎么处理，背后的判断是什么？",
+   "options": [
+    "保留删除，同时把所有可选分析器一律下线，只留零误报的检查以平息抱怨",
+    "不恢复设置，追问抱怨原因，挖出被个人屏蔽藏住的坏分析器并修复或停用",
+    "改为允许个人屏蔽，但要求每次填写理由，攒够统计数据后再统一调整规则",
+    "恢复个人设置但默认关闭，因为强制统一会伤害工程师对工具的信任，而信任比结果一致更重要"
+   ],
+   "answer": 1,
+   "explanation": "团队没有恢复个人设置，追问后发现 C++ linter 在 Objective-C 文件上跑、HTML linter 几乎全是噪声，平时都被个人屏蔽藏起来了。定制只做到项目级，才能让全组看到一致的结果、让坏分析器暴露出来。",
+   "question_en": "After Google's static analysis platform removed per-user settings for muting analyzers and choosing confidence levels, complaints that results were 'annoying' poured in. What did the team do, and why?",
+   "options_en": [
+    "Kept the removal and also pulled every optional analyzer, leaving only zero-false-positive checks to quiet the complaints",
+    "Kept the settings gone, dug into the complaints, and found broken analyzers that personal muting had hidden, then fixed or disabled them",
+    "Allowed personal muting again but required a reason each time, so rules could be adjusted once enough data accumulated",
+    "Restored personal settings but off by default, because forced uniformity erodes engineers' trust in the tool, and trust matters more than consistency"
+   ],
+   "explanation_en": "Instead of restoring the settings, the team investigated and found a C++ linter running on Objective-C files and an HTML linter that was nearly all noise — both had been hidden by personal muting. Keeping customization at the project level gives the whole team a consistent view and surfaces bad analyzers."
+  },
+  {
+   "id": "447591f11f",
+   "question": "一条专抓代码风格不一致的检查非常准，团队想把它开成编译器错误。按 Google 的插入点原则，应当怎样判断？",
+   "options": [
+    "不该进编译器：编译器只收机械可修、零有效误报且关乎正确性的检查，风格问题交给格式化工具",
+    "可以进编译器，但应先以编译警告上线一段时间，让大家逐步适应后再升级为错误",
+    "不该进编译器，因为编译器检查必须在 100 毫秒内完成，风格检查通常达不到",
+    "可以进编译器，只要它的有效误报低于 10%，并且附带一键自动修复"
+   ],
+   "answer": 0,
+   "explanation": "编译器是最硬的一格，进去的检查要可操作易修、零有效误报、只管正确性，不管风格和最佳实践；而且 Google 永远不发编译警告。「误报低于 10%」是进代码评审的门槛，不是进编译器的门槛；100 毫秒是 IDE 的预算。",
+   "question_en": "A highly accurate check that flags inconsistent code style is proposed as a compiler error. By Google's rules for where checks belong, what's the right call?",
+   "options_en": [
+    "Keep it out of the compiler: only mechanical, zero-false-positive checks about correctness belong there; style goes to formatters",
+    "Allow it in the compiler, but ship it as a warning first so people adjust before it becomes an error",
+    "Keep it out because compiler checks must finish within 100 ms and style checks usually can't",
+    "Allow it in the compiler as long as its effective false-positive rate is under 10% and it comes with a one-click fix"
+   ],
+   "explanation_en": "The compiler is the strictest slot: checks there must be actionable, have zero effective false positives, and concern correctness only — never style or best practice — and Google never emits compiler warnings. Under-10% false positives is the bar for code review, not the compiler; the 100 ms budget applies to IDEs."
+  }
+ ]
+}

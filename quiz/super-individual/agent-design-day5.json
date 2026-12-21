@@ -1,0 +1,69 @@
+{
+ "page": "/super-individual/agent-design-day5.html",
+ "title": "Day 5 · Agent Design Patterns — Super Individual",
+ "page_en": "/super-individual/agent-design-day5.en.html",
+ "title_en": "Day 5 · Agent Design Patterns — Super Individual",
+ "src_hash": "4094c2f0f6a6",
+ "questions": [
+  {
+   "id": "5a082ca30b",
+   "question": "一个系统先对输入分类，再按类别走「抽取」或「摘要」，最后统一校验，途中会调用检索工具。按 Anthropic 的二分法，它属于什么？",
+   "options": [
+    "Agent：它调用了外部工具，而使用工具正是 agent 区别于普通 LLM 程序的标志",
+    "介于两者之间：是否算 agent 取决于所用模型的能力，强模型上就该按 agent 设计",
+    "Agent：分类节点由 LLM 决定走哪个分支，说明控制流已经交给了模型",
+    "Workflow：路径由代码预先写定，LLM 只在节点上做判断，所有分支都画得出来"
+   ],
+   "answer": 3,
+   "explanation": "区别不在用没用工具，而在控制流由谁决定：路径预定义在代码里就是 workflow。分类节点虽由 LLM 判断，但可选分支是代码写死的，模型并未动态决定下一步做什么；能画出所有路径就不该做成 agent，否则多步自决会让可靠性指数衰减。",
+   "question_en": "A system classifies its input, routes it to either 'extract' or 'summarize' by category, then validates the result, calling a retrieval tool along the way. Under Anthropic's split, what is it?",
+   "options_en": [
+    "An agent: it calls external tools, and tool use is what separates an agent from an ordinary LLM program",
+    "Somewhere in between: whether it's an agent depends on the model's capability, and with a strong model it should be designed as one",
+    "An agent: the LLM decides which branch the classifier takes, which means control flow has been handed to the model",
+    "A workflow: the paths are fixed in code ahead of time, the LLM only makes judgments at nodes, and every branch can be drawn on a whiteboard"
+   ],
+   "explanation_en": "The line isn't tool use but who controls the flow: if the paths are predefined in code, it's a workflow. The LLM classifies, but the branches are hard-coded, so the model isn't dynamically choosing what to do next; if you can draw every path, don't build an agent, since step-by-step self-direction compounds unreliability."
+  },
+  {
+   "id": "974163b519",
+   "question": "有人想给一个客服对话 agent 外加 Reflexion（做完后反思、把反思写进记忆再重做），以提升回复质量。按文章的判断？",
+   "options": [
+    "值得加：Reflexion 在论文里普遍带来明显提升，对话类任务同样适用，越早加入记忆越完整",
+    "多半无用：Reflexion 只适合步数在 8 步以上、每步代价很高的任务，客服对话步数太少",
+    "值得加，但要改用 Plan-and-Execute 作内层循环，先规划整轮对话再反思，效果才稳定",
+    "多半无用：Reflexion 的提升以任务结果可自动验证为前提，客服对话没有 verifier，反思容易变成自说自话"
+   ],
+   "answer": 3,
+   "explanation": "Reflexion 在 HumanEval、AlfWorld 上的提升都来自有 oracle 的实验；没有 ground truth 的任务里，模型反思出的「下次该这样」很可能是错的。文章的建议是先造 oracle 或加 LLM-as-judge；「8 步以上、高代价」是 Plan-and-Execute 的适用条件。",
+   "question_en": "Someone wants to wrap a customer-support chat agent in Reflexion — reflect after each attempt, store the reflection, and retry — to improve reply quality. What does the article say?",
+   "options_en": [
+    "Worth adding: Reflexion shows clear gains across the board in its paper, chat tasks benefit too, and the earlier memory starts the better",
+    "Likely useless: Reflexion only suits tasks of 8+ steps with costly steps, and support chats are too short",
+    "Worth adding, but switch the inner loop to Plan-and-Execute — plan the whole conversation first, then reflect, for stable results",
+    "Likely useless: Reflexion's gains depend on outcomes being automatically verifiable, and support chat has no verifier, so reflection tends to become self-talk"
+   ],
+   "explanation_en": "Reflexion's gains on HumanEval and AlfWorld all came from experiments with an oracle; on tasks without ground truth, the model's 'next time do X' may well be wrong. The article says to build an oracle or add an LLM-as-judge first; '8+ costly steps' is the condition for Plan-and-Execute."
+  },
+  {
+   "id": "cc4a94413b",
+   "question": "按文章的判断，什么情况下多 agent 系统才真正值得用？",
+   "options": [
+    "写代码这类任务，用编码、评审、测试三个 agent 互相把关，比单个 agent 更不容易出错",
+    "任务步骤多且前后依赖紧密，需要按产品、开发、评审等角色分工接力，逐个交接中间结果",
+    "任务可拆成几乎无依赖的子任务、每个子任务各需大量上下文，并采用主 agent 分发汇总、worker 之间不对话的结构",
+    "任务需要多个视角互相辩论、彼此挑错，让几个 agent 通过多轮讨论逐步逼近更准确的答案"
+   ],
+   "answer": 2,
+   "explanation": "多 agent 约多用 15 倍 token，只在「天然并行、子任务 context 大」时，context 隔离的收益才压过编排成本，而且要用 orchestrator-worker。peer debate 在真实任务里几乎没赢过；写代码应当用一个 agent 加测试这个 verifier，而不是再派一个 reviewer agent。",
+   "question_en": "According to the article, when is a multi-agent system actually worth it?",
+   "options_en": [
+    "For coding tasks, where coder, reviewer, and tester agents checking one another make fewer mistakes than a single agent",
+    "When the task has many tightly dependent steps that call for role-based handoffs — product, engineering, review — passing intermediate results along",
+    "When the task splits into nearly independent subtasks that each need lots of context, using a lead agent that dispatches and synthesizes while workers never talk to each other",
+    "When the task benefits from several perspectives debating and critiquing each other, so multiple agents converge on a more accurate answer over rounds"
+   ],
+   "explanation_en": "Multi-agent setups use roughly 15× the tokens, so context isolation only beats orchestration cost when work is naturally parallel and each subtask is context-heavy — and then via orchestrator-worker. Peer debate almost never wins on real tasks; for code, use one agent plus tests as the verifier rather than another reviewer agent."
+  }
+ ]
+}

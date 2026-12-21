@@ -1,0 +1,69 @@
+{
+ "page": "/thinker-arena/debate.html?d=change-self-or-change-place",
+ "title": "辩论：该磨自己，还是换个地方？",
+ "page_en": "/thinker-arena/debate.en.html?d=change-self-or-change-place",
+ "title_en": "Grind at yourself, or change where you stand?",
+ "src_hash": "253bba4539ad",
+ "questions": [
+  {
+   "id": "526dfb0db1",
+   "question": "一个人对工作不满已经一年多，一直说「我再观察观察」，既不投入也不离开。按这场辩论的共识，最该先做的是什么？",
+   "options": [
+    "继续观察到年终评估，收集更完整的信息之后再做决定，以免一时冲动",
+    "给处境写下一个日期和一条可观察的条件，比如「到某月若这一条仍没改，我走」，让「留」成为一个决定",
+    "趁早离开，因为原地悬着的代价最高，越早换环境，越能止住每天累积的损耗",
+    "先专注修炼自己的心态与解释风格，等内心稳定之后，外部环境的问题自然会清楚"
+   ],
+   "answer": 1,
+   "explanation": "共识指出最常见的处境是既不磨也不走、原地悬着，而它是唯一没有上限的选项：压力利息、环境塑造、专用资本折价每天都在累积。所以先定的不是去留而是期限；没人把裸辞当万能解，继续观察恰恰就是悬置本身。",
+   "question_en": "Someone has been unhappy at work for over a year, saying 'I'll keep watching,' neither committing nor leaving. Per this debate's consensus, what should they do first?",
+   "options_en": [
+    "Keep watching until the year-end review to gather fuller information before deciding, to avoid acting on impulse",
+    "Write down a date and an observable condition — 'if this hasn't changed by month X, I leave' — so that staying becomes a decision",
+    "Leave soon, since hanging in place costs the most, and changing environments sooner stops the daily accumulating damage",
+    "Work on their own mindset and explanatory style first; once they're steady inside, the environment question will become clear"
+   ],
+   "explanation_en": "The consensus says the most common state is neither grinding nor leaving but hanging — the only option with no ceiling, as stress, environmental shaping, and firm-specific capital keep compounding daily. So the first thing to set isn't stay-or-go but a deadline; no one endorsed quitting outright, and 'keep watching' is the very limbo at issue."
+  },
+  {
+   "id": "44404d5bfd",
+   "question": "想判断自己在现岗位的困境是「环境错配」还是「自身问题」，按这场辩论的结论，更可靠的办法是什么？",
+   "options": [
+    "不辞职，把同一种能力放进另一个协作者、短项目或外部面试里做对照；明显改善偏向环境错配，同类障碍跨场景重复才优先练自己",
+    "做一套职业性格测评，先弄清自己适合哪类组织，再拿现岗位与测评结果对照判断",
+    "直接换一家公司试一次，因为只有彻底换掉经理、任务和激励，才能干净地排除环境因素",
+    "以当前岗位的绩效评语为准，因为直属上级最了解你的日常表现，评语能直接说明是谁的问题"
+   ],
+   "answer": 0,
+   "explanation": "一次经历同时混着经理、任务、激励、睡眠和个人习惯，任何一项都可能让别的背锅，所以要找「对照组」。直接换公司成本高且一次改动太多变量；现岗位评语本身就可能是错配的产物。",
+   "question_en": "To tell whether trouble in your current job is an environment mismatch or your own problem, what more reliable method does the debate conclude?",
+   "options_en": [
+    "Without quitting, put the same skill into a different collaborator, short project, or outside interview as a control; clear improvement points to mismatch, while the same obstacle recurring across settings means work on yourself first",
+    "Take a career personality assessment to learn which organizations suit you, then compare your current role against the results",
+    "Switch companies once to test it, since only replacing your manager, tasks, and incentives all at once cleanly rules out the environment",
+    "Trust your current performance reviews, since your direct manager knows your daily work best and the reviews show whose problem it is"
+   ],
+   "explanation_en": "Any one experience mixes manager, tasks, incentives, sleep, and personal habits, so any factor can take the blame for another — hence the need for a control group. Switching companies is costly and changes too many variables at once, and current reviews may themselves be products of the mismatch."
+  },
+  {
+   "id": "4dd92ce2ce",
+   "question": "按这场辩论的结论，处理「去还是留」时各步的先后顺序应当是怎样的？",
+   "options": [
+    "先训练解释风格、确认问题不在自己身上，之后再决定是否需要排除外部危险",
+    "先做两周的小实验，红线问题等实验结束、拿到结果之后再统一评估",
+    "先攒够退出储蓄、更新简历，退路建好之后，再回头评估身体指标和工作中的风险",
+    "先排除危险——持续失眠、羞辱报复、违法或安全风险触线就求助；再做低成本对照实验，同时建设退路，到期按证据决定"
+   ],
+   "answer": 3,
+   "explanation": "结论给的顺序是先排除危险，再做低成本对照实验，同时建设退路，到期按证据而不是当天情绪决定。触及红线时不再拿「磨炼」来解释；把红线排到实验或退路之后，等于让不可逆的伤害继续累积。",
+   "question_en": "Per the debate's conclusion, in what order should the steps of a stay-or-go decision come?",
+   "options_en": [
+    "First train your explanatory style and confirm the problem isn't you, then decide whether external dangers need ruling out",
+    "Run a two-week small experiment first, and evaluate red-line issues together once the experiment ends and results are in",
+    "First save an exit fund and update your résumé; once the exit path is built, come back to assess health signs and workplace risks",
+    "Rule out danger first — if chronic insomnia, humiliation or retaliation, or legal or safety risks cross a red line, get help; then run low-cost control experiments while building an exit path, and decide by evidence at the deadline"
+   ],
+   "explanation_en": "The conclusion's order is: rule out danger, then run low-cost control experiments while building an exit path, and decide by evidence at the deadline rather than by the day's mood. Once a red line is crossed, it's no longer framed as 'toughening up'; putting red lines after experiments or savings lets irreversible harm keep accumulating."
+  }
+ ]
+}

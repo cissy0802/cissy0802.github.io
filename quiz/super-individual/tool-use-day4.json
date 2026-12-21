@@ -1,0 +1,69 @@
+{
+ "page": "/super-individual/tool-use-day4.html",
+ "title": "Day 4 · Tool Use & Function Calling — Super Individual",
+ "page_en": "/super-individual/tool-use-day4.en.html",
+ "title_en": "Day 4 · Tool Use & Function Calling — Super Individual",
+ "src_hash": "fed09c6e5a27",
+ "questions": [
+  {
+   "id": "d549d5332c",
+   "question": "一个 agent 总在该查天气预报时误调了「查当前天气」的工具。按文章，改进工具定义最便宜有效的手段是什么？",
+   "options": [
+    "把参数名改成带格式说明的写法，例如 location_city_name_en，让模型更易理解",
+    "在 description 里写明使用场景和「什么时候不该用」，并指出该改用哪个工具",
+    "把工具名改得更长更具体，例如加上 current_only 之类的后缀来表达语义",
+    "再增加几个更细分的天气工具，让每种查询场景都有一个专门对应的工具"
+   ],
+   "answer": 1,
+   "explanation": "工具定义会被序列化进 system prompt，模型选工具主要读 description 和参数说明，而不是 snake_case 的名字。写反例（DO NOT use for…）是降低跨工具误选最便宜的手段；继续加相似工具反而会加剧语义混淆。",
+   "question_en": "An agent keeps calling the 'current weather' tool when it should be fetching a forecast. Per the article, what's the cheapest effective fix to the tool definitions?",
+   "options_en": [
+    "Rename the parameters to embed format hints, e.g. location_city_name_en, so the model understands them better",
+    "State in the description when to use it and when not to, naming which tool to use instead",
+    "Make the tool name longer and more specific, e.g. adding a suffix like current_only to convey meaning",
+    "Add a few more fine-grained weather tools so each query scenario has its own dedicated tool"
+   ],
+   "explanation_en": "Tool definitions are serialized into the system prompt, and models choose tools mainly from descriptions and parameter docs, not snake_case names. Spelling out counterexamples ('DO NOT use for…') is the cheapest way to cut cross-tool mistakes; adding more look-alike tools only deepens the confusion."
+  },
+  {
+   "id": "0ac2dfd4da",
+   "question": "团队刚开始让 agent 处理代码仓库的发版，流程边界还没摸清。按文章对原子工具与组合工具的建议，应当怎么起步？",
+   "options": [
+    "一开始就写成一个组合的 release 工具，把领域知识固化进代码，后续再根据需求逐步加参数",
+    "始终只用原子工具，因为组合工具覆盖面窄，一换仓库流程就会失效，不值得投入",
+    "写一个组合工具并把可能用到的选项都做成参数，参数越多，能覆盖的情况就越多",
+    "先用原子工具跑一段时间，找出稳定的套路后，再把高频、步骤稳定的部分固化成组合工具"
+   ],
+   "answer": 3,
+   "explanation": "文章点名「先写 macro」是失败模式：还没摸清任务边界就打包，需求一变就得改代码。正确顺序是先用原子工具跑出 pattern，再固化；两类工具应分层共存，而且 required 参数超过 5 个就该拆。",
+   "question_en": "A team is just starting to let an agent cut releases for a code repo and hasn't pinned down the process yet. Per the article's advice on atomic versus composite tools, how should they begin?",
+   "options_en": [
+    "Write a composite release tool from day one to encode domain knowledge, then add parameters as needs emerge",
+    "Stick to atomic tools permanently, since composite tools cover too little and break as soon as the repo changes",
+    "Write a composite tool that exposes every possible option as a parameter, since more parameters cover more cases",
+    "Run with atomic tools for a while, find the stable pattern, then lock the frequent, stable steps into a composite tool"
+   ],
+   "explanation_en": "The article names 'macro first' as a failure mode: bundling steps before the task's boundaries are clear means rewriting code whenever needs shift. Run atomic tools until a pattern emerges, then solidify it; the two kinds should coexist in layers, and more than five required parameters means it's time to split."
+  },
+  {
+   "id": "8e0e87b3b1",
+   "question": "模型已经在同一次回复里返回了三个互相独立的读文件调用，但实测总延迟和逐个调用时几乎一样。按文章列出的前提，最可能出问题的是哪一环？",
+   "options": [
+    "harness 用 for 循环逐个执行 tool_use，名义上并行，实际仍是串行",
+    "三个调用之间存在依赖关系，模型只能等前一个结果返回后再处理下一个",
+    "system prompt 没有鼓励并行，模型因此默认保守、一个一个地发出调用，导致整体延迟没有下降",
+    "注册的工具数量超过二十个，选择退化拖慢了模型生成调用的速度"
+   ],
+   "answer": 0,
+   "explanation": "并行生效要四个前提：prompt 鼓励、工具无依赖、harness 真并发、审批不阻塞。题目已说明模型在同一回复里返回了多个独立调用，所以 prompt 和依赖两环已排除；剩下最常见的坑是 harness 写死了顺序循环，应改成 asyncio.gather 之类的并发执行。",
+   "question_en": "The model already returns three independent file-read calls in a single response, yet total latency is about the same as calling them one by one. Of the prerequisites the article lists, which link most likely broke?",
+   "options_en": [
+    "The harness executes tool_use blocks in a for loop, so it's nominally parallel but actually serial",
+    "The three calls depend on each other, so the model must wait for each result before handling the next",
+    "The system prompt doesn't encourage parallelism, so the model conservatively emits calls one at a time and overall latency doesn't drop",
+    "More than twenty tools are registered, and degraded selection slows down how fast the model emits calls"
+   ],
+   "explanation_en": "Parallel calls need four things: a prompt that encourages them, independent tools, a harness that truly runs them concurrently, and a permission gate that doesn't block. The model already emitted multiple independent calls in one response, ruling out the prompt and dependency links; the usual culprit is a harness hard-coded to loop sequentially instead of using something like asyncio.gather."
+  }
+ ]
+}

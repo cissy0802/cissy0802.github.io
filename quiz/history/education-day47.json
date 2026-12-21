@@ -1,0 +1,69 @@
+{
+ "page": "/history/education-day47.html",
+ "title": "历史：教育的历史 — Day 47",
+ "page_en": "/history/education-day47.en.html",
+ "title_en": "History: A History of Education — Day 47",
+ "src_hash": "4747b91e3709",
+ "questions": [
+  {
+   "id": "0af257918c",
+   "question": "北宋推行糊名与誊录，让考官只看抄本、不知考生姓名与字迹。文章从中得出的教训是什么？",
+   "options": [
+    "匿名化反而加剧了门第垄断，因为世家更早掌握了应对新规则的考试技巧",
+    "匿名化彻底消除了家庭出身对结果的影响，此后科举真正成为了寒门子弟向上流动的通道",
+    "匿名化的主要作用是扩大录取规模，公正性的提升只是规模扩大的副产品",
+    "程序公平能挡住评委的偏心，却挡不住递交材料之前就已存在的资源与起跑线差距"
+   ],
+   "answer": 3,
+   "explanation": "糊名誊录切断了行卷、认笔迹这些偏私线索，但 Hymes 和 Elman 等人指出，备考所需的经典训练本身就是挡住不识字家庭的隐性门槛。所以文章把它类比为匿名简历筛选：消除评审偏私，却触及不到材料递交前的资源差距。",
+   "question_en": "The Northern Song introduced name-sealing and recopying so examiners saw only transcribed scripts, with no names or handwriting. What lesson does the article draw?",
+   "options_en": [
+    "Anonymization actually deepened elite monopoly, since great families mastered exam techniques for the new rules sooner",
+    "Anonymization fully removed family background from outcomes, turning the exams into a genuine ladder for the poor",
+    "Anonymization mainly served to expand admissions, with fairness gains a mere byproduct of scale",
+    "Procedural fairness can block examiners' favoritism but not the resource and starting-line gaps that exist before anything is submitted"
+   ],
+   "explanation_en": "Sealing and recopying cut off favoritism channels like solicitation and handwriting recognition, but Hymes, Elman and others note that the classical training exams required was itself a hidden barrier to illiterate families. Hence the article's parallel to anonymized résumé screening: it removes reviewer bias without touching resource gaps before submission."
+  },
+  {
+   "id": "4d7cd7102b",
+   "question": "12–13 世纪的博洛尼亚、巴黎等地，大学为什么能获得自订章程、自定学位的自治？文章认为共同前提是什么？",
+   "options": [
+    "大学垄断了全欧洲通行的学位认证，城市和教会都必须依赖它颁发的文凭来选拔人才",
+    "大学拥有大片土地与财产，经济上自给自足，因此不必依附城市",
+    "师生随时可以集体搬走，而城市靠他们吃饭，可迁移性换来了议价权",
+    "教皇与国王先后颁布特许状，把自治作为一种理念主动授予了学者"
+   ],
+   "answer": 2,
+   "explanation": "特许状确实出现了，但它们是在冲突与出走之后才颁布的：巴黎 1229 年全体出走后才有 1231 年的《学术之母》，牛津学生出走催生了剑桥。文章的结论是自治不是被授予的理念，而是可迁移性换来的议价权；通行学位是自治的结果而非前提。",
+   "question_en": "Why were universities in 12th–13th-century Bologna and Paris able to win the right to set their own statutes and degrees? What common precondition does the article identify?",
+   "options_en": [
+    "Universities monopolized degree certification valid across Europe, so towns and the Church relied on their credentials to select talent",
+    "Universities held extensive land and property and were self-sufficient, so they didn't depend on the towns",
+    "Masters and students could leave en masse at any time, and towns depended on them economically — mobility bought bargaining power",
+    "Popes and kings issued charters that proactively granted autonomy to scholars as a matter of principle"
+   ],
+   "explanation_en": "Charters did come, but only after conflict and walkouts: Paris left in 1229 and got Parens Scientiarum in 1231, and an Oxford exodus seeded Cambridge. The article concludes autonomy wasn't a granted ideal but bargaining power bought by mobility; Europe-wide degrees were a result of autonomy, not its precondition."
+  },
+  {
+   "id": "13be788a4e",
+   "question": "18 世纪瑞典成年人的阅读能力居欧洲之首。如果改用英格兰「看婚书上能否签名」的口径来统计，结果会怎样，为什么？",
+   "options": [
+    "无法统计，因为瑞典的识字记录全部来自教会簿册，没有任何婚书留存",
+    "排名会更高，因为签名比当众朗读和背诵教理问答容易得多",
+    "会被判为识字率平平，因为教会的家户考问只考读不考写，多数人恰恰不会签名",
+    "仍然居欧洲之首，因为能熟练朗读经文的人，自然也就学会了书写自己的名字和简单文字"
+   ],
+   "answer": 2,
+   "explanation": "瑞典靠牧师每年逐户考问朗读来推行识字，不通过者不得领圣餐、不得结婚，但只考读不考写，书写能力长期极低。度量口径直接改写了历史排名，这也是文章「被度量的那一半被优化、另一半被放弃」的出处。",
+   "question_en": "Eighteenth-century Swedish adults led Europe in reading ability. If measured instead by England's yardstick — whether people could sign their marriage register — how would Sweden fare, and why?",
+   "options_en": [
+    "It couldn't be measured, because Swedish literacy records come entirely from church registers and no marriage records survive",
+    "It would rank even higher, since signing a name is far easier than reading aloud and reciting the catechism",
+    "It would look mediocre, because the church's household examinations tested reading but not writing, so most people couldn't sign their names",
+    "It would still lead Europe, since anyone who could read scripture fluently would naturally have learned to write their name and simple text"
+   ],
+   "explanation_en": "Sweden spread literacy through annual household examinations of reading aloud, with failure barring communion and marriage — but it tested reading, not writing, and writing stayed very low for a long time. The yardstick itself rewrote the historical ranking, which is where the article's 'the measured half gets optimized, the other half abandoned' comes from."
+  }
+ ]
+}

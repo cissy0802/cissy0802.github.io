@@ -1,0 +1,69 @@
+{
+ "page": "/complexity-science/ref-polya-urn.html",
+ "title": "波利亚罐子 · 参考库 · 复杂性科学",
+ "page_en": "/complexity-science/ref-polya-urn.en.html",
+ "title_en": "The Pólya Urn · Reference Library · Complexity Science",
+ "src_hash": "966fe6fe44ec",
+ "questions": [
+  {
+   "id": "22f4941a65",
+   "question": "波利亚罐子从 1 红 1 蓝开始，每摸出一个球就放回并再加一个同色球。把这个过程独立运行几千次，长期会看到什么？",
+   "options": [
+    "比例最终都收敛到二分之一，只是因为有强化机制，收敛速度要比普通的有放回抽样慢得多",
+    "比例永远不会稳定下来，强化让它在 0 到 1 之间持续大幅随机游走",
+    "比例最终一定锁死在 0 或 1，某一种颜色迟早会独占整个罐子",
+    "每次运行都会稳定在某个比例，但稳在哪儿完全随机，终点在 0 到 1 间均匀分布"
+   ],
+   "answer": 3,
+   "explanation": "罐子里每次运行都收敛，而且几百次后基本不动；但收敛点本身是随机的，从 1 红 1 蓝起步时终点服从均匀分布。所以「收敛」不提供确定性，只是把早期的偶然固定下来。",
+   "question_en": "A Pólya urn starts with one red and one blue ball; each draw, the ball is returned along with another of the same color. Run this thousands of times independently — what do you see in the long run?",
+   "options_en": [
+    "Every run converges to one half; reinforcement just makes convergence much slower than ordinary sampling with replacement",
+    "The proportion never settles; reinforcement keeps it wandering widely between 0 and 1 forever",
+    "Every run eventually locks at 0 or 1, with one color sooner or later taking over the whole urn",
+    "Each run settles on some proportion, but where it settles is entirely random — the endpoints are uniformly spread between 0 and 1"
+   ],
+   "explanation_en": "Each run does converge, essentially freezing after a few hundred draws, but the limit itself is random: starting from one red and one blue, it's uniformly distributed. So convergence offers no certainty — it merely locks in early chance."
+  },
+  {
+   "id": "f422ec99cc",
+   "question": "在一个存在「越用越多人用」强化效应的市场里，你看到某产品占了很高的份额。按波利亚罐子模型，能从中推断什么？",
+   "options": [
+    "可以推断它事前更好，因为模型表明强化最终总会把大部分份额交给质量更高的一方",
+    "无法区分它是被强化推上去的还是真的更好，除非能观察到多个平行的独立试验",
+    "可以推断它更差，因为模型证明锁定的一方往往是劣币驱逐良币的结果",
+    "只要它在早期就领先，就能推断它更好，因为早期领先反映的是真实偏好"
+   ],
+   "answer": 1,
+   "explanation": "基本模型里两种颜色本来没有优劣，所以份额固化既不能读成「更好」也不能读成「更差」；加上收益差后好的一方赢面更大但仍不保证。要区分强化与质量，得像 Salganik 等人那样造出平行世界来比较。",
+   "question_en": "In a market with reinforcement — the more people use it, the more others adopt it — you see one product holding a very high share. Under the Pólya urn model, what can you infer?",
+   "options_en": [
+    "That it was better beforehand, since the model shows reinforcement eventually hands most of the share to the higher-quality option",
+    "You can't tell whether reinforcement pushed it up or it's genuinely better, unless you can observe multiple parallel independent trials",
+    "That it's worse, since the model proves the locked-in option usually results from bad driving out good",
+    "That it's better as long as it led early, because an early lead reflects genuine preference"
+   ],
+   "explanation_en": "In the basic model the two colors have no inherent merit, so lock-in reads as neither 'better' nor 'worse'; adding a payoff gap gives the better one higher odds but no guarantee. Separating reinforcement from quality takes parallel worlds, as in the Salganik et al. music experiment."
+  },
+  {
+   "id": "e4e7ecfa0d",
+   "question": "回看波利亚罐子任意一次运行的中后段，总像是赢家「本来就有倾向」。模型本身怎样解释这一点？",
+   "options": [
+    "后期每次抽取对比例的影响比早期更大，所以后段形成的趋势才是真正的倾向",
+    "这是人的事后诸葛亮偏差，模型本身在中后段并没有任何稳定的倾向，比例仍在大幅波动",
+    "强化机制会持续放大初始球数更多的那种颜色，所以赢家其实在开始之前就已经确定",
+    "过程是可交换的，等价于先随机抽出一枚偏心硬币再一直抛；那个「倾向」是最初几次抽取随手定下的"
+   ],
+   "answer": 3,
+   "explanation": "抽取序列的概率只取决于红蓝各几次、与顺序无关，由此可证整个过程等价于先抽一枚偏心硬币再一直抛，偏心程度就是最终占比。所以「事后总能找到理由」是模型的一条定理，不是人的认知缺陷；而且后期每次抽取的影响反而更小。",
+   "question_en": "Looking back at the middle and late stretch of any Pólya urn run, the winner always seems to have had an 'inherent tendency.' How does the model itself explain this?",
+   "options_en": [
+    "Later draws affect the proportion more than early ones, so the trend formed late is the true tendency",
+    "It's human hindsight bias; the model has no stable tendency in later stages, and the proportion keeps swinging widely",
+    "Reinforcement keeps amplifying whichever color started with more balls, so the winner was fixed before the process began",
+    "The process is exchangeable, equivalent to first drawing a random biased coin and then flipping it forever; the 'tendency' was set by the first few draws"
+   ],
+   "explanation_en": "The probability of a draw sequence depends only on the counts of red and blue, not their order, which implies the whole process equals drawing a random biased coin and flipping it forever — the bias is the final share. So 'there's always a reason in hindsight' is a theorem of the model, not a cognitive flaw; and later draws actually matter less."
+  }
+ ]
+}

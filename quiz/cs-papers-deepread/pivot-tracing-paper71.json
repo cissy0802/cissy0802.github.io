@@ -1,0 +1,69 @@
+{
+ "page": "/cs-papers-deepread/pivot-tracing-paper71.html",
+ "title": "Pivot Tracing（动态因果监控）— IT 论文精读 Paper 71",
+ "page_en": "/cs-papers-deepread/pivot-tracing-paper71.en.html",
+ "title_en": "Pivot Tracing — CS Papers Deep Read Paper 71",
+ "src_hash": "c25de6904344",
+ "questions": [
+  {
+   "id": "e40363bfb4",
+   "question": "要回答「每块磁盘的读带宽被哪个上层客户端吃掉了」，Pivot Tracing 为什么既不用按值的普通 join，也不按时间戳配对？",
+   "options": [
+    "普通 join 的计算量太大，按时间戳配对又需要中心节点，所以改为在各台机器上独立采样后再估算比例",
+    "两端记录可以按进程名直接对上，问题只在于数据量太大，所以先压缩再发往中心机器统一匹配",
+    "上下游事件在时间上本来就最接近，只是为了节省存储，才改为把请求 ID 写进日志事后 grep 拼接",
+    "上层的作业名和底层的字节数没有共同字段，而同一毫秒事件极多、各机器时钟又不齐，只能按同一请求路径上的因果先后配对"
+   ],
+   "answer": 3,
+   "explanation": "happened-before join 的配对条件不是值相等，而是 Lamport 的因果先后：两件事发生在同一次请求的同一条执行路径上。时间戳不可靠，因为同一毫秒有上万件事且时钟对不齐；而底层根本不知道进程名，没法按值对上。",
+   "question_en": "To answer 'which high-level client is consuming each disk's read bandwidth,' why does Pivot Tracing neither use an ordinary value-based join nor match by timestamps?",
+   "options_en": [
+    "Ordinary joins are too expensive and timestamp matching needs a central node, so it samples independently on each machine and estimates the proportions",
+    "Both ends can be matched directly by process name; the only issue is volume, so records are compressed and sent to a central machine for matching",
+    "Upstream and downstream events are already closest in time; it just writes request IDs into logs and greps them together later to save storage",
+    "The job name upstream and the byte count downstream share no field, and with huge event volumes per millisecond and unsynchronized clocks, records can only be paired by causal order along the same request path"
+   ],
+   "explanation_en": "The happened-before join pairs records not by equal values but by Lamport causality: the two events lie on the same execution path of the same request. Timestamps fail because tens of thousands of events share a millisecond and clocks drift, and the storage layer never sees the process name, so there's nothing to match on."
+  },
+  {
+   "id": "b21f1b8dc3",
+   "question": "在部署 Pivot Tracing 的系统里，如果某个线程池没有把 baggage 传递下去，查询结果会怎样？",
+   "options": [
+    "因果链在那里断掉，join 悄悄少配对，得到一张看起来正常、其实缺了一块的表",
+    "各机器的 agent 会自动检测到断链，并给该线程池织入传播代码，然后重新计算整张表",
+    "只会增加一些开销，结果依然完整，因为下游可以借助时间戳把缺失的记录补配上",
+    "查询会立即报错并提示断链位置，系统自动退回到采样式追踪继续给出结果"
+   ],
+   "answer": 0,
+   "explanation": "baggage 必须全链路不丢，而断链是静默的：线程池、异步队列、第三方库任一环节没传播，join 就少配对而不报错。原型要靠手工改造线程与 RPC 边界才能传下去，并不会自动修补，也不会用时间戳兜底。",
+   "question_en": "In a system running Pivot Tracing, what happens to query results if one thread pool fails to propagate the baggage?",
+   "options_en": [
+    "The causal chain breaks there and the join silently under-matches, producing a table that looks normal but is missing a chunk",
+    "The per-machine agents automatically detect the break, weave propagation code into that thread pool, and recompute the whole table",
+    "It only adds some overhead; results stay complete because downstream can use timestamps to pair the missing records",
+    "The query fails immediately, reports where the chain broke, and the system falls back to sampled tracing to keep giving results"
+   ],
+   "explanation_en": "Baggage must survive end to end, and breaks are silent: if any thread pool, async queue, or third-party library drops it, the join under-matches without an error. The prototype needs hand-instrumented thread and RPC boundaries to propagate it — there's no automatic repair and no timestamp fallback."
+  },
+  {
+   "id": "97d7f95afa",
+   "question": "两个毫不相干的请求在抢同一块磁盘、互相拖慢。Pivot Tracing 在这种情况下能回答什么、不能回答什么？",
+   "options": [
+    "都回答不了，因为它只能看到单台机器内的事件，跨机器发生的消耗无法归因",
+    "能直接回答，因为 baggage 会记录同一块盘上所有并发请求之间的交互，干扰关系在结果表里一目了然",
+    "能算出各自消耗了多少，但互相干扰不在任何一条请求的因果链上，「为什么互相拖慢」仍要靠别的手段推断",
+    "能直接回答，只要把查询的分组键从进程名换成磁盘编号，就能看出谁拖慢了谁"
+   ],
+   "answer": 2,
+   "explanation": "Pivot Tracing 捕捉的是请求自己走过的 happened-before 链，通过共享资源发生的干扰不在任何一条链上。换分组键只换了统计视角，仍是消耗量而非干扰原因；跨机器归因恰恰是它擅长的。",
+   "question_en": "Two unrelated requests contend for the same disk and slow each other down. What can Pivot Tracing tell you here, and what can't it?",
+   "options_en": [
+    "It can answer neither, because it only sees events within a single machine and can't attribute consumption across machines",
+    "It can answer directly, because baggage records the interactions among all concurrent requests on the same disk, making interference obvious in the results table",
+    "It can measure how much each one consumed, but their interference lies on no single request's causal chain, so why they slow each other must be inferred by other means",
+    "It can answer directly: switch the group-by key from process name to disk ID and you'll see who slowed whom"
+   ],
+   "explanation_en": "Pivot Tracing captures the happened-before chain each request itself travels; interference through a shared resource sits on no such chain. Changing the group-by key only changes the view of consumption, not the cause of interference — and cross-machine attribution is precisely what it's good at."
+  }
+ ]
+}
