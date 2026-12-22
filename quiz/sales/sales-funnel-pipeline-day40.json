@@ -1,0 +1,69 @@
+{
+ "page": "/sales/sales-funnel-pipeline-day40.html",
+ "title": "销售 Day 40：销售漏斗与管道",
+ "page_en": "/sales/sales-funnel-pipeline-day40.en.html",
+ "title_en": "Sales Day 40: The Funnel & Pipeline",
+ "src_hash": "649c042b18b1",
+ "questions": [
+  {
+   "id": "d3fc750896",
+   "question": "会开完，客户说：「这个我们挺感兴趣的，你把方案发我，我内部推动一下。」按「阶段判据看买家动作」的原则，这单该不该往下一阶段挪？",
+   "options": [
+    "可以挪：只要当天就把方案发出去，「已发方案」本身就构成阶段的推进",
+    "可以挪：客户主动表达了兴趣还索要方案，这已经是一个相当明确的购买信号",
+    "先不挪：要等客户正式发来采购意向书，在那之前任何表态都不能作数",
+    "先不挪：要问清方案给谁看、能否约三方会，他说出名字并同意约时间才挪"
+   ],
+   "answer": 3,
+   "explanation": "「感兴趣」「内部推动」是意图，没有名字、没有日期、没有下一步；而「已发方案」是你能单方面完成的事，不携带信息。只有买家付出成本的动作（花时间、透露信息、拉第三人进来）才能挪阶段。等正式意向书则是把门槛抬得过高，文章给的是一个小要求换真信息。",
+   "question_en": "After a meeting the prospect says, 'We're quite interested — send me the proposal and I'll push it internally.' Under the rule that stages are defined by buyer actions, should the deal move to the next stage?",
+   "options_en": [
+    "Yes: as long as you send the proposal the same day, 'proposal sent' itself counts as advancing the stage",
+    "Yes: the prospect voiced interest and asked for a proposal on their own, which is a fairly clear buying signal",
+    "Not yet: wait for a formal letter of intent from the buyer; until then, no statement of theirs counts",
+    "Not yet: ask who will read it and whether you can book a three-way call; move it only if they name the person and agree to a time"
+   ],
+   "explanation_en": "'Interested' and 'push it internally' are intent — no name, no date, no next step — and 'proposal sent' is something you can do alone, so it carries no information. Only a costly buyer action (time spent, information disclosed, a third person brought in) moves a stage. Demanding a formal letter of intent sets the bar far too high; the piece trades one small ask for real information."
+  },
+  {
+   "id": "c3c288783b",
+   "question": "季度汇报时，团队的管道总额比上季度涨了不少。按 Little's Law（在制品 = 到达率 × 平均停留时间），对此最该先怀疑什么？",
+   "options": [
+    "说明销售在填表时普遍虚报了单子金额，需要逐单核对报价是否属实",
+    "很可能是单子走得更慢、在各阶段停得更久了，而不是新进的线索变多了",
+    "说明市场需求在扩大，团队获客能力增强，下季度的成交额大概率也会跟着上涨",
+    "说明赢率在提升：成交的单子多了，留在管道里的高价值单也随之增多"
+   ],
+   "answer": 1,
+   "explanation": "稳态下总额变大只有两个来源：进得多，或走得慢，没有第三种解释；文章指出「走得慢」远比「进得多」常见，那不是变壮，是堵车。所以健康度要看流速和停留天数，不看存量。把总额上涨直接读成需求扩大，正是把存量当成了流速。",
+   "question_en": "At the quarterly review, the team's total pipeline value is well up from last quarter. By Little's Law (work in progress = arrival rate × average time in system), what should you suspect first?",
+   "options_en": [
+    "Reps are inflating deal values when filling in the CRM, so every quote needs checking deal by deal",
+    "Deals are probably moving more slowly and sitting longer in each stage, rather than more new leads coming in",
+    "Market demand is growing and the team is acquiring better, so next quarter's closed revenue will most likely rise too",
+    "Win rates are improving: more deals are closing, so more high-value deals are also sitting in the pipeline"
+   ],
+   "explanation_en": "In steady state a bigger total has only two sources — more arriving or slower movement — and no third explanation; the piece notes the second is far more common, and it means congestion, not strength. So judge pipeline health by flow and time-in-stage, not by the stock. Reading a bigger total as rising demand is mistaking a stock for a flow."
+  },
+  {
+   "id": "78a762a5d5",
+   "question": "一位销售这季度有八个单，每单赢面都估为 50%，于是按加权管道报「预计赢四单」。文章认为这个预测的根本问题是什么？",
+   "options": [
+    "问题只在百分比估得不准，改用更细的 CRM 评分模型逐单精算赢面，加权预测就会变得可靠",
+    "期望值在任何样本量下都是最优估计，问题只在于销售没有把这个数及时地报告给老板",
+    "单子是二值的，八单小样本方差极大，「正好赢四单」只有约 27% 的概率；而且手填的百分比本身就系统性偏高",
+    "问题在于没给大单更高的权重，应该按单子金额而不是按单数来计算预计能赢下的部分"
+   ],
+   "answer": 2,
+   "explanation": "期望值只在多次重复里才收敛，一个季度八个单是方差极大的赌局，不是预测；喂进去的概率又是人手填的，普遍过度自信。文章的替代做法是拆成承诺、最好情况、其余三档，并把预测写下来季度末回算。只换更精细的评分模型，解决不了小样本和二值结局的问题。",
+   "question_en": "A rep has eight deals this quarter, each estimated at a 50% chance, and reports 'four expected wins' from the weighted pipeline. What does the piece see as the fundamental problem?",
+   "options_en": [
+    "The only issue is inaccurate percentages; a finer-grained CRM scoring model computing each deal's odds would make the weighted forecast reliable",
+    "An expected value is the best estimate at any sample size; the only problem is that the rep didn't report it to the boss promptly",
+    "Deals are binary and eight is a tiny, high-variance sample — exactly four wins happens only about 27% of the time — and hand-entered percentages run systematically high",
+    "The issue is not weighting large deals more heavily; expected wins should be computed by deal value rather than by deal count"
+   ],
+   "explanation_en": "An expected value converges only over many repetitions; eight deals in a quarter are a high-variance gamble, not a forecast, and the probabilities fed in are hand-entered and overconfident. The piece replaces the single number with commit / best case / pipeline tiers and asks you to log forecasts and score them at quarter end. A finer scoring model doesn't fix small samples or binary outcomes."
+  }
+ ]
+}

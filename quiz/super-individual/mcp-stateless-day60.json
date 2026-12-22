@@ -1,0 +1,69 @@
+{
+ "page": "/super-individual/mcp-stateless-day60.html",
+ "title": "Day 60 · MCP 无状态化与迁移 — Super Individual",
+ "page_en": "/super-individual/mcp-stateless-day60.en.html",
+ "title_en": "Day 60 · MCP Goes Stateless, and How to Migrate — Super Individual",
+ "src_hash": "6c195e9099d3",
+ "questions": [
+  {
+   "id": "657e7ba1c0",
+   "question": "一个远程 MCP server 升级到 2026-07-28 无状态协议后，从单实例扩到两个实例放在轮询负载均衡后面，结果有些用户的行为开始随机漂移。最可能的原因是什么？",
+   "options": [
+    "客户端没有先调用 server/discover 做能力发现，导致两个实例协商出了不同的协议版本",
+    "server 在进程内存里攒了 per-client 缓存或累积的授权 scope；协议无状态不等于业务无状态",
+    "轮询负载均衡没有开启粘性会话，新协议仍然要求同一 Mcp-Session-Id 落在同一实例",
+    "两个实例各自签名 requestState 时用了不同的随机种子，导致彼此生成的状态互不兼容"
+   ],
+   "answer": 1,
+   "explanation": "协议只是不再替你认会话，业务状态该外置还得外置：单实例时进程内缓存一切正常，一扩到多实例，请求落到不同实例，行为就随机漂移。新规范已删除 Mcp-Session-Id，粘性会话不再是要求；server/discover 是可选的，省掉它的后果是首次真实调用才炸，而不是实例间漂移。",
+   "question_en": "After moving a remote MCP server to the stateless 2026-07-28 protocol and scaling from one instance to two behind a round-robin load balancer, some users' behaviour starts drifting randomly. What is the most likely cause?",
+   "options_en": [
+    "Clients skipped the server/discover capability call, so the two instances negotiated different protocol versions with them",
+    "The server keeps per-client caches or accumulated auth scopes in process memory; a stateless protocol doesn't make the application stateless",
+    "The round-robin balancer lacks sticky sessions, and the new protocol still requires the same Mcp-Session-Id to reach the same instance",
+    "Each instance signs requestState with a different random seed, so the state one generates is incompatible with the other"
+   ],
+   "explanation_en": "The protocol simply stops tracking a session for you; application state still has to be externalised. An in-process cache works fine on one instance, but once requests land on different instances, behaviour drifts. The new spec removed Mcp-Session-Id, so stickiness is no longer required, and skipping the optional server/discover makes the first real call fail, not instances drift."
+  },
+  {
+   "id": "ff570f3a6c",
+   "question": "在 MCP 的 MRTR 流程里，有人手写协议层，把 {\"userId\": 42, \"approved\": true} 直接以明文 JSON 放进 requestState，等客户端重试时原样带回。主要风险是什么？",
+   "options": [
+    "requestState 会被网关、CDN 当作请求头记进日志，用户 ID 因此泄漏到基础设施",
+    "requestState 的体积太大，每一跳都要在网络上传一遍，会显著增加调用延迟",
+    "requestState 在客户端手里走了一圈，不签名就可被篡改，这等于开了一个提权漏洞",
+    "客户端重试时可能落到另一个实例，而那个实例读不懂这个 JSON 的字段格式"
+   ],
+   "answer": 2,
+   "explanation": "requestState 是在客户端手里过了一圈的数据，不签名就退化成一个客户端可任意篡改的字段，塞个 approved:true 就提权了；SDK 默认用 HMAC 签名正是为此。换实例能续上恰恰是 MRTR 的设计目标；大 payload 和头进日志是文章提到的别的坑，不是这里的主要风险。",
+   "question_en": "In an MCP MRTR flow, someone hand-writes the protocol layer and puts {\"userId\": 42, \"approved\": true} into requestState as plain JSON, to be echoed back on the client's retry. What is the main risk?",
+   "options_en": [
+    "Gateways and CDNs log requestState as a request header, leaking the user ID into infrastructure logs",
+    "requestState is too large and travels over the network on every hop, adding significant latency to each call",
+    "requestState makes a round trip through the client, so unsigned it can be tampered with — effectively a privilege-escalation hole",
+    "The retry may land on another instance, and that instance won't be able to parse the fields of this JSON"
+   ],
+   "explanation_en": "requestState has passed through the client's hands; unsigned, it's just a client-editable field, and setting approved:true escalates privilege — which is why the SDK HMAC-signs it by default. Continuing on another instance is exactly what MRTR is designed for; large payloads and headers in logs are other pitfalls the piece mentions, not the main risk here."
+  },
+  {
+   "id": "2a52a8c5ed",
+   "question": "一个多租户 MCP server 为了省延迟，把 tools/list 的缓存提示改成 cacheScope: 'shared'。为什么这类错误特别危险？",
+   "options": [
+    "shared 缓存会让客户端永远拿不到工具清单的更新，新工具上线后用户长期看不到它",
+    "shared 作用域和默认的 ttlMs: 0 互相矛盾，server 启动时会直接报错、拒绝对外提供服务",
+    "shared 作用域会让网关把 tools/list 的响应体全部写进访问日志，造成大规模数据泄漏",
+    "若清单按用户过滤，A 用户会拿到 B 用户可见的工具集，而单用户测试里两者行为一模一样"
+   ],
+   "answer": 3,
+   "explanation": "把 shared 用在因人而异的清单上，就是跨用户泄漏；而且它不会在测试里暴露，单用户环境下 private 和 shared 行为完全一致。所以文章建议用结构性约束防它，比如在 CI 里用两个不同身份请求同一个 tools/list、比对结果。缓存是否过期由 ttlMs 决定，不是 cacheScope 的问题。",
+   "question_en": "To save latency, a multi-tenant MCP server changes its tools/list cache hint to cacheScope: 'shared'. Why is this kind of mistake especially dangerous?",
+   "options_en": [
+    "A shared cache means clients never receive updates to the tool list, so newly launched tools stay invisible to users for a long time",
+    "The shared scope conflicts with the default ttlMs: 0, so the server errors out at startup and refuses to serve requests",
+    "The shared scope makes gateways write every tools/list response body into access logs, causing a large-scale data leak",
+    "If the list is filtered per user, user A gets the tool set visible to user B — yet in single-user testing both settings behave identically"
+   ],
+   "explanation_en": "Using shared on a list that varies by caller is a cross-user leak, and it never shows up in tests because private and shared behave the same with one user. So the piece recommends a structural guard, e.g. a CI check that requests the same tools/list under two identities and compares results. Staleness is governed by ttlMs, not cacheScope."
+  }
+ ]
+}

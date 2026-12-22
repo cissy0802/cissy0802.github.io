@@ -1,0 +1,69 @@
+{
+ "page": "/parenting/learning-differences-day58.html",
+ "title": "育儿与教育：学习差异与因材施教 — Day 58",
+ "page_en": "/parenting/learning-differences-day58.en.html",
+ "title_en": "Parenting & Education: Learning Differences & Teaching to the Child — Day 58",
+ "src_hash": "1cd64ccdb8e2",
+ "questions": [
+  {
+   "id": "7d28941369",
+   "question": "孩子说：「这些字我背不住，因为我是动手型的学习者。」按文章的观点，下面哪种回应最恰当？",
+   "options": [
+    "既然你是动手型，那就把所有要背的字都改成做手工、搭积木的方式来学，效果会好得多",
+    "先带他做一次学习风格测评，确认到底是哪一型，再按测出的类型来安排背字的方法",
+    "动手型的孩子本来就不擅长死记硬背，这类任务可以先放一放，多发展他擅长的方面",
+    "学什么方式由内容决定：部首可以写几遍帮着记，但有些就是得反复念熟，这跟你是什么型无关"
+   ],
+   "answer": 3,
+   "explanation": "Pashler 等人的审查发现，把教法匹配到「学习风格」能提分的证据几乎为零；决定该用什么方式学的是内容本身。按类型改造全部学习、或先做风格测评，都是在强化那张固定型标签，而喜欢某种方式不等于只能用那种方式学。",
+   "question_en": "A child says, 'I can't memorise these characters because I'm a hands-on learner.' Per the article, which response fits best?",
+   "options_en": [
+    "Since you're hands-on, let's turn everything you need to memorise into crafts and building blocks, which will work much better for you",
+    "First have the child take a learning-styles assessment to confirm which type they are, then plan memorisation methods to match",
+    "Hands-on kids just aren't good at rote memorisation, so set this kind of task aside for now and build up their strengths instead",
+    "How to learn depends on the content: writing a radical a few times helps, but some things just need repeated recitation — that has nothing to do with your 'type'"
+   ],
+   "explanation_en": "Pashler and colleagues found almost no evidence that matching teaching to a 'learning style' improves results; the content dictates the method. Rebuilding all learning around a type, or testing for it first, reinforces a fixed label — and preferring a mode is not the same as only being able to learn that way."
+  },
+  {
+   "id": "484dd9b332",
+   "question": "孩子卡在一道题上快哭了：「我不会！」按最近发展区与「脚手架」的思路，家长最该怎么做？",
+   "options": [
+    "这道题显然超出了他的能力，先换回他已经全部会做的题，等信心恢复了再说",
+    "先确认他已经会的那一步，再给一个刚好够迈出下一步的最小提示，下次再少给一点",
+    "让他自己再想一会儿，坚持不给任何提示，独立攻克难关才能真正锻炼思维能力",
+    "耐心地把这道题从头讲一遍，让他看懂完整的解法，然后再找一道同类的题让他练习巩固"
+   ],
+   "answer": 1,
+   "explanation": "学习发生在独立能做与在帮助下能做之间的那段距离里：帮太多剥夺练习，帮太少只剩挫败。直接讲解等于替他做，他学到的是卡住就等大人；退回全会的题看似保护信心，实则停在舒适区、不再学新东西。",
+   "question_en": "A child is stuck on a problem and close to tears: 'I can't do it!' Following the zone of proximal development and scaffolding, what should the parent do?",
+   "options_en": [
+    "The problem is clearly beyond them, so switch back to problems they can already fully solve until their confidence returns",
+    "Find the step they can already do, then give the smallest hint that lets them take the next step — and a little less next time",
+    "Let them keep thinking and give no hints at all, since cracking it alone is what truly builds their reasoning",
+    "Walk through the whole problem so they understand the complete solution, then give them a similar problem to practise on"
+   ],
+   "explanation_en": "Learning happens in the gap between what a child can do alone and what they can do with help: too much help removes the practice, too little leaves only frustration. Explaining the whole thing does it for them and teaches 'when stuck, wait for an adult'; retreating to fully mastered problems feels protective but parks them in the comfort zone where nothing new is learned."
+  },
+  {
+   "id": "55188ba01a",
+   "question": "常拿孩子和同学比较（「你看人家考 95」），按文章的说法，长期最可能带来什么问题？",
+   "options": [
+    "孩子会因此变得争强好胜、过度努力，长期压力过大，最后甚至导致身体健康出问题",
+    "孩子会逐渐对比较麻木，激将法失效，于是家长不得不用更重的奖惩来推动他",
+    "孩子会把同学当成竞争对手而疏远他们，在学校里的同伴关系因此变得紧张",
+    "孩子更容易形成「赢过别人」的表现目标而非掌握目标，一遇困难就更容易放弃"
+   ],
+   "answer": 3,
+   "explanation": "长期被横向比较的孩子更容易发展出表现目标：一旦赢不了，做这件事就失去了意义，于是更易放弃；被比下去的羞耻感还会损伤亲子关系里的安全感。健康的参照系是孩子过去的自己。「激将法」本身就是文章点名的误区，并不是先有效、后失效。",
+   "question_en": "Per the article, what is the most likely long-term problem with routinely comparing a child to classmates ('Look, they got 95')?",
+   "options_en": [
+    "The child becomes overly competitive and overworks, and the long-term stress eventually damages their physical health",
+    "The child grows numb to comparison, the goading stops working, and the parent must resort to heavier rewards and punishments",
+    "The child starts treating classmates as rivals and pulls away from them, straining their friendships at school",
+    "The child tends to adopt performance goals (beating others) rather than mastery goals, and gives up more easily when things get hard"
+   ],
+   "explanation_en": "Children compared sideways for years lean toward performance goals: once they can't win, the task loses its point, so they quit sooner — and the shame of losing out erodes their sense of security with the parent. The healthy reference is the child's own past self. Goading is itself a fallacy the article names, not something that works and then wears off."
+  }
+ ]
+}

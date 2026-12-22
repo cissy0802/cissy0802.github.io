@@ -1,0 +1,69 @@
+{
+ "page": "/deep-reading/mencius-read101.html",
+ "title": "《孟子》— 好书精读 Read 101",
+ "page_en": "/deep-reading/mencius-read101.en.html",
+ "title_en": "Mencius — Deep Reading Read 101",
+ "src_hash": "8bd3992e524d",
+ "questions": [
+  {
+   "id": "3a3d324c57",
+   "question": "既然孟子主张性善，为什么满世界还有那么多恶人？他用「牛山之木」给出的回答是什么？",
+   "options": [
+    "人性中善恶本来就各占一半，恶人只是恶的那一半压过了善的那一半而已",
+    "恶是损耗而非本性：善端像山上的树被日日砍伐、牛羊啃食，砍光了才显得从没长过",
+    "人性像水，往哪边开口就往哪边流，恶人是被环境引向了恶的方向",
+    "恶人天生缺少善端，就像有些山本来就不长树，这类人只能靠礼法约束"
+   ],
+   "answer": 1,
+   "explanation": "牛山的树本来茂盛，只因挨着大城被斧斤日伐、牛羊又啃，才成秃山；人们看它光秃就以为从没长过树，这岂是山的本性。坏不是多出来的东西，是被砍掉的东西，所以修养是「求其放心」、找回而非获取。「往哪边开口就往哪边流」是告子的湍水说，正是孟子反驳的对象。",
+   "question_en": "If Mencius holds that human nature is good, why is the world full of bad people? What is his answer through the parable of Ox Mountain?",
+   "options_en": [
+    "Human nature is half good and half bad from the start, and bad people are simply those in whom the bad half has won out",
+    "Evil is depletion, not nature: the sprouts of goodness are like trees cut down daily and grazed by cattle, until the mountain looks as if nothing ever grew",
+    "Human nature is like water that flows wherever a channel is opened, and bad people were led toward evil by their surroundings",
+    "Bad people are born without the sprouts of goodness, just as some mountains never grow trees, so only rites and law can restrain them"
+   ],
+   "explanation_en": "Ox Mountain's trees were once lush; axes from the nearby city and grazing cattle left it bare, and people looking at it assumed nothing had ever grown there — but that is not the mountain's nature. Badness is not something added but something cut away, so cultivation means 'recovering the lost heart', retrieving rather than acquiring. 'Water flows wherever a channel is opened' is Gaozi's torrent analogy, the very view Mencius refutes."
+  },
+  {
+   "id": "4730fbfa39",
+   "question": "孟子说浩然之气「是集义所生者，非义袭而取之也」。按这个说法，一个人在关键场合敢不敢挺身直说，主要取决于什么？",
+   "options": [
+    "取决于他这些日子在一件件小事上有没有含糊、有没有做过亏心事",
+    "取决于他天生的性格与口才，外向善辩的人自然更容易在人前直言",
+    "取决于他所处的职位与权势，地位越高的人说话时底气自然越足",
+    "取决于他是否曾在某个关键时刻做出过一次足够轰动的义举，从而在众人面前立威"
+   ],
+   "answer": 0,
+   "explanation": "集义是日复一日在小事上没含糊，账面慢慢变厚；义袭是偶尔一次漂亮的道德表演。一旦「行有不慊于心，则馁矣」，心里有一处过不去，气就泄了。一次轰动的义举恰是孟子否定的「义袭」；靠职位撑起的则是「人爵」，别人能给也能收回。",
+   "question_en": "Mencius says the 'flood-like qi' 'is produced by accumulated righteousness, not seized by an occasional righteous act'. On this view, what mainly decides whether someone dares speak up at a critical moment?",
+   "options_en": [
+    "Whether, day after day, they have been straight in small matters and avoided doing anything they're ashamed of",
+    "Their innate temperament and eloquence — outgoing, articulate people naturally find it easier to speak up",
+    "Their rank and power — the higher someone's position, the more naturally confident they are when speaking",
+    "Whether they once performed a sufficiently dramatic righteous act at a key moment that established their standing"
+   ],
+   "explanation_en": "Accumulating righteousness means not cutting corners in small things, day after day, until the balance builds; 'seizing' it is an occasional moral performance. And 'if conduct leaves the heart dissatisfied, the qi collapses' — one thing on your conscience drains it. A single dramatic act is exactly the 'seizing' Mencius rejects, and confidence propped up by rank is a 'human-conferred honour' that others can take back."
+  },
+  {
+   "id": "f92cb7b915",
+   "question": "孟子说「无恒产而有恒心者，惟士为能。若民，则无恒产，因无恒心」。由此，他对百姓因生计无着而犯罪、再被刑罚处置的情形怎么看？",
+   "options": [
+    "百姓犯罪说明善端已被砍光，只能依靠严刑峻法来约束，教化已无从下手",
+    "这是「罔民」，等于张网捕捉自己的百姓；仁政要先给他们一份不必作恶的生计",
+    "这是百姓自己没有守住恒心，应加强教化，让他们像士人一样安贫乐道",
+    "刑罚是维持秩序的必要手段，只要罚得公正，就不违背仁政的根本原则"
+   ],
+   "answer": 1,
+   "explanation": "孟子认为只有读书人能在没有稳定生计时守住操守，百姓不能；等他们犯了罪再去抓，就是「罔民」。所以他的仁政全是硬指标：五亩之宅、百亩之田、不夺农时、薄税敛。要求百姓像士人一样安贫，恰恰是他明确说做不到的；谈道德之前，先谈饭。",
+   "question_en": "Mencius says: 'Only the scholar can keep a constant heart without constant means of livelihood; the common people, lacking constant livelihood, lack a constant heart.' How, then, does he view common people who commit crimes because they cannot make a living and are then punished?",
+   "options_en": [
+    "Their crimes show the sprouts of goodness have been cut away entirely, so only harsh laws can restrain them and instruction is futile",
+    "It is 'netting the people', like setting a trap for one's own subjects; humane government must first give them a livelihood that doesn't push them to wrongdoing",
+    "The people failed to hold to a constant heart themselves; moral instruction should be stepped up so they, like scholars, can be content in poverty",
+    "Punishment is a necessary tool of order, and as long as it is administered fairly it does not violate the core of humane government"
+   ],
+   "explanation_en": "Mencius holds that only scholars can keep their integrity without a stable livelihood; ordinary people cannot, and arresting them after they offend is 'netting the people'. So his humane government comes with hard specifics: house plots, fields, untouched farming seasons, light taxes. Asking commoners to be content in poverty like scholars is exactly what he says they can't do: food comes before morals."
+  }
+ ]
+}

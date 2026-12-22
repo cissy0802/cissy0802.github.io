@@ -1,0 +1,69 @@
+{
+ "page": "/biographies/torvalds-day28.html",
+ "title": "人物传记 · Linus Torvalds · Day 28",
+ "page_en": "/biographies/torvalds-day28.en.html",
+ "title_en": "Biography · Linus Torvalds · Day 28",
+ "src_hash": "cb517afb5551",
+ "questions": [
+  {
+   "id": "075e616a4d",
+   "question": "Linux 0.01 版自带的许可证禁止收费，1992 年 Torvalds 改用 GPL（可以卖钱，但改动必须开源）。为什么这一改反而让 Linux 活了下来？",
+   "options": [
+    "允许商业发行给了公司打包推广的动力，而改动必须回馈让谁都无法把它私有化，贡献者才敢加入",
+    "GPL 比原许可证限制更严、完全禁止商业使用，保证了 Linux 的纯粹性，因而赢得了自由软件圈的信任",
+    "GPL 允许公司把改进后的版本闭源出售，企业因此能独占自己的改进成果，才愿意投入大量研发资源",
+    "改用 GPL 让 Linux 被并入 GNU 项目，从此由 Stallman 的基金会统一维护，获得了稳定的资金与人力"
+   ],
+   "answer": 0,
+   "explanation": "原许可证看似更纯粹，实则堵死了商业发行，没人有动力打包、维护、推广。GPL 既放开了收费，又用「改动必须开源」保证谁都拿不走，于是 Red Hat 等能商业化，贡献者也不担心代码被私有化。说 GPL 允许闭源出售，恰好把它的「传染性」说反了。",
+   "question_en": "Linux 0.01 shipped with Torvalds's own licence forbidding any charge; in 1992 he switched to the GPL (you may sell it, but changes must be open). Why did that switch let Linux thrive?",
+   "options_en": [
+    "Allowing commercial distribution gave companies a reason to package and promote it, while mandatory sharing meant no one could take it private, so contributors felt safe joining",
+    "The GPL was stricter than the original licence and banned commercial use outright, keeping Linux pure and winning the free-software community's trust",
+    "The GPL let companies sell their improved versions as closed source, so firms could own their improvements and were willing to invest heavily",
+    "Switching to the GPL folded Linux into the GNU project, so Stallman's foundation maintained it from then on with steady funding and staff"
+   ],
+   "explanation_en": "The original licence looked purer but blocked commercial distribution, so nobody had an incentive to package, maintain or promote it. The GPL allowed charging while forcing changes to stay open, so no one could walk off with it — Red Hat and others could build businesses, and contributors didn't fear their code being enclosed. Saying the GPL permits closed-source resale gets its copyleft backwards."
+  },
+  {
+   "id": "53d85e746b",
+   "question": "一个内核补丁让内部代码结构干净了许多，但会让一个老的用户态程序无法运行。按 Torvalds「永不破坏用户空间」的铁律，应当怎么处理？",
+   "options": [
+    "可以合入：内部代码的长期可维护性，比少数老程序的兼容性更加重要",
+    "可以合入：只要在发布说明里提前写清楚这项不兼容，用户自己就能适配",
+    "不能合入：内核内部怎么重构都行，但已有的用户程序绝不能因此失效",
+    "可以合入：若那个老程序本来就依赖了不规范的行为，就该由它自己修正"
+   ],
+   "answer": 2,
+   "explanation": "这是 Torvalds 近乎信仰的规矩：「我们不为代码优雅牺牲用户」，他为此不惜当众痛骂违规者，2013 年那次咆哮正是因为一个破坏用户空间的改动。在发布说明里预告、或以长期可维护性为由合入，都是把内部整洁放在了用户之上。",
+   "question_en": "A kernel patch makes the internal code much cleaner but would stop an old user-space program from running. Under Torvalds's iron rule 'never break user space', what should happen?",
+   "options_en": [
+    "Merge it: the long-term maintainability of internal code matters more than compatibility for a handful of old programs",
+    "Merge it: as long as the release notes clearly flag the incompatibility in advance, users can adapt on their own",
+    "Reject it: the kernel's internals can be refactored any way you like, but existing user programs must never stop working",
+    "Merge it: if the old program relied on non-standard behaviour in the first place, it is that program's job to fix itself"
+   ],
+   "explanation_en": "This was close to an article of faith for Torvalds — 'we don't sacrifice users for elegant code' — and he would publicly blast violators; his 2013 outburst was over exactly such a user-space-breaking change. Announcing it in release notes or citing long-term maintainability both put internal tidiness above users."
+  },
+  {
+   "id": "7ba79eac54",
+   "question": "Torvalds 长期自辩他的刻薄邮件「对事不对人、只针对烂代码」。文章对这种辩护的判断是什么？",
+   "options": [
+    "站得住：他 2018 年的退出只是迫于外界政治压力，被批评的事本身并未伤害到社区的贡献",
+    "站得住：技术社区需要直率的反馈，只要批评确实针对代码，语气重一些也换来了更高的质量",
+    "站不住：羞辱一旦成为社区默认的沟通协议，就会系统性地筛掉新人、少数群体和本可贡献的人",
+    "要看结果：只要 Linux 的代码质量和普及度持续领先，这种沟通方式就算是被证明有效了"
+   ],
+   "answer": 2,
+   "explanation": "他自己 2018 年的道歉给出了答案：不能切割。当羞辱成为默认协议，它会筛掉不愿被羞辱的人；「烂代码值得被骂」和「人值得被尊重」并不冲突，混为一谈是用技术正确性给情绪失控发通行证。以结果论英雄，正是文章说的「技术上的对不能赎买对人的伤害」。",
+   "question_en": "Torvalds long defended his scathing emails as 'about the code, not the person'. What is the piece's verdict on that defence?",
+   "options_en": [
+    "It holds: his 2018 step-back was a response to outside political pressure, and the behaviour itself never harmed contribution",
+    "It holds: technical communities need blunt feedback, and as long as criticism targets the code, a harsh tone buys higher quality",
+    "It fails: once humiliation becomes a community's default protocol, it systematically filters out newcomers, minorities and would-be contributors",
+    "It depends on outcomes: as long as Linux leads in code quality and adoption, the communication style has proven itself"
+   ],
+   "explanation_en": "His own 2018 apology answered it: the two can't be separated. When humiliation is the default protocol, it filters out people unwilling to be humiliated; 'bad code deserves criticism' and 'people deserve respect' don't conflict, and conflating them gives emotional outbursts a pass in the name of technical correctness. Judging by results is exactly what the piece rejects: being technically right doesn't pay for harm done to people."
+  }
+ ]
+}

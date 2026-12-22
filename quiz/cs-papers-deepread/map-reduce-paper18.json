@@ -1,0 +1,69 @@
+{
+ "page": "/cs-papers-deepread/map-reduce-paper18.html",
+ "title": "MapReduce — IT 论文精读 Paper 18",
+ "page_en": "/cs-papers-deepread/map-reduce-paper18.en.html",
+ "title_en": "MapReduce — IT Paper Deep-Read Paper 18",
+ "src_hash": "a10c2e4f59b3",
+ "questions": [
+  {
+   "id": "0f95ee89c6",
+   "question": "MapReduce 运行中一台 worker 机器宕机。它上面已经完成的 map 任务和已经完成的 reduce 任务，框架分别怎么处理？为什么？",
+   "options": [
+    "已完成的 reduce 要重做、map 不必：reduce 依赖所有 map 的结果，任何一台机器出事都可能让归并结果不完整",
+    "两者都不必重做：master 会周期性为所有任务的输出存检查点，故障后直接从最近的检查点读回结果即可",
+    "两者都要重做：为保证确定性，任何一台机器宕机后，框架都会把它参与过的全部任务一律重新执行一遍",
+    "已完成的 map 要重做、reduce 不必：map 的输出存在那台机器的本地磁盘上，reduce 的输出已写进有多副本的 GFS"
+   ],
+   "answer": 3,
+   "explanation": "差别来自存放位置的取舍：map 的中间结果为了便宜和快只落在本地磁盘，机器一挂别人就拿不到了，所以哪怕已完成也得重跑；reduce 的最终结果已写入多副本的 GFS，个别机器坏了数据还在。认为 reduce 依赖 map 所以要重做，是把数据依赖和存储位置搞混了。",
+   "question_en": "A worker machine dies mid-job in MapReduce. What happens to the map tasks and the reduce tasks it had already completed, and why?",
+   "options_en": [
+    "Completed reduce tasks are re-run but map tasks are not: reduce depends on every map's output, so any machine failure may leave the merged result incomplete",
+    "Neither is re-run: the master periodically checkpoints every task's output, so after a failure the results are simply read back from the latest checkpoint",
+    "Both are re-run: to preserve determinism, the framework re-executes every task the failed machine ever touched whenever any machine goes down",
+    "Completed map tasks are re-run but completed reduce tasks are not: map output lives on that machine's local disk, while reduce output is already in replicated GFS"
+   ],
+   "explanation_en": "The asymmetry comes from where output is stored. Intermediate map output is written only to local disk because that is cheap and fast, so once the machine is gone nobody can fetch it and even finished map tasks must be redone. Reduce output has already been written to replicated GFS and survives the loss of a single machine. Saying reduce must be redone because it depends on map confuses data dependency with storage location."
+  },
+  {
+   "id": "02b1fda8be",
+   "question": "一个 MapReduce 作业已完成 99%，只剩几个任务卡在一台磁盘快坏的机器上，拖得整个作业迟迟收不了尾。MapReduce 原设计的对策是什么？",
+   "options": [
+    "把剩下的任务继续切成更细的分片，均匀分散到其他空闲机器上去并行完成剩余部分",
+    "临近收尾时为仍在跑的任务另起备份任务，让别的机器同时抢做，谁先完成用谁的",
+    "提高那几台慢机器的调度优先级，暂停它们上面其他进程，让它们尽快把手头的活跑完",
+    "由 master 判定那台机器失效，取消整个作业，换一批健康的机器从头重新再跑一遍"
+   ],
+   "answer": 1,
+   "explanation": "这就是针对 straggler 的备份任务机制：多花一点资源让另一台机器抢跑同一份活，先完成者胜，另一个作废。论文里关掉它，1 TB 排序要多花约 44% 的时间。推倒重来浪费已完成的 99%，而给坏机器加优先级治不了磁盘将坏这类硬件问题。",
+   "question_en": "A MapReduce job is 99% done, but a few tasks are stuck on a machine whose disk is failing, and the whole job can't finish. What does the original MapReduce design do about it?",
+   "options_en": [
+    "It splits the remaining tasks into finer pieces and spreads them evenly across other idle machines to finish in parallel",
+    "Near the end, it launches backup copies of the still-running tasks on other machines and takes whichever copy finishes first",
+    "It raises the scheduling priority of the slow machines and pauses their other processes so they can finish their work quickly",
+    "The master declares the machine dead, cancels the whole job, and reruns it from scratch on a fresh set of healthy machines"
+   ],
+   "explanation_en": "This is the backup-task mechanism for stragglers: spend a little extra compute so another machine races on the same work, keep the first to finish, discard the other. In the paper, turning it off made the 1 TB sort take about 44% longer. Restarting throws away the 99% already done, and boosting priority can't fix a failing disk."
+  },
+  {
+   "id": "5e9fd54a4c",
+   "question": "为什么经典 MapReduce 跑机器学习、图算法这类要迭代几十上百轮的任务会慢得离谱？",
+   "options": [
+    "迭代任务的 map 函数不再是确定性的，失败后重跑无法保证每次都得到一样的结果",
+    "每一轮都是一个独立的作业，要从 GFS 读入、算完再写回，中间结果反复落盘",
+    "单个 master 要同时调度上百轮任务，它的调度能力在迭代场景下成为瓶颈",
+    "迭代时数据必须集中到一台机器上做汇总，于是无法利用就近读取的本地性"
+   ],
+   "answer": 1,
+   "explanation": "MapReduce 每个作业都是「读 GFS → 算 → 写回 GFS」，迭代任务只能一轮一轮重读重写。Spark 正是靠把中间结果留在内存，在迭代任务上快出一个数量级。master 当然存在，但文章指出的短板是中间结果频繁落盘，不是调度能力。",
+   "question_en": "Why is classic MapReduce painfully slow for iterative workloads like machine learning or graph algorithms that run dozens or hundreds of rounds?",
+   "options_en": [
+    "In iterative workloads the map function stops being deterministic, so re-running a failed task can't guarantee the same result",
+    "Each round is a separate job that reads from GFS, computes, and writes back, so intermediate results hit disk over and over",
+    "A single master has to schedule hundreds of rounds at once, and its scheduling capacity becomes the bottleneck for iteration",
+    "Iteration forces all data onto one machine for aggregation, so the job can no longer benefit from reading data locally"
+   ],
+   "explanation_en": "Every MapReduce job is read-from-GFS, compute, write-back-to-GFS, so an iterative task rereads and rewrites everything each round. Spark fixed exactly this by keeping intermediate results in memory, running an order of magnitude faster on iterative jobs. The master exists, but the weakness named here is repeated disk materialization, not scheduling."
+  }
+ ]
+}

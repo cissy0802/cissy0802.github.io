@@ -6087,6 +6087,141 @@
     "44404d5bfd",
     "4dd92ce2ce"
    ]
+  },
+  "/cs-papers-deepread/map-reduce-paper18.html": {
+   "t": "MapReduce — IT 论文精读 Paper 18",
+   "f": "cs-papers-deepread/map-reduce-paper18.json",
+   "q": [
+    "0f95ee89c6",
+    "02b1fda8be",
+    "5e9fd54a4c"
+   ]
+  },
+  "/evolutionary-biology/adaptation-and-constraint-day5.html": {
+   "t": "进化生物学 Day 5：适应与约束",
+   "f": "evolutionary-biology/adaptation-and-constraint-day5.json",
+   "q": [
+    "f16c0126af",
+    "8a095441d1",
+    "246cda4ef1"
+   ]
+  },
+  "/buddhism/vinaya-day9.html": {
+   "t": "佛经精讲：戒律与修行 — Day 9",
+   "f": "buddhism/vinaya-day9.json",
+   "q": [
+    "9283a803b9",
+    "ab5d76caaa",
+    "7625e2b927"
+   ]
+  },
+  "/system-design/deployment-release-day22.html": {
+   "t": "Day 22 · 上线与发布 (Deployment & Release) — System Design",
+   "f": "system-design/deployment-release-day22.json",
+   "q": [
+    "d9b47b7e39",
+    "cbb1ab4f1a",
+    "e51eff729e"
+   ]
+  },
+  "/deep-reading/turn-the-ship-around-read914.html": {
+   "t": "《Turn the Ship Around!》— 每日精读 Read 914",
+   "f": "deep-reading/turn-the-ship-around-read914.json",
+   "q": [
+    "4a58618673",
+    "cfe7362661",
+    "4c59c95e21"
+   ]
+  },
+  "/buddhism/tibetan-day27.html": {
+   "t": "佛经详解：藏传四大教派 — Day 27",
+   "f": "buddhism/tibetan-day27.json",
+   "q": [
+    "e0bfbb9031",
+    "e572f76c90",
+    "fdc49cc45a"
+   ]
+  },
+  "/parenting/learning-differences-day58.html": {
+   "t": "育儿与教育：学习差异与因材施教 — Day 58",
+   "f": "parenting/learning-differences-day58.json",
+   "q": [
+    "7d28941369",
+    "484dd9b332",
+    "55188ba01a"
+   ]
+  },
+  "/sales/sales-funnel-pipeline-day40.html": {
+   "t": "销售 Day 40：销售漏斗与管道",
+   "f": "sales/sales-funnel-pipeline-day40.json",
+   "q": [
+    "d3fc750896",
+    "c3c288783b",
+    "78a762a5d5"
+   ]
+  },
+  "/super-individual/mcp-stateless-day60.html": {
+   "t": "Day 60 · MCP 无状态化与迁移 — Super Individual",
+   "f": "super-individual/mcp-stateless-day60.json",
+   "q": [
+    "657e7ba1c0",
+    "ff570f3a6c",
+    "2a52a8c5ed"
+   ]
+  },
+  "/mathematics/nonlinear-pde-day58.html": {
+   "t": "微分方程的世界 · Day 58 — Mathematics",
+   "f": "mathematics/nonlinear-pde-day58.json",
+   "q": [
+    "821da7a552",
+    "d3ff2c964c",
+    "3da5575295"
+   ]
+  },
+  "/biographies/torvalds-day28.html": {
+   "t": "人物传记 · Linus Torvalds · Day 28",
+   "f": "biographies/torvalds-day28.json",
+   "q": [
+    "075e616a4d",
+    "53d85e746b",
+    "7ba79eac54"
+   ]
+  },
+  "/deep-reading/i-ching-read104.html": {
+   "t": "《易经》",
+   "f": "deep-reading/i-ching-read104.json",
+   "q": [
+    "24e74211dd",
+    "2afc7734f5",
+    "1961f02c59"
+   ]
+  },
+  "/meta-knowledge/neuroaesthetics-day52.html": {
+   "t": "元知识详解：神经美学 — Day 52",
+   "f": "meta-knowledge/neuroaesthetics-day52.json",
+   "q": [
+    "2b6924cc44",
+    "4d6b33d0d3",
+    "a122b1d757"
+   ]
+  },
+  "/deep-reading/mencius-read101.html": {
+   "t": "《孟子》— 好书精读 Read 101",
+   "f": "deep-reading/mencius-read101.json",
+   "q": [
+    "3a3d324c57",
+    "4730fbfa39",
+    "f92cb7b915"
+   ]
+  },
+  "/book-recommendations/latin-america-lit-book40.html": {
+   "t": "Issue 40：拉美文学与思想 — 一块现实过于极端的大陆，如何说出自己是谁 | 好书推荐",
+   "f": "book-recommendations/latin-america-lit-book40.json",
+   "q": [
+    "8fc96cffa4",
+    "de102e8bc2",
+    "78b281fb61"
+   ]
   }
  },
  "aliases": {

@@ -1,0 +1,69 @@
+{
+ "page": "/deep-reading/turn-the-ship-around-read914.html",
+ "title": "《Turn the Ship Around!》— 每日精读 Read 914",
+ "page_en": "/deep-reading/turn-the-ship-around-read914.en.html",
+ "title_en": "Turn the Ship Around! — Deep Reading Read 914",
+ "src_hash": "b300c1a6fc2c",
+ "questions": [
+  {
+   "id": "4a58618673",
+   "question": "按《Turn the Ship Around!》的做法，下属来问「我们要不要现在上浮？」，领导者最该怎么回应？",
+   "options": [
+    "既然自己更懂，就直接给出决定并讲清理由，让下属通过听你的推理慢慢学会判断",
+    "把问题交给全体值更人员投票表决，由集体决定，避免任何个人独揽决策权",
+    "不直接给答案，反问「那你打算怎么做？」，让他改用「我打算……理由是……」来开口",
+    "让他回去写一份完整的书面方案，列出风险和备选，提交上来再逐项审批签字"
+   ],
+   "answer": 2,
+   "explanation": "「我打算」把思考的责任、决策的所有权和复盘归属一起搬到说话的人身上，艇长只保留否决权。最难的是忍住给答案的冲动：你每替他答一次，他就在领导阶梯上掉一级，即使你附上了理由。书面审批恰恰是马凯要拆掉的那类层级。",
+   "question_en": "Following Turn the Ship Around!, a subordinate asks, 'Should we surface now?' What is the leader's best response?",
+   "options_en": [
+    "Since you know more, give the decision and explain your reasoning, so they gradually learn to judge by following it",
+    "Put the question to a vote of the whole watch team so the group decides and no single person holds the power",
+    "Not answer, but ask 'What do you intend to do?' so they come back with 'I intend to… because…'",
+    "Have them write up a full proposal listing risks and alternatives, then review and sign off on it item by item"
+   ],
+   "explanation_en": "'I intend to' moves the thinking, the ownership of the decision, and the post-mortem onto the speaker, leaving the captain only a veto. The hard part is resisting the urge to answer: each time you answer for them, even with reasons, they drop a rung on the ladder of leadership. Written sign-off is exactly the kind of approval layer Marquet tore out."
+  },
+  {
+   "id": "cfe7362661",
+   "question": "一位经理宣布「以后你们自己做决定」，但没加训练，也没讲清优先级；出了事故后又把权收回。按马凯的三根支柱，问题出在哪？",
+   "options": [
+    "问题在授权的范围太大，应该先只放最不重要的决定，重要的事继续由经理拍板",
+    "只下放了控制，能力和明晰没有同步长起来；顺序应是先明晰、再能力、最后控制",
+    "根源是团队成员缺乏主人翁意识，应先通过激励和考核，让大家愿意为结果负责",
+    "放权的方向没错，错在出事后收回；只要坚持放权，团队自然会在一次次试错中长出能力"
+   ],
+   "answer": 1,
+   "explanation": "控制是油门，能力是刹车与轮胎，明晰是导航；只踩油门不叫敏捷，叫失控。马凯警告控制的下放速度不能超过能力的成长速度，文章还指出顺序应是先明晰、再能力、最后控制。「坚持放权自会长出能力」正是被跳过的那道刹车。",
+   "question_en": "A manager announces 'from now on you make the calls', but adds no training and never clarifies priorities; after an incident, they take the authority back. In Marquet's three-pillar terms, what went wrong?",
+   "options_en": [
+    "The scope was too wide; delegate only the least important decisions first and keep the important ones with the manager",
+    "Only control was handed down; competence and clarity didn't grow alongside it — the order should be clarity, then competence, then control",
+    "The root cause is a team lacking ownership; first use incentives and reviews to make people willing to answer for results",
+    "Delegating was right; taking it back after the incident was the mistake — keep delegating and the team will build competence through trial and error"
+   ],
+   "explanation_en": "Control is the accelerator, competence the brakes and tyres, clarity the navigation; all accelerator isn't agility, it's losing control. Marquet warns that control must never be pushed down faster than competence grows, and the piece gives the order as clarity, then competence, then control. 'Keep delegating and competence will follow' is precisely the brake that got skipped."
+  },
+  {
+   "id": "4c59c95e21",
+   "question": "圣塔菲号上的「刻意行动」——操作任何控制装置前先说出声、手停一拍——主要是靠什么机制减少错误？",
+   "options": [
+    "放慢整体操作节奏，降低值更人员的紧张感，人在放松时更少失误",
+    "把一个自动化的肌肉记忆动作拉回有意识的通道，让大脑追上手",
+    "让旁边的人都能听见并随时喊停，靠同伴之间的相互监督来把关",
+    "每一步操作都留下口头记录，事后出错时可以准确追到具体责任人"
+   ],
+   "answer": 1,
+   "explanation": "文章明说它的机制不是让别人监督你（旁人能喊停只是附带好处），而是让大脑追上手：大部分低级错误不是不知道，而是知道但手先动了。出声和停顿只加半秒意识，不加流程，所以能搬到任何行业。",
+   "question_en": "On the Santa Fe, 'deliberate action' — say aloud what you're about to do and pause before touching any control — mainly reduces errors through what mechanism?",
+   "options_en": [
+    "It slows the overall tempo and lowers the watch team's stress, and relaxed people make fewer mistakes",
+    "It pulls an automatic, muscle-memory action back into conscious processing, letting the brain catch up with the hand",
+    "Everyone nearby can hear and call a halt at any moment, so mistakes are caught by peers supervising one another",
+    "Each operation leaves a spoken record, so if something goes wrong responsibility can be traced to a specific person"
+   ],
+   "explanation_en": "The piece says outright that the mechanism isn't others supervising you — bystanders being able to stop you is a side benefit — but letting the brain catch up with the hand. Most basic errors aren't from not knowing; you know, but your hand moved first. It adds half a second of awareness, not a process, which is why it transfers to any field."
+  }
+ ]
+}

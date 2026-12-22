@@ -1,0 +1,69 @@
+{
+ "page": "/evolutionary-biology/adaptation-and-constraint-day5.html",
+ "title": "进化生物学 Day 5：适应与约束",
+ "page_en": "/evolutionary-biology/adaptation-and-constraint-day5.en.html",
+ "title_en": "Evolutionary Biology Day 5: Adaptation and Constraint",
+ "src_hash": "101ec208223e",
+ "questions": [
+  {
+   "id": "f16c0126af",
+   "question": "Gould 和 Lewontin 1979 年那篇「拱肩」论文，真正批评的对象是什么？",
+   "options": [
+    "把眼睛这类复杂结构归为适应：复杂结构同样可能只是别的改动的连带",
+    "用实验去研究适应的做法：演化是一次性的历史，没法靠实验室复现出来",
+    "先默认每个特征都有用、再倒推故事，被驳倒就换一个、从不接受检验的写法",
+    "「适应」这个概念本身：自然选择很少真正塑造性状，多数特征其实只是别的东西的副产品"
+   ],
+   "answer": 2,
+   "explanation": "他们瞄准的是一种永远赢、因而不承担被推翻风险的解释习惯，而不是适应本身。今天大多数演化生物学家仍认为很多特征是适应，变的只是门槛：「看着合适」从结论降为还欠证据的假设。文章还明说复杂的功能性结构仍是适应的强证据，Gould 本人也不否认。",
+   "question_en": "What was Gould and Lewontin's 1979 'spandrels' paper actually attacking?",
+   "options_en": [
+    "Calling complex structures like the eye adaptations: complex structures can equally be side effects of other changes",
+    "Studying adaptation experimentally: evolution is a one-off history that cannot be reproduced in a laboratory setting",
+    "A habit of assuming every trait is useful, reasoning backwards to a story, and swapping in a new one whenever it is refuted, without ever testing it",
+    "The concept of adaptation itself: natural selection rarely shapes traits, and most features are merely by-products of something else"
+   ],
+   "explanation_en": "The target was an explanatory habit that always wins and therefore risks nothing, not adaptation itself. Most evolutionary biologists still regard many traits as adaptations; what changed is the bar — 'it looks apt' was demoted from conclusion to a hypothesis that still owes evidence. Complex functional structures remain strong evidence of adaptation, which Gould himself did not deny."
+  },
+  {
+   "id": "8a095441d1",
+   "question": "Endler 1980 年的孔雀鱼池子实验被当作「还上适应解释那笔债」的典范，关键在于什么？",
+   "options": [
+    "预测在看到结果之前就写下，并且设了没有捕食者的对照池",
+    "持续观察了整整二十个月，时间长到足够让斑点的变化完全稳定下来",
+    "数的是斑点而不是基因，避开了难以测量的遗传层面细节",
+    "直接在特立尼达的天然山溪里做，避免了人工环境的干扰"
+   ],
+   "answer": 0,
+   "explanation": "文章点明这套做法为什么算数：预测是事先写下的，而且有对照组，这正是事后编故事做不到的。实验其实是在温室里照山溪布置的池子，而非天然溪流；观察时长也不是它成立的理由。",
+   "question_en": "Endler's 1980 guppy-pond experiment is held up as a model of 'paying the debt' an adaptive explanation owes. What makes it count?",
+   "options_en": [
+    "The prediction was written down before the results were seen, and there were control ponds with no predator",
+    "It ran for twenty months, long enough for the changes in spot patterns to settle completely",
+    "It counted spots rather than genes, sidestepping the hard-to-measure genetic details",
+    "It was carried out in Trinidad's natural mountain streams, avoiding the distortions of an artificial setting"
+   ],
+   "explanation_en": "The piece says exactly why it counts: the prediction was stated before looking, and there was a control group — something an after-the-fact story can never offer. The ponds were in fact built in a greenhouse to mimic streams, not natural streams, and the duration is not what makes it valid."
+  },
+  {
+   "id": "246cda4ef1",
+   "question": "喉返神经从脑出发绕过胸腔里的大血管再折回喉咙，在长颈鹿身上要多走好几米。按演化「修补匠」的逻辑，它为什么一直没被「改直」？",
+   "options": [
+    "脖子变长发生得太快，自然选择还没来得及找到更短的布线方案",
+    "多走几米的代价太小，自然选择对这点能量浪费几乎施加不了压力",
+    "这段绕行其实另有用处，比如保护神经免受脖子频繁转动时的拉伸和挤压",
+    "改直需要先断开再接上，中间那一代活不下来；演化每一步都必须能存活"
+   ],
+   "answer": 3,
+   "explanation": "约束的关键不在终点好不好，而在中间有没有一条每一步都还活着的路：改直要经过一个活不了的中间态，这道坎就跨不过去。认为代价太小所以没被选掉听着合理，但文章给出的机制是中间态不可存活，而不是选择压力强弱。",
+   "question_en": "The recurrent laryngeal nerve leaves the brain, loops under a great vessel in the chest, and climbs back to the throat — a detour of several metres in a giraffe. By the logic of evolution as a tinkerer, why has it never been 'straightened'?",
+   "options_en": [
+    "The neck lengthened too quickly for natural selection to have found a shorter wiring route in the time available",
+    "A few extra metres cost so little that natural selection exerts almost no pressure against the wasted energy",
+    "The detour actually serves a purpose, such as protecting the nerve from stretching and compression when the neck turns",
+    "Straightening would mean cutting and rejoining it, and that intermediate generation would not survive; every step of evolution must be viable"
+   ],
+   "explanation_en": "The constraint is not whether the end state is better but whether there is a path where every step stays alive. Straightening passes through a non-viable intermediate, so that gap can't be crossed. 'The cost is too small to select against' sounds reasonable, but the mechanism the piece gives is the non-viable intermediate, not weak selection."
+  }
+ ]
+}

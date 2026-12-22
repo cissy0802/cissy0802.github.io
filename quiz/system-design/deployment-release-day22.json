@@ -1,0 +1,69 @@
+{
+ "page": "/system-design/deployment-release-day22.html",
+ "title": "Day 22 · 上线与发布 (Deployment & Release) — System Design",
+ "page_en": "/system-design/deployment-release-day22.en.html",
+ "title_en": "Day 22 · Deployment & Release — System Design",
+ "src_hash": "0e0c73479e66",
+ "questions": [
+  {
+   "id": "d9b47b7e39",
+   "question": "蓝绿部署号称「切回蓝色即可秒级回滚」。两套环境共享同一个数据库时，这个承诺在什么情况下会失效？",
+   "options": [
+    "绿色版本接入的流量太大，切回蓝色时蓝色环境的实例来不及扩容，扛不住突然涌入的请求",
+    "绿色版本上线时做了删列、改类型这类破坏性 schema 变更，或写入了只有新格式才认的数据",
+    "蓝色环境闲置太久，镜像和依赖已经过期，切回去时需要先重新构建一遍才能接住流量",
+    "路由切换在各个负载均衡节点上生效的时间不一致，导致一部分用户会短暂看到新旧混合"
+   ],
+   "answer": 1,
+   "explanation": "代码能回滚，数据回不了滚：库是蓝绿共享的，没跟着切回去，蓝色代码读到已变的结构或「未来数据」照样崩。所以 schema 要先用 expand-contract 走到对两版都兼容的中间态，蓝绿只解决无状态部分的回滚。扩容和路由生效时间都是工程细节，不是这条承诺失效的根源。",
+   "question_en": "Blue-green deployment promises instant rollback by switching back to blue. When both environments share one database, when does that promise break?",
+   "options_en": [
+    "When green is carrying so much traffic that blue's instances can't scale up fast enough to absorb the sudden surge on switch-back",
+    "When the green release ran a destructive schema change (dropping a column, changing a type) or wrote data only the new format understands",
+    "When blue has sat idle so long that its images and dependencies are stale and must be rebuilt before it can take traffic again",
+    "When the routing switch takes effect at different times on different load balancers, so some users briefly see a mix of versions"
+   ],
+   "explanation_en": "Code can roll back; data can't. The database is shared and didn't switch back, so blue's code still meets the changed schema or 'future data' and crashes. The schema must first reach a state compatible with both versions via expand-contract; blue-green only covers rollback of the stateless part. Scaling and routing propagation are engineering details, not why the promise fails."
+  },
+  {
+   "id": "cbb1ab4f1a",
+   "question": "用 Expand-Contract 做 schema 变更时，为什么「加新列」和「删旧列」必须是两次独立的发布，而不能合成一次？",
+   "options": [
+    "数据库迁移工具一次只能执行一种类型的 DDL 操作，加列和删列必须放进不同的迁移批次",
+    "两次发布可以分别跑一轮金丝雀分析，这样指标出问题时更容易定位是哪一步引起的劣化",
+    "滚动发布期间新旧实例并存，旧实例还在读写旧列；两次发布之间要确认所有旧实例都已退场",
+    "大表上一次性加列再删列会长时间锁表，拆成两次发布可以把锁表时间分摊到不同时段"
+   ],
+   "answer": 2,
+   "explanation": "合成一次发，滚动替换的窗口里，新实例已经删了旧列，旧实例的查询立刻报错，这正是 Knight Capital 那种「不同实例对数据契约认知不一致」。分两次发的本质是插入一个同步点，把版本共存的难题拆成两个各自兼容的串行步骤。锁表与定位问题都不是这条纪律的理由。",
+   "question_en": "When changing a schema with Expand-Contract, why must 'add the new column' and 'drop the old column' be two separate releases rather than one?",
+   "options_en": [
+    "Migration tools can only run one kind of DDL operation at a time, so adding and dropping columns must be in different batches",
+    "Each release can then get its own canary analysis, making it easier to tell which step caused a regression if metrics degrade",
+    "During a rolling release old and new instances coexist and old ones still use the old column; between the two releases you confirm every old instance is gone",
+    "Adding and then dropping a column on a large table in one go locks it for a long time, so splitting spreads the lock time out"
+   ],
+   "explanation_en": "Ship it as one and, during the rolling window, new instances have already dropped the old column while old instances still query it and fail — the Knight Capital pattern of instances disagreeing about the data contract. Two releases insert a synchronisation point, turning version coexistence into two serial, individually compatible steps. Lock time and blame isolation are not the reason for this rule."
+  },
+  {
+   "id": "e51eff729e",
+   "question": "自动金丝雀分析里，判断新版本好坏最合适的参照物是什么？",
+   "options": [
+    "同时跑一个旧版本基线，接与金丝雀相同的小流量，两组指标做统计检验",
+    "对比金丝雀自己上线前一天同时段的历史指标，排除时段差异带来的影响",
+    "拿整个生产集群里旧版本的全量指标作对照，样本量最大、结果也最稳定",
+    "给错误率和延迟设一条绝对阈值，金丝雀的指标一旦越线就立刻自动回滚"
+   ],
+   "answer": 0,
+   "explanation": "金丝雀的价值在对比：基线用同版本旧代码、接同样小流量，才能抵消「正好赶上流量高峰」之类的环境噪声，再用 Mann-Whitney U 这类检验判断差异是否显著。绝对阈值要手调、易误报；拿全量集群作对照，规模和负载条件都和金丝雀不同，比不出同等条件下的差异。",
+   "question_en": "In automated canary analysis, what is the right reference for judging whether the new version is worse?",
+   "options_en": [
+    "A baseline running the old version on the same small slice of traffic at the same time, with the two compared by a statistical test",
+    "The canary's own historical metrics from the same hour the day before launch, to rule out time-of-day effects",
+    "The aggregate metrics of the whole production fleet on the old version, since that sample is the largest and most stable",
+    "Fixed absolute thresholds on error rate and latency, triggering automatic rollback the moment the canary crosses one"
+   ],
+   "explanation_en": "A canary is only as good as its comparison. A baseline on the old code taking the same small traffic cancels environmental noise such as a traffic spike, and a test like Mann-Whitney U decides whether the difference is significant. Absolute thresholds need hand-tuning and misfire; the full fleet runs at a different scale and load, so it can't show a like-for-like difference."
+  }
+ ]
+}

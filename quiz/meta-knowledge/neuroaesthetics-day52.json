@@ -1,0 +1,69 @@
+{
+ "page": "/meta-knowledge/neuroaesthetics-day52.html",
+ "title": "元知识详解：神经美学 — Day 52",
+ "page_en": "/meta-knowledge/neuroaesthetics-day52.en.html",
+ "title_en": "Meta Knowledge: Neuroaesthetics — Day 52",
+ "src_hash": "5cf7f8bdd166",
+ "questions": [
+  {
+   "id": "2b6924cc44",
+   "question": "同一个道理，押韵版本被人评为比不押韵版本更可信。按「加工流畅性」的解释，这是怎么回事？",
+   "options": [
+    "押韵常见于谚语，人们把它和世代积累的经验联系起来，因而赋予更高权威",
+    "押韵需要更多的推敲，读者因此推断作者更用心，于是相信内容更加严谨",
+    "押韵更易加工，大脑把「处理得顺」带来的轻松感错当成了对象本身更真",
+    "押韵的句子更容易被记住，人们记得越清楚，就越倾向于认为它说得对"
+   ],
+   "answer": 2,
+   "explanation": "易于加工本身会带出一丝愉悦，大脑分不清它来自过程顺畅还是对象美好，默认归因给对象，所以流畅一直在冒充真理与价值。文章据此提醒：AI 回答越行云流水，越该提高警惕。「记得清所以觉得对」听着相近，但文章指出纯重复哪怕根本不记得看过也会提高好感，机制不在记忆。",
+   "question_en": "Given the same idea, people rate a rhyming version as more believable than a non-rhyming one. How does 'processing fluency' explain this?",
+   "options_en": [
+    "Rhymes are common in proverbs, so people link them with accumulated generational wisdom and grant them extra authority",
+    "Rhyming takes more craft, so readers infer the author took more care and therefore trust the content as more rigorous",
+    "Rhyme is easier to process, and the brain misattributes the ease of processing to the statement itself being true",
+    "Rhyming lines are easier to remember, and the more clearly people remember something, the more they believe it is right"
+   ],
+   "explanation_en": "Easy processing produces a faint pleasure that the brain can't tell apart from the object being good, so it credits the object — fluency keeps passing itself off as truth. Hence the piece's warning: the smoother an AI answer reads, the more scrutiny it deserves. 'Remembered, so believed' sounds close, but the piece notes repetition raises liking even when people don't recall seeing it, so the mechanism isn't memory."
+  },
+  {
+   "id": "4d6b33d0d3",
+   "question": "按「峰值移位原理」，为什么一幅放大了鼻子等特征的漫画，常常比照片更「像」这个人？",
+   "options": [
+    "大脑调谐的是区分性特征，漫画把这张脸偏离平均脸的地方推得更极端，反应峰值也随之外移",
+    "漫画让这张脸更接近人群的平均脸和原型，而越接近原型的脸，大脑越容易识别出来",
+    "漫画删掉了照片里的大量细节，信息更少、更容易加工，于是显得比照片更顺眼也更好认",
+    "漫画家会挑选对象最具代表性的表情，照片只是随机的一瞬，所以漫画更能代表本人"
+   ],
+   "answer": 0,
+   "explanation": "辨别训练后，动物对比训练刺激更极端的版本反应更强：峰值移到了区分维度的极端一侧。漫画放大的正是偏离平均脸的地方，造出比真人更像本人的超常刺激。「更接近平均脸」恰好说反了：平均脸好看是加工流畅性的效应，漫画传神靠的是远离平均。",
+   "question_en": "By the peak shift principle, why does a caricature that exaggerates someone's nose and other features often look more like them than a photo?",
+   "options_en": [
+    "The brain is tuned to distinguishing features; the caricature pushes how the face departs from the average further, and the response peak shifts with it",
+    "The caricature moves the face closer to the population average and prototype, and faces nearer the prototype are easier to recognise",
+    "The caricature strips out much of a photo's detail, so with less information it is easier to process and therefore looks more recognisable",
+    "Caricaturists pick the subject's most representative expression, whereas a photo is a random instant, so the drawing represents them better"
+   ],
+   "explanation_en": "After discrimination training, animals respond more strongly to a version more extreme than the trained stimulus — the peak shifts toward the far end of the distinguishing dimension. A caricature amplifies exactly where a face departs from the average, producing a supernormal stimulus that is more 'them' than they are. 'Closer to the average' is backwards: average faces look attractive through fluency, while caricatures work by moving away from the average."
+  },
+  {
+   "id": "a122b1d757",
+   "question": "同一杯酒，被告知「很贵」时，人们不仅说它更好喝，大脑 mOFC 的活动也真的更强。这说明了什么？",
+   "options": [
+    "人们只是出于面子在口头上抬高评价，大脑的活动不过是在反映这种社交上的压力",
+    "价格信息转移了注意力，使人忽略了酒的缺点，所以才会觉得它的味道更好",
+    "昂贵的酒确实品质更好，大脑只是如实地探测到了这种品质上的客观差异而已",
+    "体验到的愉悦是自上而下建构的：预期真实地改写了快感，而不只是改变了嘴上的评价"
+   ],
+   "answer": 3,
+   "explanation": "文章强调这份改写是可测量的神经事实，不是嘴上的客套：美不在酒里，在期待里，审美因此常是一场自我实现的预言。认为只是口头上给面子，正是这项结果所排除的解释；而实验里是同一杯酒，谈不上品质差异。",
+   "question_en": "Told that the same wine is expensive, people not only say it tastes better — activity in their mOFC really is higher. What does this show?",
+   "options_en": [
+    "People merely inflate their spoken rating to save face, and the brain activity simply reflects that social pressure",
+    "The price information distracts attention so people overlook the wine's flaws, which is why it seems to taste better",
+    "Expensive wine really is better, and the brain is just accurately detecting an objective difference in quality",
+    "Experienced pleasure is built top-down: expectation genuinely rewrites the enjoyment, not just the verbal rating"
+   ],
+   "explanation_en": "The piece stresses this is a measurable neural fact, not politeness: the beauty is in the expectation, not the wine, so aesthetic experience is often a self-fulfilling prophecy. 'Just saving face verbally' is precisely the explanation the result rules out, and since it was the same wine there was no quality difference to detect."
+  }
+ ]
+}

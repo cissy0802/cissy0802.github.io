@@ -1,0 +1,69 @@
+{
+ "page": "/buddhism/vinaya-day9.html",
+ "title": "佛经精讲：戒律与修行 — Day 9",
+ "page_en": "/buddhism/vinaya-day9.en.html",
+ "title_en": "Buddhist Sutras: Precepts & Practice — Day 9",
+ "src_hash": "ed6f6fbaee2a",
+ "questions": [
+  {
+   "id": "9283a803b9",
+   "question": "佛教戒律的制定原则「随犯随制」指的是什么？",
+   "options": [
+    "戒律随修行者的根器而定，各人可以按自己的情况随时增减所持的戒条",
+    "佛在僧团成立之初就一次性宣说全部戒条，弟子日后犯了哪一条，再依条文论处",
+    "佛不预先立一套完整律法，而是有人做了某事出了问题，才针对它制定一条戒",
+    "戒条由后世结集时依据几条根本原则推演而成，每遇新情况就再推一条"
+   ],
+   "answer": 2,
+   "explanation": "律是从具体事件里长出来的，每一条背后都有一个故事，这跟「天降诫命」式的先验立法完全不同。一次性宣说全部戒条恰好是它的反面；而「随根器增减」混淆了制戒原则与个人受持。",
+   "question_en": "What does the Vinaya principle of 'making rules as offenses arise' mean?",
+   "options_en": [
+    "Precepts are set according to each practitioner's capacity, so individuals may add or drop rules to suit their circumstances",
+    "The Buddha proclaimed the full set of rules when the sangha was founded, and monks were judged against them whenever they broke one",
+    "The Buddha did not lay down a complete code in advance; a precept was made only after someone did something that caused a problem",
+    "Later councils deduced the precepts from a few root principles, deriving a new rule whenever a new situation came up"
+   ],
+   "explanation_en": "The Vinaya grew out of concrete incidents, each rule with a story behind it — quite unlike a priori legislation handed down from above. Proclaiming the whole code at the outset is the exact opposite, and adjusting rules by capacity confuses how rules were made with how individuals keep them."
+  },
+  {
+   "id": "ab5d76caaa",
+   "question": "某人从不伤害别人，但看见有人需要帮助、自己完全能帮时，选择了袖手旁观。按菩萨戒「三聚净戒」的标准，这算不算犯戒？",
+   "options": [
+    "要看具体戒条：只有二百五十条比丘戒里明文列出的才算",
+    "算：菩萨戒除了止恶，还要修善、利他，该做而不做也是犯",
+    "不算：只有袖手旁观导致对方实际受到伤害时才构成犯戒",
+    "不算：戒律的本义就是止恶，只要没有做坏事就没有犯任何戒"
+   ],
+   "answer": 1,
+   "explanation": "声闻戒重在止恶，菩萨戒多了一层：摄律仪戒止一切恶、摄善法戒修一切善、饶益有情戒利一切众生，所以「不作善亦犯」。「没做坏事就不犯」正是声闻戒的视角，用在菩萨戒上就不够了。",
+   "question_en": "Someone never harms anyone, but when they see a person who needs help and could easily help, they stand by. Under the bodhisattva precepts' 'three pure precepts', is that a violation?",
+   "options_en": [
+    "It depends: only acts explicitly listed among the 250 monastic precepts can count as violations",
+    "Yes: beyond refraining from evil, bodhisattva precepts require doing good and benefiting beings, so failing to act is itself a violation",
+    "No: standing by becomes a violation only if the other person is actually harmed as a result",
+    "No: the essence of precepts is refraining from evil, so as long as nothing bad was done, no precept was broken"
+   ],
+   "explanation_en": "Śrāvaka precepts centre on restraint; bodhisattva precepts add a layer — restrain all evil, cultivate all good, benefit all beings — so 'not doing good is also a violation'. 'No harm done, no violation' is precisely the śrāvaka view, and it falls short under the bodhisattva standard."
+  },
+  {
+   "id": "7625e2b927",
+   "question": "《优婆塞戒经》坦言在家人持戒比出家更难，因为被种种恶因缘缠绕。文章由此为在家修行者引出的做法是什么？",
+   "options": [
+    "把戒设计进环境，靠改造因缘来持戒，比如退出八卦群、把手机搬出卧室",
+    "每天早晚重发一遍誓愿，用更坚定的决心去抵挡环境的拉扯和诱惑",
+    "在家戒本来就比出家戒宽松，可以先只守容易的几条，难的以后再说",
+    "既然在家条件不利，就该尽早出家，避开家业人情那些恶因缘带来的种种牵绊"
+   ],
+   "answer": 0,
+   "explanation": "既然行为高度受「缘」左右，持戒就不靠硬扛意志，而靠「以缘治缘」：改一个环境开关往往比改决心更省力。靠更坚定的誓愿对抗环境，恰恰是文章认为在家人最难做到、也最不该依赖的路。",
+   "question_en": "The Upāsaka-śīla Sūtra admits that keeping precepts is harder for householders than for monastics, because they are entangled in many unwholesome conditions. What practice does the piece draw from this for lay practitioners?",
+   "options_en": [
+    "Build the precept into the environment — change the conditions, e.g. leave the gossip group or move the phone out of the bedroom",
+    "Renew one's vows every morning and evening, meeting the pull of the environment with ever firmer resolve",
+    "Lay precepts are looser anyway, so keep only the easy ones for now and leave the hard ones for later",
+    "Since lay conditions are unfavourable, renounce household life as soon as possible to escape the entanglements of family and social ties"
+   ],
+   "explanation_en": "If behaviour is driven largely by conditions, keeping precepts shouldn't rest on raw willpower but on 'using conditions to counter conditions': flipping one environmental switch often works better than strengthening resolve. Fighting the environment with firmer vows is exactly the route the piece says householders find hardest and should least rely on."
+  }
+ ]
+}

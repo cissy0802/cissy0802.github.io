@@ -1,0 +1,69 @@
+{
+ "page": "/book-recommendations/latin-america-lit-book40.html",
+ "title": "Issue 40：拉美文学与思想 — 一块现实过于极端的大陆，如何说出自己是谁 | 好书推荐",
+ "page_en": "/book-recommendations/latin-america-lit-book40.en.html",
+ "title_en": "Issue 40: Latin American Literature & Thought — How a Continent of Extreme Reality Says Who It Is | Book Recommendations",
+ "src_hash": "58d00003dd77",
+ "questions": [
+  {
+   "id": "8fc96cffa4",
+   "question": "文章认为马尔克斯在《百年孤独》里用魔幻现实主义，主要是出于什么原因？",
+   "options": [
+    "为了给读者一个逃离残酷现实的幻想空间，让沉重的历史变得好读",
+    "为了躲过独裁政府的审查，用魔幻的外衣包裹真实的政治批判",
+    "为了接续欧洲超现实主义的先锋传统，向世界文坛证明拉美的技艺",
+    "拉美的历史本身荒诞得不像真的，平铺直叙的写实反而会失真"
+   ],
+   "answer": 3,
+   "explanation": "在文章看来，魔幻现实主义不是炫技而是必需：独裁、屠杀、遗忘、原地打转，用写实反而装不下；他学外祖母讲鬼故事的口吻，把升天的美人和一张账单用同样平静的语气并排放，因为加勒比世界本来就这样讲述现实。说是为了逃离现实，方向恰好相反。",
+   "question_en": "According to the piece, why did García Márquez use magical realism in One Hundred Years of Solitude?",
+   "options_en": [
+    "To give readers a fantasy space to escape a cruel reality, making a heavy history easier to read",
+    "To slip past dictatorships' censors by wrapping real political criticism in a fantastical disguise",
+    "To carry on the avant-garde tradition of European surrealism and prove Latin American craft to the world",
+    "Latin American history is itself so absurd that plain realism would actually distort it"
+   ],
+   "explanation_en": "In the piece's account, magical realism is a necessity, not a flourish: dictatorship, massacre, forgetting and endless circling don't fit into realism. He borrowed his grandmother's ghost-story voice, setting an ascending beauty beside an ordinary bill in the same calm tone, because that is how the Caribbean world told reality. Escapism is the opposite of the point."
+  },
+  {
+   "id": "de102e8bc2",
+   "question": "《百年孤独》里的香蕉公司大屠杀之后，官方宣布「什么都没发生」，全镇很快被说服相信从未有过屠杀。文章认为马尔克斯借此要写的是什么？",
+   "options": [
+    "官方的新闻管制究竟有多严密，所有证据和尸体都被销毁得干干净净",
+    "权力如何抹除记忆：不只是遮住真相，而是让整个社会主动忘记",
+    "小镇居民对暴力的恐惧，使他们明知真相却在公开场合保持沉默",
+    "外国资本如何用金钱收买地方官员，让屠杀的消息无法传出小镇"
+   ],
+   "answer": 1,
+   "explanation": "要点在「主动忘记」：屠杀之后，整个社会被说服相信它从未发生，这比遮掩真相更彻底。这也呼应全书「循环与遗忘」的机制：不被记住的失败会换个名字重演。「明知真相却保持沉默」听着接近，但那仍是有人记得，而小说写的是记忆本身被抹掉。",
+   "question_en": "After the banana-company massacre in One Hundred Years of Solitude, officials declare that 'nothing happened', and the town is soon persuaded there never was a massacre. What does the piece say García Márquez is writing about?",
+   "options_en": [
+    "How tight official news control was, with every piece of evidence and every body destroyed without a trace",
+    "How power erases memory — not just hiding the truth, but getting a whole society to actively forget",
+    "How fear of violence made the townspeople stay silent in public even though they knew the truth",
+    "How foreign capital bribed local officials so that news of the massacre could never leave the town"
+   ],
+   "explanation_en": "The key is active forgetting: afterwards the whole society is convinced it never happened, which goes deeper than a cover-up. It ties into the book's mechanism of cycles and forgetting — failures no one remembers get replayed under new names. 'Silent though they knew' sounds close, but that still leaves people remembering; the novel depicts memory itself being erased."
+  },
+  {
+   "id": "78b281fb61",
+   "question": "博尔赫斯在《阿根廷作家与传统》里，如何看待一个身处「世界边缘」的拉美作家？",
+   "options": [
+    "边缘意味着资源与传统上的匮乏，作家只能靠个人的天才与勤奋去弥补这种先天的不足",
+    "必须先完整吸收欧洲中心的文学传统，等到功力足够之后，才有资格自成一家",
+    "应当扎根本土，专写阿根廷的风土与社会现实，才能写出真正属于自己的文学",
+    "正因身在边缘、不被任何单一传统绑定，反而能自由取用整个西方乃至全部文学"
+   ],
+   "answer": 3,
+   "explanation": "博尔赫斯拒绝地方主义，宣称整个西方乃至全部文学都是自己的遗产，对「中心/边缘」等级做了一次反攻：边缘不是匮乏，是自由。扎根本土写社会现实，恰恰是他拒绝的地方主义，文章也指出他刻意回避拉美的社会现实，与加莱亚诺构成对照。",
+   "question_en": "In 'The Argentine Writer and Tradition', how does Borges see a Latin American writer at the 'edge of the world'?",
+   "options_en": [
+    "The margin means a lack of resources and tradition, a built-in deficit the writer can only make up for through individual genius and hard work",
+    "They must first fully absorb Europe's central literary tradition, and only once they've mastered it do they earn a voice of their own",
+    "They should stay rooted in local soil, writing only about Argentina's landscape and social reality, to produce a literature truly their own",
+    "Precisely because they stand at the margin, bound to no single tradition, they can freely draw on the whole West and indeed all of literature"
+   ],
+   "explanation_en": "Borges rejected localism, claiming the entire Western tradition and all of literature as his inheritance — a counterattack on the centre/periphery hierarchy in which the margin is freedom, not lack. Staying rooted in local social reality is exactly the localism he refused; the piece notes he deliberately steered clear of Latin America's social realities, in contrast with Galeano."
+  }
+ ]
+}

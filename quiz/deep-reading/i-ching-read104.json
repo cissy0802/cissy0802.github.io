@@ -1,0 +1,69 @@
+{
+ "page": "/deep-reading/i-ching-read104.html",
+ "title": "《易经》",
+ "page_en": "/deep-reading/i-ching-read104.en.html",
+ "title_en": "The I Ching",
+ "src_hash": "0a41ac7fe51d",
+ "questions": [
+  {
+   "id": "24e74211dd",
+   "question": "《易经》第十一卦「泰」是地在上、天在下，看起来颠倒，却是大吉；第十二卦「否」天在上、地在下，看着各就各位，却是闭塞。这对卦想教人怎么评估一个系统？",
+   "options": [
+    "上下两部分越是对立，冲突越多，系统反而越稳定越长久",
+    "别只看位置摆得对不对，要看它们之间还在不在交换、流动",
+    "看似颠倒的安排更有活力，所以应该主动打乱现有的层级",
+    "位置的吉凶终究会轮转，所以眼下的安排怎么摆其实结果都一样"
+   ],
+   "answer": 1,
+   "explanation": "阳气本性上升、阴气本性下沉：地在上、天在下，二者迎面相交，气才通；天在上、地在下则越离越远、谁也不理谁。看起来各就各位的安排可能正在走向僵死，判据是交不交换。由此推出「应该主动打乱层级」就过头了，颠倒本身不是好事，交换才是。",
+   "question_en": "In the Yijing, hexagram 11 'Peace' (Tai) puts earth above heaven — seemingly upside down — yet is highly auspicious, while hexagram 12 'Standstill' (Pi) puts heaven above earth, everything in its place, yet signifies blockage. What does this pair teach about assessing a system?",
+   "options_en": [
+    "The more the upper and lower parts oppose each other, the more conflict, and the more stable the system becomes",
+    "Don't just ask whether the parts are in the right places; ask whether they are still exchanging and flowing",
+    "Seemingly inverted arrangements have more vitality, so you should actively shake up existing hierarchies",
+    "Fortune rotates through positions anyway, so how the present arrangement is set up doesn't really matter"
+   ],
+   "explanation_en": "Yang tends to rise and yin to sink. With earth above heaven they move toward each other and meet, so things flow; with heaven above earth they drift apart and ignore each other. An arrangement that looks orderly may be dying; the test is whether exchange continues. 'So scramble the hierarchy' goes too far: inversion itself isn't the virtue, exchange is."
+  },
+  {
+   "id": "2afc7734f5",
+   "question": "乾卦第五爻「飞龙在天」是全卦最好的位置，再上一爻就是「亢龙有悔」。动作、方向都没变，吉为什么变成了悔？",
+   "options": [
+    "因为龙在第六爻改变了方向，由向上转为向下，所以从顺遂转成了衰败与懊悔",
+    "因为第五爻得到了「大人」的辅佐，到第六爻时失去了助力，只能独自承担后果",
+    "只因位置到了顶、再无可去：对错取决于时与位，没有脱离处境的普遍最优",
+    "因为第六爻是阴位而龙是纯阳，阴阳错位才招来懊悔，换成阴爻就能转凶为吉"
+   ],
+   "answer": 2,
+   "explanation": "同一条龙、同一个向上的动作，只因到了顶，吉就变成悔，《易》把决定这件事的变量点明为「时」与「位」，由此否掉了「普遍最优策略」。文章强调龙和方向都没变，所以「改变了方向」正是要排除的解释。",
+   "question_en": "In the Qian hexagram, the fifth line 'flying dragon in the heavens' is the best position, yet the line above it is 'arrogant dragon will have cause to repent'. The action and direction are unchanged — why does good fortune turn into regret?",
+   "options_en": [
+    "Because at the sixth line the dragon reverses direction, turning from rising to falling, so fortune becomes decline and regret",
+    "Because at the fifth line the dragon has the help of a 'great person', and at the sixth that support is gone, leaving it to bear the consequences alone",
+    "Simply because the position has reached the top with nowhere further to go: right and wrong depend on time and position, with no context-free optimum",
+    "Because the sixth place is a yin position and the dragon is pure yang, and the mismatch brings regret; a yin line there would turn it auspicious"
+   ],
+   "explanation_en": "Same dragon, same upward movement, yet at the top good fortune becomes regret. The Yijing names the deciding variables as time and position, ruling out any universally best strategy. The piece stresses that neither the dragon nor its direction changes, so 'it reversed direction' is precisely the explanation being excluded."
+  },
+  {
+   "id": "1961f02c59",
+   "question": "「一阴一阳之谓道」「易有太极」「形而上者谓之道」这些最有名的《易经》哲学观念，出自哪一层文本？",
+   "options": [
+    "出自孔子晚年亲笔所作的十翼，代表的是孔子本人晚年的宇宙论思想",
+    "出自战国至汉初多人所作的《易传》，并不在西周的卦爻辞里",
+    "出自宋代邵雍一系的先天学，是理学家后来补入经文的内容",
+    "出自西周卦爻辞，是周人占卜时已经明确使用的哲学概念"
+   ],
+   "answer": 1,
+   "explanation": "《易》分两层：最老的「经」是西周的卜筮记录，「阴阳」在卦爻辞里几乎不作哲学概念出现；「阴阳」「太极」「形而上」这些观念几乎全来自《易传》。孔子作十翼的说法自宋代起就受怀疑，近代几成定论是多人所作。分不清这两层，就会把汉代人的宇宙论当成三千年前的天启。",
+   "question_en": "Famous Yijing ideas such as 'one yin, one yang is called the Way', 'the Changes have the Great Ultimate' and 'what is above form is called the Way' come from which layer of the text?",
+   "options_en": [
+    "The Ten Wings written by Confucius himself in old age, expressing Confucius's own cosmology",
+    "The Commentaries (Yizhuan), written by several hands from the Warring States to the early Han — not the Western Zhou hexagram and line texts",
+    "The Song-dynasty 'Prior to Heaven' learning of Shao Yong's school, later inserted into the classic by Neo-Confucians",
+    "The Western Zhou hexagram and line texts, where they were already explicit philosophical concepts used in Zhou divination"
+   ],
+   "explanation_en": "The Yijing has two layers: the oldest 'classic' is a Western Zhou divination record in which yin and yang barely appear as philosophical terms, while yin-yang, the Great Ultimate and 'above form' come almost entirely from the Commentaries. Confucian authorship of the Ten Wings has been doubted since the Song and is now widely rejected in favour of multiple authors. Blur the layers and you mistake Han cosmology for a three-thousand-year-old revelation."
+  }
+ ]
+}

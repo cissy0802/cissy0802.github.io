@@ -1,0 +1,69 @@
+{
+ "page": "/buddhism/tibetan-day27.html",
+ "title": "佛经详解：藏传四大教派 — Day 27",
+ "page_en": "/buddhism/tibetan-day27.en.html",
+ "title_en": "Sutra Studies: The Four Schools of Tibetan Buddhism — Day 27",
+ "src_hash": "23fd2286e069",
+ "questions": [
+  {
+   "id": "e0bfbb9031",
+   "question": "宁玛、噶举、萨迦、格鲁常被称为藏传「四大教派」。它们之间的关系应如何理解？",
+   "options": [
+    "是四套教义互不相通的独立宗教，各有自己的根本经典、戒律传承与最终的解脱目标",
+    "共享中观唯识的见地、菩萨戒与密续，分歧主要在见地怎么表述、下手处放在哪里",
+    "分歧集中在空性究竟是否成立：格鲁持空性见，其余三派则主张心性实有不空",
+    "见地完全相同，分歧只在所依的律本不同：各派依不同部派传下来的戒律受戒"
+   ],
+   "answer": 1,
+   "explanation": "四派不是四套教义，共享同一套基础；差别在表述方式与入手处。例如大圆满、大手印偏「不必对治」，格鲁偏「必须次第」，文章认为二者针对的是不同风险。说其余三派主张心性实有，正是文章在辨析「本觉光明」时明确排除的误读。",
+   "question_en": "Nyingma, Kagyu, Sakya and Gelug are often called the 'four great schools' of Tibetan Buddhism. How should their relationship be understood?",
+   "options_en": [
+    "They are four separate religions with mutually incompatible doctrines, each with its own root scriptures, monastic code and final goal",
+    "They share Madhyamaka and Yogācāra view, bodhisattva vows and tantra; they differ mainly in how the view is expressed and where practice begins",
+    "They split over whether emptiness holds: Gelug upholds emptiness, while the other three hold that the mind's nature truly exists",
+    "Their view is identical; they differ only in which Vinaya lineage they ordain under, each following a different school's monastic code"
+   ],
+   "explanation_en": "The four are not four doctrines but share one foundation, differing in expression and point of entry — Dzogchen and Mahamudra lean to 'no need to counteract thoughts', Gelug to 'graded stages', and the piece says each guards against a different risk. Saying the other three treat mind-nature as truly existent is exactly the misreading the piece rules out when discussing luminous rigpa."
+  },
+  {
+   "id": "e572f76c90",
+   "question": "有人说：「既然道果讲『轮涅无别』、大手印讲『妄念自解脱』，烦恼当体即菩提，那我就不用守戒、也不用断恶修善了。」按文章的辨析，这错在哪里？",
+   "options": [
+    "那是证悟者当下照见实相的果位见地，不是给凡夫的行为许可；未认取本觉就任念驰骋只是散乱",
+    "错在把密乘的说法用到了显教修行者身上；对已受灌顶的密乘行者来说，这个推论确实成立",
+    "这个推论本身没错，只是在家人还需要遵守世俗法律，所以出于社会责任仍要守最基本的那几条戒",
+    "这两句经文的原意只是比喻，并非真的认为烦恼与菩提相同，所以推论的前提本身就不成立"
+   ],
+   "answer": 0,
+   "explanation": "「轮涅无别」「烦恼即菩提」描述的是果位所见，在因地四派无一废弃出离、戒律与积资净障。真正的自解脱以已认取本觉、已生定慧为前提；以此为由纵情恣意，是把了义当放纵的颠倒，三昧耶戒对此判罚极重。说受了灌顶就能成立，恰恰把门槛读反了。",
+   "question_en": "Someone argues: 'Lamdre teaches that samsara and nirvana are inseparable and Mahamudra that thoughts self-liberate, so afflictions are enlightenment — I no longer need precepts or to give up harm and cultivate good.' According to the piece, where does this go wrong?",
+   "options_en": [
+    "These describe the view at fruition, what a realised person sees, not a licence for ordinary conduct; letting thoughts run without recognising rigpa is mere distraction",
+    "It applies a tantric teaching to sutra practitioners; for a tantric practitioner who has received empowerment, the inference really does hold",
+    "The inference is sound, but householders must still obey secular law, so basic precepts are still kept out of social responsibility",
+    "Both lines are only metaphors and never claimed afflictions and enlightenment are the same, so the premise of the argument is false"
+   ],
+   "explanation_en": "'Samsara and nirvana are inseparable' and 'afflictions are enlightenment' describe the view at fruition; on the path, none of the four schools drops renunciation, precepts or purification. Real self-liberation presupposes recognised rigpa and stable meditation; using it as an excuse for indulgence inverts the definitive teaching, and the tantric samaya vows punish it severely. Saying empowerment makes it valid reads the threshold backwards."
+  },
+  {
+   "id": "fdc49cc45a",
+   "question": "宗喀巴《三主要道》讲的空正见，精髓是「缘起与性空双运」。这指的是什么？",
+   "options": [
+    "空性是诸法背后真实不变的本体，缘起只是这个本体显现出来的表面现象",
+    "正因诸法无自性，因果缘起才宛然不虚；二者非但不冲突，反而互相成立",
+    "诸法在世俗层面有自性、在胜义层面无自性，两个层面各管各的、互不相干",
+    "先观缘起破除断见，再观性空破除常见，两种观法轮流交替修习才算圆满"
+   ],
+   "answer": 1,
+   "explanation": "空性与缘起不是一前一后、此起彼落，而是同时现前：没有自性，才谈得上依缘而起。偈中「于此二无轮替」正是说二者不再交替，所以把它理解为轮流修习恰恰说反了；把空性当真实本体，则落入了文章所说的执实。",
+   "question_en": "The correct view of emptiness in Tsongkhapa's Three Principal Aspects of the Path hinges on 'the union of dependent arising and emptiness'. What does that mean?",
+   "options_en": [
+    "Emptiness is the true, unchanging substance behind phenomena, and dependent arising is merely how that substance appears",
+    "Precisely because phenomena lack inherent existence, cause and effect operate unfailingly; far from conflicting, each establishes the other",
+    "Phenomena have inherent existence conventionally and lack it ultimately, and the two levels operate separately without touching",
+    "First contemplate dependent arising to refute nihilism, then emptiness to refute eternalism, alternating the two until complete"
+   ],
+   "explanation_en": "Emptiness and dependent arising are not alternating views but present together: only because nothing has inherent existence can anything arise in dependence. The verse speaks of the two 'no longer alternating', so reading it as alternate practice gets it backwards, and treating emptiness as a real substance falls into the reification the piece warns against."
+  }
+ ]
+}

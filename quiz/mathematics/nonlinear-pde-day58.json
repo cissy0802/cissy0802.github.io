@@ -1,0 +1,69 @@
+{
+ "page": "/mathematics/nonlinear-pde-day58.html",
+ "title": "微分方程的世界 · Day 58 — Mathematics",
+ "page_en": "/mathematics/nonlinear-pde-day58.en.html",
+ "title_en": "The World of Differential Equations · Day 58 — Mathematics",
+ "src_hash": "6b5bbbc8744e",
+ "questions": [
+  {
+   "id": "821da7a552",
+   "question": "几十年来卫星与数据同化把气象初值的精度提高了约上千倍。按 Lyapunov 指数给出的预测视界 T ≈ (1/λ)·ln(Δ/δ₀)，预报窗口大约会怎样变化？",
+   "options": [
+    "几乎完全不变，因为混沌系统从根本上就是无法预测的",
+    "只多出大约十个误差翻倍周期，也就是几天，而不是几个月",
+    "延长约三十倍，因为可预测时长随精度的平方根而增长",
+    "预报窗口也延长约上千倍，精度与预报时长之间大致是线性关系"
+   ],
+   "answer": 1,
+   "explanation": "初始误差 δ₀ 被关在对数里：精度提高 1000 倍只换来 ln1000/λ 这一小段固定时长，约十个翻倍周期。这不是算力问题，而是方程给可预测性设的天花板。说混沌完全不可预测也不对，文章强调的是可预测性有确定的「汇率」。",
+   "question_en": "Over decades, satellites and data assimilation have made initial weather measurements roughly a thousand times more precise. By the Lyapunov predictability horizon T ≈ (1/λ)·ln(Δ/δ₀), how does the forecast window change?",
+   "options_en": [
+    "It barely changes at all, because chaotic systems are fundamentally unpredictable",
+    "It gains only about ten error-doubling periods — a few days, not months",
+    "It grows about thirtyfold, since predictable time scales with the square root of precision",
+    "It also grows about a thousandfold, since precision and forecast length scale roughly linearly"
+   ],
+   "explanation_en": "The initial error δ₀ sits inside a logarithm, so a thousandfold gain buys only ln1000/λ — a fixed stretch of about ten doubling times. It isn't a compute problem; the equations cap predictability. 'Chaos is wholly unpredictable' is also wrong: the point is that predictability has a definite exchange rate."
+  },
+  {
+   "id": "d3ff2c964c",
+   "question": "在 Fisher–KPP 方程 ∂ₜu = D∂ₓ²u + ru(1−u) 描述的扩散阵线里，行波的最小速度 c* = 2√(rD) 由什么决定？",
+   "options": [
+    "由整条波形共同决定，前沿、中段与后方各贡献速度的一部分",
+    "由波前最稀薄处的线性行为决定，那里饱和项对速度毫无贡献",
+    "由初始时刻投放的种群总量决定，初始量越大阵线推进越快",
+    "由种群密度接近 1 的后方主力决定，饱和越慢阵线推进越快"
+   ],
+   "answer": 1,
+   "explanation": "在 u≈0 的波前，u(1−u)≈ru，速度只由那层几乎测不到的先头部队决定，这类波叫 pulled front。由整条波形共同决定的是另一种：反应项带 Allee 效应时的 pushed front。认为后方主力决定速度，正是文章要纠正的直觉。",
+   "question_en": "For the invasion front described by the Fisher–KPP equation ∂ₜu = D∂ₓ²u + ru(1−u), what determines the minimum wave speed c* = 2√(rD)?",
+   "options_en": [
+    "The whole wave profile jointly, with the leading edge, middle and rear each contributing part of the speed",
+    "The linear behaviour at the sparsest leading edge, where the saturation term contributes nothing to the speed",
+    "The total population released at the start — the larger the initial amount, the faster the front advances",
+    "The bulk behind the front where density nears 1 — the slower the saturation, the faster the front advances"
+   ],
+   "explanation_en": "At the leading edge where u≈0, u(1−u)≈ru, so the speed is set by the barely detectable vanguard — a 'pulled front'. A speed set by the whole profile is the other case, the 'pushed front' that appears with an Allee effect. Thinking the bulk sets the speed is exactly the intuition the piece corrects."
+  },
+  {
+   "id": "3da5575295",
+   "question": "既然大气的可预测上限只有约两周，为什么气候预测还能做到百年尺度？",
+   "options": [
+    "百年尺度上大气的 Lyapunov 指数会趋近于零，系统逐渐退化为非混沌状态",
+    "气候预测会把每两周的观测不断重新同化进来，从而把两周的上限一路接续",
+    "气候问的是吸引子的统计性质（均值、方差、极端频率），不是某条具体轨道",
+    "气候模式的空间分辨率比天气模式粗得多，所以误差增长慢、不受混沌限制"
+   ],
+   "answer": 2,
+   "explanation": "天气是轨道问题，被 λ 封顶；气候是吸引子统计问题，轨道不可预测，不变测度却相当稳健，改变强迫等于改变吸引子的形状。就像算不出某个分子下一秒在哪，却能预测气体压强。风险在吸引子分岔的临界点，那时统计外推同样失效。",
+   "question_en": "If the atmosphere is predictable for only about two weeks, how can climate projections reach a century ahead?",
+   "options_en": [
+    "Over a century the atmosphere's Lyapunov exponent tends toward zero, so the system gradually stops being chaotic",
+    "Climate projections keep assimilating fresh observations every two weeks, chaining the two-week limit forward indefinitely",
+    "Climate asks about the statistics of the attractor — means, variances, frequency of extremes — not about any particular trajectory",
+    "Climate models use far coarser spatial resolution than weather models, so errors grow slowly and chaos doesn't constrain them"
+   ],
+   "explanation_en": "Weather is a trajectory problem capped by λ; climate is a question about the attractor's statistics. Trajectories are unpredictable, but the invariant measure is robust, and changing the forcing reshapes the attractor. You can't say where one molecule will be next second, yet you can predict gas pressure. The risk lies at tipping points, where the attractor bifurcates and statistical extrapolation fails too."
+  }
+ ]
+}
