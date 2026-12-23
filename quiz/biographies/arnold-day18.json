@@ -1,0 +1,69 @@
+{
+ "page": "/biographies/arnold-day18.html",
+ "title": "人物传记 · Frances Arnold · Day 18",
+ "page_en": "/biographies/arnold-day18.en.html",
+ "title_en": "Biography · Frances Arnold · Day 18",
+ "src_hash": "60042f71c8a8",
+ "questions": [
+  {
+   "id": "0cb31b5fe9",
+   "question": "Frances Arnold 放弃「理性设计」、转向定向进化，她给出的核心理由是什么？",
+   "options": [
+    "理性设计已被证明原理错误，结构与功能之间并无关联",
+    "当时解析蛋白质结构的仪器太贵，化工背景的实验室负担不起",
+    "随机突变比理性设计更优雅，也更能解释酶为什么有效",
+    "人对蛋白质理解不足以从头设计，不如让突变加筛选去搜索"
+   ],
+   "answer": 3,
+   "explanation": "她说「我不够聪明去设计新的生物学」：承认理解的边界，把设计交给「变异—筛选—迭代」的搜索。定向进化恰恰被同行视为不优雅的「蛮力」，而且难以解释为何有效，并非更能解释机理。",
+   "question_en": "Why did Frances Arnold abandon rational design in favor of directed evolution?",
+   "options_en": [
+    "Rational design had been proven wrong in principle, since structure and function are unrelated",
+    "Structure-determination equipment was too expensive for a lab with a chemical-engineering background",
+    "Random mutation is more elegant than rational design and better explains why an enzyme works",
+    "Human understanding of proteins was too limited to design them from scratch, so random mutation plus screening should do the search"
+   ],
+   "explanation_en": "She said she wasn't smart enough to design new biology: admit the limits of understanding and hand design over to a mutate-screen-iterate search. Peers actually saw directed evolution as inelegant brute force, and it struggles to explain why a variant works."
+  },
+  {
+   "id": "da8b21d58b",
+   "question": "按文中对定向进化局限的分析，它最难做到的是哪件事？",
+   "options": [
+    "解释改良为何有效，或跳出现有起点造出全新的催化机理",
+    "把实验室成果推向燃料、农药等产业应用",
+    "在不了解蛋白质结构的情况下提升酶的某项性能",
+    "在几周内把一种已有的酶优化得能在有毒的有机溶剂中保持活性"
+   ],
+   "answer": 0,
+   "explanation": "「不必懂」既是力量也是代价：它能优化已有功能，却只知其然，难解释为何有效，也难造出全新机理。在不懂结构时优化已有酶、几周内见效、走向产业，恰恰是它已经做到的事。",
+   "question_en": "According to the analysis of its limits, what is directed evolution worst at?",
+   "options_en": [
+    "Explaining why an improvement works, or leaping beyond the starting point to an entirely new mechanism",
+    "Moving lab results into industrial uses such as fuels and pesticides",
+    "Improving an enzyme's performance without knowing its structure",
+    "Optimizing an existing enzyme within weeks to stay active in a toxic organic solvent"
+   ],
+   "explanation_en": "Not needing to understand is both its power and its cost: it optimizes existing functions but knows only that, not why, and struggles to create novel mechanisms. Optimizing without structural knowledge, fast results and industrial use are exactly what it has already achieved."
+  },
+  {
+   "id": "4126db0e0d",
+   "question": "关于 2020 年 Arnold 实验室撤回《科学》论文一事，文中的评价最接近哪一种？",
+   "options": [
+    "这次撤稿是同行嫉妒她获奖后的攻击，论文其实并无问题",
+    "她主动撤稿证明实验室流程严谨，问题完全出在第一作者个人",
+    "撤稿说明定向进化方法本身不可靠，结果普遍无法重复",
+    "她公开认错值得学，但这抵消不了实验室监督失灵的事实"
+   ],
+   "answer": 3,
+   "explanation": "文章把两面分开：诚实的处理值得学，导致问题的氛围值得警醒——明星实验室在产出压力下监督失灵，并追问为何问题数据能登上顶刊。它没有把责任全推给个人，也没有否定方法本身。",
+   "question_en": "How does the piece assess the 2020 retraction of the Arnold lab's Science paper?",
+   "options_en": [
+    "It was an attack by jealous peers after her Nobel, and the paper was actually sound",
+    "Her voluntary retraction proves the lab's process was rigorous and the fault lay entirely with the first author",
+    "The retraction shows directed evolution itself is unreliable and its results generally irreproducible",
+    "Her public admission is admirable, but it doesn't cancel the failure of lab oversight"
+   ],
+   "explanation_en": "The piece separates the two: her honest handling is worth learning from, while the culture that caused it is a warning—a star lab's oversight failed under output pressure, raising the question of how bad data reached a top journal. It neither blames one individual alone nor rejects the method."
+  }
+ ]
+}

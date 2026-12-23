@@ -6222,6 +6222,141 @@
     "de102e8bc2",
     "78b281fb61"
    ]
+  },
+  "/biographies/arnold-day18.html": {
+   "t": "人物传记 · Frances Arnold · Day 18",
+   "f": "biographies/arnold-day18.json",
+   "q": [
+    "0cb31b5fe9",
+    "da8b21d58b",
+    "4126db0e0d"
+   ]
+  },
+  "/thinker-arena/debate.html?d=simplest-explanation": {
+   "t": "辩论：最简单的解释，更可能是对的吗？",
+   "f": "thinker-arena/debate-simplest-explanation.json",
+   "q": [
+    "c04919510d",
+    "3169891f9b",
+    "eef72b7e81"
+   ]
+  },
+  "/health-longevity/perimenopause-day8.html": {
+   "t": "健康长寿 Day 8 — 围绝经期与激素",
+   "f": "health-longevity/perimenopause-day8.json",
+   "q": [
+    "7c9200ba53",
+    "5fd667a95e",
+    "3c6fcefb09"
+   ]
+  },
+  "/book-recommendations/climate-anthropocene-book56.html": {
+   "t": "Issue 56：气候与人类世 — 后果有多重、灭绝有多深、为何不行动、为何想不了 | 好书推荐",
+   "f": "book-recommendations/climate-anthropocene-book56.json",
+   "q": [
+    "083c1fe8f6",
+    "393f4d465c",
+    "ff5576f6b0"
+   ]
+  },
+  "/buddhism/bodhisattva-day11.html": {
+   "t": "佛经精讲：菩萨道 — Day 11",
+   "f": "buddhism/bodhisattva-day11.json",
+   "q": [
+    "1c935314c9",
+    "bb6c9616e2",
+    "e53dc8674d"
+   ]
+  },
+  "/ai-ml/jspace-day58.html": {
+   "t": "AI/ML 详解：可言说表示与全局工作空间 — Day 58",
+   "f": "ai-ml/jspace-day58.json",
+   "q": [
+    "e9f382a440",
+    "7d9f3845bc",
+    "35c220053c"
+   ]
+  },
+  "/cs-papers-deepread/percolator-paper21.html": {
+   "t": "Percolator — IT 论文精读 Paper 21",
+   "f": "cs-papers-deepread/percolator-paper21.json",
+   "q": [
+    "8a02ee2e74",
+    "d649400e4d",
+    "64a6e156f7"
+   ]
+  },
+  "/history/writing-books-day34.html": {
+   "t": "历史：文字与书籍 — Day 34",
+   "f": "history/writing-books-day34.json",
+   "q": [
+    "108fafd497",
+    "be51310431",
+    "a4f966e273"
+   ]
+  },
+  "/chapter-deepread/ddia-ch04-encoding-and-evolution-book4.html": {
+   "t": "DDIA 第 4 章 · 编码与演化 — 专业书籍精读 Book 4",
+   "f": "chapter-deepread/ddia-ch04-encoding-and-evolution-book4.json",
+   "q": [
+    "193d7880f6",
+    "618bff43e7",
+    "cb8fc2ac77"
+   ]
+  },
+  "/super-individual/research-workflow-skill-skill20.html": {
+   "t": "Skill 20 · 把研究流程写成 Workflow Skill — Super Individual",
+   "f": "super-individual/research-workflow-skill-skill20.json",
+   "q": [
+    "b29ccd50d3",
+    "1203b8b5d8",
+    "2590746bd7"
+   ]
+  },
+  "/deep-reading/deep-work-read949.html": {
+   "t": "《深度工作》— 好书精读 Read 949",
+   "f": "deep-reading/deep-work-read949.json",
+   "q": [
+    "b8dd56d644",
+    "d335842697",
+    "dd32af897e"
+   ]
+  },
+  "/mental-models/metaphor-framing-day63.html": {
+   "t": "思维模型详解：隐喻与框架战争 · 2026-06-23",
+   "f": "mental-models/metaphor-framing-day63.json",
+   "q": [
+    "83afca6d00",
+    "eaf2c5bfc2",
+    "69747614f3"
+   ]
+  },
+  "/chapter-deepread/swegoogle-ch01-what-is-software-engineering-book187.html": {
+   "t": "Software Engineering at Google 第 1 章 · 何谓软件工程 — 专业书籍精读 Book 187",
+   "f": "chapter-deepread/swegoogle-ch01-what-is-software-engineering-book187.json",
+   "q": [
+    "be723dd278",
+    "04c6ccab0b",
+    "2678bc21c9"
+   ]
+  },
+  "/sociology-anthropology/chaxu-geju-east-asia-day37.html": {
+   "t": "社会学与人类学 Day 37：差序格局与东亚本土社会学",
+   "f": "sociology-anthropology/chaxu-geju-east-asia-day37.json",
+   "q": [
+    "1a41f2631f",
+    "6daaa5e391",
+    "6640523aea"
+   ]
+  },
+  "/leadership/ai-budget-day71.html": {
+   "t": "领导力 Day 71：AI 预算的两本账",
+   "f": "leadership/ai-budget-day71.json",
+   "q": [
+    "159a1d4752",
+    "c0966595ba",
+    "a8404e6395"
+   ]
   }
  },
  "aliases": {

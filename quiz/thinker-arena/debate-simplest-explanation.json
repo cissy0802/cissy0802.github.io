@@ -1,0 +1,69 @@
+{
+ "page": "/thinker-arena/debate.html?d=simplest-explanation",
+ "title": "辩论：最简单的解释，更可能是对的吗？",
+ "page_en": "/thinker-arena/debate.en.html?d=simplest-explanation",
+ "title_en": "Is the simplest explanation more likely to be true?",
+ "src_hash": "63ba28c2180f",
+ "questions": [
+  {
+   "id": "c04919510d",
+   "question": "围绕「最简单的解释更可能对吗」，这场辩论最后落在哪个位置？",
+   "options": [
+    "简单不是真的证据，只在证据大致打平时充当筛选的裁判",
+    "简单解释在物理和社会领域同样可靠，差别只是变量没找对",
+    "简单只是人脑偏好的错觉，在科学判断中应当完全弃用",
+    "简单反映了自然本身的结构，因此可以优先于观测"
+   ],
+   "answer": 0,
+   "explanation": "几方都退到同一条线：预言与观测优先，简单只是证据相近时的裁判。全盘弃用简单也被否定——它更易检验、更能防过拟合；「社会只是变量没找对」是被反驳的立场，会对理论作出反应的社会里简单可能是承诺过头。",
+   "question_en": "Where does the debate on whether the simplest explanation is more likely true finally land?",
+   "options_en": [
+    "Simplicity is not evidence of truth; it only serves as a tiebreaker when the evidence is roughly even",
+    "Simple explanations are equally reliable in physics and society; we just haven't found the right social variables",
+    "Simplicity is merely a bias of the human brain and should be dropped from scientific judgment",
+    "Simplicity reflects nature's own structure and may therefore override observation"
+   ],
+   "explanation_en": "The sides converge: prediction and observation come first, and simplicity is only a tiebreaker among comparable explanations. Discarding it entirely is also rejected, since it aids testing and guards against overfitting; the claim that society just lacks the right variables is the position rebutted, because systems that react to theories make simplicity overpromise."
+  },
+  {
+   "id": "3169891f9b",
+   "question": "一位八十岁老人同时出现发烧、咳嗽和乏力。按这场辩论借用的医学格言，哪种思路最恰当？",
+   "options": [
+    "别为找到一个原因就停下，多种因素可能叠加在一起",
+    "症状越多越该找单一病因，因为单一原因的解释最简单",
+    "先想最罕见的「斑马」病，因为常见病不可能同时引起这些症状",
+    "按奥卡姆剃刀，先认定一个能解释全部症状的病因再说"
+   ],
+   "answer": 0,
+   "explanation": "辩论区分了「最简单」与「最常见」：剃刀省的是原因个数，基础概率看的是什么更常发生。希卡姆格言提醒，年纪越大、系统越老，越常是几种毛病叠加，所以别为找到一个原因就停下。",
+   "question_en": "An 80-year-old has fever, cough and fatigue at once. Following the medical maxims the debate borrows, what is the best approach?",
+   "options_en": [
+    "Don't stop at the first cause; several factors may be stacking up",
+    "The more symptoms, the more you should seek one cause, since one cause is simplest",
+    "Think of rare zebras first, because common illnesses can't produce these symptoms together",
+    "Apply Occam's razor and settle on a single cause that explains every symptom"
+   ],
+   "explanation_en": "The debate separates simplest from most common: the razor minimizes the number of causes, while base rates ask what usually happens. Hickam's dictum says that in older people and older systems several problems often coexist, so don't stop once you find one cause."
+  },
+  {
+   "id": "eef72b7e81",
+   "question": "阴谋论通常只用「一个幕后黑手」就能解释一切。按辩论中的看法，为什么它其实并不简单？",
+   "options": [
+    "因为阴谋在现实中从不存在，所以任何阴谋解释都不可能简单",
+    "它要靠大量隐藏假设才成立，如无数人守口如瓶",
+    "因为它涉及的人物太多，原因的个数远超自发秩序的解释",
+    "因为它无法用数学公式表达，而简单的解释必须能写成公式"
+   ],
+   "answer": 1,
+   "explanation": "把隐藏前提逐条写出来，阴谋论的「补丁」比主句长得多，按最小描述长度看反而更复杂。辩论明确承认真实密谋存在（如烟草业隐瞒致癌证据），只是要先排除自发秩序；它数的也不是人物多少。",
+   "question_en": "A conspiracy theory explains everything with one hidden villain. Why, according to the debate, is it not actually simple?",
+   "options_en": [
+    "Real conspiracies never happen, so no conspiracy explanation can be simple",
+    "It only holds with many hidden assumptions, like countless people keeping silent",
+    "It involves so many actors that it posits more causes than a spontaneous-order explanation",
+    "It can't be written as a mathematical formula, and simple explanations must be formulas"
+   ],
+   "explanation_en": "Write out the hidden premises and the patches dwarf the headline claim, so by minimum description length it is more complex. The debate explicitly grants that real conspiracies exist (the tobacco industry hiding cancer evidence); you just rule out spontaneous order first. It isn't about counting actors."
+  }
+ ]
+}

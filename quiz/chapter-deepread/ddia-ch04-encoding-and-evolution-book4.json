@@ -1,0 +1,69 @@
+{
+ "page": "/chapter-deepread/ddia-ch04-encoding-and-evolution-book4.html",
+ "title": "DDIA 第 4 章 · 编码与演化 — 专业书籍精读 Book 4",
+ "page_en": "/chapter-deepread/ddia-ch04-encoding-and-evolution-book4.en.html",
+ "title_en": "DDIA Ch 4 · Encoding and Evolution — Books Deep-Read Book 4",
+ "src_hash": "4b6b593f527c",
+ "questions": [
+  {
+   "id": "193d7880f6",
+   "question": "一个服务正在滚动升级。新版本写入的记录多了一个字段，仍在运行的老版本节点读到这条记录时要能正常工作。这要求的是哪种兼容，靠 Protobuf 的什么机制做到？",
+   "options": [
+    "向前兼容：老代码按字段号遇到不认识的新号就跳过",
+    "向前兼容：老代码按字段名匹配，名字对不上就报错重试",
+    "向后兼容：新字段设为必填，确保老代码一定会读到它",
+    "向后兼容：新代码为缺失的字段填上默认值"
+   ],
+   "answer": 0,
+   "explanation": "老代码读新代码写的数据是向前兼容，比向后兼容更难，要靠编码里只存字段号：老代码扫到陌生的号，按类型信息跳过即可。新代码给缺失字段填默认值是另一个方向的向后兼容；新字段设成必填反而会让老数据读不过。",
+   "question_en": "During a rolling upgrade, new code writes records with an extra field, and old nodes still running must handle them. Which compatibility is this, and what Protobuf mechanism provides it?",
+   "options_en": [
+    "Forward compatibility: old code skips any field tag number it doesn't recognize",
+    "Forward compatibility: old code matches fields by name and errors out on unknown names",
+    "Backward compatibility: making the new field required guarantees old code sees it",
+    "Backward compatibility: new code fills in defaults for missing fields"
+   ],
+   "explanation_en": "Old code reading data written by new code is forward compatibility—the harder direction—and it works because encoded bytes carry only tag numbers: old code skips unknown tags using the type info. New code filling defaults is backward compatibility; marking new fields required would actually break reading old data."
+  },
+  {
+   "id": "618bff43e7",
+   "question": "一位工程师在 Protobuf schema 里删掉了一个可选字段，并把它的标签号分配给另一个新字段。按 DDIA 的规则，这样做会怎样？",
+   "options": [
+    "没有问题，因为字段名已经改了，编码时会按新的字段名来区分",
+    "只会让编码体积变大，不影响正确性",
+    "新代码会把老数据里的旧号错认成新字段，静默错乱",
+    "老代码会立即崩溃报错，问题很容易被发现"
+   ],
+   "answer": 2,
+   "explanation": "编码后的字节只存字段号不存名字，所以改名无所谓，改号或复用号就等于把旧数据解释成另一个字段。最危险的是错乱是静默的，不会报错。规则是号只增不改、废号永不复用。",
+   "question_en": "An engineer deletes an optional field from a Protobuf schema and reassigns its tag number to a new field. Under DDIA's rules, what happens?",
+   "options_en": [
+    "Nothing goes wrong, since the field name changed and encoding distinguishes by name",
+    "Only the encoded size grows; correctness is unaffected",
+    "New code misreads the old tag in existing data as the new field, silently corrupting data",
+    "Old code crashes immediately, so the problem is easy to catch"
+   ],
+   "explanation_en": "Encoded bytes carry tag numbers, not names, so renaming is harmless but reusing a number makes old data decode as a different field. The danger is that the corruption is silent. The rule: tags are only added, never changed, and retired tags are never reused."
+  },
+  {
+   "id": "cb8fc2ac77",
+   "question": "在数据仓库里，表结构经常随数据库自动变化、需要据此生成 schema。DDIA 认为 Avro 比 Protobuf 更适合这种场景，原因是什么？",
+   "options": [
+    "Avro 强制所有字段必填，因此兼容性检查更严格",
+    "Avro 编码后的数据带完整类型标记，不需要写入方的 schema 也能解码",
+    "按字段名对齐两份 schema，不必手工给每列维护标签号",
+    "Avro 在每条记录里都存字段名，所以完全不需要 schema"
+   ],
+   "answer": 2,
+   "explanation": "Avro 编码既无字段名、无字段号也无类型标记，解码靠 writer's schema 与 reader's schema 按名对齐；表加一列，直接照新结构生成新 schema 即可。代价恰恰是解码时必须拿到写入方的 schema，常靠文件头或 schema 注册表。",
+   "question_en": "In a data warehouse whose table structures change automatically and schemas must be generated from them, why does DDIA favor Avro over Protobuf?",
+   "options_en": [
+    "Avro makes every field required, giving stricter compatibility checks",
+    "Avro data carries full type tags, so it decodes without the writer's schema",
+    "It aligns the two schemas by field name, so no one hand-maintains tag numbers per column",
+    "Avro stores field names in every record, so it needs no schema at all"
+   ],
+   "explanation_en": "Avro bytes have no names, tags or type markers; decoding resolves the writer's and reader's schemas by field name, so adding a column just means generating a new schema. The cost is precisely that the writer's schema must be available at read time, usually via a file header or a schema registry."
+  }
+ ]
+}

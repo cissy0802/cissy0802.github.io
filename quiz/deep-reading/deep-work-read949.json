@@ -1,0 +1,69 @@
+{
+ "page": "/deep-reading/deep-work-read949.html",
+ "title": "《深度工作》— 好书精读 Read 949",
+ "page_en": "/deep-reading/deep-work-read949.en.html",
+ "title_en": "Deep Work — Deep Reading 949",
+ "src_hash": "8ba311ca1f85",
+ "questions": [
+  {
+   "id": "b8dd56d644",
+   "question": "有人说：「上班时我会屏蔽手机专心做事，但下班排队、等电梯时刷一会儿没关系。」按纽波特「拥抱无聊」的主张，这种做法的问题在哪？",
+   "options": [
+    "下班刷手机占用了本该用来学习的时间，降低了投入时间这个变量",
+    "刷手机会产生自我损耗，消耗掉第二天上班需要的意志力",
+    "一无聊就伸手，强化的是这个动作本身，真要深度时就做不到",
+    "没有问题，只要工作时段屏蔽干扰，休息时怎样都不影响专注"
+   ],
+   "answer": 2,
+   "explanation": "纽波特认为「工作时屏蔽、休息时再刷」正好错了：被训练的不是内容，而是「一有空隙就伸手」。所以要提前安排上网时段，其余时间哪怕在排队也不看。自我损耗是书中隐含前提，但已在大规模复现中基本没站住，不是这里的理由。",
+   "question_en": "Someone says: \"I block my phone at work, but scrolling while waiting in line after hours is fine.\" Under Newport's \"embrace boredom,\" what's wrong with this?",
+   "options_en": [
+    "After-hours scrolling eats into study time, shrinking the time-spent variable",
+    "Scrolling causes ego depletion, draining the willpower needed for work the next day",
+    "Reaching at every idle moment trains the reflex itself, so depth fails when you need it",
+    "Nothing; as long as work hours are distraction-free, breaks don't affect focus"
+   ],
+   "explanation_en": "Newport says blocking distraction at work and indulging on breaks gets it backwards: what's trained is not the content but the reach-when-idle reflex. So schedule internet blocks and stay offline outside them, even in a queue. Ego depletion is an implicit premise of the book that largely failed replication, not the reason here."
+  },
+  {
+   "id": "d335842697",
+   "question": "按纽波特的「工匠法」，判断要不要继续用某个社交 App，正确的问法是什么？",
+   "options": [
+    "它是否完全没有负面影响，有一点代价就该删掉",
+    "我能不能想出它带来的任何一点好处",
+    "它对决定我成败的那几个核心因素，正面影响是否显著压过负面影响",
+    "大多数同行是否都在用它，不用会不会落后"
+   ],
+   "answer": 2,
+   "explanation": "「任何好处法」只要想得出一点好处就用，完全不看代价，按它任何东西都该用。工匠法先列出核心因素，再算净影响，并按关键少数法则问它是否排在最重要的那几件事里。它也不要求零代价，而是看净值。",
+   "question_en": "Under Newport's craftsman approach, what is the right question for deciding whether to keep using a social app?",
+   "options_en": [
+    "Is it entirely free of downsides, so that any cost means deleting it?",
+    "Can I think of any benefit at all that it provides?",
+    "Do its positive effects on the few factors that decide my success substantially outweigh its negatives?",
+    "Do most of my peers use it, and will I fall behind without it?"
+   ],
+   "explanation_en": "The any-benefit approach adopts a tool if it offers any upside, ignoring costs, which would justify using everything. The craftsman approach lists core factors first and weighs net impact, asking via the law of the vital few whether it ranks among the top priorities. It doesn't demand zero cost—it weighs the net."
+  },
+  {
+   "id": "dd32af897e",
+   "question": "纽波特建议下班前做「停工仪式」，把未完成的事逐一定好下一步再说「shutdown complete」。按书中的解释，它为什么能让人晚上真正放下工作？",
+   "options": [
+    "因为下班前把所有事情都做完了，脑子里就不再有未完成的任务",
+    "因为固定的口令能触发潜意识接管问题，让无意识思维在夜里替你做出更好决策",
+    "未完成的事会占用心智，而给它一个可信计划就能解除，不必做完",
+    "因为说出口令会消耗最后一点意志力，让大脑进入休眠状态"
+   ],
+   "answer": 2,
+   "explanation": "蔡格尼克效应说未完成的事会反复冒上来；关键在于解除它不需要做完，只需要可信的计划，写下具体计划就能减少侵占。无意识思维理论在大型预注册复现中没有得到支持，不是停工仪式起作用的依据。",
+   "question_en": "Newport recommends a shutdown ritual: give every unfinished task a next step, then say \"shutdown complete.\" Why does this let you truly let go of work in the evening?",
+   "options_en": [
+    "Because you've finished everything before leaving, no unfinished tasks remain",
+    "Because the fixed phrase hands the problem to the unconscious, which makes better decisions overnight",
+    "Unfinished tasks keep occupying the mind, but a credible plan releases that hold without finishing them",
+    "Because saying the phrase uses up the last of your willpower, putting the brain to rest"
+   ],
+   "explanation_en": "The Zeigarnik effect makes unfinished tasks keep resurfacing; the key is that a credible plan, not completion, releases them, as writing a specific plan reduces the intrusion. Unconscious-thought theory failed a large preregistered replication and is not why the ritual works."
+  }
+ ]
+}

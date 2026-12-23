@@ -1,0 +1,69 @@
+{
+ "page": "/cs-papers-deepread/percolator-paper21.html",
+ "title": "Percolator — IT 论文精读 Paper 21",
+ "page_en": "/cs-papers-deepread/percolator-paper21.en.html",
+ "title_en": "Percolator — CS Papers Deep Read · Paper 21",
+ "src_hash": "f7547a91cd17",
+ "questions": [
+  {
+   "id": "8a02ee2e74",
+   "question": "Percolator 的一笔事务改了几十个格子，客户端在提交主锁之后、清理副锁之前崩溃。这笔事务的结果如何确定？",
+   "options": [
+    "由一个中心事务管理器在超时后统一决定提交或回滚",
+    "处于半提交状态，读者在此期间会看到一部分新值和一部分旧值",
+    "没有生效；只要还有副锁残留，整笔事务就必须回滚",
+    "已经生效；后来的事务撞见副锁会查主锁并帮它前滚"
+   ],
+   "answer": 3,
+   "explanation": "主锁原子地转成 write 记录就是整笔事务的生效瞬间。残留副锁记着主锁位置，后来的事务查到主锁已提交就前滚、未提交就回滚——清理是懒惰、去中心化的，不需要专门的事务管理器；读者只认 write 列，看不到半成品。",
+   "question_en": "A Percolator transaction touches dozens of cells; the client crashes after committing the primary lock but before cleaning up the secondaries. What happens to the transaction?",
+   "options_en": [
+    "A central transaction manager decides commit or abort after a timeout",
+    "It is half-committed, so in the meantime readers see some new values and some old ones",
+    "It hasn't taken effect; any leftover secondary lock forces the whole transaction to roll back",
+    "It has taken effect; a later transaction hitting a secondary checks the primary and rolls it forward"
+   ],
+   "explanation_en": "Atomically turning the primary lock into a write record is the commit point. Leftover secondaries point to the primary; later transactions roll forward if it committed and roll back if not—cleanup is lazy and decentralized, with no dedicated manager. Readers only trust the write column, so they never see partial results."
+  },
+  {
+   "id": "d649400e4d",
+   "question": "谷歌当初为什么不直接用一个数据库、每来一篇网页就发一个事务来更新索引，而要在 Bigtable 上自建 Percolator？",
+   "options": [
+    "当时没有数据库能在几千台机器上扛住网页索引所需的随机读写吞吐",
+    "数据库的事务一律可串行化，开销比 MapReduce 整批重算还大",
+    "数据库无法存储倒排索引这种「词到网页」的数据结构",
+    "传统数据库不支持事务，无法保证索引改动全成或全不成"
+   ],
+   "answer": 0,
+   "explanation": "问题出在规模：没有 DBMS 能在这个体量上撑住随机事务吞吐。而能扛规模的 Bigtable 只保证单行原子，于是 Percolator 在它之上补出跨行事务和通知。事务本来就是数据库的强项，并非缺失。",
+   "question_en": "Why didn't Google just use a database and issue a transaction per crawled page, instead of building Percolator on Bigtable?",
+   "options_en": [
+    "No database at the time could sustain the random read/write throughput of web indexing across thousands of machines",
+    "Database transactions are always serializable and cost more than a full MapReduce rebuild",
+    "Databases couldn't store an inverted index mapping words to pages",
+    "Traditional databases lacked transactions and couldn't make index updates all-or-nothing"
+   ],
+   "explanation_en": "The issue was scale: no DBMS could handle random transactional throughput at that size. Bigtable could scale but offered only single-row atomicity, so Percolator added cross-row transactions and notifications on top. Transactions were databases' strength, not something they lacked."
+  },
+  {
+   "id": "64a6e156f7",
+   "question": "Percolator 替换 MapReduce 做索引后，最准确的取舍描述是哪一个？",
+   "options": [
+    "单笔事务延迟极低，因此特别适合面向用户、有严格 SLA 的在线交易",
+    "既更省资源又更新鲜，因为只处理变化的那一小部分网页",
+    "用更多机器换新鲜度：文档平均年龄降约一半，但更费资源",
+    "吞吐比 MapReduce 高一倍，代价是搜索结果的新鲜度下降"
+   ],
+   "answer": 2,
+   "explanation": "只处理变化的部分并不意味着更省：相比 MapReduce 的顺序扫描，Percolator 每篇文档要东一下西一下做几十次 Bigtable 操作，资源效率显著更低，是用机器换新鲜度。它追求高吞吐下的新鲜度，单事务延迟反而偏高，不适合低延迟 OLTP。",
+   "question_en": "After Percolator replaced MapReduce for indexing, which description of the trade-off is most accurate?",
+   "options_en": [
+    "Its per-transaction latency is very low, making it ideal for user-facing OLTP with strict SLAs",
+    "It was both cheaper and fresher, since only the changed pages get processed",
+    "It traded more machines for freshness: average document age fell by about half at a higher resource cost",
+    "It doubled throughput over MapReduce at the cost of staler search results"
+   ],
+   "explanation_en": "Processing only changes doesn't make it cheaper: versus MapReduce's sequential scans, Percolator does dozens of scattered Bigtable operations per document, so it is far less resource-efficient—machines traded for freshness. It targets freshness at high throughput; individual transaction latency is actually high, so it isn't suited to low-latency OLTP."
+  }
+ ]
+}

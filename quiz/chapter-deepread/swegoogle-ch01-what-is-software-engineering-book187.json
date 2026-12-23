@@ -1,0 +1,69 @@
+{
+ "page": "/chapter-deepread/swegoogle-ch01-what-is-software-engineering-book187.html",
+ "title": "Software Engineering at Google 第 1 章 · 何谓软件工程 — 专业书籍精读 Book 187",
+ "page_en": "/chapter-deepread/swegoogle-ch01-what-is-software-engineering-book187.en.html",
+ "title_en": "Software Engineering at Google Ch 1 · What Is Software Engineering? — Book Deep-Read Book 187",
+ "src_hash": "c69a8b1cc0a2",
+ "questions": [
+  {
+   "id": "be723dd278",
+   "question": "很多用户的代码假设哈希表的遍历顺序是固定的，尽管文档从未承诺过。按《Software Engineering at Google》的思路，底层团队最好怎么做？",
+   "options": [
+    "主动随机化遍历顺序，让依赖顺序的代码在测试里尽早失败",
+    "冻结底层哈希实现，永不升级以避免任何破坏",
+    "把当前顺序写进契约，从此永远保持不变以免弄坏用户",
+    "不做任何改动，因为用户依赖了未承诺的行为是用户自己的错"
+   ],
+   "answer": 0,
+   "explanation": "Hyrum 定律说用户足够多时，所有可观察行为都会被依赖，「理论上不该依赖」挡不住实际依赖。对策是让坏习惯尽早暴露，例如每次运行打乱顺序。永不升级不是选项，安全漏洞和性能机会都会逼你改，只是把账推迟变大。",
+   "question_en": "Many users' code assumes a hash table's iteration order is stable, though the docs never promised it. Following Software Engineering at Google, what should the platform team do?",
+   "options_en": [
+    "Deliberately randomize iteration order so code depending on it fails early in tests",
+    "Freeze the hash implementation and never upgrade it, to avoid any breakage",
+    "Write the current order into the contract and keep it fixed forever to avoid breaking users",
+    "Change nothing, since depending on unpromised behavior is the users' own fault"
+   ],
+   "explanation_en": "Hyrum's Law says that with enough users, every observable behavior will be depended on; \"you shouldn't rely on it\" doesn't stop real reliance. The remedy is to surface the bad habit early, e.g. shuffle order on every run. Never upgrading isn't an option—security fixes and performance gains force change, so freezing only defers and grows the bill."
+  },
+  {
+   "id": "04c6ccab0b",
+   "question": "底层团队要下线一个被几千个项目调用的旧接口。按本章的规模原则，哪种做法能随组织规模扩展？",
+   "options": [
+    "暂停所有底层改动，直到所有项目都愿意主动迁移",
+    "发公告让每个项目在期限内自行迁移，逾期自负",
+    "由改底层的团队负责把所有调用方迁过去，集中做并用工具批量改",
+    "为每个调用方单独拉一条长期开发分支，分别慢慢迁移"
+   ],
+   "answer": 2,
+   "explanation": "让用户自行迁移的工作量是用户数乘以每人成本，组织越大越不可能完成；长命分支的合并代价也随规模膨胀。churn 规则让改底层的人负责迁移，专家集中做一次、写工具批量改，近似可扩展。",
+   "question_en": "A platform team must retire an old interface used by thousands of projects. Under the chapter's scaling principle, which approach scales with the organization?",
+   "options_en": [
+    "Pause all infrastructure changes until every project volunteers to migrate",
+    "Announce a deadline and have each project migrate on its own, at its own risk",
+    "The team changing the infrastructure migrates all callers itself, centrally and with tooling",
+    "Open a long-lived branch for each caller and migrate them slowly one by one"
+   ],
+   "explanation_en": "User-driven migration costs users times per-user effort and becomes impossible as the org grows; long-lived branches also make merging costs balloon. The churn rule puts migration on whoever changes the infrastructure, letting experts do it once with tooling, which scales roughly."
+  },
+  {
+   "id": "2678bc21c9",
+   "question": "Google 早年升级编译器极其痛苦，后来变得常规。本章从中得出的核心结论是什么？",
+   "options": [
+    "升级的痛苦主要来自编译器本身的缺陷，换一家供应商即可解决",
+    "只要代码写得足够聪明精巧，升级就不会弄坏任何东西",
+    "越频繁升级每次越便宜，因为变化更小、经验工具不断积累",
+    "越久不动越安全，升级间隔拉长能减少出错的次数"
+   ],
+   "answer": 2,
+   "explanation": "第一次升级最痛，因为隔得久、积累了大量隐含假设，没人做过也没有工具。之后靠专长、稳定、一致、熟悉和政策，升级变得常规——这与「越久不动越安全」的直觉正好相反。在长寿代码里，「聪明」反而是指控。",
+   "question_en": "Upgrading compilers at Google was once extremely painful and later became routine. What core lesson does the chapter draw?",
+   "options_en": [
+    "The pain came mainly from compiler bugs and could be fixed by switching vendors",
+    "If the code is clever enough, upgrades won't break anything",
+    "The more often you upgrade, the cheaper each upgrade gets, as changes shrink and expertise and tooling accumulate",
+    "The longer you leave things alone the safer they are, so spacing out upgrades reduces errors"
+   ],
+   "explanation_en": "The first upgrade hurts most because of long gaps and piled-up hidden assumptions, with no experience or tools. Expertise, stability, consistency, familiarity and policy then made it routine—the opposite of the intuition that leaving things alone is safest. In long-lived code, \"clever\" is an accusation, not praise."
+  }
+ ]
+}

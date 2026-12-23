@@ -1,0 +1,69 @@
+{
+ "page": "/buddhism/bodhisattva-day11.html",
+ "title": "佛经精讲：菩萨道 — Day 11",
+ "page_en": "/buddhism/bodhisattva-day11.en.html",
+ "title_en": "Buddhist Sutra Deep Dive: The Bodhisattva Path — Day 11",
+ "src_hash": "3a6571b00cc5",
+ "questions": [
+  {
+   "id": "1c935314c9",
+   "question": "按「发心为利他，求正等菩提」这一定义，下面哪种人才算发起了菩提心？",
+   "options": [
+    "严守不杀不盗等戒律，求来世生于人天善趣",
+    "一心求自身解脱成佛，同时也乐于随缘做些善事",
+    "长年热心助人行善，但从未想过要追求觉悟",
+    "以成佛为目标，而成佛的理由是为了利益一切众生"
+   ],
+   "answer": 3,
+   "explanation": "菩提心两半缺一不可：目标是成佛，理由是为别人。只求自己成佛是「求果」，缺了利他的理由；只做好事不求觉悟是「行善」，缺了成佛的目标。",
+   "question_en": "By the definition \"aspiring to full awakening for the sake of others,\" who has truly generated bodhicitta?",
+   "options_en": [
+    "Someone who keeps the precepts against killing and stealing to be reborn in a good realm",
+    "Someone set on their own liberation and buddhahood who also does good deeds when convenient",
+    "Someone who has helped others for years but never thought of seeking awakening",
+    "Someone who aims at buddhahood, and seeks it in order to benefit all beings"
+   ],
+   "explanation_en": "Both halves are required: the goal is buddhahood and the reason is others. Seeking buddhahood for oneself is just pursuing a result; doing good without aiming at awakening is just virtue. Neither alone is bodhicitta."
+  },
+  {
+   "id": "bb6c9616e2",
+   "question": "一位修行者严守不杀、不盗、不妄语，从不伤害任何人，但也不主动去帮助他人。按《菩萨地持经》的三聚净戒，应如何判断？",
+   "options": [
+    "只要再加上修习善法，就已经完整具足菩萨戒",
+    "还没有进入菩萨地，因为缺了积极利益众生的饶益有情戒",
+    "这已是菩萨行的最高层次，因为菩萨道以止恶为根本",
+    "已经圆满菩萨戒，因为不害他人本身就是最高的利他"
+   ],
+   "answer": 1,
+   "explanation": "三聚是律仪戒（断恶）、摄善法戒（修善）、饶益有情戒（利他），少一聚即非菩萨戒。只持戒不害、却不积极利他，按本经判尚未入菩萨地；补上修善也仍缺利他那一聚。",
+   "question_en": "A practitioner strictly avoids killing, stealing and lying and harms no one, but never actively helps others. How does the Bodhisattvabhūmi's threefold pure precepts judge this?",
+   "options_en": [
+    "Adding the cultivation of virtue alone would make the bodhisattva precepts complete",
+    "Not yet on the bodhisattva ground, because the precept of actively benefiting beings is missing",
+    "This is the highest level of bodhisattva practice, since the path is rooted in restraint",
+    "The bodhisattva precepts are complete, since not harming others is the highest altruism"
+   ],
+   "explanation_en": "The three are restraint from evil, cultivating good, and benefiting beings; lacking any one means it isn't the bodhisattva precepts. Mere harmlessness without active benefit has not entered the bodhisattva ground, and adding self-cultivation still leaves the altruistic precept missing."
+  },
+  {
+   "id": "e53dc8674d",
+   "question": "寂天的「自他相换」应当怎样理解？",
+   "options": [
+    "对治我执的观修：把自己放到他人位置，把他人放到自己位置",
+    "宗喀巴提出的生起菩提心方法，以视一切众生如母为起点",
+    "一条道德口号，要求人在任何情况下都把他人利益放在自己之前",
+    "一种社交技巧，通过换位思考让对方更愿意配合自己"
+   ],
+   "answer": 0,
+   "explanation": "寂天诊断一切苦从自爱生，自他相换对治的是我执这个机制，而非要求你做个好人。从「知母」起修的是宗喀巴整理的七支因果，与自他相换是两条不同的路。",
+   "question_en": "How should Śāntideva's \"exchanging self and other\" be understood?",
+   "options_en": [
+    "A contemplation against self-grasping: put yourself in others' place and others in yours",
+    "Tsongkhapa's method for bodhicitta that begins by seeing all beings as one's mother",
+    "A moral slogan demanding that one always put others' interests before one's own",
+    "A social technique of perspective-taking to make others more cooperative"
+   ],
+   "explanation_en": "Śāntideva diagnoses all suffering as arising from self-cherishing; the exchange targets the mechanism of self-grasping rather than asking you to be nice. Starting from recognizing all beings as mother is the sevenfold cause-and-effect method, a different route."
+  }
+ ]
+}

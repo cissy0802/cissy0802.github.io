@@ -1,0 +1,69 @@
+{
+ "page": "/leadership/ai-budget-day71.html",
+ "title": "领导力 Day 71：AI 预算的两本账",
+ "page_en": "/leadership/ai-budget-day71.en.html",
+ "title_en": "Leadership Day 71: Two Sets of Books on the AI Budget",
+ "src_hash": "8d7b3c0962d3",
+ "questions": [
+  {
+   "id": "159a1d4752",
+   "question": "一个 AI 工具上线后，团队每人每周省下约 5 小时，但没有人减少，也没有承接更多产出。按「两本账」的说法，这笔节省该怎么记？",
+   "options": [
+    "应当按最好的一个月乘以 12 年化，计入年度节省",
+    "可以按人均时薪折算成成本节省，记进利润账",
+    "只是 slack，可以有价值，但不能记进利润账",
+    "已经上了生产、有人在用，因此等同于利润账上的成功"
+   ],
+   "answer": 2,
+   "explanation": "省下的小时若没换成更少的人或更多产出，变成的就是 slack，记进利润账等于承诺一笔不存在的现金。上了生产只是漏斗账第 3 格，常被错当成利润账来报；取最好一个月乘 12 是把 ROI 调宽的旋钮之一。",
+   "question_en": "After an AI tool launches, each team member saves about 5 hours a week, but no headcount is cut and no extra output is delivered. Under the \"two ledgers\" idea, how should this be recorded?",
+   "options_en": [
+    "Annualize the best month times twelve and count it as yearly savings",
+    "Convert it at the average hourly rate into cost savings on the P&L",
+    "It is slack—possibly valuable, but it doesn't belong in the P&L ledger",
+    "Being in production with real users already makes it a P&L success"
+   ],
+   "explanation_en": "Saved hours that don't turn into fewer people or more output are slack; booking them as profit promises cash that doesn't exist. Reaching production is only step three of the funnel ledger, often misreported as P&L; best-month-times-twelve is one of the dials that inflates ROI."
+  },
+  {
+   "id": "c0966595ba",
+   "question": "预算会上，VP 用「去年自动化省了 12 个人力」为今年的 AI 预算翻倍背书，而你知道那 12 个人力从未在编制表上消失。文中建议怎样回应？",
+   "options": [
+    "不发表意见，等项目失败后再翻出旧账",
+    "因为口径可疑，主张今年的 AI 预算一律不批",
+    "当场指出那 12 个人力并没有真正省下来，要求撤回数字",
+    "表示支持，并请对方说明那 12 个人力按什么口径折算，以便今年沿用同一口径"
+   ],
+   "answer": 3,
+   "explanation": "当众质疑真伪是审计姿态，挑战的是已进了晋升材料的成果，数字不会改，你还会被归为「对 AI 有保留」。问口径是协作姿态，口径一摊开差额自己会显形。反过来因口径可疑就一律不投也是错：欠交付不等于没价值，只是别把它当下一轮的抵押品。",
+   "question_en": "In a budget meeting, a VP justifies doubling this year's AI budget with \"last year's automation saved 12 FTEs,\" though you know those 12 never left the headcount sheet. What does the piece recommend?",
+   "options_en": [
+    "Say nothing and bring it up after the project fails",
+    "Argue against approving any AI budget this year since the accounting is suspect",
+    "Point out on the spot that the 12 FTEs were never really saved and demand the figure be withdrawn",
+    "Voice support and ask how the 12 FTEs were calculated, so this year can use the same method"
+   ],
+   "explanation_en": "Publicly questioning truth is an audit stance that challenges someone's promotion-worthy result; the number won't change and you'll be labeled skeptical of AI. Asking for the method is collaborative, and once it's laid out the gap shows itself. Refusing all funding is the opposite error: underdelivery doesn't mean no value—just don't use it as collateral for the next round."
+  },
+  {
+   "id": "a8404e6395",
+   "question": "你要为一个 AI 探索项目申请资源，但它的回报现在确实无法预估。按文中建议，提案该怎么写？",
+   "options": [
+    "参照同行团队已公布的 ROI 倍数，直接套用到自己的项目上",
+    "标成有金额和时间上限的学习性投入，不承诺 ROI",
+    "先估一个保守的 ROI 倍数写上，避免在评审中被挡掉",
+    "写「预期显著提升效率」，等项目结束后再根据结果确定判据"
+   ],
+   "answer": 1,
+   "explanation": "严判据会挡掉一些值得做的探索，诚实的做法是给它正确的名字，而不是编个 ROI 混过评审。学习性投入也要有硬约束：金额上限、时间上限、能改变下次决策的产出。判据从结果里反挑永远争不出结论，必须批钱时就写死。",
+   "question_en": "You're requesting resources for an AI exploration whose returns genuinely can't be estimated yet. How does the piece suggest writing the proposal?",
+   "options_en": [
+    "Adopt the ROI multiple a peer team published and apply it to your project",
+    "Label it a learning investment capped in budget and time, with no ROI promised",
+    "Write in a conservative ROI multiple so it doesn't get blocked in review",
+    "Write \"expected to significantly improve efficiency\" and set criteria after seeing results"
+   ],
+   "explanation_en": "Strict criteria will block some worthwhile exploration; the honest move is to name it correctly rather than invent an ROI to pass review. Learning investments still need hard limits: a budget cap, a time cap, and an output that changes a future decision. Criteria picked after the results can never settle anything, so fix them when funding."
+  }
+ ]
+}

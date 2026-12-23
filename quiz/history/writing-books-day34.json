@@ -1,0 +1,69 @@
+{
+ "page": "/history/writing-books-day34.html",
+ "title": "历史：文字与书籍 — Day 34",
+ "page_en": "/history/writing-books-day34.en.html",
+ "title_en": "History: Writing & Books — Day 34",
+ "src_hash": "cb74311f3c65",
+ "questions": [
+  {
+   "id": "108fafd497",
+   "question": "在早期苏美尔文字中，让符号从记账工具变成能写人名、否定和「如果」的关键一步是什么？",
+   "options": [
+    "谐音假借：把图形借来表示读音相近的词，让符号挂到语音上",
+    "从泥板改写到纸上，书写成本下降后表达自然变丰富",
+    "黏土代币被装进封球，外壳压印让人不拆封就知道内容",
+    "发明了更多图形符号，最终每个概念都有了专属的图画"
+   ],
+   "answer": 0,
+   "explanation": "「箭」(ti) 被借去写读音相近的「生命」(til)，符号一旦表示语音，就能写出记账图形写不出的人名、条件与否定。代币与封球是关于符号起源的一种主张，而且有争议，并不是走向表达语音的那一步。",
+   "question_en": "In early Sumerian writing, what step turned an accounting tool into something that could write names, negations and \"if\"?",
+   "options_en": [
+    "The rebus principle: borrowing a picture for a similar-sounding word, tying signs to speech sounds",
+    "Moving from clay tablets to paper, which cut costs and enriched expression",
+    "Sealing clay tokens in envelopes, whose impressed surfaces revealed the contents unopened",
+    "Inventing ever more pictographs until every concept had its own picture"
+   ],
+   "explanation_en": "The sign for arrow (ti) was borrowed for life (til); once signs stood for sounds, writing could express names, conditions and negation that tally pictographs couldn't. Tokens and envelopes concern a contested theory of where the signs came from, not the step toward phonetic writing."
+  },
+  {
+   "id": "be51310431",
+   "question": "关于「怛罗斯之战的唐朝战俘把造纸术传到西方」这一说法，文中的判断是什么？",
+   "options": [
+    "造纸术是在 794 年由巴格达自主发明的，与中国没有任何关系",
+    "史料支点很薄：杜环没提造纸，撒马尔罕更早已有纸，纸沿商路西传",
+    "纸到 12 世纪才经托莱多传入伊斯兰世界，与怛罗斯之战无关",
+    "这一说法证据确凿，杜环在《经行记》中详细记录了战俘工匠造纸的经过"
+   ],
+   "answer": 1,
+   "explanation": "杜环记了绫绢、金银、绘画工匠，偏偏没提造纸；Bloom 的结论是撒马尔罕更早已有造纸迹象，西传靠商路而非战利品。纸确实源自中国，托莱多是希腊典籍回流欧洲的路径，不是纸进入伊斯兰世界的路径。",
+   "question_en": "What does the piece conclude about the claim that Tang prisoners from the Battle of Talas brought papermaking west?",
+   "options_en": [
+    "Papermaking was independently invented in Baghdad in 794, unrelated to China",
+    "The evidence is thin: Du Huan never mentions papermaking, Samarkand had paper earlier, and it spread by trade",
+    "Paper reached the Islamic world only in the 12th century via Toledo, unrelated to Talas",
+    "It is well documented, since Du Huan describes captive artisans making paper in detail"
+   ],
+   "explanation_en": "Du Huan lists silk weavers, goldsmiths and painters but not papermakers; Bloom concludes Samarkand had paper earlier and it spread by trade rather than as war booty. Paper did originate in China, and Toledo was the route by which Greek texts returned to Europe, not how paper entered the Islamic world."
+  },
+  {
+   "id": "a4f966e273",
+   "question": "为什么活字印刷在欧洲迅速普及，而在东亚长期没有取代雕版？",
+   "options": [
+    "字母只有二十几个，铸字才有规模经济；汉字字符太多，雕版重印更便宜",
+    "东亚从未发明过活字，直到欧洲传教士带来古登堡的技术后才知道这种方法",
+    "雕版印刷的成品更精美，东亚读者在审美上拒绝活字本",
+    "东亚统治者实行严格的出版许可制，禁止使用活字"
+   ],
+   "answer": 0,
+   "explanation": "毕昇泥活字和高丽金属活字都早于古登堡，所以不是「没想到」。古登堡真正的创新是冲头—铜模铸字法，配合少量字母才能把账算平；汉字字符太多，同一套工艺的成本结构完全不同，这是现实约束。",
+   "question_en": "Why did movable type spread rapidly in Europe but long fail to replace woodblock printing in East Asia?",
+   "options_en": [
+    "With two dozen letters type casting paid off; with thousands of characters woodblock reprints were cheaper",
+    "East Asia never invented movable type and learned of it only when missionaries brought Gutenberg's technique",
+    "Woodblock prints were more beautiful, so East Asian readers rejected movable type on aesthetic grounds",
+    "East Asian rulers imposed licensing that banned movable type"
+   ],
+   "explanation_en": "Bi Sheng's clay type and Korean metal type both predate Gutenberg, so it wasn't a failure of imagination. Gutenberg's real innovation was punch-and-matrix type casting, which paid off with a small alphabet; thousands of characters changed the economics entirely—a practical constraint."
+  }
+ ]
+}

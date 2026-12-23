@@ -1,0 +1,69 @@
+{
+ "page": "/health-longevity/perimenopause-day8.html",
+ "title": "健康长寿 Day 8 — 围绝经期与激素",
+ "page_en": "/health-longevity/perimenopause-day8.en.html",
+ "title_en": "Health & Longevity Day 8 — Perimenopause & Hormones",
+ "src_hash": "5dc893f960cd",
+ "questions": [
+  {
+   "id": "7c9200ba53",
+   "question": "为什么单次抽血查 FSH 不能用来诊断围绝经期？",
+   "options": [
+    "激素是剧烈波动而非平稳下降，单次数值说明不了什么",
+    "FSH 只在绝经十年后才开始升高，围绝经期测不出变化",
+    "单次检测误差太大，连续抽三次取平均就足以确诊",
+    "FSH 与卵巢功能无关，真正该查的只有雌激素水平"
+   ],
+   "answer": 0,
+   "explanation": "围绝经期雌激素先像过山车一样波动，而不是稳定下降，单次值随时可能落在任何位置，所以要看周期变化和症状模式，先记录三个月。文章并没有说多抽几次取平均就能确诊。",
+   "question_en": "Why can't a single FSH blood test diagnose perimenopause?",
+   "options_en": [
+    "Hormones swing wildly rather than declining steadily, so one reading says little about the state",
+    "FSH only begins rising ten years after menopause, so nothing shows up during perimenopause",
+    "A single test is too noisy, but averaging three draws is enough for a diagnosis",
+    "FSH is unrelated to ovarian function; only estrogen levels matter"
+   ],
+   "explanation_en": "In perimenopause estrogen rides a roller coaster rather than falling smoothly, so any one value could land anywhere; diagnosis rests on cycle changes and symptom patterns, tracked over three months. The piece never says averaging a few draws would settle it."
+  },
+  {
+   "id": "5fd667a95e",
+   "question": "一位绝经后女性想保护骨密度，每天坚持快走一小时。按文中机制，这种安排的主要问题是什么？",
+   "options": [
+    "走路的负荷应变率太低，应加入重负荷抗阻与跳跃落地",
+    "走路会加速破骨细胞活动，反而让绝经后的骨量流失得更快",
+    "绝经后骨量流失无法靠运动改变，只能靠补钙",
+    "时长不够，每天走满两小时才能触发骨形成"
+   ],
+   "answer": 0,
+   "explanation": "骨细胞感受机械负荷，只有跳跃落地、重负荷这类高应变率刺激才足以触发骨形成，散步几乎没有信号；LIFTMOR 中重负荷加冲击训练让腰椎骨密度上升。问题在负荷强度，不在走得多久。",
+   "question_en": "A postmenopausal woman walks briskly for an hour daily to protect her bones. By the mechanism described, what is the main problem?",
+   "options_en": [
+    "Walking's strain rate is too low; add heavy resistance and impact landings",
+    "Walking accelerates osteoclast activity and speeds up postmenopausal bone loss",
+    "Postmenopausal bone loss can't be changed by exercise, only by calcium",
+    "The duration is too short; two hours a day would trigger bone formation"
+   ],
+   "explanation_en": "Bone cells sense mechanical load, and only high strain rates such as jump landings and heavy lifts trigger formation; walking sends almost no signal. In LIFTMOR, heavy resistance plus impact raised spinal bone density. The issue is load intensity, not duration."
+  },
+  {
+   "id": "3c6fcefb09",
+   "question": "中年女性体重没变、腰围却长了 5 cm。文中如何解释这一现象？",
+   "options": [
+    "是年龄导致的正常变化，与激素无关，靠饮食运动也无法干预",
+    "肌肉流失换成内脏脂肪，总能量消耗其实基本平稳",
+    "是水肿造成的假象，体成分其实没有变化",
+    "中年基础代谢急剧下降，同样的饭量自然长胖"
+   ],
+   "answer": 1,
+   "explanation": "文章引用的双标水研究否定了「中年代谢崩了」：总能量消耗 20–60 岁基本平稳，变的是体成分——瘦体重下降、雌激素降低使脂肪向腹腔内脏偏移，所以要看腰围、DEXA 而不是体重秤，并用蛋白和力量训练守住肌肉。",
+   "question_en": "A midlife woman's weight is unchanged but her waist has grown 5 cm. How does the piece explain it?",
+   "options_en": [
+    "It's a normal age effect unrelated to hormones that diet and exercise can't change",
+    "Muscle lost and visceral fat gained, while total energy expenditure stays essentially flat",
+    "It's an illusion from water retention; body composition hasn't changed",
+    "Basal metabolism crashes in midlife, so the same diet now causes weight gain"
+   ],
+   "explanation_en": "The doubly-labeled-water data cited reject the midlife-metabolic-crash idea: energy expenditure is essentially flat from 20 to 60. What changes is composition—lean mass falls and lower estrogen shifts fat to the abdomen—so track waist and DEXA rather than the scale, and protect muscle with protein and strength training."
+  }
+ ]
+}

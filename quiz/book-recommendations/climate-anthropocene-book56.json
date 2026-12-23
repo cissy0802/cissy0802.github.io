@@ -1,0 +1,69 @@
+{
+ "page": "/book-recommendations/climate-anthropocene-book56.html",
+ "title": "Issue 56：气候与人类世 — 后果有多重、灭绝有多深、为何不行动、为何想不了 | 好书推荐",
+ "page_en": "/book-recommendations/climate-anthropocene-book56.en.html",
+ "title_en": "Issue 56: Climate & the Anthropocene — how heavy the consequences, how deep the extinction, why we don't act, why we can't even think it | Book Recommendations",
+ "src_hash": "920f69452716",
+ "questions": [
+  {
+   "id": "083c1fe8f6",
+   "question": "华莱士-威尔斯认为，把热浪、饥荒、迁徙、冲突等当作十二个独立问题分别评估，会出什么错？",
+   "options": [
+    "会高估风险，因为各项灾害会相互抵消",
+    "会混淆因果，因为这些灾害其实与变暖无关",
+    "会低估风险，因为这些灾害彼此放大、级联成灾",
+    "会忽视技术进步，因为每项问题都已有成熟解法"
+   ],
+   "answer": 2,
+   "explanation": "他的关键机制不在单项有多可怕，而在级联：热浪引发野火与减产，减产催生饥荒与迁徙，迁徙点燃冲突。分开评估恰恰会低估真正的风险。",
+   "question_en": "Wallace-Wells argues that assessing heat waves, famine, migration and conflict as twelve separate problems leads to what error?",
+   "options_en": [
+    "Overestimating risk, because the disasters partly cancel each other out",
+    "Confusing cause and effect, because these disasters are unrelated to warming",
+    "Underestimating risk, because the disasters amplify each other and cascade",
+    "Ignoring technology, because each problem already has a mature fix"
+   ],
+   "explanation_en": "His key mechanism is not how bad any single item is but the cascade: heat drives fires and crop losses, losses drive famine and migration, migration sparks conflict. Assessing them in isolation systematically underestimates the real risk."
+  },
+  {
+   "id": "393f4d465c",
+   "question": "克莱因说「强硬的气候否认者某种意义上比温和中间派更懂气候变化」，她的意思是什么？",
+   "options": [
+    "否认者掌握了更多气候数据，只是出于利益不肯公开",
+    "否认者其实私下相信变暖，但认为技术创新会自然解决问题",
+    "否认者更理解科学方法，只是对现有模型的不确定性更敏感",
+    "否认者看清了气候科学若为真，自由市场世界观就要破产"
+   ],
+   "answer": 3,
+   "explanation": "克莱因的论点是：有效减排需要约束资本、长期规划、给增长设限，正面冲撞放松管制的资本主义。否认者本能地看清这一点，否认是为了保住整套世界观，而不是证据问题或数据之争。",
+   "question_en": "What does Klein mean when she says hard-line climate deniers in a sense understand climate change better than moderates?",
+   "options_en": [
+    "Deniers hold more climate data but conceal it for financial reasons",
+    "Deniers privately accept warming but trust innovation to solve it automatically",
+    "Deniers understand scientific method better and are just more sensitive to model uncertainty",
+    "Deniers see that if the science is true, their free-market worldview collapses"
+   ],
+   "explanation_en": "Klein argues effective cuts require constraining capital, long-term planning and limits on growth, which collide head-on with deregulated capitalism. Deniers grasp this instinctively; denial protects a whole worldview rather than being a dispute over data."
+  },
+  {
+   "id": "ff5576f6b0",
+   "question": "戈什认为气候变化难以进入严肃小说，根源在哪里？",
+   "options": [
+    "出版市场认为气候题材不赚钱，编辑拒绝出版",
+    "气候变化进展太慢，没有足以构成情节的戏剧性事件",
+    "严肃小说偏爱日常与可然性，把突兀的超人尺度事件逐出门外",
+    "作家普遍不了解气候科学，缺乏把它写进小说所需的数据与知识"
+   ],
+   "answer": 2,
+   "explanation": "戈什的诊断是形式问题：现代小说擅长描摹规律的中产日常，把不可能、超乎人力的事件逐出门外，而气候恰以极端突兀的事件登场。所以不是缺数据，而是「想不了」。",
+   "question_en": "Why, according to Ghosh, does climate change struggle to enter serious fiction?",
+   "options_en": [
+    "Publishers see climate as unprofitable and editors refuse such books",
+    "Climate change unfolds too slowly to supply dramatic events for a plot",
+    "The serious novel favors the everyday and the probable, expelling abrupt, superhuman-scale events",
+    "Writers generally don't understand climate science and lack the data and knowledge to put it in fiction"
+   ],
+   "explanation_en": "Ghosh's diagnosis is about form: the modern novel excels at depicting regular middle-class life and expels the improbable and superhuman, yet climate arrives through extreme, abrupt events. The failure is not missing data but an inability to think it."
+  }
+ ]
+}

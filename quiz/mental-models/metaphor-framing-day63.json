@@ -1,0 +1,69 @@
+{
+ "page": "/mental-models/metaphor-framing-day63.html",
+ "title": "思维模型详解：隐喻与框架战争 · 2026-06-23",
+ "page_en": "/mental-models/metaphor-framing-day63.en.html",
+ "title_en": "Mental Models: Metaphor & Framing Wars · 2026-06-23",
+ "src_hash": "1e68054ccf38",
+ "questions": [
+  {
+   "id": "83afca6d00",
+   "question": "对手把一项政策称为「减税纾困」。按框架战争的思路，下面哪种回应最可能反而帮了对手？",
+   "options": [
+    "不用对方的说法，换一套自己的命名来描述同一项政策",
+    "反复说「我反对所谓的减税纾困」，用对方的词去逐条反驳",
+    "把讨论拉回底层的权衡：这笔钱从哪来、到谁手里",
+    "先拆开这个词，指出它把征税预设成一种苦难"
+   ],
+   "answer": 1,
+   "explanation": "否定一个框架反而会激活它，就像叫人「别想大象」。用对方的词反驳，每说一次就替对方的框架曝光、加固一次。真正的胜利是让自己的框架成为缺省，或拆穿命名里的预设，而不是在对方的战场上应战。",
+   "question_en": "An opponent calls a policy \"tax relief.\" In framing-war terms, which response is most likely to help the opponent?",
+   "options_en": [
+    "Describing the same policy with your own naming instead of theirs",
+    "Repeatedly saying \"I oppose so-called tax relief,\" rebutting point by point in their terms",
+    "Steering back to the underlying trade-off: where the money comes from and who gets it",
+    "Unpacking the phrase to show it presupposes taxation as an affliction"
+   ],
+   "explanation_en": "Negating a frame activates it, like saying \"don't think of an elephant.\" Each rebuttal in the opponent's words exposes and reinforces their frame. Winning means making your own frame the default or exposing the presupposition in the naming, not fighting on their ground."
+  },
+  {
+   "id": "eaf2c5bfc2",
+   "question": "一家公司的系统确实已经崩溃，管理层对外说「这是一次宝贵的成长机会」，并不处理根本问题。按文中对重新框定的界定，这属于什么？",
+   "options": [
+    "典型的成功重新框定，和慢电梯装镜子是同一种做法",
+    "滑向否认真问题的毒鸡汤，没有打开真实的选项",
+    "死隐喻的复活，因为它让「失败」重新被当作比喻审视",
+    "高杠杆的重新框定，因为它改变了问题所栖身的解空间"
+   ],
+   "answer": 1,
+   "explanation": "重新框定要求同一组事实在新框架下依然成立，目的是让真实的新选项浮现。慢电梯装镜子解决了真实的抱怨；把「系统真的崩了」框成「成长的机会」却回避了问题，就堕落成毒鸡汤。",
+   "question_en": "A company's system has genuinely collapsed; management announces it's \"a valuable growth opportunity\" and leaves the root cause untouched. Under the piece's definition of reframing, what is this?",
+   "options_en": [
+    "A textbook successful reframe, just like putting mirrors by a slow elevator",
+    "Toxic positivity that denies the real problem and opens no real options",
+    "Reviving a dead metaphor, since it makes \"failure\" visible as a figure of speech again",
+    "High-leverage reframing, since it changes the space where solutions live"
+   ],
+   "explanation_en": "Reframing requires the same facts to still hold under the new frame, so that real new options surface. Mirrors by the elevator addressed a real complaint; calling a collapsed system a growth opportunity dodges the problem and degrades into toxic positivity."
+  },
+  {
+   "id": "69747614f3",
+   "question": "为什么说死隐喻比鲜活的隐喻更危险？",
+   "options": [
+    "它不再像隐喻，于是逃过审查，偷偷夹带的预设被当成了现实本身",
+    "它在语言中出现得越来越少，人们已经不会使用它",
+    "它的源域映射已经消失，因此会让人误解词语的原意",
+    "它比鲜活隐喻更夸张，更容易激起听者的情绪"
+   ],
+   "answer": 0,
+   "explanation": "死隐喻仍在搬运原初的映射，只是映射隐形了。正因为没人觉得它是比喻，像「时间就是金钱」这样的预设才不被质疑。映射并没有消失，它也恰恰是最常用的词；解药是把它重新当比喻来审视。",
+   "question_en": "Why are dead metaphors more dangerous than live ones?",
+   "options_en": [
+    "They no longer look like metaphors, so they escape scrutiny and their smuggled assumptions pass as reality",
+    "They appear less and less in language, so people no longer know how to use them",
+    "Their source-domain mapping has vanished, so people misread the words' original sense",
+    "They are more exaggerated than live metaphors and stir listeners' emotions more"
+   ],
+   "explanation_en": "A dead metaphor still carries its original mapping, just invisibly. Because no one senses it as a figure, assumptions like \"time is money\" go unquestioned. The mapping hasn't disappeared, and these are among the most common words; the cure is to examine them as metaphors again."
+  }
+ ]
+}

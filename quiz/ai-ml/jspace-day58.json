@@ -1,0 +1,69 @@
+{
+ "page": "/ai-ml/jspace-day58.html",
+ "title": "AI/ML 详解：可言说表示与全局工作空间 — Day 58",
+ "page_en": "/ai-ml/jspace-day58.en.html",
+ "title_en": "AI/ML Deep Dive: Verbalizable Representations & the Global Workspace — Day 58",
+ "src_hash": "7dde98f26945",
+ "questions": [
+  {
+   "id": "e9f382a440",
+   "question": "相比 tuned lens，J-lens 被认为不太会「替模型说话」，主要原因是什么？",
+   "options": [
+    "它直接把中间层激活乘以末层词表，完全不做任何变换",
+    "它只在最后几层读取激活，因而避开了早层的噪声",
+    "翻译由模型自身的平均雅可比推导，而非另行拟合解码目标",
+    "它为每一层单独训练一个更大的非线性翻译器，因而拟合得更准确"
+   ],
+   "answer": 2,
+   "explanation": "tuned lens 为每层训练翻译器去拟合「最像下一个词」，可能借翻译器之力读出模型本不用的东西；J-lens 用各层到末层的平均雅可比，从模型自己的导数推出翻译。直接乘词表、不做变换的是 logit lens。",
+   "question_en": "Why is the J-lens considered less likely than the tuned lens to put words in the model's mouth?",
+   "options_en": [
+    "It multiplies intermediate activations directly by the final unembedding with no transformation",
+    "It reads only the last few layers, avoiding noise in early layers",
+    "Its translation comes from the model's own averaged Jacobian rather than from fitting a separate decoding objective",
+    "It trains a larger nonlinear translator per layer, which fits more accurately"
+   ],
+   "explanation_en": "The tuned lens trains a per-layer translator to match the next token, which may surface information the model doesn't actually use; the J-lens derives its map from the model's own derivatives. Applying the unembedding directly with no transform is the logit lens."
+  },
+  {
+   "id": "7d9f3845bc",
+   "question": "一位工程师想压缩模型激活，打算只保留方差最大的前几十个主成分。按 J-space 的发现，这样做最大的风险是什么？",
+   "options": [
+    "J-space 分布在模型最末层，主成分分析根本触及不到它",
+    "高方差方向包含了全部可言说的概念，降维几乎不会丢信息",
+    "J-space 方差占比不到一成，按方差降维可能正好删掉它",
+    "主成分分析会放大 J-space 分量，让模型更容易说出无关的词汇"
+   ],
+   "answer": 2,
+   "explanation": "论文发现 J-space 集中在中间层、占激活总方差不到约 10%，却决定概念能否被报告和调用。「方差大才是主要信息」的 PCA 式直觉在这里失效，按方差降维会系统性地漏掉最关键的部分。",
+   "question_en": "An engineer plans to compress activations by keeping only the top few dozen principal components. Given the J-space findings, what is the main risk?",
+   "options_en": [
+    "J-space sits in the final layer, out of PCA's reach",
+    "High-variance directions contain all verbalizable concepts, so little is lost",
+    "J-space carries under a tenth of the variance, so variance-based reduction may delete exactly it",
+    "PCA amplifies J-space components, making the model blurt out irrelevant words"
+   ],
+   "explanation_en": "J-space concentrates in middle layers and carries under roughly 10% of activation variance, yet it determines whether concepts can be reported and used. The PCA intuition that high variance means important fails here, so variance-based reduction systematically drops the crucial part."
+  },
+  {
+   "id": "35c220053c",
+   "question": "J-space 与全局工作空间理论（GWT）的对照，能支持哪种结论？",
+   "options": [
+    "它表明 J-space 记录了模型的全部思想，可当作完整日志审计",
+    "它证明了语言模型具有意识体验，因为五条工作空间性质全部满足",
+    "它是满足若干功能性工作空间特征的机器样本，但尚未显示点燃机制，也不涉及现象意识",
+    "它证明 GWT 是错误的，因为模型的工作空间没有容量限制"
+   ],
+   "answer": 2,
+   "explanation": "J-space 有言语报告、定向调控、内部推理等功能特征，容量约 25 个概念，但全有或全无的「点燃」尚未找到；功能通达也不等于现象体验。它只是可言说的那部分，当作完整日志会产生「没读到即没想过」的错误安全感。",
+   "question_en": "What conclusion does the comparison between J-space and Global Workspace Theory support?",
+   "options_en": [
+    "It shows J-space records all of the model's thoughts and can serve as a complete audit log",
+    "It proves language models have conscious experience, since all five workspace properties are satisfied",
+    "It is a machine example meeting several functional workspace criteria, but no ignition has been shown and phenomenal consciousness isn't addressed",
+    "It refutes GWT, because the model's workspace has no capacity limit"
+   ],
+   "explanation_en": "J-space shows verbal report, steering and internal reasoning, with a capacity of about 25 concepts, but all-or-none ignition hasn't been found, and functional access isn't phenomenal experience. It covers only the verbalizable part, so treating it as a full log breeds false confidence that unread means unthought."
+  }
+ ]
+}

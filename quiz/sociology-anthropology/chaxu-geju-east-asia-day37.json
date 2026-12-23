@@ -1,0 +1,69 @@
+{
+ "page": "/sociology-anthropology/chaxu-geju-east-asia-day37.html",
+ "title": "社会学与人类学 Day 37：差序格局与东亚本土社会学",
+ "page_en": "/sociology-anthropology/chaxu-geju-east-asia-day37.en.html",
+ "title_en": "Sociology & Anthropology Day 37: Chaxu Geju and East Asian Sociology",
+ "src_hash": "f16e117224e0",
+ "questions": [
+  {
+   "id": "1a41f2631f",
+   "question": "同一件事，对熟人「通融」，对陌生人「按规矩办」。按费孝通的差序格局，这种现象最根本的原因是什么？",
+   "options": [
+    "社会先划出界线分明的团体，团体内成员一视同仁，团体外则不受保护",
+    "法律条文本身对熟人和陌生人规定了不同的处理方式",
+    "人们道德水平普遍不高，故意偏袒熟人",
+    "每个人以自己为中心画圈，普遍标准不起作用，用哪套标准取决于对方离自己多远"
+   ],
+   "answer": 3,
+   "explanation": "差序格局像石头丢进水里的波纹，每个人有自己的一套圈子，要先问清对象是谁、和自己什么关系，才决定拿出哪套标准。先有界线、界线内一视同仁的是团体格局（捆柴）；文章强调差别不在人品，而在社会默认怎样排人。",
+   "question_en": "The same request gets flexibility for acquaintances and \"by the book\" treatment for strangers. Under Fei Xiaotong's differential mode of association, what is the root cause?",
+   "options_en": [
+    "Society first draws clearly bounded groups whose members are treated alike, leaving outsiders unprotected",
+    "The law itself prescribes different treatment for acquaintances and strangers",
+    "People's morals are generally low, so they deliberately favor acquaintances",
+    "Everyone draws circles around themselves; no universal standard applies, and which rules hold depends on how far the other person stands"
+   ],
+   "explanation_en": "The differential mode is like ripples from a stone: each person has their own rings, and you first ask who someone is and how they relate to you before choosing a standard. Bounded groups treating members alike is the organizational mode (bundle of sticks); the piece stresses the difference lies in how society ranks people, not in character."
+  },
+  {
+   "id": "6daaa5e391",
+   "question": "费孝通的差序格局和中根千枝的「场」理论放在一起读，对「东亚集体主义」这个标签意味着什么？",
+   "options": [
+    "它说明东亚社会其实和西方一样是个人主义的",
+    "它掩盖了两种不同的结构：一个是以人为中心、能伸缩的网，一个是以场为中心、界线硬的框",
+    "它证明中国和日本的社会结构本质相同，都以血缘为核心",
+    "它表明日本按资格聚群，中国按场聚群，正好相反"
+   ],
+   "answer": 1,
+   "explanation": "费孝通的中心是自己，圈子能穿过各种团体；中根千枝的中心是场（哪家公司、哪所学校），界线硬，对场的忠诚能压过血缘。两者都不像西方个人主义，彼此也不像。中根认为日本主要按场而非资格聚群，按资格聚的典型是印度种姓。",
+   "question_en": "Reading Fei Xiaotong's differential mode alongside Chie Nakane's \"frame\" theory, what does this imply for the label \"East Asian collectivism\"?",
+   "options_en": [
+    "It shows East Asian societies are actually as individualistic as Western ones",
+    "It hides two different structures: a person-centered, elastic web versus a frame-centered, hard-bounded box",
+    "It proves Chinese and Japanese social structures are essentially the same, both centered on kinship",
+    "It shows Japan groups by attribute and China by frame, exactly reversed"
+   ],
+   "explanation_en": "Fei's center is the self, with circles cutting across groups; Nakane's center is the frame—which company or school—with hard boundaries where loyalty can override kinship. Neither resembles Western individualism, nor each other. Nakane held Japan groups mainly by frame, not attribute; caste in India is her example of grouping by attribute."
+  },
+  {
+   "id": "6640523aea",
+   "question": "Granovetter 在波士顿发现好工作多来自弱关系，边燕杰在 1988 年的天津却发现人们多靠强关系和中间人。文中如何解释这一差异？",
+   "options": [
+    "天津的调查样本太小，结论不可靠，弱关系理论依然普遍成立",
+    "两地缺的不同：波士顿缺信息，天津缺愿意替你担保的人",
+    "弱关系的机制在中国失灵了，因为中国文化不重视陌生人",
+    "天津人比波士顿人更重感情，所以只愿意求助亲近的人"
+   ],
+   "answer": 1,
+   "explanation": "文章明确说这不是一条机制在中国失灵：当时工作由单位分配，稀缺的是能拍板的人愿意担保，所以要经强关系和中间人去够到他；波士顿缺的是圈外信息，弱关系正好补上。",
+   "question_en": "Granovetter found good jobs in Boston came through weak ties, but Bian Yanjie found people in 1988 Tianjin relied on strong ties and intermediaries. How does the piece explain the difference?",
+   "options_en": [
+    "The Tianjin sample was too small to trust, so weak-tie theory still holds everywhere",
+    "They lacked different things: Boston lacked information, Tianjin lacked someone to vouch for you",
+    "The weak-tie mechanism fails in China because Chinese culture disregards strangers",
+    "People in Tianjin are more sentimental than Bostonians and only ask close friends for help"
+   ],
+   "explanation_en": "The piece says explicitly that no mechanism failed in China: jobs were assigned by work units, so what was scarce was a decision-maker willing to vouch for you, reached through strong ties and intermediaries. In Boston, what was missing was outside information, which weak ties supply."
+  }
+ ]
+}

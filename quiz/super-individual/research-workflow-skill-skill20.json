@@ -1,0 +1,69 @@
+{
+ "page": "/super-individual/research-workflow-skill-skill20.html",
+ "title": "Skill 20 · 把研究流程写成 Workflow Skill — Super Individual",
+ "page_en": "/super-individual/research-workflow-skill-skill20.en.html",
+ "title_en": "Skill 20 · Research as a Workflow Skill — Super Individual",
+ "src_hash": "8e3501cef349",
+ "questions": [
+  {
+   "id": "b29ccd50d3",
+   "question": "把研究流程写成一份五步清单、最后一步是「核验引用」。按文中看法，要让它真正起作用，最关键的是什么？",
+   "options": [
+    "核验步骤放在第一步，先确认来源再开始阅读",
+    "把清单写得更细，拆成二十步，模型就不会漏掉任何一步",
+    "核验失败就回跳，并用有退出码的脚本让跳步会报错",
+    "让同一个 agent 写完报告后再自己逐条复核一遍引用"
+   ],
+   "answer": 2,
+   "explanation": "没有回跳的清单只是排版，模型会把「核验引用」的框也勾上——勾框不等于核过。闭环需要失败回跳加机器可判的退出码。同一个 agent 既写又验，验的是自己的记忆，所以文中主张换角色核验。",
+   "question_en": "A research workflow is written as a five-step checklist ending in \"verify citations.\" What does the piece say matters most for it to actually work?",
+   "options_en": [
+    "Putting verification first, confirming sources before reading begins",
+    "Making the checklist more granular, with twenty steps, so the model can't miss any",
+    "Loop back on failure, with an exit-code script that makes skipped checks fail loudly",
+    "Having the same agent re-check every citation itself after writing the report"
+   ],
+   "explanation_en": "A checklist without a loop-back is just formatting; the model will tick the verify box too, and a ticked box isn't a check. Closing the loop takes a failure loop-back plus a machine-checkable exit code. An agent verifying its own writing only checks its memory, which is why the piece recommends a separate role."
+  },
+  {
+   "id": "1203b8b5d8",
+   "question": "一份报告的所有引用都通过了 verify_citations.py：DOI 可解析、链接返回 200。据此可以得出什么结论？",
+   "options": [
+    "只能说明这些来源存在，不能说明正文的论断真的出自那篇文章",
+    "报告已经完成了事实核验，交叉比对的步骤可以省略",
+    "报告里的论断都有可靠来源支撑，可以直接用于决策",
+    "报告中不存在任何幻觉内容，因为幻觉启发式也全部通过"
+   ],
+   "answer": 0,
+   "explanation": "引用核验不等于事实核验：脚本只确认 DOI 存在、URL 可达，不检查这句话是不是那篇文章说的。真实链接挂着一句它并不支撑的论断，是研究类最高频的假阳性，所以交叉比对论断那一步既不能省、也没法自动化。",
+   "question_en": "Every citation in a report passes verify_citations.py: DOIs resolve and links return 200. What can you conclude?",
+   "options_en": [
+    "Only that the sources exist, not that the report's claims actually come from them",
+    "The report has been fact-checked, so the cross-referencing step can be skipped",
+    "The claims are backed by reliable sources and can be used for decisions directly",
+    "The report contains no hallucinations, since the heuristic checks also passed"
+   ],
+   "explanation_en": "Citation checking isn't fact checking: the script confirms a DOI exists and a URL responds, not that the source says what the sentence claims. A real link attached to a claim it doesn't support is the most common false positive in research, so cross-referencing claims can neither be skipped nor automated."
+  },
+  {
+   "id": "2590746bd7",
+   "question": "关于把 verify_citations.py 的 --strict 模式接入流程，文中的建议是什么？",
+   "options": [
+    "--strict 不需要网络请求，速度很快，适合放进流水线",
+    "--strict 只检查格式不检查链接，因此可以放心地在流水线里长期开启",
+    "直接接入每一轮对话，越早发现问题越好",
+    "先不带 --strict 跑、人工判过再接入，因启发式会误杀"
+   ],
+   "answer": 3,
+   "explanation": "幻觉检测是启发式的，「A Study of…」这类模板标题会被当可疑，可真有论文叫这个名字，--strict 下会直接判失败。而且每条引用都要发网络请求，50 条就是分钟级，所以别放进每轮对话，交稿前跑一次即可。",
+   "question_en": "What does the piece advise about wiring verify_citations.py's --strict mode into a pipeline?",
+   "options_en": [
+    "--strict needs no network requests and is fast enough for any pipeline",
+    "--strict checks only formatting, not links, so it's safe to leave on permanently",
+    "Wire it into every conversation turn, since earlier detection is better",
+    "Run without --strict and review by hand first, since the heuristics flag genuine titles"
+   ],
+   "explanation_en": "The hallucination check is heuristic: template titles like \"A Study of…\" look suspicious, yet real papers carry them, and --strict fails them outright. Each citation also needs network calls, so fifty take minutes—run it once before delivery, not every turn."
+  }
+ ]
+}
