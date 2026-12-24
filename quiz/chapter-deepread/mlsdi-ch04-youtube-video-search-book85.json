@@ -1,0 +1,69 @@
+{
+ "page": "/chapter-deepread/mlsdi-ch04-youtube-video-search-book85.html",
+ "title": "ML 系统设计面试 第 4 章 · YouTube 视频搜索 — 专业书籍精读 Book 85",
+ "page_en": "/chapter-deepread/mlsdi-ch04-youtube-video-search-book85.en.html",
+ "title_en": "ML System Design Interview Ch 4 · YouTube Video Search — Book Deep Read Book 85",
+ "src_hash": "e6935b03b65e",
+ "questions": [
+  {
+   "id": "b82878d1b4",
+   "question": "设计 YouTube 视频搜索时，为什么要让「倒排索引查标题字幕」和「向量检索比画面」两条路并行，而不是只保留更先进的向量检索？",
+   "options": [
+    "两条路检索的其实是同一批内容，并行只是为了一条宕机时另一条能顶上，属于容灾冗余",
+    "两条路的失败模式互补：词面检索漏掉没写下来的画面，向量检索在专名型号上容易把「像」当成「是」",
+    "倒排索引只是过渡方案，等视觉模型足够强、能看懂全部画面后就可以下线",
+    "向量检索太慢，只能用倒排索引先把全库筛到几百条，再交给向量模型逐条精排"
+   ],
+   "answer": 1,
+   "explanation": "文中强调两路失败模式正好岔开：文本路只找得到被写下来的，视觉路会犯「长得像就当成是」的错，在专名、型号、人名上尤其吃亏，所以两条路「不是过渡形态，是终态」。分别扩容、一条坏了另一条还在只是顺带的工程红利，不是并行的主因。",
+   "question_en": "In video search, why run an inverted index over titles and captions in parallel with vector retrieval over frames, instead of keeping only the more advanced vector path?",
+   "options_en": [
+    "Both paths actually retrieve the same content; running two is redundancy so one can take over if the other goes down",
+    "Their failure modes complement each other: keyword search misses what nobody wrote down, vectors confuse 'looks like' with 'is' on names and model numbers",
+    "The inverted index is a stopgap to be retired once vision models are strong enough to understand every frame",
+    "Vector search is too slow, so the inverted index first narrows the library to a few hundred items for the vector model to rerank"
+   ],
+   "explanation_en": "The chapter stresses that the two paths fail in opposite ways: the text path only finds what was written down, while the visual path mistakes resemblance for identity and is weak on proper names, model numbers and people. That's why hybrid retrieval is 'the end state, not a transitional form'. Independent scaling and fault isolation are side benefits, not the main reason."
+  },
+  {
+   "id": "feb6d05bf5",
+   "question": "视频检索用「双塔」结构：查询和视频各用一个编码器，只在最后做一次点积。按本章的说法，这个结构最关键的价值是什么？",
+   "options": [
+    "对比学习只需要正样本，同批次里的其他视频不必参与训练，标注成本低",
+    "模型升级后旧向量可沿用，无需重算",
+    "视频向量可离线算好建索引，线上只需给查询编码一次",
+    "两座塔在编码过程中互相参考，文字和画面能做细粒度交互，精度最高"
+   ],
+   "answer": 2,
+   "explanation": "双塔看似限制了文字与画面的交互，却换来物料侧可以整个离线算完，十亿条视频的编码成本摊到每次查询上接近于零。代价恰恰是换模型就要全库重算加索引重建；细粒度交互是排序阶段重模型才做的事。",
+   "question_en": "Video search uses a two-tower model: one encoder for the query, one for the video, meeting only in a final dot product. What does the chapter call its key value?",
+   "options_en": [
+    "Contrastive training only needs positive pairs, so other videos in the batch never enter training",
+    "After a model upgrade the old video vectors still work, so nothing has to be recomputed or reindexed",
+    "Video vectors can be computed offline in bulk and indexed, so each live query only needs its own encoding",
+    "The towers consult each other while encoding, giving fine-grained text–frame interaction and the best accuracy"
+   ],
+   "explanation_en": "Two towers look like a limitation — no fine-grained interaction — but they let the item side be computed entirely offline, so encoding a billion videos costs almost nothing per query. The flip side is that changing the model means re-encoding everything and rebuilding the index; rich interaction is left to the heavier ranking stage."
+  },
+  {
+   "id": "fc2b389e31",
+   "question": "新的视频检索模型在离线评估集上 recall 明显上涨，上线后点击和观看时长却几乎不动。按本章，首先该怀疑什么？",
+   "options": [
+    "离线集只含当时被展示过的视频，新模型推的好视频根本就不在里面",
+    "点击率被标题党和封面图带偏，离线指标反而更可信，应该以离线为准",
+    "新模型在训练集上过拟合了，应该先加正则、缩小模型再重新评估一遍",
+    "线上流量太小、统计不显著，多跑几周数据自然会和离线结果对齐"
+   ],
+   "answer": 0,
+   "explanation": "本章说「离线涨、线上不涨是常态」，首要嫌疑是评估集的曝光偏差：历史日志里只有当时被展示过的视频，新模型推出的从未曝光的好结果在离线集合里连出现的机会都没有。其次才是查线上线下特征是否一致。",
+   "question_en": "A new video-retrieval model shows clearly higher offline recall, but online clicks and watch time barely move. According to the chapter, what should you suspect first?",
+   "options_en": [
+    "The offline set comes from historical logs and only contains videos that were shown, so good new picks never appear in it",
+    "Clicks are skewed by clickbait and thumbnails, so the offline metric is the more trustworthy one",
+    "The new model overfits its training data; add regularisation, shrink it and re-evaluate",
+    "Online traffic is too small to be significant; a few more weeks of data will line up with offline"
+   ],
+   "explanation_en": "The chapter says offline gains without online gains are normal, and the prime suspect is exposure bias in the eval set: historical logs only contain videos that were displayed, so never-shown good results the new model favours can't even appear. Checking online/offline feature parity comes second."
+  }
+ ]
+}

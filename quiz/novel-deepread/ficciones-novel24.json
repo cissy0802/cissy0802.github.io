@@ -1,0 +1,69 @@
+{
+ "page": "/novel-deepread/ficciones-novel24.html",
+ "title": "虚构集 — 小说精读 No.24",
+ "page_en": "/novel-deepread/ficciones-novel24.en.html",
+ "title_en": "Ficciones — Novel Deep-Read No.24",
+ "src_hash": "62485b9e133a",
+ "questions": [
+  {
+   "id": "6ef0bc628c",
+   "question": "博尔赫斯《死亡与指南针》里，侦探隆罗特一步步推理，最后被凶手引进陷阱杀死。按这篇精读的分析，他真正错在哪里？",
+   "options": [
+    "凶手确实是犹太神秘主义者，他推对了动机，只是赶到别墅的时间晚了一步",
+    "他太相信警长，被「盗贼走错房间」这个错误解释带偏，没去研究上帝之名",
+    "他每一步都没推错，错在没把「有人正在读我的推理」算进模型，拒绝的平庸解释才是真的",
+    "他的推理在中间一步出了逻辑错误，把地图上的三个点算成了等边三角形"
+   ],
+   "answer": 2,
+   "explanation": "精读说隆罗特「没有推错一步——他只是在别人写好的稿子上推理」。第一桩命案真是盗贼摸错了房间，他因嫌这个解释乏味而拒绝；报纸公开了他的思路，凶手照着施工。最危险的不是笨，是可预测。",
+   "question_en": "In Borges's \"Death and the Compass\", detective Lönnrot reasons step by step and is lured into a trap and killed. According to this reading, what was his real mistake?",
+   "options_en": [
+    "The killer really was a Jewish mystic; he got the motive right but arrived at the villa a moment too late",
+    "He trusted the police inspector too much and was misled by the 'thief got the wrong room' theory",
+    "No single step was wrong; he failed to model that someone was reading his reasoning — and the dull theory he rejected was the true one",
+    "One step of his logic was flawed: he miscalculated the three points on the map as an equilateral triangle"
+   ],
+   "explanation_en": "The reading says Lönnrot \"didn't get a single step wrong — he was reasoning on a script someone else had written.\" The first murder really was a thief in the wrong room, a theory he rejected as boring; the papers published his line of thought and the killer built to it. The danger wasn't stupidity but predictability."
+  },
+  {
+   "id": "e690c5bb3f",
+   "question": "《巴别图书馆》结尾说图书馆「是无限的，但是周期性的」。按精读里对参数的推算，这句话为什么在数学上站得住？",
+   "options": [
+    "叙述者老了、眼睛看不清，把不同的书误认为相同，才产生周期性的错觉",
+    "字符集和每本书的长度都有限，所以不同的书只有有限多种，放进无限的空间必然重复",
+    "书的数量约为 10 的 80 次方，和可观测宇宙原子数相同，所以必然循环",
+    "图书馆里的书本身就有无限多种，只是人只能看到其中周期性重复的一小部分"
+   ],
+   "answer": 1,
+   "explanation": "25 个符号、每本约 131 万个字符位，书的总种类约为 10 的 1,834,097 次方：大得不可想象，但有限。有限种书放进无限的回廊，必然周期性重复，而重复出现的混乱就是秩序。这个数远大于宇宙原子数 10 的 80 次方。",
+   "question_en": "\"The Library of Babel\" ends by calling the library \"unlimited and cyclical\". Per the reading's calculation from its parameters, why does this hold mathematically?",
+   "options_en": [
+    "The aging narrator, nearly blind, mistakes different books for the same ones, creating an illusion of repetition",
+    "The alphabet and each book's length are finite, so there are finitely many distinct books, and an infinite space must repeat them",
+    "The number of books is about 10^80, the same as atoms in the observable universe, so it must cycle",
+    "The library holds infinitely many distinct books, but people can only ever see a small, repeating portion"
+   ],
+   "explanation_en": "Twenty-five symbols and about 1.31 million character slots per book give roughly 10^1,834,097 distinct books — unimaginably many, but finite. Finitely many books in endless galleries must recur periodically, and recurring disorder is an order. That number dwarfs the universe's ~10^80 atoms."
+  },
+  {
+   "id": "20a21f95f4",
+   "question": "《博闻强记的富内斯》里，富内斯坠马后记忆变得完美无缺。精读认为全篇最深的一刀落在哪里？",
+   "options": [
+    "他记住的事太多，大脑被塞满，最后连新的事情都记不进去了",
+    "他把一整天重新过一遍要花一整天，所以没时间去做任何实事",
+    "他无法思考：思考要求遗忘差别、做概括与抽象",
+    "完美记忆让他沉溺在痛苦的往事里，无法原谅任何伤害过他的人"
+   ],
+   "answer": 2,
+   "explanation": "精读说最深的一刀在最后：富内斯难以理解「狗」为什么能同时指许多不同的动物，三点十四分和三点十五分的狗竟共用一个名字。思考的前提是把不同的东西当作同一样，他做不到。重演一天要一天是真的，但那只是代价，不是那一刀。",
+   "question_en": "In \"Funes the Memorious\", Funes's memory becomes perfect after a fall from a horse. Where does the reading say the story's deepest cut lands?",
+   "options_en": [
+    "He remembers so much that his brain fills up and eventually can't store anything new",
+    "Reliving a day takes a whole day, so he never has time to do anything practical",
+    "He can't think, because thinking means forgetting differences — generalising and abstracting — and he sees too clearly",
+    "Perfect memory traps him in painful pasts, so he can never forgive anyone who hurt him"
+   ],
+   "explanation_en": "The reading says the deepest cut comes at the end: Funes can't see why 'dog' covers many different animals, or why the dog at 3:14 and the dog at 3:15 share a name. Thinking requires treating different things as the same, and he can't. That reliving a day takes a day is true, but it's a cost, not the cut."
+  }
+ ]
+}

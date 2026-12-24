@@ -6357,6 +6357,139 @@
     "c0966595ba",
     "a8404e6395"
    ]
+  },
+  "/family-craft/paper-science-day20.html": {
+   "t": "一起做：纸的科学与艺术",
+   "f": "family-craft/paper-science-day20.json",
+   "q": [
+    "da165353a0",
+    "39971e1234"
+   ]
+  },
+  "/chapter-deepread/mlsdi-ch04-youtube-video-search-book85.html": {
+   "t": "ML 系统设计面试 第 4 章 · YouTube 视频搜索 — 专业书籍精读 Book 85",
+   "f": "chapter-deepread/mlsdi-ch04-youtube-video-search-book85.json",
+   "q": [
+    "b82878d1b4",
+    "feb6d05bf5",
+    "fc2b389e31"
+   ]
+  },
+  "/ai-ml/frontier-architectures-day34.html": {
+   "t": "AI/ML 详解：前沿架构 — Day 34",
+   "f": "ai-ml/frontier-architectures-day34.json",
+   "q": [
+    "9e34744c84",
+    "5364e4e757",
+    "8e33599cde"
+   ]
+  },
+  "/mathematics/model-theory-day47.html": {
+   "t": "模型论与基础 · Day 47 — Mathematics",
+   "f": "mathematics/model-theory-day47.json",
+   "q": [
+    "075c4aa5b7",
+    "af337f4666",
+    "87463db4f5"
+   ]
+  },
+  "/super-individual/durable-agents-day58.html": {
+   "t": "Day 58 · Durable Agent Execution — Super Individual",
+   "f": "super-individual/durable-agents-day58.json",
+   "q": [
+    "a4fb591a6e",
+    "898a12a04e",
+    "e828bfc6d0"
+   ]
+  },
+  "/neuroscience/depression-bipolar-topic24.html": {
+   "t": "Topic 24 · 预防①·抑郁与躁郁 — 神经科学",
+   "f": "neuroscience/depression-bipolar-topic24.json",
+   "q": [
+    "1478e0373e",
+    "600964bfeb",
+    "5c696d3a91"
+   ]
+  },
+  "/psychology/emotional-granularity-day9.html": {
+   "t": "心理学 Day 9：情绪粒度 — 情绪不是被触发的，是被建构的",
+   "f": "psychology/emotional-granularity-day9.json",
+   "q": [
+    "1df4407ce7",
+    "0b45ed50cd"
+   ]
+  },
+  "/evolutionary-biology/viruses-and-evolution-day23.html": {
+   "t": "进化生物学 Day 23：病毒与演化",
+   "f": "evolutionary-biology/viruses-and-evolution-day23.json",
+   "q": [
+    "96f9b903f1",
+    "467d8b2afd",
+    "4717e010ec"
+   ]
+  },
+  "/art-aesthetics/how-to-read-fiction-day32.html": {
+   "t": "艺术与审美：怎么读一篇小说/散文",
+   "f": "art-aesthetics/how-to-read-fiction-day32.json",
+   "q": [
+    "5cdf32a79a",
+    "0a103dd355",
+    "d5b4e4ec3d"
+   ]
+  },
+  "/psychology/gratitude-day36.html": {
+   "t": "心理学 Day 36：感恩的科学 — 可测量的注意力训练",
+   "f": "psychology/gratitude-day36.json",
+   "q": [
+    "66d3447f64",
+    "003668a2cc",
+    "808239c858"
+   ]
+  },
+  "/thinker-arena/debate.html?d=position-vs-effort": {
+   "t": "辩论：机遇和位置，比努力更重要吗？",
+   "f": "thinker-arena/debate-position-vs-effort.json",
+   "q": [
+    "0bd7bd58af",
+    "5016d5735e",
+    "2286857085"
+   ]
+  },
+  "/chapter-deepread/sre-ch18-software-engineering-in-sre-book112.html": {
+   "t": "Google SRE 第 18 章 · SRE 中的软件工程 — 专业书籍精读 Book 112",
+   "f": "chapter-deepread/sre-ch18-software-engineering-in-sre-book112.json",
+   "q": [
+    "24fa22c6ef",
+    "0fd1e0fb6b",
+    "28355461bb"
+   ]
+  },
+  "/chapter-deepread/swegoogle-ch08-style-guides-and-rules-book188.html": {
+   "t": "Software Engineering at Google 第 8 章 · 风格指南与规则 — 专业书籍精读 Book 188",
+   "f": "chapter-deepread/swegoogle-ch08-style-guides-and-rules-book188.json",
+   "q": [
+    "d8d1f48979",
+    "6088178354",
+    "f5e512092b"
+   ]
+  },
+  "/novel-deepread/ficciones-novel24.html": {
+   "t": "虚构集 — 小说精读 No.24",
+   "f": "novel-deepread/ficciones-novel24.json",
+   "q": [
+    "6ef0bc628c",
+    "e690c5bb3f",
+    "20a21f95f4"
+   ]
+  },
+  "/deep-reading/walden-read30.html": {
+   "t": "《瓦尔登湖》",
+   "f": "deep-reading/walden-read30.json",
+   "q": [
+    "1a939bbc26",
+    "49dffc5422",
+    "7e3d970edf"
+   ]
   }
  },
  "aliases": {

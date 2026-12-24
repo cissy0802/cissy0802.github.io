@@ -1,0 +1,69 @@
+{
+ "page": "/art-aesthetics/how-to-read-fiction-day32.html",
+ "title": "艺术与审美：怎么读一篇小说/散文",
+ "page_en": "/art-aesthetics/how-to-read-fiction-day32.en.html",
+ "title_en": "Art & Aesthetics: How to Read Fiction & Prose",
+ "src_hash": "9f2e62042eb2",
+ "questions": [
+  {
+   "id": "5cdf32a79a",
+   "question": "鲁迅《祝福》开篇就让祥林嫂死去，再回头讲她如何一步步被逼到这一步。按课文的分析，这种结构造成了什么效果？",
+   "options": [
+    "悬念被取消，换来眼睁睁看她走向已知结局的沉重",
+    "说明叙述者不可靠，读者应该怀疑祥林嫂是否真的已经死了",
+    "吊起读者对死因的好奇，让人急着往下翻、想知道凶手是谁",
+    "节省篇幅，好多写社会背景"
+   ],
+   "answer": 0,
+   "explanation": "课文说：顺着讲，读者对未来无知，读的是悬念；先把结局摆出来，读的过程就成了眼睁睁看她走向已知的深渊，悬念没了，换来命定般的沉重。「顺序本身就是意义」，同一堆事倒过来讲就成了悲剧。",
+   "question_en": "Lu Xun's \"New Year's Sacrifice\" opens with Xianglin's Wife already dead, then goes back to show how she was driven there. According to the lesson, what does this structure achieve?",
+   "options_en": [
+    "It removes suspense, so reading becomes watching her walk toward a known end — the weight comes from the order",
+    "It marks the narrator as unreliable, so readers should doubt she is really dead",
+    "It hooks readers on the cause of death, making them race ahead to learn who was responsible",
+    "Giving the ending first saves space, freeing pages for more social background"
+   ],
+   "explanation_en": "The lesson says told in order, the reader shares the characters' ignorance and reads for suspense; given the ending first, reading becomes watching her approach a known abyss — suspense traded for a sense of fate. \"Order itself is meaning\": the same events told backwards become a tragedy."
+  },
+  {
+   "id": "0a103dd355",
+   "question": "《孔乙己》由酒店里一个半懂不懂的小伙计用「我」来讲。课文认为这个讲述者选得好，原因是什么？",
+   "options": [
+    "小伙计就是鲁迅本人，借他之口可以直接说出作者对孔乙己的判断",
+    "他不完全懂孔乙己的悲凉，悲凉反而更刺人",
+    "第一人称能钻进孔乙己的内心，让读者听到他心里的全部想法",
+    "让读者完全认同小伙计的视角，跟着他一起把孔乙己当笑料"
+   ],
+   "answer": 1,
+   "explanation": "课文说正因为孩子并不完全理解孔乙己，那份被众人当笑料的凄凉才真正显出来，反讽住在叙述者和作者之间那道缝里。把「我」直接当成作者是课文点名的误区；小伙计也进不了孔乙己的内心。",
+   "question_en": "\"Kong Yiji\" is narrated in the first person by a half-comprehending boy who works at the tavern. Why does the lesson consider him a good choice of narrator?",
+   "options_en": [
+    "The boy is Lu Xun himself, letting the author state his verdict on Kong Yiji directly",
+    "He doesn't fully grasp Kong Yiji's misery, and precisely because of that the misery cuts deeper",
+    "The first person gets inside Kong Yiji's head, letting readers hear all his thoughts",
+    "It makes readers fully adopt the boy's view and laugh at Kong Yiji along with him"
+   ],
+   "explanation_en": "The lesson says it is because the child doesn't really understand that the bleakness of a man treated as a joke comes through; irony lives in the gap between narrator and author. Treating 'I' as the author is the misreading the lesson names, and the boy has no access to Kong Yiji's inner life."
+  },
+  {
+   "id": "d5b4e4ec3d",
+   "question": "一篇写景散文里满是「美丽极了」「感人至深」「壮观无比」。按课文的标准，问题出在哪里？",
+   "options": [
+    "用大词替读者先下了判断，没把具体画面摆出来",
+    "形容词用得还不够有创意，应该换成更新鲜、更少见的辞藻",
+    "情感表达得太克制，应该更直接地写出作者自己的心理感受",
+    "句子都太短，缺少长句的铺陈，所以读起来不够有气势"
+   ],
+   "answer": 0,
+   "explanation": "课文说好散文靠具体的名词和动词站住，少用形容词；堆砌形容词往往是心虚——作者自己也没看清，只好用大词替读者先把判断下好。换更华丽的辞藻是同一个毛病，好文字的标准是准和省，不是华丽。",
+   "question_en": "A descriptive essay is packed with \"breathtakingly beautiful\", \"deeply moving\", \"incomparably magnificent\". By the lesson's standard, what's wrong?",
+   "options_en": [
+    "The big words hand the reader a ready-made verdict instead of setting out concrete images to see for themselves",
+    "The adjectives aren't creative enough and should be swapped for fresher, rarer ones",
+    "The emotion is too restrained; the author should state their feelings more directly",
+    "The sentences are all too short; without long, rolling ones the prose lacks force"
+   ],
+   "explanation_en": "The lesson says good prose stands on concrete nouns and verbs, with few adjectives; piling them up is often a sign of insecurity — the writer hasn't really seen the thing, so big words pre-empt the reader's judgment. Fancier vocabulary is the same fault; the standard is precision and economy, not ornament."
+  }
+ ]
+}

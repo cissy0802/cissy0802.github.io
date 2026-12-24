@@ -1,0 +1,69 @@
+{
+ "page": "/evolutionary-biology/viruses-and-evolution-day23.html",
+ "title": "进化生物学 Day 23：病毒与演化",
+ "page_en": "/evolutionary-biology/viruses-and-evolution-day23.en.html",
+ "title_en": "Evolutionary Biology Day 23: Viruses and Evolution",
+ "src_hash": "a03b252fd85a",
+ "questions": [
+  {
+   "id": "96f9b903f1",
+   "question": "同一段内源逆转录病毒残骸，出现在人和黑猩猩基因组里完全相同的位置。为什么这被当成「我们曾是同一群祖先」的硬证据？",
+   "options": [
+    "这段残骸对两个物种都有重要功能，只有共同祖先遗传下来的功能基因才会被保留",
+    "逆转录病毒偏好插在固定的几个位点，所以同一位置的残骸说明两者感染过同一种病毒",
+    "插入位点基本随机、可选落点上亿，两次独立感染恰好插到同一位置的概率小到可以不算",
+    "两段残骸的序列高度相似，说明它们来自同一种病毒，而病毒只会感染亲缘相近的物种"
+   ],
+   "answer": 2,
+   "explanation": "论证靠的是坐标而不是「像」：插入位置几乎随机，两条世系独立错到同一个字母上几乎不可能，最省事的解释是插入时两者还是同一群祖先。序列相似可以被污染或趋同伪造，同一坐标伪造不出来；而且绝大多数残骸早已失活、没有功能。",
+   "question_en": "The same piece of endogenous retroviral wreckage sits at exactly the same position in the human and chimpanzee genomes. Why is this treated as hard evidence that we were once one ancestral population?",
+   "options_en": [
+    "The wreckage serves an important function in both species, and only inherited functional genes are retained",
+    "Retroviruses favour a few fixed insertion sites, so a shared position means both were infected by the same virus",
+    "Insertion sites are essentially random among hundreds of millions of spots, so two independent hits on the same one are negligibly unlikely",
+    "The two sequences are highly similar, showing one virus, and viruses only infect closely related species"
+   ],
+   "explanation_en": "The argument rests on a coordinate, not a resemblance: insertion is near-random, so two lineages independently hitting the same letter is all but impossible, leaving shared ancestry as the economical explanation. Similarity can be faked by contamination or convergence; a shared coordinate can't. And nearly all such wreckage is broken and functionless."
+  },
+  {
+   "id": "467d8b2afd",
+   "question": "哺乳动物胎盘中让细胞融成一片的蛋白来自逆转录病毒的外壳基因，而灵长类、小鼠、兔、食肉类用的是来源不同的病毒基因。文中如何解读这一点？",
+   "options": [
+    "一次古老的病毒感染发生在所有哺乳动物的共同祖先身上，之后各支系把它改造成了不同样子",
+    "插入一直在发生，绝大多数无用被压住，偶尔有一处碰巧有用就被留下，这是被反复撞上的机会",
+    "病毒为了让宿主顺利繁衍、自己也能延续，主动把融膜基因提供给了不同的哺乳动物",
+    "不同支系用不同基因说明这个融合蛋白并不重要，敲掉后胚胎仍能正常发育"
+   ],
+   "answer": 1,
+   "explanation": "文中强调「这不是病毒帮了谁的忙」：同类捕获在不同支系各自独立发生，说明插入持续不断，偶尔一处插在能被读到的地方、又带着会融膜的蛋白，就可能被留下。小鼠敲掉对应基因，胚胎在孕中期死亡，所以这个蛋白很要紧。",
+   "question_en": "The protein that fuses placental cells into one sheet comes from a retroviral coat gene, yet primates, mice, rabbits and carnivores use virus genes of different origins. How does the article read this?",
+   "options_en": [
+    "One ancient infection in the common ancestor of all mammals was later remodelled differently by each lineage",
+    "Insertions keep happening, nearly all useless and silenced; now and then one happens to be useful and is kept — a chance hit again and again",
+    "Viruses supplied membrane-fusing genes to mammals so their hosts would reproduce and the virus could persist",
+    "Different lineages using different genes shows the fusion protein isn't important; knockout embryos develop normally"
+   ],
+   "explanation_en": "The article insists \"this is not a virus doing anyone a favour\": captures happened independently in different lineages, which shows insertions are constant, and occasionally one lands where it can be read while carrying a fusion protein and gets kept. Knocking out the gene in mice kills embryos mid-gestation, so the protein clearly matters."
+  },
+  {
+   "id": "4717e010ec",
+   "question": "2001 年人类基因组首篇论文称有两百多个基因从细菌直接转进脊椎动物祖先，同年就被重新评估推翻。文中借此强调什么？",
+   "options": [
+    "当时的测序技术太落后，换成今天的技术就能证实这两百多个基因确实来自细菌",
+    "横向基因转移在动植物中从未真正发生过，只存在于细菌之间",
+    "横向转移最容易被污染伪造，同样的数据也常能用其他支系各自丢失基因来解释，判定门槛要高",
+    "细菌基因只能经噬菌体带进动物细胞，所以人类基因组不可能含有它们"
+   ],
+   "answer": 2,
+   "explanation": "文中说这块最该学的是判定门槛：样品里混进一点别的生物，看上去就像外来基因；那两百多个基因里剩下的少数，用「别的支系各自丢了这些基因」解释得一样好。动植物里横向转移罕见但真有，比如栽培甘薯里的农杆菌 DNA、蚜虫从真菌得到的色素基因。",
+   "question_en": "In 2001 the first human-genome paper claimed over two hundred genes had moved from bacteria directly into a vertebrate ancestor; it was overturned that same year. What does the article use this to stress?",
+   "options_en": [
+    "Sequencing was too crude then; today's methods would confirm those genes did come from bacteria",
+    "Horizontal gene transfer has never really happened in plants or animals; it exists only among bacteria",
+    "Horizontal transfer is the conclusion most easily faked by contamination, and gene loss in other lineages often explains the data equally well, so the bar must be high",
+    "Bacterial genes can only reach animal cells via phages, so the human genome can't contain any"
+   ],
+   "explanation_en": "The article says the real lesson is the standard of proof: a trace of another organism looks exactly like a foreign gene, and the few survivors were explained just as well by other lineages losing those genes. Transfer in plants and animals is rare but real — Agrobacterium DNA in sweet potatoes, fungal pigment genes in aphids."
+  }
+ ]
+}

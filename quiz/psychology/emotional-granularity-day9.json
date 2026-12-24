@@ -1,0 +1,49 @@
+{
+ "page": "/psychology/emotional-granularity-day9.html",
+ "title": "心理学 Day 9：情绪粒度 — 情绪不是被触发的，是被建构的",
+ "page_en": "/psychology/emotional-granularity-day9.en.html",
+ "title_en": "Psychology Day 9: Emotional Granularity — Emotions Aren't Triggered, They're Constructed",
+ "src_hash": "cc4f7e3e939f",
+ "questions": [
+  {
+   "id": "1df4407ce7",
+   "question": "有人正在气头上。按文中对「情绪标注」的区分，下面哪种做法最可能让这股怒气降温？",
+   "options": [
+    "立刻找人把怒气一股脑倒出来，说得越激烈越好",
+    "在脑中反复回放细节，追问「他凭什么这样对我」",
+    "咬牙对自己说「我没事」，把这股情绪压下去",
+    "精确命名、留点距离：「我注意到我很愤怒」"
+   ],
+   "answer": 3,
+   "explanation": "Lieberman 等的研究显示，用词语标注情绪会降低杏仁核激活。文中强调标注不是压抑也不是宣泄：咬牙说「我没事」反而升高生理唤起，反复回放加认同的反刍会升温。降温靠的是精确命名加一点距离。",
+   "question_en": "Someone is in the middle of a burst of anger. Using the article's distinction around affect labeling, which response is most likely to cool it down?",
+   "options_en": [
+    "Immediately vent it all to someone, the more intensely the better",
+    "Replay the details over and over, asking \"How dare he treat me like this?\"",
+    "Grit your teeth and tell yourself \"I'm fine\" to push the feeling down",
+    "Name it precisely, with a little distance: \"I notice I'm really angry right now\""
+   ],
+   "explanation_en": "Lieberman and colleagues found that putting feelings into words lowers amygdala activation. The article stresses that labeling is neither suppression nor venting: gritting out \"I'm fine\" raises physiological arousal, and rumination — replaying and identifying with the grievance — heats things up. What cools is precise naming plus a little distance."
+  },
+  {
+   "id": "0b45ed50cd",
+   "question": "有人主张「想太多情绪不健康，钝感力才好，别去细分自己是什么感觉」。文中援引的证据怎么看这个说法？",
+   "options": [
+    "基本成立：越细分情绪越容易陷进去，粒度高的人更容易反刍和焦虑",
+    "没有关系：粒度只是词汇量差别",
+    "要分情况：粒度高的人平时更健康，但在压力下更容易爆发攻击行为",
+    "恰恰相反：低粒度与抑郁、焦虑、酗酒相关"
+   ],
+   "answer": 3,
+   "explanation": "文中说证据恰恰相反：低粒度与抑郁、焦虑、酗酒相关，高粒度的人在压力下更少酗酒、更少攻击行为、调节策略更灵活。「我感觉不好」给不出行动方向，「我因为被忽视而失望」直接指向对策。是模糊才让情绪失控。",
+   "question_en": "Someone argues: \"Overthinking feelings is unhealthy — better to be thick-skinned and not dissect what you feel.\" How does the evidence cited in the article bear on this?",
+   "options_en": [
+    "Largely right: the finer you split emotions, the more you get stuck, so high-granularity people ruminate and worry more",
+    "Irrelevant: granularity is just vocabulary size and has no bearing on regulation or mental health",
+    "It depends: high-granularity people are healthier day to day but lash out more under stress",
+    "The opposite: low granularity — fuzzy feelings — is linked to depression, anxiety and heavy drinking; precision isn't wallowing"
+   ],
+   "explanation_en": "The article says the evidence runs the other way: low granularity is linked to depression, anxiety and heavy drinking, while high-granularity people drink less, aggress less and regulate more flexibly under stress. \"I feel bad\" gives no direction; \"I'm disappointed because I was ignored\" points to a fix. It's vagueness that lets emotion run away."
+  }
+ ]
+}

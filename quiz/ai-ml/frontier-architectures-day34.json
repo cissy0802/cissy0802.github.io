@@ -1,0 +1,69 @@
+{
+ "page": "/ai-ml/frontier-architectures-day34.html",
+ "title": "AI/ML 详解：前沿架构 — Day 34",
+ "page_en": "/ai-ml/frontier-architectures-day34.en.html",
+ "title_en": "AI/ML Explained: Frontier Architectures — Day 34",
+ "src_hash": "d9215b8025cd",
+ "questions": [
+  {
+   "id": "9e34744c84",
+   "question": "你要自建部署 Mixtral 8×7B：总参数约 47B，每个 token 只激活约 13B。估算资源时应该怎么算？",
+   "options": [
+    "显存按约 13B 准备，推理速度按约 47B 估，因为路由要遍历所有专家",
+    "显存和推理速度都按约 13B 估，没被激活的专家不需要加载",
+    "显存按约 47B 参数准备，单 token 计算量和速度按约 13B 估",
+    "显存和推理速度都按 8×7B=56B 估，因为每层都有 8 个专家"
+   ],
+   "answer": 2,
+   "explanation": "MoE 把参数容量和计算成本解耦：所有专家都得常驻显存，所以显存按总参数 47B 算；但每个 token 只经过 top-2 专家，计算量按激活的约 13B 算。说成 56B 稠密模型是常见误读，因为注意力等部分是共享的。",
+   "question_en": "You're self-hosting Mixtral 8×7B: about 47B parameters in total, about 13B active per token. How should you estimate resources?",
+   "options_en": [
+    "Budget memory for ~13B and speed at ~47B, since routing has to scan every expert",
+    "Estimate both memory and speed at ~13B, since inactive experts needn't be loaded",
+    "Budget memory for ~47B parameters, but estimate per-token compute and speed at ~13B",
+    "Estimate both at 8×7B = 56B, since every layer has eight experts"
+   ],
+   "explanation_en": "MoE decouples capacity from compute: every expert must stay resident, so memory follows the 47B total, but each token passes through only its top-2 experts, so compute follows the ~13B active. Reading it as a 56B dense model is a common mistake, because attention and other parts are shared."
+  },
+  {
+   "id": "5364e4e757",
+   "question": "关于混合专家（MoE）里的「专家」，下列哪种理解最准确？",
+   "options": [
+    "分工是路由器在 token 粒度的隐空间里学出来的，不对应人类学科",
+    "每个专家负责一种自然语言，路由器先识别语言再分配给对应专家",
+    "专家分工在训练中会自然收敛到人类学科，这正是 MoE 可解释性强的原因",
+    "训练前由工程师按学科划分好，比如数学专家、代码专家、写诗专家"
+   ],
+   "answer": 0,
+   "explanation": "文中把「数学专家、代码专家」列为典型误区：路由在 token 粒度的隐空间里学出来，研究发现它更多和语法、表层模式相关，分工不可解释，更像数据库分片的哈希桶而不是按业务划分的微服务。",
+   "question_en": "Which description of the 'experts' in a Mixture of Experts model is most accurate?",
+   "options_en": [
+    "Their division of labour is learned by the router per token in latent space and doesn't map to human fields like maths or code",
+    "Each expert handles one natural language; the router detects the language and dispatches accordingly",
+    "Training naturally converges them onto human subjects, which is why MoE is highly interpretable",
+    "Engineers assign them by subject before training, e.g. a maths expert, a code expert, a poetry expert"
+   ],
+   "explanation_en": "The piece lists 'maths expert, code expert' as the classic misconception: routing is learned per token in latent space, tracks syntax and surface patterns more than subjects, and isn't interpretable — closer to hash buckets in a sharded database than to microservices split by business domain."
+  },
+  {
+   "id": "8e33599cde",
+   "question": "Mamba 能线性扩展到百万级序列长度，但 2024 年以来的主流前沿模型大多采用「少量注意力层 + 大量 Mamba 层」的混合架构，而不是纯 Mamba。主要原因是什么？",
+   "options": [
+    "Mamba 的计算复杂度其实高于注意力，混入注意力层是为了降低整体算力开销",
+    "Mamba 无法处理超过几千 token 的序列，长上下文部分必须交给注意力层",
+    "固定大小的状态把历史有损压缩，精确召回远处具体 token 的任务上弱，要靠注意力补",
+    "Mamba 的参数随输入变化，导致训练完全无法并行，只能靠注意力层分担训练"
+   ],
+   "answer": 2,
+   "explanation": "SSM 和 Mamba 把全部历史压进固定维度的状态，是有损压缩，在大海捞针、精确复制、in-context learning 这类要回看具体 token 的任务上弱于注意力。输入依赖确实让卷积展开失效，但 Mamba 已用硬件感知的并行扫描解决了训练效率。",
+   "question_en": "Mamba scales linearly to million-token sequences, yet since 2024 most frontier models use hybrids — a few attention layers among many Mamba layers — rather than pure Mamba. Why?",
+   "options_en": [
+    "Its compute complexity is actually higher than attention's, so mixing in attention lowers total cost",
+    "It can't handle sequences beyond a few thousand tokens, so attention must take the long-context part",
+    "Its fixed-size state compresses history lossily, so it's weak at precisely recalling a specific distant token; attention fills that gap",
+    "Its input-dependent parameters make training impossible to parallelise, so attention layers have to share the training load"
+   ],
+   "explanation_en": "SSMs and Mamba squeeze all history into a fixed-size state — lossy compression — so they trail attention on needle-in-a-haystack, exact copying and in-context learning. Input dependence does break the convolution trick, but Mamba's hardware-aware parallel scan already restores training efficiency."
+  }
+ ]
+}

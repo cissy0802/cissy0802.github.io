@@ -1,0 +1,69 @@
+{
+ "page": "/thinker-arena/debate.html?d=position-vs-effort",
+ "title": "辩论：机遇和位置，比努力更重要吗？",
+ "page_en": "/thinker-arena/debate.en.html?d=position-vs-effort",
+ "title_en": "Do opportunity and position matter more than effort?",
+ "src_hash": "dc41ab2bffa0",
+ "questions": [
+  {
+   "id": "0bd7bd58af",
+   "question": "一个人在需求正在萎缩的行业里每天加班，觉得只要再拼一点就能翻身。按这场辩论的共识，他最该优先做什么？",
+   "options": [
+    "先果断辞职转行，用一次彻底的离开证明自己改变命运的决心",
+    "先审势择地：弄清行业和岗位在扩还是在缩、能容下几个自己，再决定力气往哪儿使",
+    "承认环境决定一切，努力在这种处境里没有意义，不如顺其自然",
+    "继续加倍努力，努力总会被看见，位置的好坏只影响结果来得早晚"
+   ],
+   "answer": 1,
+   "explanation": "共识是位置与努力相乘，次序上先审势择地、再谈用力，顺序颠倒的勤奋是最贵的浪费。全场没人站在「努力无用」一边；结论也明确反对先辞职证明勇气，主张用低成本的小实验判断哪里值得下注。",
+   "question_en": "Someone works overtime every day in an industry where demand is shrinking, believing a bit more grit will turn things around. By the debate's consensus, what should they prioritise?",
+   "options_en": [
+    "Quit and switch fields at once, proving the resolve to change one's fate with a clean break",
+    "Read the terrain first: is the field and role growing or shrinking, how many like them can it hold — then decide where effort goes",
+    "Accept that circumstances decide everything; effort is pointless here, so just go with the flow",
+    "Double down; effort always gets noticed, and position only affects how soon results arrive"
+   ],
+   "explanation_en": "The consensus: position and effort multiply, and the order is survey the terrain and choose ground first, then apply force — diligence in the wrong order is the costliest waste. No one argued effort is useless, and the conclusions explicitly advise against quitting to prove courage, favouring cheap experiments to see where a bet is worth placing."
+  },
+  {
+   "id": "5016d5735e",
+   "question": "辩论总结指出，「位置」底下其实是两种东西：可以挑的赛道，和必须有人腾出来才空得出来的位子。用来分辨它们的那一问是什么？",
+   "options": [
+    "这个位置是靠努力挣来的还是靠运气得到的",
+    "进入这个位置需要的是能力还是关系",
+    "这个位置的薪酬是不是高于行业平均水平",
+    "进去时，有没有人因此必须出来"
+   ],
+   "answer": 3,
+   "explanation": "总结说：赛道是选择题，你挪进去不占谁的地方；编制、职称、地盘、团队核心角色是排队题，零和的。判别只需一问——进去时有没有人因此出来。「换个塘」在赛道里成立，在零和的位子里只是把队排到别处。",
+   "question_en": "The debate's summary says 'position' hides two different things: a track you can choose, and a slot that only opens when someone vacates it. What single question tells them apart?",
+   "options_en": [
+    "Was the position earned through effort or obtained by luck?",
+    "Does getting in depend on ability or on connections?",
+    "Does the position pay above the industry average?",
+    "When you step in, does someone else have to step out?"
+   ],
+   "explanation_en": "The summary says a track is a choice — moving in takes no one's place — while posts, titles, turf and core team roles are a queue, zero-sum. One question separates them: does someone have to leave when you enter? 'Find another pond' works for tracks; for zero-sum slots it just moves you to another queue."
+  },
+  {
+   "id": "2286857085",
+   "question": "辩论结论里，被认为「最危险」的努力方式是哪一种？",
+   "options": [
+    "把全部努力用于维持当前位置，挤掉探索所需的时间、现金和余裕，失去选择位置的能力",
+    "花太多时间探索新的行业和城市，在每个地方都浅尝辄止、积累不深",
+    "过早认清结构性限制，因此放弃在现有体系内的一切竞争",
+    "努力程度不够，在当前岗位上没有尽全力，因而错过了被提拔的机会"
+   ],
+   "answer": 0,
+   "explanation": "结论说较少被谈到的风险是努力过满：把力气全用在「利用」当前岗位，挤掉「探索」需要的时间、现金和心理余裕，即使看见机会也承担不起试错。解法是逐步购买选择权——留缓冲、做低成本试验、建弱联系、产出可公开验证的作品。",
+   "question_en": "According to the debate's conclusions, which way of applying effort is 'the most dangerous'?",
+   "options_en": [
+    "Pouring all effort into holding the current position, crowding out the time, cash and slack that exploring needs",
+    "Spending so much time exploring new fields and cities that nothing gets built up deeply",
+    "Recognising structural limits too early and giving up all competition within the existing system",
+    "Not trying hard enough in the current role, and so missing the chance at promotion"
+   ],
+   "explanation_en": "The conclusions flag an under-discussed risk: over-full effort spent exploiting the current role crowds out the time, cash and headroom exploration needs, so even a visible opportunity can't be afforded. The remedy is buying optionality bit by bit — a buffer, cheap experiments, weak ties, publicly verifiable work."
+  }
+ ]
+}

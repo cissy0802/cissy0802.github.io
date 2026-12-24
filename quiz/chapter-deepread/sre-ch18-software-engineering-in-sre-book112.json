@@ -1,0 +1,69 @@
+{
+ "page": "/chapter-deepread/sre-ch18-software-engineering-in-sre-book112.html",
+ "title": "Google SRE 第 18 章 · SRE 中的软件工程 — 专业书籍精读 Book 112",
+ "page_en": "/chapter-deepread/sre-ch18-software-engineering-in-sre-book112.en.html",
+ "title_en": "Google SRE Ch 18 · Software Engineering in SRE — Books Deep-Read 112",
+ "src_hash": "17d37629c384",
+ "questions": [
+  {
+   "id": "24fa22c6ef",
+   "question": "Google SRE 第 18 章的「意图阶梯」里，最抽象的一级是直接告诉系统「让服务 Foo 达到 99.999% 可用」。书里为什么不把它当作目标，而停在「声明需求 + N+2 冗余」那一级？",
+   "options": [
+    "声明可靠性需要把每个集群的核数都写死，失去了自动化的空间",
+    "99.999% 的目标太容易达成，求解器会给出过度节省的方案",
+    "可靠性到资源的映射还不成熟，中间缺的环节太多",
+    "这一级太具体，集群一换、预测一改整个声明就作废，比填表还脆"
+   ],
+   "answer": 2,
+   "explanation": "书中把第 ③ 级「声明目标 + N+2」视为甜点：抽象到足以让机器接手，又具体到能真正求解。第 ④ 级听起来最美，但可靠性到资源的完整映射不成熟，书里判定落不了地。写死核数、一改就作废，是阶梯最底层那一级的毛病。",
+   "question_en": "In the 'intent ladder' of Google SRE Chapter 18, the most abstract rung is telling the system \"run service Foo at 99.999% availability\". Why does the book stop at 'declare demand plus N+2 redundancy' instead?",
+   "options_en": [
+    "Declaring reliability forces you to hard-code each cluster's cores, leaving no room for automation",
+    "Five nines is too easy to hit, so the solver would return an overly frugal plan",
+    "The mapping from reliability to resources is still immature; turning five nines into how many cores and where has too many missing links",
+    "That rung is too concrete — change a cluster or a forecast and the whole declaration breaks, worse than a spreadsheet"
+   ],
+   "explanation_en": "The book treats rung three — goals plus N+2 — as the sweet spot: abstract enough for a machine to take over, concrete enough to actually solve. Rung four sounds best, but the full reliability-to-resource mapping is immature and the book judges it unworkable. Hard-coded cores that break on any change describe the bottom rung."
+  },
+  {
+   "id": "0fd1e0fb6b",
+   "question": "团队把容量规划交给 Auxon 这类求解器后，配置里忘了写 N+2 冗余约束。会发生什么？",
+   "options": [
+    "求解器报告「无解」，并指出缺了哪一条冗余约束",
+    "求解器按历史峰值乘一个安全系数，自动留出富余容量",
+    "只配刚好够用的 N 份，不留任何备份，也不提醒你",
+    "求解器检测到可靠性风险，会自动补上行业默认的冗余份数"
+   ],
+   "answer": 2,
+   "explanation": "本章反复强调：求解器只严格优化你写下来的目标，没写进约束的东西一定会被替你省掉——忘了写 N+2，它就给你 N，而且不会提醒。人的活因此没有消失，只是从填表变成把约束写对。「无解时指出冲突约束」只在写下的约束彼此冲突时才发生。",
+   "question_en": "After handing capacity planning to a solver like Auxon, a team forgets to include the N+2 redundancy constraint. What happens?",
+   "options_en": [
+    "The solver reports the problem as infeasible and points to the missing redundancy constraint",
+    "The solver multiplies historical peak by a safety factor and leaves headroom automatically",
+    "The solver allocates exactly the N copies demand requires, no spares at all, and never warns you",
+    "The solver detects the reliability risk and adds an industry-default redundancy level"
+   ],
+   "explanation_en": "The chapter stresses that the solver optimises exactly what you wrote: anything not in the constraints will be optimised away — forget N+2 and you get N, with no warning. Human work doesn't disappear; it shifts from filling spreadsheets to getting constraints right. Pointing to conflicting constraints only happens when written constraints clash."
+  },
+  {
+   "id": "28355461bb",
+   "question": "有人说：「我们已经上了自动扩缩（autoscaling），容量规划可以不做了。」按本章，这句话错在哪里？",
+   "options": [
+    "两者时间尺度不同：自动扩缩在分钟级重新分配已有机器，解决不了季度级「机器买没买、到没到货」",
+    "自动扩缩其实就是容量规划的高级版，只是缺少一个混合整数规划求解器",
+    "自动扩缩只适用于无状态服务，有状态服务才需要做容量规划",
+    "自动扩缩会持续超配浪费钱，容量规划的目的就是取代它来省成本"
+   ],
+   "answer": 0,
+   "explanation": "本章说最容易搞混的就是这一组：自动扩缩在秒到分钟级对已有机器做再分配，容量规划在季度级决定要不要买、买多少、摆哪里。自动扩缩解决不了「机器还没到货」，容量规划也追不上午高峰，谁也替代不了谁。把意图式规划当自动扩缩的高级版是本章点名的误解。",
+   "question_en": "Someone says: \"We have autoscaling now, so we can skip capacity planning.\" According to the chapter, what's wrong with this?",
+   "options_en": [
+    "They work on different timescales: autoscaling reshuffles existing machines in minutes; it can't decide quarterly what to buy or whether it has arrived",
+    "Autoscaling is just an advanced form of capacity planning that lacks a mixed-integer solver",
+    "Autoscaling only suits stateless services; capacity planning is only needed for stateful ones",
+    "Autoscaling overprovisions and wastes money; capacity planning exists to replace it and cut cost"
+   ],
+   "explanation_en": "The chapter calls this the most common confusion: autoscaling reallocates existing machines over seconds to minutes, while capacity planning decides quarterly whether to buy, how much and where. One can't fix 'the machines haven't arrived', the other can't chase a lunchtime peak. Treating intent-based planning as fancy autoscaling is a misconception the chapter names."
+  }
+ ]
+}

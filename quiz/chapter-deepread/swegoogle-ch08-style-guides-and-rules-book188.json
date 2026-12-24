@@ -1,0 +1,69 @@
+{
+ "page": "/chapter-deepread/swegoogle-ch08-style-guides-and-rules-book188.html",
+ "title": "Software Engineering at Google 第 8 章 · 风格指南与规则 — 专业书籍精读 Book 188",
+ "page_en": "/chapter-deepread/swegoogle-ch08-style-guides-and-rules-book188.en.html",
+ "title_en": "Software Engineering at Google Ch 8 · Style Guides and Rules — Book Deep-Read 188",
+ "src_hash": "768c4598ff20",
+ "questions": [
+  {
+   "id": "d8d1f48979",
+   "question": "Google C++ 风格指南没有专门立一条规则禁止 goto。按本章介绍的立规原则，原因是什么？",
+   "options": [
+    "goto 其实是一种可读性很好的写法，Google 鼓励在合适的地方使用",
+    "goto 的使用交给代码评审者个人判断，属于品味问题而不是规则问题",
+    "它已极少见，立规则只增加记忆负担，不值回票价",
+    "C++ 编译器已经在语言层面禁止了 goto，风格指南没必要重复"
+   ],
+   "answer": 2,
+   "explanation": "这是「规则必须值回票价」的反例：每条规则都要求所有人记住，收益必须超过成本。不讨论 goto 不是因为它好，而是它在代码库里已极少见，为没人犯的错立规则只是徒增记忆负担。",
+   "question_en": "The Google C++ style guide has no rule specifically banning goto. Under the rule-making principles in this chapter, why not?",
+   "options_en": [
+    "goto is actually quite readable, and Google encourages it where appropriate",
+    "Whether to use goto is left to each reviewer's judgment as a matter of taste, not of rules",
+    "goto is already rare in the codebase, so a rule would just add one more thing for everyone to remember, costing more than it gains",
+    "C++ compilers already forbid goto at the language level, so the guide needn't repeat it"
+   ],
+   "explanation_en": "This is the counterexample for 'rules must pull their weight': every rule costs everyone memory, so its benefit must exceed that cost. goto isn't covered because it's already rare, not because it's good — legislating against an error nobody makes is pure overhead."
+  },
+  {
+   "id": "6088178354",
+   "question": "Google C++ 风格指南建议不使用异常。指南自己给出的理由是什么？",
+   "options": [
+    "异常会显著拖慢程序运行速度，在 Google 的规模下性能损失无法接受",
+    "出于实际而非哲学理由：既有代码不是为异常设计的，引入代价更大；若从头来过结论可能不同",
+    "异常让错误处理的路径不可见，违反了「为读者优化」这一条首要原则",
+    "异常机制本质上是糟糕的错误处理设计，任何新项目都应该避免使用"
+   ],
+   "answer": 1,
+   "explanation": "指南写明反对异常「并非出于哲学或道德理由，而是出于实际理由」，因为既有代码不耐受异常，并承认「如果一切从头来过，结论很可能不同」。这是「向现实让步」加「写明理由」的样板；把它当成「异常不好」的普遍结论照搬到新项目，是本章点名的误区。",
+   "question_en": "The Google C++ style guide advises against exceptions. What reason does the guide itself give?",
+   "options_en": [
+    "Exceptions slow programs significantly, and at Google's scale the performance hit is unacceptable",
+    "Practical, not philosophical: existing code wasn't written for exceptions, so adopting them costs more; starting fresh might change the answer",
+    "Exceptions hide error-handling paths, violating the overriding principle of optimising for the reader",
+    "Exceptions are inherently a bad error-handling design that every new project should avoid"
+   ],
+   "explanation_en": "The guide says its stance is \"not based on philosophical or moral grounds, but practical ones\": existing code isn't exception-tolerant, and \"things would probably be different if we had to do it all over again from scratch\". It's the model of conceding to practicalities and stating rationale; copying it into a new project as a universal verdict is a mistake the chapter names."
+  },
+  {
+   "id": "f5e512092b",
+   "question": "Go 自带的 gofmt 几乎没有可调选项、只产出一种格式。除了让社区不再为格式争吵，本章认为它更重要的作用是什么？",
+   "options": [
+    "格式统一让机器改写代码变得安全，利于大规模自动变更",
+    "它能在格式化时顺便发现危险的语言特性，替代了静态检查器的大部分工作",
+    "它让代码评审可以完全取消，因为格式正确的代码基本不会有逻辑错误",
+    "它允许每个团队保存自己喜欢的格式配置，从而兼顾一致性和个人偏好"
+   ],
+   "answer": 0,
+   "explanation": "本章说格式统一后，自动化工具改完代码再跑一遍 gofmt，产出与人手写的无法区分，这为大规模自动化变更铺平了路。gofmt 管的只是格式这一最浅的层；危险特性靠检查器，命名和抽象仍靠评审。它恰恰不允许各自配置。",
+   "question_en": "Go's gofmt has almost no options and produces a single format. Beyond ending formatting arguments, what does the chapter see as its more important effect?",
+   "options_en": [
+    "With one format, machine rewrites become safe: run gofmt after a tool's edit and the output is indistinguishable from hand-written code",
+    "It catches dangerous language features while formatting, replacing most of what linters do",
+    "It lets code review be dropped entirely, since well-formatted code rarely has logic bugs",
+    "It lets each team keep its preferred format config, balancing consistency with personal taste"
+   ],
+   "explanation_en": "The chapter says that once format is uniform, a tool can edit code, rerun gofmt and produce output indistinguishable from a human's — paving the way for large-scale automated changes. gofmt only handles the shallowest layer; linters catch dangerous features, and reviews still judge naming and abstraction. It specifically refuses per-team configuration."
+  }
+ ]
+}

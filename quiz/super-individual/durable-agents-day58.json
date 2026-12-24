@@ -1,0 +1,69 @@
+{
+ "page": "/super-individual/durable-agents-day58.html",
+ "title": "Day 58 · Durable Agent Execution — Super Individual",
+ "page_en": "/super-individual/durable-agents-day58.en.html",
+ "title_en": "Day 58 · Durable Agent Execution — Super Individual",
+ "src_hash": "17aec4e2b3d6",
+ "questions": [
+  {
+   "id": "a4fb591a6e",
+   "question": "一个 LangGraph 节点里先调扣款接口、再发确认邮件，在发邮件那一行进程崩溃。即使编译时选了 durability=\"sync\"，重启后会发生什么？",
+   "options": [
+    "从发邮件那一行接着执行，扣款不会重复",
+    "整个节点从第一行重放，扣款会再执行一次",
+    "整张图从入口节点开始全部重跑一遍",
+    "sync 模式逐行落盘，节点内已完成的动作都不会重跑"
+   ],
+   "answer": 1,
+   "explanation": "checkpointer 只在节点边界（super-step 之后）存快照，sync 也只把恢复粒度做到节点边界，节点内的原子性要自己保证。修法是把每个不可逆副作用拆成单独节点，或改用步骤级 journal 引擎。",
+   "question_en": "A LangGraph node charges a card and then sends a confirmation email; the process crashes on the email line. Even compiled with durability=\"sync\", what happens on restart?",
+   "options_en": [
+    "Execution resumes at the email line, so the charge isn't repeated",
+    "The whole node replays from its first line, so the card is charged again",
+    "The entire graph reruns from the entry node",
+    "Sync mode persists line by line, so nothing already done inside the node reruns"
+   ],
+   "explanation_en": "The checkpointer snapshots only at node boundaries (after each super-step); sync merely makes recovery granular to those boundaries, and atomicity inside a node is your job. The fix is one irreversible side effect per node, or a step-level journal engine."
+  },
+  {
+   "id": "898a12a04e",
+   "question": "durable workflow 里调用支付 API 时要带幂等键，让下游对重复请求去重。这个键应该怎么生成？",
+   "options": [
+    "每次调用时用 uuid4() 生成一个新的随机 ID",
+    "用发起调用那一刻的时间戳拼上用户 ID",
+    "用这次调用参数内容的哈希值，金额和收款人相同就算同一笔",
+    "由 workflow_id 加步骤序号派生"
+   ],
+   "answer": 3,
+   "explanation": "键必须在 replay 时保持不变、不同次调用又互不相同，所以要绑在调用在 journal 中的位置上。uuid4 和时间戳每次重放都会变，去重失效；按内容哈希会把故意重复的两次调用（比如两笔同额付款或轮询）错误合并成一次。",
+   "question_en": "In a durable workflow, a payment API call carries an idempotency key so the downstream service can dedupe retries. How should the key be generated?",
+   "options_en": [
+    "Generate a fresh random ID with uuid4() on every call",
+    "Concatenate the timestamp at call time with the user ID",
+    "Hash the call's arguments, so the same amount and payee count as one payment",
+    "Derive it from the workflow_id plus the step's sequence number in the journal"
+   ],
+   "explanation_en": "The key must stay identical across replays yet differ between distinct calls, so bind it to the call's position in the journal. uuid4 and timestamps change on every replay, defeating dedup; hashing the content wrongly merges two deliberate identical calls, such as two equal payments or polling."
+  },
+  {
+   "id": "e828bfc6d0",
+   "question": "durable execution 要求 workflow 主体确定、可重放，而 agent 的本质是让 LLM 动态决定下一步。两者为什么不矛盾？",
+   "options": [
+    "把 LLM 的 temperature 设为 0，让同一 prompt 每次输出相同，workflow 就能确定重放",
+    "replay 时重新调用一次 LLM，引擎比对新旧输出，一致才继续，不一致就报错",
+    "durable 引擎只支持事先画好的静态 DAG，agent 的动态决策要放到引擎之外去做",
+    "LLM 调用放在 step 或 activity 里，输出被 journal 冻结，workflow 只拿这个已确定的值走分支"
+   ],
+   "answer": 3,
+   "explanation": "不确定性发生在 activity 边界之内：决策一旦发生，结果写进 journal，replay 时直接吐回旧值，workflow 看到的永远是已坍缩的结果。temperature=0 讲的是采样确定性（同 prompt 同输出），和「同函数重放走同一条路」是两种不同的确定性。",
+   "question_en": "Durable execution requires a deterministic, replayable workflow body, while an agent's whole point is letting an LLM decide the next step dynamically. Why is there no conflict?",
+   "options_en": [
+    "Set the LLM's temperature to 0 so the same prompt always gives the same output, making replay deterministic",
+    "On replay the engine calls the LLM again and compares old and new outputs, continuing only if they match",
+    "Durable engines only support static, predefined DAGs, so dynamic agent decisions are made outside the engine",
+    "The LLM call lives in a step or activity whose output is frozen in the journal; the workflow just branches on that fixed value"
+   ],
+   "explanation_en": "The nondeterminism happens inside the activity boundary: once a decision is made it's journaled, and replay returns the recorded value, so the workflow only ever sees collapsed results. Temperature 0 is sampling determinism (same prompt, same output) — a different kind from 'the same function replays down the same path'."
+  }
+ ]
+}

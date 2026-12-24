@@ -1,0 +1,69 @@
+{
+ "page": "/mathematics/model-theory-day47.html",
+ "title": "模型论与基础 · Day 47 — Mathematics",
+ "page_en": "/mathematics/model-theory-day47.en.html",
+ "title_en": "Model Theory & Foundations · Day 47 — Mathematics",
+ "src_hash": "554ad2dad49a",
+ "questions": [
+  {
+   "id": "075c4aa5b7",
+   "question": "哥德尔 1929 年证明了一阶逻辑的完备性，1931 年又证明了不完备定理。两者为什么不矛盾？",
+   "options": [
+    "完备性说一阶推演规则够用，凡在所有模型里都真的句子都证得出；不完备说算术的公理不够",
+    "不完备定理修正了完备性定理，说明 1929 年的证明对算术来说其实有漏洞",
+    "两者都在说算术，只是完备性假设了二阶归纳公理，不完备只用一阶公理",
+    "完备性只对有限模型成立，不完备定理讨论的是无穷模型，两者的适用范围不同"
+   ],
+   "answer": 0,
+   "explanation": "文章明确提醒别混淆：完备性关于逻辑本身——语义蕴涵与语法可导外延相同；不完备关于某个理论——算术的公理钉不住所有关于自然数的真命题。一个讲推演规则，一个讲公理选择，并不冲突。完备性对有限模型反而会失效。",
+   "question_en": "Gödel proved first-order logic complete in 1929 and proved incompleteness in 1931. Why don't these conflict?",
+   "options_en": [
+    "Completeness says the proof rules suffice — anything true in every model is provable; incompleteness says arithmetic's axioms fall short",
+    "Incompleteness corrected the completeness theorem, showing the 1929 proof has a gap where arithmetic is concerned",
+    "Both are about arithmetic; completeness assumes second-order induction while incompleteness uses first-order axioms only",
+    "Completeness only holds for finite models while incompleteness concerns infinite ones, so their scopes differ"
+   ],
+   "explanation_en": "The article warns against conflating them: completeness is about logic itself — semantic consequence and derivability coincide; incompleteness is about one theory — arithmetic's axioms can't capture every truth about the naturals. One concerns inference rules, the other the choice of axioms. Completeness actually fails on finite models."
+  },
+  {
+   "id": "af337f4666",
+   "question": "在算术语言里加一个常数 c，再加无穷多条公理 c>0、c>1、c>2……。由紧致性定理能得出什么？",
+   "options": [
+    "这组公理自相矛盾，因为不可能有一个数大于所有自然数，所以没有任何模型",
+    "它证明了标准自然数里存在最大元，只是这个元素无法被一阶公式写出来",
+    "任何有限片段都满足不了这组公理，只有在二阶逻辑里它才可能有模型",
+    "整套公理有模型，含一个大于所有标准自然数的元素"
+   ],
+   "answer": 3,
+   "explanation": "任取有限条公理，最苛刻的不过是 c>n，让 c 取 n+1 即可，普通自然数就是模型；紧致性于是断言整套公理也有模型，那里住着一个非标准元素。结论是一阶语言说不出「有限」，也钉不死「这就是自然数」。它没有推出矛盾，因为矛盾必须在有限多条里暴露。",
+   "question_en": "Add a constant c to the language of arithmetic, plus infinitely many axioms c>0, c>1, c>2, … What does the compactness theorem give you?",
+   "options_en": [
+    "The axioms contradict each other, since no number exceeds all naturals, so there is no model at all",
+    "It proves the standard naturals have a largest element that no first-order formula can name",
+    "No finite fragment can be satisfied; the set could only have a model in second-order logic",
+    "The whole set has a model containing an element larger than every standard natural, so first-order logic can't pin down ℕ"
+   ],
+   "explanation_en": "Any finite subset demands at most c>n, so let c be n+1 and the ordinary naturals satisfy it; compactness then says the whole set has a model, which contains a non-standard element. First-order language can't express 'finite' or nail down 'these are the naturals'. No contradiction arises, because a contradiction would have to show up in finitely many axioms."
+  },
+  {
+   "id": "87463db4f5",
+   "question": "只含加法的自然数算术可判定，补上乘法（PA）就不可判定，而带加法和乘法的实数理论（实闭域）又可判定。按文中的分析，分水岭在哪里？",
+   "options": [
+    "有没有量词：只要公式含量词，就无法用有限次算术判断真假",
+    "结构的大小：可数的结构可判定，不可数的结构更复杂、更难判定",
+    "能否在理论内部定义出整数、从而编码计算",
+    "有没有乘法：有乘法就不可判定"
+   ],
+   "answer": 2,
+   "explanation": "关键不在对象多不多，而在能否在理论内部模拟计算。实闭域有乘法也可判定，正因为没有一阶公式挑得出整数；它的量词也都能被消去。「结构越大越难判定」恰恰被实数这个例子推翻。",
+   "question_en": "Natural-number arithmetic with only addition is decidable, adding multiplication (PA) makes it undecidable, yet the real numbers with addition and multiplication (real closed fields) are decidable again. Where does the article put the dividing line?",
+   "options_en": [
+    "Whether quantifiers appear: any formula with quantifiers can't be settled by finite arithmetic",
+    "The size of the structure: countable ones are decidable, uncountable ones are harder",
+    "Whether the theory can define the integers internally, letting it encode Turing machines and the halting problem",
+    "Whether multiplication is present: once it's allowed, any theory loses decidability"
+   ],
+   "explanation_en": "It's not how many objects there are but whether the structure can simulate computation inside itself. Real closed fields have multiplication and are still decidable precisely because no first-order formula picks out the integers — and their quantifiers can all be eliminated. 'Bigger structures are harder' is refuted by the reals."
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "page": "/family-craft/paper-science-day20.html",
+ "title": "一起做：纸的科学与艺术",
+ "page_en": "/family-craft/paper-science-day20.en.html",
+ "title_en": "Doing Together: The Science & Art of Paper",
+ "src_hash": "35559583590b",
+ "questions": [
+  {
+   "id": "da165353a0",
+   "question": "一张 A4 纸平铺在两摞书之间，放一块积木就塌；把同一张纸折成波浪再架上去，能多扛好几块。按活动里的解释，纸变强主要是因为什么？",
+   "options": [
+    "折痕像一根根梁，把集中在中间的压力分散开",
+    "折痕把纸纤维压得更紧实，纸这种材料本身变硬了",
+    "折叠后纸叠成了好几层，等于用了更多的纸去承重",
+    "波浪让积木滑向两端，压力直接落到了书上"
+   ],
+   "answer": 0,
+   "explanation": "活动的解释是：平纸一压就弯，因为力全集中在中间那一处；折成波浪后每道褶都在分担重量，像给纸加了梁。纸还是那张纸，材料没变，变的是形状。",
+   "question_en": "A flat sheet of A4 bridging two stacks of books collapses under one block; fold the same sheet into a zigzag and it holds several more. According to the activity, why is it stronger?",
+   "options_en": [
+    "Each fold acts like a beam, spreading load that was concentrated at one spot in the middle",
+    "The creases compress the fibres, so the paper as a material becomes stiffer",
+    "Folding stacks the paper into layers, so effectively more paper is carrying the load",
+    "The zigzag lets the blocks slide toward the ends, so the books take the weight"
+   ],
+   "explanation_en": "The activity explains that flat paper bends because all the force sits at one point in the middle; once corrugated, every fold shares the load, like adding beams. The paper itself is unchanged — what changed is its shape."
+  },
+  {
+   "id": "39971e1234",
+   "question": "孩子们用纸飞机办两项比赛：一项比「飞最远」，一项比「滞空最久」。活动预先提醒家长会看到什么？",
+   "options": [
+    "只要折痕刮得够实、两翼对称，同一架飞机两项都能拿第一",
+    "机头夹回形针的那架两项都赢",
+    "两项冠军往往不是同一架，远和久是两种设计",
+    "翼面最宽的那架通常两项都赢，因为升力越大飞得越远也越久"
+   ],
+   "answer": 2,
+   "explanation": "活动写明「你会发现冠军往往不是同一架」：尖头远程机冲得快、飞得远，宽翼滑翔机飞得慢、飘得久。配重和对称只是让飞机不偏不翻，不会让一架同时擅长两件相反的事。",
+   "question_en": "Kids hold two paper-airplane contests: one for distance, one for time aloft. What does the activity tell parents they will likely see?",
+   "options_en": [
+    "As long as the creases are sharp and the wings symmetric, one plane can win both events",
+    "The plane with a paperclip on its nose usually wins both, because the weight steadies it",
+    "The two winners are usually different planes, since flying far and staying up long are different designs",
+    "The widest-winged plane usually wins both, since more lift means both farther and longer"
+   ],
+   "explanation_en": "The activity says the winner \"often isn't the same plane\": the pointed dart flies fast and far, the broad glider flies slowly and floats. Weight and symmetry only keep a plane from veering or flipping; they don't make one design good at two opposing goals."
+  }
+ ]
+}

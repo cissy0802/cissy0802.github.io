@@ -1,0 +1,69 @@
+{
+ "page": "/neuroscience/depression-bipolar-topic24.html",
+ "title": "Topic 24 · 预防①·抑郁与躁郁 — 神经科学",
+ "page_en": "/neuroscience/depression-bipolar-topic24.en.html",
+ "title_en": "Topic 24 · Prevention ① · Depression & Bipolar — Neuroscience",
+ "src_hash": "0dd798bc48f3",
+ "questions": [
+  {
+   "id": "1478e0373e",
+   "question": "抗抑郁药几小时内就能把神经元之间的血清素堆高，病人却普遍要等两到四周才见好。这个时间差说明了什么？",
+   "options": [
+    "前两到四周的好转主要来自安慰剂效应，药物本身并没有作用",
+    "血清素缺口太大，要连续吃两到四周才能把储备补到正常水平",
+    "起效靠的是下游慢速的可塑性变化，而非补足血清素",
+    "大脑对血清素产生了耐受，需要几周时间等受体重新变得敏感"
+   ],
+   "answer": 2,
+   "explanation": "文章的推理是：若病因真是「缺货」，补上就该立刻好，像贫血补铁。延迟说明治病的那一步发生在这几周里——可塑性被推动，树突与突触慢慢长回。药踩的是可塑性的油门，不是往空油箱加油；氯胺酮从谷氨酸通路直接推突触新生，几小时起效，从反面印证了这点。",
+   "question_en": "Antidepressants raise serotonin between neurons within hours, yet patients typically take two to four weeks to improve. What does this gap suggest?",
+   "options_en": [
+    "Improvement in the first weeks is mostly placebo; the drug itself does nothing",
+    "The serotonin deficit is so large that it takes weeks of dosing to refill stores to normal",
+    "What heals is a slow downstream process driven by sustained serotonin, such as more BDNF and regrown synapses",
+    "The brain becomes tolerant to serotonin and needs weeks for receptors to resensitise"
+   ],
+   "explanation_en": "The argument: if the cause were a shortage, topping it up should work at once, like iron for anaemia. The delay means healing happens over those weeks as plasticity is pushed and dendrites and synapses regrow — the drug presses the plasticity accelerator rather than refilling an empty tank. Ketamine, acting via glutamate within hours, confirms this from the other side."
+  },
+  {
+   "id": "600964bfeb",
+   "question": "约四分之一的抑郁者外周炎症指标偏高。抗炎药在这一亚组里能看出效果，放到全部抑郁者身上效果就被稀释没了。文中由此得出什么结论？",
+   "options": [
+    "炎症是所有抑郁的根本病因，只是多数人的炎症还没被测出来",
+    "抑郁不是一个病，而是若干条不同上游汇进同一个终点",
+    "炎症是抑郁造成的后果，所以抗炎只能缓解症状、不能治本",
+    "抗炎药的剂量不够，加大剂量后对全体抑郁者都会有效"
+   ],
+   "answer": 1,
+   "explanation": "亚组见效、全体被稀释，说明不同的人走的是不同的上游——压力轴、炎症、节律——最后汇到相似的症状清单上。所以「对所有人都有效」的方案本就不该存在，这也解释了精神科为什么常要换药。",
+   "question_en": "About a quarter of people with depression show elevated inflammation markers. Anti-inflammatories show an effect in that subgroup but wash out across all patients. What does the article conclude?",
+   "options_en": [
+    "Inflammation is the root cause of all depression; in most people it just hasn't been detected yet",
+    "Depression isn't one disease but several different upstream causes converging on one endpoint",
+    "Inflammation is a consequence of depression, so anti-inflammatories only treat symptoms",
+    "The doses were too low; higher doses would work for every patient"
+   ],
+   "explanation_en": "Working in a subgroup but washing out overall means different people arrive by different upstream routes — stress axis, inflammation, circadian rhythm — onto a similar symptom list. So no single treatment should be expected to work for everyone, which also explains why psychiatric medications are switched so often."
+  },
+  {
+   "id": "5c696d3a91",
+   "question": "按文中所说，下列哪种情况最像双相障碍躁狂发作的早期信号？",
+   "options": [
+    "连续两周以上情绪低落，对原本喜欢的事都失去了兴趣",
+    "少睡三四小时却不困，反觉脑子特别快、点子多",
+    "失眠了一整晚，第二天格外疲惫烦躁，什么事都提不起劲",
+    "一天之内情绪忽晴忽雨，上午很开心，下午因为小事就低落下去"
+   ],
+   "answer": 1,
+   "explanation": "文中说辨识度最高的早期信号是睡眠需求下降：少睡却不难受，同时脑子快、话变密、计划膨胀。普通失眠第二天是难受的，关键反差就在「不难受」。一天内的忽晴忽雨不是双相，双相的单位是周。",
+   "question_en": "According to the article, which of these most resembles an early sign of a manic episode in bipolar disorder?",
+   "options_en": [
+    "Two weeks or more of low mood and loss of interest in things you used to enjoy",
+    "Several days of sleeping three or four hours, then feeling not tired but unusually sharp and full of ideas",
+    "After one sleepless night, feeling especially drained and irritable the next day",
+    "Mood swinging within a single day — happy in the morning, down over a small thing by afternoon"
+   ],
+   "explanation_en": "The article names reduced need for sleep as the most telling early sign: little sleep without feeling worse, plus racing thoughts, more talk and inflated plans. Ordinary insomnia leaves you feeling bad the next day; the key contrast is not feeling bad. Swings within a day aren't bipolar disorder, which unfolds over weeks."
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "page": "/deep-reading/walden-read30.html",
+ "title": "《瓦尔登湖》",
+ "page_en": "/deep-reading/walden-read30.en.html",
+ "title_en": "Walden — Deep Reading Read 30",
+ "src_hash": "4e325923f449",
+ "questions": [
+  {
+   "id": "1a939bbc26",
+   "question": "你考虑花三万块换一辆更好的车。按梭罗在《经济》一章给出的算法，这辆车的真实成本是什么？",
+   "options": [
+    "这辆车在邻居眼中给你带来的体面",
+    "挣这三万所要交出的生命时间",
+    "三万块的标价加上保险、保养和油费",
+    "三万块如果拿去投资能赚到的收益"
+   ],
+   "answer": 1,
+   "explanation": "梭罗的核心公式是：一件东西的成本，是你为得到它、当下或最终必须拿去交换的那部分生命。钱只是生命的中间兑换券。这把问题从「买得起吗」换成「换得值吗」；把维护费、机会成本算全仍是在算钱，没算到生命。",
+   "question_en": "You're thinking of spending 30,000 on a better car. By Thoreau's reckoning in the chapter 'Economy', what is its true cost?",
+   "options_en": [
+    "The status the car would give you in the neighbours' eyes",
+    "The hours of your life you must hand over to earn that 30,000",
+    "The 30,000 price plus insurance, maintenance and fuel",
+    "What the 30,000 would have earned if invested instead"
+   ],
+   "explanation_en": "Thoreau's formula: the cost of a thing is the amount of life required to be exchanged for it, immediately or in the long run. Money is just an exchange token for life. It turns 'can I afford it?' into 'is it worth it?'; adding upkeep or opportunity cost is still counting money, not life."
+  },
+  {
+   "id": "49dffc5422",
+   "question": "有人批评：「梭罗离镇子才两公里，常回去吃饭，母亲还替他洗衣服，根本算不上隐居。」按这篇精读，这个批评的问题在哪里？",
+   "options": [
+    "它忽视了梭罗是在为后人示范如何彻底脱离社会、在荒野中独立生存",
+    "它说得完全对，这些事实足以证明《瓦尔登湖》的全部论点都站不住",
+    "它搞错了事实，梭罗在林中两年里从未回过镇上，也没有访客",
+    "它把书当成荒野求生记录来挑刺，而那本是一场设在文明边缘、可随时回城的哲学实验"
+   ],
+   "answer": 3,
+   "explanation": "精读把「硬核野人」列为最大的误读：他从不是要教你荒野求生，湖畔只是一块思想实验台，拿求生标准挑刺是没读懂它想干嘛。另一个批评——自愿清贫是有退路的特权——精读认为很实，但那是另一个问题。",
+   "question_en": "A critic says: \"Thoreau lived two kilometres from town, went back for dinners, and his mother did his laundry — that's no retreat from society.\" According to this reading, what's wrong with the criticism?",
+   "options_en": [
+    "It misses that Thoreau was showing future readers how to leave society completely and survive alone in the wild",
+    "It's entirely right; these facts are enough to sink every argument in Walden",
+    "It gets the facts wrong; in two years Thoreau never went back to town and had no visitors",
+    "It judges the book as a wilderness-survival record, when it was a philosophical experiment at civilisation's edge with town always within reach"
+   ],
+   "explanation_en": "The reading calls the 'hardcore backwoodsman' image the biggest misreading: he never meant to teach wilderness survival, and the lakeside was a test bench for ideas, so faulting him by survival standards misses the point. A different critique — that voluntary poverty is a privilege with a way out — the reading considers solid, but that's a separate issue."
+  },
+  {
+   "id": "7e3d970edf",
+   "question": "梭罗说「我们并没有乘着铁路走，是铁路乘着我们走」。按这篇精读，他反对的究竟是什么？",
+   "options": [
+    "铁路和机器本身，主张退回没有技术的农耕生活",
+    "人被手段反噬，活成了维护车和房的工具",
+    "享受与舒适，主张受苦和苦行本身就是美德",
+    "城市生活，主张所有人都搬进林子里过简朴日子"
+   ],
+   "answer": 1,
+   "explanation": "精读说别把它读成反对一切文明、一切科技：梭罗反的是人被手段反噬，要问的永远是「这东西在服务你，还是你在服务它」。他自己住满两年就离开了，林中生活是方法不是教条；简化也不是苦行，而是腾出手去真正地活。",
+   "question_en": "Thoreau wrote, \"We do not ride upon the railroad; it rides upon us.\" According to this reading, what was he actually against?",
+   "options_en": [
+    "Railways and machines as such, calling for a return to farming without technology",
+    "People being consumed by their means — living as servants of the faster car and bigger house they chase",
+    "Pleasure and comfort, holding that hardship and asceticism are virtues in themselves",
+    "City life, urging everyone to move to the woods and live simply"
+   ],
+   "explanation_en": "The reading warns against taking it as opposition to all civilisation and technology: what Thoreau opposed was being consumed by the means, always asking whether a thing serves you or you serve it. He left after two years himself — the woods were a method, not a doctrine — and simplicity wasn't asceticism but freeing your hands to really live."
+  }
+ ]
+}

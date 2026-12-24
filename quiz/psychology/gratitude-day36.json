@@ -1,0 +1,69 @@
+{
+ "page": "/psychology/gratitude-day36.html",
+ "title": "心理学 Day 36：感恩的科学 — 可测量的注意力训练",
+ "page_en": "/psychology/gratitude-day36.en.html",
+ "title_en": "Psychology Day 36: The Science of Gratitude — Trainable Attention",
+ "src_hash": "a4c731e23b87",
+ "questions": [
+  {
+   "id": "66d3447f64",
+   "question": "你向同事道谢后，对方的反应是急着要找机会「还你这个人情」，之后反而和你保持距离。按文中的区分，这说明了什么？",
+   "options": [
+    "说明感谢得还不够具体，只要说得更具体，对方的亏欠感就会自然转成亲近",
+    "触发的是亏欠而非感恩：亏欠让人还债后疏远",
+    "对方天生不擅长接受感谢",
+    "说明感恩本来就会带来还债的压力，这是「发现-提醒-巩固」循环的正常一步"
+   ],
+   "answer": 1,
+   "explanation": "文中把感恩和亏欠明确分开：亏欠让人想尽快还债然后疏远，感恩让人想靠近。如果道谢让对方觉得「欠了你」，触发的是亏欠。「发现-提醒-巩固」说的是感恩让人更愿意投入关系，而不是还债。",
+   "question_en": "After you thank a colleague, they rush to find a way to 'repay the favour' and then keep their distance. By the article's distinction, what does this indicate?",
+   "options_en": [
+    "Your thanks weren't specific enough; make it more specific and their sense of debt will turn into warmth",
+    "Your thanks triggered indebtedness rather than gratitude: debt makes people repay and withdraw, gratitude draws them closer",
+    "They're just bad at receiving thanks; it has nothing to do with how you said it",
+    "Gratitude always brings pressure to repay; that is a normal step in the find-remind-and-bind cycle"
+   ],
+   "explanation_en": "The article separates the two: indebtedness makes people want to pay back quickly and then pull away; gratitude makes them want to come closer. If your thanks leaves someone feeling they owe you, you've triggered indebtedness. Find-remind-and-bind describes gratitude increasing investment in a relationship, not settling a debt."
+  },
+  {
+   "id": "003668a2cc",
+   "question": "住进新房一年后，当初的喜悦已经褪成习以为常。按文中介绍的方法，哪种做法最能重新唤起真实的感激？",
+   "options": [
+    "再添置一批新家具和装饰，用新鲜感把喜悦找回来",
+    "提醒自己很多人连房子都没有，自己已经很幸运了",
+    "每天睡前把这套房子的好处一条条列出来，越多越好",
+    "具体想象：如果这个家从未出现，会怎样"
+   ],
+   "answer": 3,
+   "explanation": "文中推荐「心理减法」：想象某件好事从未发生，比单纯罗列好处更能激起感激，因为它打断了享乐适应。不断叠加新刺激会被适应再次抹平；用「别人更惨」来要求自己感恩，文中则提醒那可能是在压住真实感受。",
+   "question_en": "A year after moving into a new home, the initial joy has faded into routine. Using the methods in the article, which is most likely to rekindle genuine gratitude?",
+   "options_en": [
+    "Buy a round of new furniture and decor so novelty brings the joy back",
+    "Remind yourself that many people have no home at all, so you're already lucky",
+    "List the house's good points every night before bed — the longer the list the better",
+    "Concretely imagine what life would look like if this home had never come into your life"
+   ],
+   "explanation_en": "The article recommends mental subtraction: imagining a good thing never happened stirs more gratitude than listing its benefits, because it interrupts hedonic adaptation. Piling on new stimuli just gets adapted away again, and 'others have it worse' can become a way of shutting down real feelings."
+  },
+  {
+   "id": "808239c858",
+   "question": "根据文中介绍的元分析，怎样描述感恩干预的效果最准确？",
+   "options": [
+    "比不做强（小到中等），比其他积极活动优势很小",
+    "几乎没有效果，早期的正面结果都是发表偏倚造成的，已被元分析推翻",
+    "效果很大，对临床抑郁可以作为替代治疗，而且越频繁练习效果越好",
+    "在各种文化里效果一致，亚裔和欧裔样本的提升幅度基本相同"
+   ],
+   "answer": 0,
+   "explanation": "Davis 等与 Dickens 的元分析显示：相对什么都不做，效果小到中等；相对记录日常等其他积极活动，优势很小或消失；它不能替代抑郁治疗，而且对亚裔美国人的效果弱于欧裔。这就是文中说的「被过度营销」，但不等于完全无效。",
+   "question_en": "Based on the meta-analyses the article cites, what's the most accurate description of gratitude interventions' effect?",
+   "options_en": [
+    "Small to moderate versus doing nothing, but the edge over other positive activities is small or vanishes",
+    "Essentially nil; early positive results were publication bias and have been overturned",
+    "Large enough to replace treatment for clinical depression, and the more often you practise the better",
+    "Consistent across cultures, with Asian and European American samples improving about equally"
+   ],
+   "explanation_en": "The meta-analyses by Davis et al. and Dickens find a small-to-moderate effect against no intervention, but little or no advantage over other positive activities such as journaling daily events; it can't replace depression treatment, and it works less well for Asian Americans than European Americans. Oversold, but not useless."
+  }
+ ]
+}
