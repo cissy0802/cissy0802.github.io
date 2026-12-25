@@ -1,0 +1,69 @@
+{
+ "page": "/synthesis/compounding.html",
+ "title": "复利：一门不会复利的好生意 · 跨站合成 Syn 8",
+ "page_en": "/synthesis/compounding.en.html",
+ "title_en": "Compounding: An Excellent Business That Doesn't Compound · Synthesis Syn 8",
+ "src_hash": "82209e83eec1",
+ "questions": [
+  {
+   "id": "2e229b0692",
+   "question": "See's Candies 三十五年给伯克希尔贡献了十三亿多美元税前利润，追加资本不到四千万。为什么巴菲特不把它算作复利机器？",
+   "options": [
+    "它的资本回报率其实不高，只是规模大才显得很赚钱",
+    "糖果需求持续衰退，这门生意三十五年里在萎缩",
+    "它每年要交大量税款，打断了复利的连续性",
+    "吸收不了增量资本，赚的钱没地方以同样回报再投"
+   ],
+   "answer": 3,
+   "explanation": "文章说高 ROIC 决定生意有多好，再投资跑道决定复利能滚多久，两者俱全才是复利机器。See's 只有前一半：糖果店再开下去，边际回报就塌了，于是现金被吐出来去别处配置。",
+   "question_en": "Over thirty-five years See's Candies earned Berkshire more than $1.3 billion pre-tax on less than $40 million of added capital. Why didn't Buffett count it as a compounding machine?",
+   "options_en": [
+    "Its return on capital wasn't actually high; it only looked profitable because of its size",
+    "Demand for candy kept declining, so the business shrank over those thirty-five years",
+    "It paid heavy taxes every year, which broke the continuity of compounding",
+    "It couldn't absorb more capital, so its earnings had nowhere to be reinvested at the same return"
+   ],
+   "explanation_en": "The piece says high ROIC determines how good a business is, while the reinvestment runway determines how long it can compound; you need both. See's had only the first: open more candy shops and the marginal return collapses, so the cash was sent elsewhere to be allocated."
+  },
+  {
+   "id": "285163a209",
+   "question": "「每天用 AI 工具提效 5%，按日复利一年后效率会翻成百上千倍。」按这篇的判据，这句话最根本的问题是什么？",
+   "options": [
+    "5% 的增幅太小，日复利至少需要 10% 才有意义",
+    "一年的轮次太少，复利至少要滚十年才看得出来",
+    "今天提的效率没有变成明天的本金，是相加而非相乘，而且有天花板",
+    "AI 工具更新太频繁，链条的连续性被反复打断"
+   ],
+   "answer": 2,
+   "explanation": "文章的第一问是「第二轮的投入从哪来」：这里没有再投资通道，今天那 5% 并没有变成明天那 5% 的本金。它还提醒，复利数学不认天花板，算出荒谬数字时错的通常是没把上限写进模型。",
+   "question_en": "\"Boost your efficiency 5% a day with AI tools, compounded daily, and in a year you'll be hundreds of times more productive.\" By this piece's criteria, what is the most fundamental problem with that claim?",
+   "options_en": [
+    "5% is too small; daily compounding needs at least 10% to matter",
+    "A year is too few rounds; compounding needs at least a decade to show",
+    "Today's efficiency gain doesn't become tomorrow's principal: the gains add rather than multiply, and there's a ceiling",
+    "AI tools update so often that the chain's continuity keeps breaking"
+   ],
+   "explanation_en": "The piece's first test is \"where does the next round's input come from?\" Here there is no reinvestment channel: today's 5% doesn't become the principal for tomorrow's. It also warns that compounding math ignores ceilings, so when you get an absurd number, the mistake is usually leaving the limit out of the model."
+  },
+  {
+   "id": "cd49d0a7c0",
+   "question": "文章认为写作的「作品体」是一条真回路。那它和金融复利相比，主要局限在哪里？",
+   "options": [
+    "它比金融复利更脆弱，一次中断就会让此前积累归零",
+    "边际回报必然随篇数下降，所以终究不会复利",
+    "缺少统一单位，只给得出曲线的形状，给不出曲线上的点",
+    "它只是一种比喻，并不存在真正的再投资回路"
+   ],
+   "answer": 2,
+   "explanation": "文章说非金融复利能给出先平后陡、尾部占大头的形状，却给不出「坚持多久能到什么水平」这样的点，因为第三百篇的手感没法和第一篇加成一个数。它明确把作品体判为真回路，并把一次中断就归零归给声誉这类近似连乘的东西。",
+   "question_en": "The piece judges a writer's body of work to be a genuine compounding loop. Compared with financial compounding, what is its main limitation?",
+   "options_en": [
+    "It is more fragile than finance: a single interruption wipes out everything accumulated",
+    "Marginal returns necessarily fall with each piece, so it never truly compounds",
+    "It lacks a common unit, so it gives the shape of the curve but not points on it",
+    "It is only a metaphor, with no real reinvestment loop behind it"
+   ],
+   "explanation_en": "The piece says non-financial compounding can give the shape (flat then steep, with the tail carrying most of the weight) but not points like \"how long until I reach what level,\" because the feel of your 300th piece can't be added to your first to make a number. It explicitly counts the body of work as a real loop, and attributes the wipe-out-in-one-interruption risk to near-multiplicative things like reputation."
+  }
+ ]
+}

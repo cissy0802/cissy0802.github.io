@@ -1,0 +1,69 @@
+{
+ "page": "/deep-reading/presentation-of-self-read143.html",
+ "title": "《日常生活中的自我呈现》",
+ "page_en": "/deep-reading/presentation-of-self-read143.en.html",
+ "title_en": "The Presentation of Self in Everyday Life",
+ "src_hash": "727df5587f07",
+ "questions": [
+  {
+   "id": "29e5c02347",
+   "question": "面试中，候选人嘴上说「我对这类局面很从容」，手却不停地看表。按戈夫曼，面试官更可能相信哪部分，为什么？",
+   "options": [
+    "两者同等看待，因为印象管理对两者控制得一样多",
+    "相信看表这类流露出的线索，因为它看起来难以伪装",
+    "相信口头陈述，因为有意给出的表达更能代表真实意图",
+    "两者都不信，因为人与人之间无法传递真实的信息"
+   ],
+   "answer": 1,
+   "explanation": "戈夫曼区分「给出的表达」与「流露的表达」，观众天然更信流露的部分，并拿它去核对给出的部分；正因如此才有了无限循环的信息博弈。",
+   "question_en": "In an interview, a candidate says \"I'm very calm in situations like this\" while repeatedly glancing at the clock. According to Goffman, which will the interviewer tend to believe, and why?",
+   "options_en": [
+    "Both equally, because impression management controls both to the same degree",
+    "The clock-glancing and similar cues given off, because they seem hard to fake",
+    "The spoken claim, because deliberately given expressions better reflect real intent",
+    "Neither, because no genuine information can pass between people"
+   ],
+   "explanation_en": "Goffman distinguishes expressions given from expressions given off; audiences naturally trust what is given off and use it to check what is given. That asymmetry is what drives the endless information game."
+  },
+  {
+   "id": "11a5a8cea4",
+   "question": "有人读完戈夫曼后说：「前台都是演的，后台才是真实的自我。」为什么这是误读？",
+   "options": [
+    "戈夫曼认为只有犬儒的演员才有后台，真诚的演员没有",
+    "后台恰恰是虚伪的证据，前台才代表一个人真实的社会身份",
+    "后台也是一种表演，他没设定可最终抵达的本真层",
+    "前后台是固定的物理场所，后台与自我呈现没有关系"
+   ],
+   "answer": 2,
+   "explanation": "戈夫曼那里，在队友面前扮演「放松的自己」也是角色；自我是演出的效果，而不是藏在面具后面的实体。他也明确说后台不是虚伪的证据，而且前后台是相对的、会随场合移动。",
+   "question_en": "Someone finishes Goffman and says, \"The front stage is all acting; the backstage is the real self.\" Why is this a misreading?",
+   "options_en": [
+    "Goffman held that only cynical performers have a backstage, while sincere ones don't",
+    "The backstage is actually the evidence of hypocrisy, and the front shows one's true social identity",
+    "The backstage is a performance too; Goffman posits no authentic layer you finally reach",
+    "Front and back regions are fixed physical places, so the backstage has nothing to do with self-presentation"
+   ],
+   "explanation_en": "For Goffman, playing \"the relaxed me\" in front of teammates is also a role; the self is an effect of performance, not an entity hiding behind the mask. He also says explicitly that the backstage is not proof of hypocrisy, and front and back regions are relative, shifting with the situation."
+  },
+  {
+   "id": "943da1887e",
+   "question": "戈夫曼说的「工作共识」（working consensus）指什么？",
+   "options": [
+    "由在场地位最高的人决定情境定义，其他人服从",
+    "剧班成员事先约定好口径，观众并不参与其中",
+    "在场的人对事实达成真诚的一致，互动才能继续下去",
+    "在场者表面上不挑战某个情境定义，无须真心同意"
+   ],
+   "answer": 3,
+   "explanation": "戈夫曼说情境定义不需要大家真心同意，只需要表面上不被挑战；它不是对事实的共识，而是对「此刻谁的说法暂时被尊重」的共识。社会秩序在微观层面靠人人不拆台。",
+   "question_en": "What does Goffman mean by a \"working consensus\"?",
+   "options_en": [
+    "The highest-status person present sets the definition of the situation and others comply",
+    "Team members agree on a common line in advance, with the audience left out",
+    "Those present genuinely agree on the facts, which is what lets the interaction continue",
+    "Those present outwardly refrain from challenging a definition of the situation, without truly agreeing"
+   ],
+   "explanation_en": "Goffman says the definition of the situation needn't be sincerely shared, only left unchallenged on the surface; it is agreement not about facts but about whose claims are honored for now. At the micro level, social order rests on nobody breaking the performance."
+  }
+ ]
+}

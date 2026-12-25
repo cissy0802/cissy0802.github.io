@@ -1,0 +1,69 @@
+{
+ "page": "/deep-reading/effective-executive-read1000.html",
+ "title": "《卓有成效的管理者》",
+ "page_en": "/deep-reading/effective-executive-read1000.en.html",
+ "title_en": "The Effective Executive",
+ "src_hash": "95c9f33e5038",
+ "questions": [
+  {
+   "id": "3c5bd655d6",
+   "question": "按德鲁克，做一项重大决策应该从哪里开始？",
+   "options": [
+    "先尽可能完整地收集事实，让事实自己指向答案",
+    "先求得全体一致，一致说明大家已经真正理解了问题",
+    "从意见开始，当作假设，再问什么事实能检验它",
+    "先弄清各方都能接受什么，再在其中挑出最优解"
+   ],
+   "answer": 2,
+   "explanation": "德鲁克认为「先收集事实」是假象，因为选哪些事实已取决于心中的假设；他还说没有分歧就不要做决定，并主张先想清楚什么是正确的，而不是什么能被接受。",
+   "question_en": "According to Drucker, where should a major decision start?",
+   "options_en": [
+    "With gathering the facts as completely as possible and letting them point to the answer",
+    "With reaching unanimity, since agreement shows everyone truly understands the problem",
+    "With people's opinions, treated as hypotheses, then asking what facts would prove or refute them",
+    "With finding out what everyone can accept, then choosing the best option among those"
+   ],
+   "explanation_en": "Drucker held that \"gather the facts first\" is an illusion, because which facts you collect already depends on your assumptions. He also said not to decide without disagreement, and to start from what is right rather than what is acceptable."
+  },
+  {
+   "id": "08b598634b",
+   "question": "一个职位接连让三位原本很能干的人都失败了。德鲁克会怎么建议？",
+   "options": [
+    "多半是岗位本身设计得无法完成，应重新设计",
+    "加强对下一任的培训与监督，把标准提得更高",
+    "换一个没有明显短处、各方面都均衡的人来接手",
+    "把三人的共同短处总结成画像，下次招人时专门排除"
+   ],
+   "answer": 0,
+   "explanation": "这是德鲁克的「寡妇制造者」岗位：能干的人接连失败，问题不在人而在岗位，该拆掉重设。找「没有明显短处的人」恰恰是他批评的用人逻辑，只会造就平庸。",
+   "question_en": "A position has defeated three people in a row who were all highly capable before. What would Drucker advise?",
+   "options_en": [
+    "The job itself is probably designed to be impossible and should be redesigned",
+    "Train and supervise the next incumbent more closely and raise the standard",
+    "Bring in someone with no obvious weaknesses who is solid across the board",
+    "Profile the three people's shared weaknesses and screen them out in future hiring"
+   ],
+   "explanation_en": "This is Drucker's \"widow-maker\" job: when capable people keep failing in it, the problem is the job, not the people, and it should be redesigned. Looking for someone with no obvious weaknesses is exactly the hiring logic he criticizes as a recipe for mediocrity."
+  },
+  {
+   "id": "2f05dbc54b",
+   "question": "一位管理者每天有三小时可自由支配，但被切成十几段每次十五分钟的碎片。按德鲁克，真正的问题是什么？",
+   "options": [
+    "只要按优先级排好任务，时间如何分布并不重要",
+    "碎片时间应全部授权给下属，自己只负责拍板",
+    "重要工作要连续时间，关键是有多少整块时间",
+    "三小时的总量已经够用，只需提高每段碎片的效率"
+   ],
+   "answer": 2,
+   "explanation": "德鲁克说写重要报告、想清楚战略问题都需要不被打断的长时间，切成十五分钟的碎片几乎等于白花；所以要「合并」，问题不是有多少时间，而是有多少整块时间。",
+   "question_en": "A manager has three discretionary hours a day, but they come in a dozen fifteen-minute fragments. According to Drucker, what is the real problem?",
+   "options_en": [
+    "As long as tasks are prioritized, how the time is distributed doesn't matter",
+    "The fragments should all be delegated so the manager only makes final calls",
+    "Important knowledge work needs unbroken time; the issue is how much of it comes in large blocks",
+    "Three hours in total is enough; just use each fragment more efficiently"
+   ],
+   "explanation_en": "Drucker says writing an important report or thinking through a strategic question needs long, uninterrupted stretches; cut into fifteen-minute pieces, the same hours are nearly wasted. Hence \"consolidate\": the question isn't how much time you have, but how much of it comes in big blocks."
+  }
+ ]
+}

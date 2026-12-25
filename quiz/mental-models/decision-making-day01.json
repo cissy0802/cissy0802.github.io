@@ -1,0 +1,69 @@
+{
+ "page": "/mental-models/decision-making-day01.html",
+ "title": "思维模型详解：决策与选择 — 2026-05-26",
+ "page_en": "/mental-models/decision-making-day01.en.html",
+ "title_en": "Mental Models Deep Dive: Decision Making — 2026-05-26",
+ "src_hash": "ffd2e1857b7b",
+ "questions": [
+  {
+   "id": "0e5eee8ca5",
+   "question": "一个团队把「项目太慢」追问到「人手不够」就停下，并据此决定招人。按第一性原理的标准，这次分析最可能的问题是什么？",
+   "options": [
+    "应该先列出必败清单，再开始拆解问题",
+    "只拆到习惯的那层就停了，没切到更底层的事实",
+    "拆得太深，丢掉了行业惯例里沉淀下来的宝贵经验",
+    "推理跨越了太多学科边界，结论难以落地"
+   ],
+   "answer": 1,
+   "explanation": "文章说第一性原理最常见的误用是「假拆解」：拆到熟悉的那层就以为到底了，判断标准是推理能否跨越学科边界。说它拆得太深、跨界太多，正好把文章的判据弄反了。",
+   "question_en": "A team traces \"the project is too slow\" back to \"we're understaffed,\" stops there, and decides to hire. By the first-principles standard, what is the most likely flaw?",
+   "options_en": [
+    "It should have listed the ways to guarantee failure before decomposing",
+    "It stopped at the layer it was used to, without cutting down to more basic facts",
+    "It decomposed too far and threw away the valuable experience embedded in industry practice",
+    "Its reasoning crossed too many discipline boundaries to be actionable"
+   ],
+   "explanation_en": "The piece says the most common misuse of first principles is \"fake decomposition\": stopping at a familiar layer and calling it the base. The test is whether the reasoning crosses a discipline boundary, so faulting it for going too deep or crossing too many fields gets the criterion backwards."
+  },
+  {
+   "id": "23da7c704f",
+   "question": "二阶思维真正的杠杆在哪里？",
+   "options": [
+    "比别人更早拿到公开信息并抢先行动",
+    "把推演的时间跨度拉得尽可能远，覆盖五到十年",
+    "对所有决策都至少推演到第三层，绝不停在第一层",
+    "看到决策会改变系统状态和其他参与者的反应"
+   ],
+   "answer": 3,
+   "explanation": "文章明说二阶思维的杠杆不是「想得更远」，而是看到反身性。它也说可逆且影响小的决策用一阶就够，所以「所有决策都推到第三层」并不是它的主张。",
+   "question_en": "Where does the real leverage of second-order thinking lie?",
+   "options_en": [
+    "Getting public information earlier than others and acting on it first",
+    "Stretching your projection as far into the future as possible, five to ten years out",
+    "Pushing every decision to at least the third order and never stopping at the first",
+    "Seeing that your decision changes the state of the system and how other players respond"
+   ],
+   "explanation_en": "The piece says explicitly that the leverage is not thinking further ahead but seeing reflexivity. It also says reversible, low-impact decisions only need first-order thinking, so \"push every decision to the third order\" is not its claim."
+  },
+  {
+   "id": "9f615d6eb0",
+   "question": "两个解释预测力相当：甲表述简短，但暗含好几条没有证据的前提；乙表述更长，需要凭空成立的前提却更少。按奥卡姆剃刀应优先哪个？",
+   "options": [
+    "甲，表述越短越不容易出错",
+    "甲，简单的解释通常更可能为真",
+    "两者等价，预测力相同时剃刀不给出任何偏好",
+    "乙，标准是假设数量，不是听起来是否简单"
+   ],
+   "answer": 3,
+   "explanation": "文章强调剃刀不是「越简单越对」，最常见的误用正是把「听起来简单」和「假设更少」混为一谈；它比较的是凭空成立的前提有几条。",
+   "question_en": "Two explanations predict equally well. A is short to state but quietly relies on several unsupported premises; B is longer to state but needs fewer unsupported premises. Which does Occam's razor favor?",
+   "options_en": [
+    "A: the shorter the statement, the less room for error",
+    "A: simpler explanations are usually more likely to be true",
+    "Neither: with equal predictive power the razor expresses no preference",
+    "B: the criterion is the number of assumptions, not how simple it sounds"
+   ],
+   "explanation_en": "The piece stresses that the razor does not mean \"simpler is truer\"; its most common misuse is exactly conflating \"sounds simple\" with \"has fewer assumptions.\" What it compares is how many premises must hold without support."
+  }
+ ]
+}

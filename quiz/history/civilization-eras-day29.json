@@ -1,0 +1,69 @@
+{
+ "page": "/history/civilization-eras-day29.html",
+ "title": "历史：文明世代之问 — Day 29",
+ "page_en": "/history/civilization-eras-day29.en.html",
+ "title_en": "History: Questions Across Civilizations — Day 29",
+ "src_hash": "3dc5e489808c",
+ "questions": [
+  {
+   "id": "4d5a9235dc",
+   "question": "黑死病后，英格兰农民的处境改善、农奴制瓦解；易北河以东的地主却建立了「第二次农奴制」。这组对照说明了什么？",
+   "options": [
+    "人口崩塌造成劳动力稀缺，迟早会带来农民解放",
+    "东欧受瘟疫打击较轻，劳动力并没有真正变得稀缺",
+    "外生冲击不决定方向，只放大既有的力量对比",
+    "东欧王室冻结工资的法令执行得比英格兰更彻底"
+   ],
+   "answer": 2,
+   "explanation": "文章说同样的瘟疫与短缺，东欧反而加固了束缚，这否证了「人口崩塌自动带来解放」。结果取决于村社组织、领主是否集中、城市强弱这类既有的力量对比。",
+   "question_en": "After the Black Death, English peasants' position improved and serfdom dissolved, while landlords east of the Elbe imposed a \"second serfdom.\" What does this contrast show?",
+   "options_en": [
+    "Population collapse creates labor scarcity, which sooner or later frees the peasantry",
+    "The plague hit the east more lightly, so labor never really became scarce",
+    "An external shock doesn't set the direction; it amplifies the balance of power already in place",
+    "Wage-freeze laws were enforced more thoroughly in the east than in England"
+   ],
+   "explanation_en": "The piece says the same plague and the same shortage tightened bondage in the east, refuting the idea that demographic collapse automatically brings liberation. The outcome depended on the existing balance of power: village organization, how concentrated the lords were, how strong the towns were."
+  },
+  {
+   "id": "730f092ae8",
+   "question": "佛罗伦萨大教堂穹顶的评审，面对一个没有先例、方案人又不肯公开细节的提议。文章认为他们最值得学的地方是？",
+   "options": [
+    "敢于一次性押注最有天赋的人，因为保守方案注定拖延",
+    "拆成阶段边做边验证，评估多快能看出它不行",
+    "坚持选有大教堂建造资历的人，不把公款押给外行",
+    "先要求公开全部技术细节，由专家论证方案对错再动工"
+   ],
+   "answer": 1,
+   "explanation": "文章说评审的做法不是一次性豪赌，而是让他与对手共同挂名、分阶段验证；启示在决策结构：无法评估方案对错时，改为评估多久能看出它不行。",
+   "question_en": "The judges for Florence's cathedral dome faced a proposal with no precedent, from a man who refused to reveal his methods. What does the piece consider most worth learning from how they handled it?",
+   "options_en": [
+    "They boldly bet everything on the most gifted man, since a cautious plan was bound to stall",
+    "They split the bet into stages, verifying as work went on, judging how soon failure would show",
+    "They insisted on someone experienced with cathedrals instead of staking public money on an outsider",
+    "They demanded full technical disclosure and had experts settle the plan's merit before building"
+   ],
+   "explanation_en": "The piece says the judges did not make one all-in bet: they had him share the commission with a rival and verified in stages. The lesson is in the decision structure: when you can't judge whether a plan is right, judge how quickly you'd find out it's wrong."
+  },
+  {
+   "id": "2efacbc087",
+   "question": "1975 年 Asilomar 会议为什么能达成共识？文章如何评价这份共识？",
+   "options": [
+    "国会已经立法施压，科学家只能接受统一的防护标准",
+    "议程刻意收窄到实验室安全，把伦理与社会后果留给后人",
+    "重组 DNA 的风险本来就很小，所以任何讨论都容易谈拢",
+    "科学家们充分讨论了优生学与生物武器，形成了全面的共识"
+   ],
+   "answer": 1,
+   "explanation": "文章说只有把讨论限制在科学家有发言权的「实验室安全」，才可能达成共识、避免国会接管；批评者指出它的成功恰恰建立在把伦理与社会后果踢出议程之上。",
+   "question_en": "Why was the 1975 Asilomar conference able to reach consensus, and how does the piece assess that consensus?",
+   "options_en": [
+    "Congress had already legislated, so scientists had to accept uniform containment standards",
+    "The agenda was deliberately narrowed to lab safety, excluding ethics and social impact and leaving the hard questions for later",
+    "The risks of recombinant DNA were small anyway, so any discussion would have converged",
+    "Scientists fully debated eugenics and bioweapons and reached a comprehensive agreement"
+   ],
+   "explanation_en": "The piece says consensus was possible only by confining the discussion to lab safety, where scientists had standing, and so heading off congressional takeover. Critics argue its success rested precisely on kicking ethical and social consequences off the agenda."
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "page": "/cs-papers-deepread/firecracker-paper67.html",
+ "title": "Firecracker（microVM）— IT 论文精读 Paper 67",
+ "page_en": "/cs-papers-deepread/firecracker-paper67.en.html",
+ "title_en": "Firecracker (microVMs) — CS Papers Deep-Read Paper 67",
+ "src_hash": "76c009afbd29",
+ "questions": [
+  {
+   "id": "da6dedc94b",
+   "question": "按 Firecracker 论文的关键判断，传统虚拟机开机慢、占内存多，主要慢在哪里？",
+   "options": [
+    "客机内核太大，必须换成为容器设计的内核",
+    "隔离本身就很昂贵，要安全就只能牺牲速度",
+    "CPU 硬件虚拟化指令开销太大，必须用软件去绕过",
+    "模拟整台 PC 的设备模型，而不是虚拟化本身"
+   ],
+   "answer": 3,
+   "explanation": "论文说硬件虚拟化本身并不慢，KVM 已把 CPU 与内存的开销压得很小；秒级开机大半花在 BIOS 自检、总线枚举等假硬件的探测上。于是它把设备砍到只剩四件，推翻了「要安全就得慢」的共识。",
+   "question_en": "According to the Firecracker paper's key insight, where does most of a traditional VM's slow boot and memory overhead come from?",
+   "options_en": [
+    "The guest kernel is too big and must be replaced with one built for containers",
+    "Isolation is inherently expensive, so security can only come at the cost of speed",
+    "The heavy cost of CPU hardware-virtualization instructions, which must be bypassed in software",
+    "Emulating a whole PC's device model for generality, not virtualization itself"
+   ],
+   "explanation_en": "The paper says hardware virtualization itself isn't slow; KVM keeps CPU and memory overhead small. Most of the seconds-long boot goes to probing fake hardware like BIOS self-tests and bus enumeration. So it cut the devices down to four, overturning the belief that security has to be slow."
+  },
+  {
+   "id": "ddb7df64f7",
+   "question": "Firecracker 的 microVM 约 125 毫秒就能跑上用户代码，为什么函数的冷启动仍可能明显偏慢？",
+   "options": [
+    "冷启动的大头常在客户运行时自身的初始化，如 JVM 启动、装载依赖",
+    "每台 microVM 会被不同客户轮流复用，切换前要清理状态",
+    "125 毫秒只是实验室数字，生产中会因超卖拖到好几秒",
+    "jailer 的 seccomp 过滤会拖慢客机的每一次系统调用"
+   ],
+   "answer": 0,
+   "explanation": "论文局限部分说，125 ms 只覆盖从创建到跑上用户代码；真实冷启动的大头往往是 JVM 起来、Python 装依赖这类运行时初始化，后来的快照/恢复正是冲着这一段去的。槽位从不跨客户复用。",
+   "question_en": "A Firecracker microVM can be running user code in about 125 ms. Why can a function's cold start still be noticeably slow?",
+   "options_en": [
+    "Much of the cold start is often the customer's own runtime initializing, like a JVM starting or dependencies loading",
+    "Each microVM is reused by different customers in turn and must be scrubbed between them",
+    "125 ms is a lab figure; in production, overcommitment stretches it to several seconds",
+    "The jailer's seccomp filter slows down every system call the guest makes"
+   ],
+   "explanation_en": "The limitations section says 125 ms covers only creation through running user code; much of a real cold start is runtime initialization, like the JVM starting or Python loading dependencies, which is what later snapshot/restore work targets. Slots are never reused across customers."
+  },
+  {
+   "id": "715a635072",
+   "question": "Firecracker 在精简的 VMM 之外再套一层 jailer（chroot、降权、seccomp 白名单等），这层设计背后的思路是什么？",
+   "options": [
+    "jailer 主要用来提升 IO 性能，弥补精简 virtio 的损失",
+    "jailer 取代了 KVM，让宿主内核不再属于可信计算基",
+    "假设第一层边界不完美，打穿后落脚的仍是被剥光权限的进程",
+    "Rust 防不住内存错误，需要 jailer 来弥补语言层面的缺陷"
+   ],
+   "answer": 2,
+   "explanation": "论文说隔离边界若只有一层就必须完美，Firecracker 干脆假设它不完美，于是叠了两层，类似瑞士奶酪模型。Rust 恰恰在编译期排除了内存错误，而 KVM 与宿主内核仍在可信计算基里。",
+   "question_en": "Beyond its slimmed-down VMM, Firecracker wraps everything in a jailer (chroot, dropped privileges, a seccomp allowlist and more). What thinking lies behind this layer?",
+   "options_en": [
+    "The jailer mainly boosts IO performance, offsetting losses from the minimal virtio",
+    "The jailer replaces KVM so the host kernel is no longer in the trusted computing base",
+    "Assume the first boundary is imperfect, so a breakout still lands in a process stripped of privileges",
+    "Rust can't prevent memory errors, so the jailer compensates for the language's weaknesses"
+   ],
+   "explanation_en": "The paper says a single isolation boundary would have to be perfect, so Firecracker assumes it isn't and stacks two layers, much like the Swiss cheese model. Rust in fact rules out memory errors at compile time, and KVM and the host kernel remain in the trusted computing base."
+  }
+ ]
+}

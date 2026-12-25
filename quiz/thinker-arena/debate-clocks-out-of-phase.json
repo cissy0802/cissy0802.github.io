@@ -1,0 +1,69 @@
+{
+ "page": "/thinker-arena/debate.html?d=clocks-out-of-phase",
+ "title": "辩论：人生的几个时钟对不上，该迁就哪一个？",
+ "page_en": "/thinker-arena/debate.en.html?d=clocks-out-of-phase",
+ "title_en": "When your several clocks fall out of phase, which one do you obey?",
+ "src_hash": "2926fa5a7d7c",
+ "questions": [
+  {
+   "id": "4c6c56278e",
+   "question": "一个人同时被几件事拉扯：同辈陆续升职带来的焦虑、行业正在换风口、父母身体开始变差、想要孩子的年龄窗口在收窄。按这场辩论的共识，该按什么排先后？",
+   "options": [
+    "不可逆、窗口窄的先走，尤其身体与亲密关系",
+    "行业周期优先，因为错过风口的代价最大",
+    "最让人焦虑、提醒最频繁的那件事先走",
+    "不必排序，几只钟没有主次之分，各自顺其自然"
+   ],
+   "answer": 0,
+   "explanation": "共识是唯一站得住的优先规则只有不可逆：窗口窄、难挽回、关乎身体与亲密关系的事，通常应先于可逆、喧闹或由榜单制造的紧迫。「没有主钟」不等于一切都同样可以推迟。",
+   "question_en": "Someone is pulled by several things at once: anxiety as peers get promoted, an industry shifting to a new wave, aging parents whose health is slipping, and a closing window for having children. By this debate's consensus, what should set the order?",
+   "options_en": [
+    "Irreversible, narrow-window matters come first, especially health and close relationships",
+    "The industry cycle comes first, because missing a wave costs the most",
+    "Whatever causes the most anxiety and nags most often comes first",
+    "No ordering is needed; the clocks have no hierarchy at all, so let each run its course"
+   ],
+   "explanation_en": "The consensus is that the only defensible priority rule is irreversibility: matters with narrow windows that are hard to recover, involving the body and intimate relationships, usually come before reversible, noisy, or leaderboard-driven urgency. \"No master clock\" doesn't mean everything can be postponed equally."
+  },
+  {
+   "id": "f418155ddf",
+   "question": "这场辩论的结论建议把体检、陪伴最在意的人写成固定日期，像交税一样不商量。理由是什么？",
+   "options": [
+    "固定日期能给家人带来仪式感，从而加深彼此的感情投入",
+    "注意力按谁在叫分配，沉默的钟不设闹钟就会被挤掉",
+    "这两件事都可以随时补做，所以适合机械地按期安排",
+    "这两件事最容易量化，排进日历才方便事后评估回报"
+   ],
+   "answer": 1,
+   "explanation": "结论指出：同辈进度、行业冷暖会主动通知你，而身体的年纪和所爱的人一声不响，窗口关上那天才一次付清。注意力不按重要性分配而按谁在叫分配，所以要给沉默的钟装闹钟。",
+   "question_en": "The debate's conclusion recommends putting health checkups and time with the people you care about most on fixed dates, as non-negotiable as paying taxes. Why?",
+   "options_en": [
+    "Fixed dates give the family a sense of ritual that deepens emotional investment",
+    "Attention goes to whatever is calling; these clocks are silent and get crowded out unless you set an alarm",
+    "Both can be made up at any time, so they suit mechanical scheduling",
+    "These two are the easiest to quantify, so scheduling them lets you assess the return"
+   ],
+   "explanation_en": "The conclusion notes that peer progress and industry swings announce themselves, while your body's age and the people you love stay silent until the window closes and the bill comes due all at once. Attention is allocated by who is calling, not by importance, so the silent clocks need an alarm."
+  },
+  {
+   "id": "b57d289970",
+   "question": "辩论总结里对「不可逆」这条优先规则做了一个修正。修正后该怎么判断？",
+   "options": [
+    "只要一件事不可逆，就应当立刻全力投入，越早押上越好",
+    "不可逆只是物理学里的比喻，人生选择应改看紧迫程度",
+    "把所有可逆的事一律放弃，腾出全部精力给不可逆的事",
+    "比较延迟成本与选择权代价，用可撤回的小投入换信息"
+   ],
+   "answer": 3,
+   "explanation": "总结指出「不可逆」太像二元标签：延迟成本往往是一条曲线，而立刻行动也可能锁死选择，比如为赶年龄表仓促结婚。所以要先买选项：体检、咨询、试学，用可撤回的投入降低未来行动的门槛。",
+   "question_en": "One summary of the debate amends the irreversibility rule. After the amendment, how should you judge?",
+   "options_en": [
+    "Anything irreversible deserves an immediate all-in commitment; the sooner the better",
+    "Irreversibility is just a physics metaphor; life choices should go by urgency instead",
+    "Drop everything reversible so that all your energy goes to the irreversible",
+    "Compare delay costs with the cost of keeping options open, buying information with small reversible steps"
+   ],
+   "explanation_en": "The summary says \"irreversible\" is too binary: delay costs usually follow a curve, and acting now can also lock you in, as in rushing into marriage to meet an age timetable. So buy options first, such as checkups, consultations and trial classes, using reversible steps that lower the bar for acting later."
+  }
+ ]
+}

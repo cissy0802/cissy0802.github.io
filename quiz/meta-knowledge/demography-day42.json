@@ -1,0 +1,69 @@
+{
+ "page": "/meta-knowledge/demography-day42.html",
+ "title": "元知识详解：人口学 — Day 42",
+ "page_en": "/meta-knowledge/demography-day42.en.html",
+ "title_en": "Meta Knowledge: Demography — Day 42",
+ "src_hash": "6ea27643de65",
+ "questions": [
+  {
+   "id": "0fe36acd8d",
+   "question": "按人口转型理论，近代人口爆炸的主要原因是什么？",
+   "options": [
+    "死亡率先骤降，出生率滞后一两代才回落",
+    "出生率与死亡率同时上升，但出生率升得更快",
+    "计划生育政策放松后集中出现的生育高峰",
+    "社会变富之后，家庭普遍愿意多生孩子"
+   ],
+   "answer": 0,
+   "explanation": "文章的核心洞察是人口爆炸不是因为「生得更多」，而是「死得更少」：两条曲线下降之间隔着一两代人的时滞。它还指出收入与生育率几乎全程负相关，变富并不会多生。",
+   "question_en": "According to demographic transition theory, what mainly caused the modern population explosion?",
+   "options_en": [
+    "Death rates plunged first, while birth rates, out of inertia, fell only a generation or two later",
+    "Birth and death rates both rose, but birth rates rose faster",
+    "A concentrated baby boom after family-planning policies were relaxed",
+    "As societies got richer, families generally chose to have more children"
+   ],
+   "explanation_en": "The piece's core point is that the explosion came not from people having more children but from fewer dying, with a lag of one or two generations between the two declines. It also notes that income and fertility are negatively correlated almost throughout, so getting richer does not mean more births."
+  },
+  {
+   "id": "6f0614910a",
+   "question": "一个富国向一个极贫国家提供大量发展援助，希望当地人留在原地。按「移民驼峰」，短期内最可能出现什么？",
+   "options": [
+    "外迁反而增加，因为有了迁移的本钱",
+    "外迁减少，援助打断了链式移民的网络效应",
+    "外迁很快减少，家门口的机会变多了",
+    "外迁基本不变，迁移只取决于两国收入差距"
+   ],
+   "answer": 0,
+   "explanation": "文章说最穷的人迁不动，收入升到中等时外迁激增，跨过中高门槛后才回落；所以发展在短期内会先把人推上驼峰的左坡，颠覆了「用援助把人留在原地」的直觉。",
+   "question_en": "A rich country pours development aid into a very poor one, hoping people will stay put. According to the \"migration hump,\" what is most likely in the short run?",
+   "options_en": [
+    "Emigration rises, because higher incomes give people the means to move",
+    "Emigration falls, because aid breaks the network effects of chain migration",
+    "Emigration falls quickly, because there are more opportunities at home",
+    "Emigration stays flat, because migration depends only on the income gap"
+   ],
+   "explanation_en": "The piece says the poorest can't afford to move; emigration surges as incomes reach the middle range and only falls after an upper-middle threshold. So development first pushes people up the left slope of the hump, upending the intuition that aid keeps people at home."
+  },
+  {
+   "id": "20f5eec9ae",
+   "question": "两个国家都迎来了劳动人口多、抚养比低的年龄结构，一个经济腾飞，一个却因大批年轻人找不到工作而动荡。文章怎么解释？",
+   "options": [
+    "动荡那国的抚养比其实更高，红利窗口还没打开",
+    "腾飞那国人口规模更大，规模效应决定了红利大小",
+    "红利只是窗口，要靠教育、就业与制度去兑现",
+    "红利只在出口导向的经济里存在，其他模式无法受益"
+   ],
+   "answer": 2,
+   "explanation": "文章说红利不会自动兑现：东亚靠教育、出口与高储蓄把它兑成增长，部分拉美与中东国家因就业与制度跟不上，红利白白蒸发。人口结构发的是一手好牌，赢不赢看怎么打。",
+   "question_en": "Two countries both reach an age structure with many working-age people and a low dependency ratio. One booms; the other is destabilized by masses of jobless young people. How does the piece explain this?",
+   "options_en": [
+    "The unstable country actually had a higher dependency ratio, so its window hadn't opened",
+    "The booming country had a larger population, and scale determines the size of the dividend",
+    "The dividend is a window, not a guarantee; education, jobs and institutions have to cash it in",
+    "The dividend exists only in export-led economies; other models can't benefit"
+   ],
+   "explanation_en": "The piece says the dividend isn't cashed in automatically: East Asia converted it into growth through education, exports and high savings, while parts of Latin America and the Middle East let it evaporate because jobs and institutions lagged. Demography deals a good hand; winning depends on how you play it."
+  }
+ ]
+}

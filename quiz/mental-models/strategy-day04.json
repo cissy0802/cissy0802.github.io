@@ -1,0 +1,69 @@
+{
+ "page": "/mental-models/strategy-day04.html",
+ "title": "思维模型详解：战略类 · 2026-05-03",
+ "page_en": "/mental-models/strategy-day04.en.html",
+ "title_en": "Mental Models Deep Dive: Strategy · 2026-05-03",
+ "src_hash": "a56b3efa3050",
+ "questions": [
+  {
+   "id": "e90a2310a4",
+   "question": "博弈论里的承诺机制（如焚船、自缚手脚）为什么反而能增强谈判力？",
+   "options": [
+    "削减自己的选项让威胁可信，改变对方的最优响应",
+    "先让出一次利益，换取对方在下一轮的合作回报",
+    "让对方误以为你掌握了更多信息，从而不敢轻举妄动",
+    "把一次性博弈转成零和博弈，确保自己一方获胜"
+   ],
+   "answer": 0,
+   "explanation": "文章说承诺机制通过主动削减自己的选项反而增强谈判力：你退路没了，对方就得把你的威胁当真，最优响应随之改变。误导信息属于信号与筛选，让利换合作属于重复博弈的逻辑。",
+   "question_en": "Why do commitment devices in game theory, like burning your boats or tying your own hands, actually strengthen your bargaining position?",
+   "options_en": [
+    "Cutting your own options makes your threat credible, which changes the other side's best response",
+    "You concede once up front in exchange for cooperation in the next round",
+    "They make the other side think you hold more information, so they hesitate to act",
+    "They turn a one-shot game into a zero-sum game that guarantees your side wins"
+   ],
+   "explanation_en": "The piece says commitment devices strengthen your hand precisely by removing your own options: with no retreat, the other side has to take your threat seriously, and its best response shifts. Misleading information belongs to signaling and screening; conceding for future cooperation is the logic of repeated games."
+  },
+  {
+   "id": "102e437dd5",
+   "question": "评估一家公司的护城河时，衡量的核心是什么？",
+   "options": [
+    "它当前的利润率是否高于行业平均水平",
+    "它的短期运营效率是否领先竞争对手",
+    "它拥有的专利与独家资源在数量上是否领先",
+    "它未来还能维持这样的盈利多久，而不是现在赚多少"
+   ],
+   "answer": 3,
+   "explanation": "文章说护城河衡量的不是「现在多赚钱」，而是「未来多久还能赚这么多」；它还指出护城河常与短期效率冲突，亚马逊牺牲利润扩建物流就是在挖深护城河。",
+   "question_en": "When assessing a company's moat, what is the core thing being measured?",
+   "options_en": [
+    "Whether its current profit margin beats the industry average",
+    "Whether its short-term operating efficiency beats competitors'",
+    "Whether it leads in the number of patents and exclusive resources",
+    "How long it can keep earning like this, not how much it earns now"
+   ],
+   "explanation_en": "The piece says a moat measures not how much you earn now but how long you can keep earning it. It adds that moats often conflict with short-term efficiency: Amazon sacrificing profit to build out logistics was deepening its moat."
+  },
+  {
+   "id": "075160382d",
+   "question": "一个团队搭了一个飞轮，头一年投入很大、收益很少，看起来很低效。按文章，该怎么判断？",
+   "options": [
+    "应把资源集中到最强的那一环上，尽快拉开差距",
+    "说明飞轮设计错了，应尽快换一个闭环重新开始",
+    "这是早期常态，反馈环还没闭合，越过临界点后才自我加速",
+    "飞轮永远要靠外部持续用力，低效会一直伴随"
+   ],
+   "answer": 2,
+   "explanation": "文章说飞轮早期最难，反馈尚未闭环、收益远低于投入，看起来像低效；越过临界点后外部推力会被系统内部能量替代。实践上它要求优先加强最弱的一环，而不是最强的一环。",
+   "question_en": "A team builds a flywheel; in the first year it takes heavy investment and yields little, looking inefficient. How does the piece say to read this?",
+   "options_en": [
+    "Concentrate resources on the strongest link to pull ahead as fast as possible",
+    "It shows the flywheel was designed wrong, so swap in a new loop as soon as possible",
+    "It's normal early on: the feedback loop hasn't closed yet, and it self-accelerates only past a tipping point",
+    "A flywheel always needs constant outside force, so the inefficiency never goes away"
+   ],
+   "explanation_en": "The piece says the early flywheel is the hardest stage: the loop hasn't closed and returns lag far behind effort, so it looks inefficient. Past the tipping point, internal momentum replaces outside push. In practice it says to strengthen the weakest link first, not the strongest."
+  }
+ ]
+}

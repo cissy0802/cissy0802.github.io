@@ -1,0 +1,69 @@
+{
+ "page": "/chapter-deepread/gaisdi-ch05-image-captioning-book97.html",
+ "title": "生成式 AI 系统设计面试 第 5 章 · 图像描述 — 专业书籍精读 Book 97",
+ "page_en": "/chapter-deepread/gaisdi-ch05-image-captioning-book97.en.html",
+ "title_en": "Generative AI System Design Interview Ch 5 · Image Captioning — Book Deep Read 97",
+ "src_hash": "28ce241dbec8",
+ "questions": [
+  {
+   "id": "0cf3a5e26e",
+   "question": "对绝大多数团队来说，搭一个图像描述（image captioning）系统的默认起点是什么？",
+   "options": [
+    "对视觉与语言两端都做全量微调，追求最高精度",
+    "冻结现成的视觉与语言模型，只训中间的适配层",
+    "直接调用通用视觉语言模型的接口，始终不自己训练",
+    "从头训练一个端到端的看图说话模型，以便完全定制"
+   ],
+   "answer": 1,
+   "explanation": "文章说核心工程直觉是别从头造，拿两个现成强模型只训中间薄薄的翻译层，可训练参数常只有百分之几。从头训适合基础模型团队，全量微调适合有独占数据的垂直场景，直接调通用模型适合验证期。",
+   "question_en": "For most teams, what is the default starting point for building an image-captioning system?",
+   "options_en": [
+    "Fully fine-tune both the vision and language sides for maximum accuracy",
+    "Freeze an off-the-shelf vision encoder and language model and train only an adapter between them",
+    "Just call a general vision-language model's API and never train anything yourself",
+    "Train an end-to-end captioning model from scratch so it can be fully customized"
+   ],
+   "explanation_en": "The piece's core engineering intuition is not to build from scratch: take two strong existing models and train only the thin translation layer between them, often just a few percent of parameters. Training from scratch suits foundation-model teams, full fine-tuning suits verticals with proprietary data, and calling a general model suits the validation stage."
+  },
+  {
+   "id": "661390ff2a",
+   "question": "模型把「狗叼着飞盘」写成了「飞盘砸中了狗」，CIDEr 分数却几乎没变。哪种评估方式最能抓住这类错误？",
+   "options": [
+    "调高 CIDEr 里 TF-IDF 的权重，把套话压到零分",
+    "统计生成句和参考句之间 n-gram 词组的重合程度",
+    "把句子解析成对象、属性、关系的场景图，再和参考答案对账",
+    "不用参考答案，计算图和句在同一向量空间里的距离"
+   ],
+   "answer": 2,
+   "explanation": "这是 SPICE 的思路：「狗叼飞盘」和「飞盘砸狗」在 n-gram 上几乎同分，在场景图上是两件事。CIDEr 的 TF-IDF 只压套话，仍是表层匹配；CLIPScore 免参考，但继承了 CLIP 在方位等关系上的盲区。",
+   "question_en": "A model writes \"a frisbee hit the dog\" for an image of a dog catching a frisbee, yet its CIDEr score barely changes. Which kind of evaluation best catches this error?",
+   "options_en": [
+    "Raise the TF-IDF weighting in CIDEr so boilerplate phrases score zero",
+    "Measure n-gram overlap between the generated and reference sentences",
+    "Parse sentences into scene graphs of objects, attributes and relations and match them against references",
+    "Skip references and measure how close image and sentence sit in a shared embedding space"
+   ],
+   "explanation_en": "This is SPICE's approach: \"dog catches frisbee\" and \"frisbee hits dog\" score almost the same on n-grams but are different scene graphs. CIDEr's TF-IDF only suppresses generic phrases and is still surface matching; reference-free CLIPScore inherits CLIP's blind spots on spatial relations."
+  },
+  {
+   "id": "ec37fd0989",
+   "question": "为读屏软件给视障用户生成图片描述时，文章倾向于哪种解码策略？",
+   "options": [
+    "小束宽束搜索加长度惩罚，宁可平淡也少说错",
+    "高温度采样，让描述更生动，帮用户想象画面",
+    "先采样多句，再挑最长的一句以覆盖更多细节",
+    "尽量大的束宽，好保留那些罕见但完全正确的说法"
+   ],
+   "answer": 0,
+   "explanation": "文章说采样更生动但幻觉率同步上升；在无障碍场景里，听的人看不见图、无法核对，说错的代价远高于说得无聊，所以 k=3~5 的束搜索加长度惩罚是常见落点。它还指出束搜索会系统性抹掉罕见但正确的说法。",
+   "question_en": "When generating image descriptions for screen-reader users who are blind, which decoding strategy does the piece favor?",
+   "options_en": [
+    "Small-beam search with a length penalty: better dull than wrong",
+    "High-temperature sampling, so vivid descriptions help users picture the scene",
+    "Sample several captions, then pick the longest to cover more detail",
+    "The widest beam possible, to preserve rare but perfectly correct phrasings"
+   ],
+   "explanation_en": "The piece says sampling is more vivid but raises hallucination along with it; in accessibility settings the listener can't see the image to check, so being wrong costs far more than being boring, and beam search with k=3–5 plus a length penalty is the usual choice. It also notes beam search systematically erases rare but correct phrasings."
+  }
+ ]
+}

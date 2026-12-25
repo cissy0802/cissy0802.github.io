@@ -6490,6 +6490,141 @@
     "49dffc5422",
     "7e3d970edf"
    ]
+  },
+  "/mental-models/decision-making-day01.html": {
+   "t": "思维模型详解：决策与选择 — 2026-05-26",
+   "f": "mental-models/decision-making-day01.json",
+   "q": [
+    "0e5eee8ca5",
+    "23da7c704f",
+    "9f615d6eb0"
+   ]
+  },
+  "/writing/rhetoric-day7.html": {
+   "t": "写作与表达：说服的修辞 — Day 7",
+   "f": "writing/rhetoric-day7.json",
+   "q": [
+    "1ecdd57227",
+    "1d7677dd29",
+    "57cd69a117"
+   ]
+  },
+  "/history/civilization-eras-day29.html": {
+   "t": "历史：文明世代之问 — Day 29",
+   "f": "history/civilization-eras-day29.json",
+   "q": [
+    "4d5a9235dc",
+    "730f092ae8",
+    "2efacbc087"
+   ]
+  },
+  "/meta-knowledge/demography-day42.html": {
+   "t": "元知识详解：人口学 — Day 42",
+   "f": "meta-knowledge/demography-day42.json",
+   "q": [
+    "0fe36acd8d",
+    "6f0614910a",
+    "20f5eec9ae"
+   ]
+  },
+  "/deep-reading/effective-executive-read1000.html": {
+   "t": "《卓有成效的管理者》",
+   "f": "deep-reading/effective-executive-read1000.json",
+   "q": [
+    "3c5bd655d6",
+    "08b598634b",
+    "2f05dbc54b"
+   ]
+  },
+  "/chapter-deepread/gaisdi-ch05-image-captioning-book97.html": {
+   "t": "生成式 AI 系统设计面试 第 5 章 · 图像描述 — 专业书籍精读 Book 97",
+   "f": "chapter-deepread/gaisdi-ch05-image-captioning-book97.json",
+   "q": [
+    "0cf3a5e26e",
+    "661390ff2a",
+    "ec37fd0989"
+   ]
+  },
+  "/deep-reading/presentation-of-self-read143.html": {
+   "t": "《日常生活中的自我呈现》",
+   "f": "deep-reading/presentation-of-self-read143.json",
+   "q": [
+    "29e5c02347",
+    "11a5a8cea4",
+    "943da1887e"
+   ]
+  },
+  "/thinker-arena/debate.html?d=clocks-out-of-phase": {
+   "t": "辩论：人生的几个时钟对不上，该迁就哪一个？",
+   "f": "thinker-arena/debate-clocks-out-of-phase.json",
+   "q": [
+    "4c6c56278e",
+    "f418155ddf",
+    "b57d289970"
+   ]
+  },
+  "/thinker-arena/debate.html?d=family-trauma": {
+   "t": "辩论：原生家庭的创伤，能真正走出来吗？",
+   "f": "thinker-arena/debate-family-trauma.json",
+   "q": [
+    "a436a8bd10",
+    "5f0e3a90ef",
+    "6564197e69"
+   ]
+  },
+  "/buddhism/repentance-day25.html": {
+   "t": "佛经详解：忏悔与发愿 — Day 25",
+   "f": "buddhism/repentance-day25.json",
+   "q": [
+    "24f6129b58",
+    "91fc30023f",
+    "128463c9a0"
+   ]
+  },
+  "/cs-papers-deepread/firecracker-paper67.html": {
+   "t": "Firecracker（microVM）— IT 论文精读 Paper 67",
+   "f": "cs-papers-deepread/firecracker-paper67.json",
+   "q": [
+    "da6dedc94b",
+    "ddb7df64f7",
+    "715a635072"
+   ]
+  },
+  "/chapter-deepread/sdi1-ch16-learning-continues-book75.html": {
+   "t": "System Design Interview 卷一 第 16 章 · 学习的延续 — 专业书籍精读 Book 75",
+   "f": "chapter-deepread/sdi1-ch16-learning-continues-book75.json",
+   "q": [
+    "3a47ec195b",
+    "dbd78ccf19",
+    "9457159d6d"
+   ]
+  },
+  "/buddhism/theravada-day26.html": {
+   "t": "佛经详解：南传上座部 — Day 26",
+   "f": "buddhism/theravada-day26.json",
+   "q": [
+    "4c5982ca6f",
+    "cee5fd29ec",
+    "3ca219ec6e"
+   ]
+  },
+  "/mental-models/strategy-day04.html": {
+   "t": "思维模型详解：战略类 · 2026-05-03",
+   "f": "mental-models/strategy-day04.json",
+   "q": [
+    "e90a2310a4",
+    "102e437dd5",
+    "075160382d"
+   ]
+  },
+  "/synthesis/compounding.html": {
+   "t": "复利：一门不会复利的好生意 · 跨站合成 Syn 8",
+   "f": "synthesis/compounding.json",
+   "q": [
+    "2e229b0692",
+    "285163a209",
+    "cd49d0a7c0"
+   ]
   }
  },
  "aliases": {

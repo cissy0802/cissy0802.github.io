@@ -1,0 +1,69 @@
+{
+ "page": "/chapter-deepread/sdi1-ch16-learning-continues-book75.html",
+ "title": "System Design Interview 卷一 第 16 章 · 学习的延续 — 专业书籍精读 Book 75",
+ "page_en": "/chapter-deepread/sdi1-ch16-learning-continues-book75.en.html",
+ "title_en": "System Design Interview Vol 1 Ch 16 · The Learning Continues — Book Deepread 75",
+ "src_hash": "013ac0d69c5b",
+ "questions": [
+  {
+   "id": "3a47ec195b",
+   "question": "把「做一道系统设计练习」和「读一篇真实系统的公开文章」配成一对时，文章推荐什么顺序？",
+   "options": [
+    "先读文章再做题，这样在白板上不会走弯路",
+    "只读文章不做题，真实系统本来就比练习题有营养",
+    "按清单顺序把文章全部读完，再开始做题",
+    "先自己做题再读对应那篇，否则只会复述它"
+   ],
+   "answer": 3,
+   "explanation": "文章说刚在白板上亲手做过一轮取舍，再看真人当时怎么取舍，差异会自己跳出来；反过来先读文章再做题，你只会复述它。它也说清单是索引不是作业，不必读完。",
+   "question_en": "When pairing \"do a system-design exercise\" with \"read a real system's public write-up,\" what order does the piece recommend?",
+   "options_en": [
+    "Read the write-up first, then do the exercise, so you don't go down dead ends at the whiteboard",
+    "Only read write-ups and skip exercises, since real systems are more nourishing than drills",
+    "Read every article on the list in order before starting any exercises",
+    "Do the exercise yourself first, then read the matching write-up; otherwise you'll just repeat it"
+   ],
+   "explanation_en": "The piece says that after making your own trade-offs at the whiteboard, seeing how real engineers made theirs makes the differences jump out; read first and you'll only parrot it. It also calls the list an index, not homework, so you needn't finish it."
+  },
+  {
+   "id": "dbd78ccf19",
+   "question": "按文章，读一篇公司公开的架构文章，最值得带走的是什么？",
+   "options": [
+    "系统在什么量级、因为什么撑不住的拐点，以及它放弃了什么",
+    "文中用到的中间件和云服务清单，方便直接选型",
+    "最终的架构图，因为它代表经过验证的最佳方案",
+    "成功那一版的经验，因为失败的版本没有参考价值"
+   ],
+   "answer": 0,
+   "explanation": "文章说练习题给的是终局，真实文章给的是轨迹，差别在有没有「撑不住」的拐点；它的判据是：读完说不出它放弃了什么，就等于没读。它还特别推荐专写失败的事后复盘。",
+   "question_en": "According to the piece, what is most worth taking away from a company's public architecture write-up?",
+   "options_en": [
+    "At what scale and for what reason the system broke, and what it gave up",
+    "The list of middleware and cloud services used, for picking your own stack",
+    "The final architecture diagram, since it represents a proven best solution",
+    "The lessons of the version that worked, since failed versions aren't useful"
+   ],
+   "explanation_en": "The piece says exercises give you the end state while real write-ups give the trajectory, and the difference is the breaking point. Its test: if you can't say what the design gave up, you haven't really read it. It also especially recommends postmortems, the one genre devoted to failure."
+  },
+  {
+   "id": "9457159d6d",
+   "question": "一个两百万用户的团队，打算照搬一家公司为十亿量级社交图设计的存储方案。文章的看法是？",
+   "options": [
+    "应当照搬，因为大厂方案已经在最大规模上被验证过",
+    "可以照搬中间件选型，量级差异只影响需要的机器数",
+    "大你两个数量级的方案默认不适用，应先量出自己系统的真实负载",
+    "只要预算允许就照搬，复杂度换来的是未来的扩展空间"
+   ],
+   "answer": 2,
+   "explanation": "文章说规模错配是最贵的误读：照抄拿到的是它的复杂度而不是收益。它还认同一条反方意见：先量一次自己系统的真实负载，再找同量级的公开资料对照，而不是拿别人的结论套自己。",
+   "question_en": "A team with two million users plans to copy a storage design another company built for a billion-scale social graph. What is the piece's view?",
+   "options_en": [
+    "Copy it, since a big company's design has been proven at the largest scale",
+    "Copy the middleware choices; differences in scale only change the number of machines",
+    "A design two orders of magnitude bigger doesn't apply by default; measure your own real load first",
+    "Copy it if the budget allows, since the complexity buys room to grow"
+   ],
+   "explanation_en": "The piece calls scale mismatch the costliest misreading: copying gets you the complexity without the benefits. It also endorses a counterpoint: measure your own system's real load first, then compare with public material at a similar scale, rather than applying someone else's conclusions to your system."
+  }
+ ]
+}

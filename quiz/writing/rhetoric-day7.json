@@ -1,0 +1,69 @@
+{
+ "page": "/writing/rhetoric-day7.html",
+ "title": "写作与表达：说服的修辞 — Day 7",
+ "page_en": "/writing/rhetoric-day7.en.html",
+ "title_en": "Writing: Rhetoric & Persuasion — Day 7",
+ "src_hash": "37af69c8310f",
+ "questions": [
+  {
+   "id": "1ecdd57227",
+   "question": "写晋升材料时，哪种写法最能建立 ethos（人格可信）？",
+   "options": [
+    "用饱满激动的语气表达对团队的热爱",
+    "坦白一次自己主导却失败的经历及其教训",
+    "尽量多地罗列硬指标，用漂亮的数据证明自己的能力",
+    "开篇写明「我是这个领域公认的专家」"
+   ],
+   "answer": 1,
+   "explanation": "文章说自称专家是反 ethos，可信度要由经历（包括失败）替你说。罗列数据只是 logos，激动语气也不等于 pathos。",
+   "question_en": "Writing a promotion packet, which approach best builds ethos (credibility of character)?",
+   "options_en": [
+    "Express your passion for the team in an energetic, emphatic tone",
+    "Candidly describe a project you led that failed and what it taught you",
+    "List as many hard metrics as possible so impressive data proves your ability",
+    "Open by stating that you are a recognized expert in the field"
+   ],
+   "explanation_en": "The piece says calling yourself an expert works against ethos; credibility has to be spoken for by your experience, failures included. A list of metrics is pure logos, and an emphatic tone isn't pathos either."
+  },
+  {
+   "id": "1d7677dd29",
+   "question": "在决策备忘录里主动标出「（n=4 访谈）」「（我猜的）」这样的弱证据，为什么反而会抬高整篇的可信度？",
+   "options": [
+    "读者会推断：作者肯标弱的，没标的就是强的",
+    "读者会把整篇当作初步想法，从而降低期待",
+    "标注之后读者就不会再去核查原始数据",
+    "谦虚的姿态能引起读者同情，属于情感层面的说服"
+   ],
+   "answer": 0,
+   "explanation": "文章的解释是一种推断：作者会标弱证据，那么没标的就该是强的。省略不确定度才是结构性失信，因为读者会按最强证据去信一句没标注的话。",
+   "question_en": "Why does flagging weak evidence in a decision memo — \"(n=4 interviews)\", \"(my guess)\" — actually raise the credibility of the whole document?",
+   "options_en": [
+    "Readers infer that if the author flags weak evidence, whatever isn't flagged must be strong",
+    "Readers treat the whole memo as preliminary and lower their expectations",
+    "Once things are labeled, readers stop checking the underlying data",
+    "A humble stance wins the reader's sympathy, which is persuasion through emotion"
+   ],
+   "explanation_en": "The piece's explanation is an inference: an author who labels weak evidence implies that unlabeled claims are strong. Omitting uncertainty is the real structural breach of trust, because readers will credit an unlabeled claim at the strongest level."
+  },
+  {
+   "id": "57cd69a117",
+   "question": "关于在备忘录里写 steelman（替反方组织最强论据），文章认为哪种处理最糟？",
+   "options": [
+    "把反方论据写得比反方自己说的还要强",
+    "把反方最强论据摆出来，却不正面回应它",
+    "在 steelman 后面再加一段 pre-mortem 失败叙事",
+    "请同事或 AI 用尽全力反驳你，从中挑最强一条"
+   ],
+   "answer": 1,
+   "explanation": "文章说 steelman 写完不回应，比不写更糟。把反方写得更强正是 steelman 的定义，请别人来反驳则是它推荐的做法。",
+   "question_en": "When writing a steelman (the strongest case for the other side) into a memo, which handling does the piece consider worst?",
+   "options_en": [
+    "Making the counterargument stronger than the other side made it",
+    "Laying out the strongest counterargument and then not addressing it",
+    "Following the steelman with a pre-mortem narrative of failure",
+    "Asking a colleague or an AI to argue against you hard and picking the strongest point"
+   ],
+   "explanation_en": "The piece says a steelman you don't answer is worse than none at all. Making the other side's case stronger is the very definition of a steelman, and getting others to argue against you is what it recommends."
+  }
+ ]
+}

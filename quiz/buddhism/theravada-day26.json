@@ -1,0 +1,69 @@
+{
+ "page": "/buddhism/theravada-day26.html",
+ "title": "佛经详解：南传上座部 — Day 26",
+ "page_en": "/buddhism/theravada-day26.en.html",
+ "title_en": "Sutra Study: Theravada — Day 26",
+ "src_hash": "2628b6ea3c65",
+ "questions": [
+  {
+   "id": "4c5982ca6f",
+   "question": "在阿毗达摩的分析里，「桌子」「我」「时间」属于哪一类？",
+   "options": [
+    "究竟法：拆不下去的究竟真实",
+    "色法：四究竟法中属于物质的那一类",
+    "概念法：名言施设，还可以再往下拆分",
+    "心所：与心相应生起的心理要素"
+   ],
+   "answer": 2,
+   "explanation": "阿毗达摩区分概念法与究竟法：桌子、我、时间只是名言概念，可再拆分；只有心、心所、色、涅槃是拆不下去的究竟法。",
+   "question_en": "In Abhidhamma analysis, which category do \"a table,\" \"self\" and \"time\" belong to?",
+   "options_en": [
+    "Ultimate reality (paramattha): what cannot be broken down any further",
+    "Matter (rūpa): the material category among the four ultimates",
+    "Conventional reality (paññatti): designations that can be broken down further",
+    "Mental factors (cetasika): mental elements arising together with consciousness"
+   ],
+   "explanation_en": "Abhidhamma distinguishes conventional from ultimate reality: a table, self and time are mere designations that can be analyzed further, while only consciousness, mental factors, matter and nibbāna are ultimates that can't be broken down."
+  },
+  {
+   "id": "cee5fd29ec",
+   "question": "《清净道论》十六观智的枢纽「生灭随观智」，关键在哪里？",
+   "options": [
+    "直接亲见每一现象刹那生、刹那灭，而不是推理出来的结论",
+    "通过阿毗达摩的分析，在逻辑上推导出一切法无常",
+    "进入深度禅那之后，心不再有任何生灭起伏",
+    "背熟十六观智的名称与次第，再逐一对照自检"
+   ],
+   "answer": 0,
+   "explanation": "文章两次强调要点在「看见」：内观所见的无常是现量亲见，不是推理得出的。它也说内观不止于让心平静的止禅。",
+   "question_en": "What is essential to \"knowledge of arising and passing away,\" the pivot of the Visuddhimagga's sixteen insight knowledges?",
+   "options_en": [
+    "Directly seeing each phenomenon arise and cease moment by moment, not a conclusion reached by reasoning",
+    "Logically deducing from Abhidhamma analysis that all phenomena are impermanent",
+    "Entering deep jhāna, after which the mind no longer arises or passes away at all",
+    "Memorizing the names and sequence of the sixteen knowledges and checking yourself against them"
+   ],
+   "explanation_en": "The piece stresses twice that the key is seeing: the impermanence found in insight practice is witnessed directly, not inferred. It also says vipassanā goes beyond the calming practice of samatha."
+  },
+  {
+   "id": "3ca219ec6e",
+   "question": "马哈希的「标记」、葛印卡的「扫描身受」都是近代方法，经文并没有这样规定。文章用什么标尺判断它们是否偏离了《念处经》？",
+   "options": [
+    "是否严格符合巴利经文对具体做法的字面规定",
+    "是否得到斯里兰卡大寺派传承的正式认可",
+    "是否比传统方法更容易让在家众上手",
+    "是否仍指向三共相的现观，是否仍以不起贪嗔反应为归"
+   ],
+   "answer": 3,
+   "explanation": "文章把它们视为同一原理的不同工程实现：经典只给原则，并未规定具体技术。判断标尺有二：是否指向三共相的现观、是否以不起贪嗔反应为归。好不好上手解释了它们为何流行，但不是判断是否偏离的标尺。",
+   "question_en": "Mahasi's \"noting\" and Goenka's body-scan of sensations are modern methods the sutta never prescribes. By what yardstick does the piece judge whether they depart from the Satipaṭṭhāna Sutta?",
+   "options_en": [
+    "Whether they strictly match the Pali text's literal prescriptions for technique",
+    "Whether they have been formally endorsed by Sri Lanka's Mahāvihāra lineage",
+    "Whether they are easier than traditional methods for lay practitioners to pick up",
+    "Whether they still aim at directly seeing the three marks and still culminate in not reacting with craving or aversion"
+   ],
+   "explanation_en": "The piece sees them as different engineering implementations of one principle: the sutta gives the principle, not the technique. The yardsticks are two: whether they aim at seeing the three marks, and whether they culminate in not reacting with craving or aversion. Ease of use explains their popularity, but isn't the test of fidelity."
+  }
+ ]
+}

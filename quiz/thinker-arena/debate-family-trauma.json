@@ -1,0 +1,69 @@
+{
+ "page": "/thinker-arena/debate.html?d=family-trauma",
+ "title": "辩论：原生家庭的创伤，能真正走出来吗？",
+ "page_en": "/thinker-arena/debate.en.html?d=family-trauma",
+ "title_en": "Can we truly move past the trauma of the family we're born into?",
+ "src_hash": "2568bc208ba4",
+ "questions": [
+  {
+   "id": "a436a8bd10",
+   "question": "一个人三十多岁了，仍在反复要求父母为童年的伤害道歉，父母始终不认。按这场辩论的共识，该怎么看？",
+   "options": [
+    "别把人生押在等父母道歉上，出路在自己这边",
+    "承认童年已经决定了一切，降低对自己的期待",
+    "立刻彻底断绝关系，这是停止伤害唯一可靠的办法",
+    "继续坚持，父母的道歉是真正走出创伤的前提"
+   ],
+   "answer": 0,
+   "explanation": "共识是童年的伤是真的，但不是判决书；最实际的一条是别把人生押在改变父母、等一句道歉上。各方对亲子关系怎么处理有分歧，并没有把决裂当成唯一出路。",
+   "question_en": "A person in their thirties keeps demanding that their parents apologize for childhood harm, and the parents never admit it. By this debate's consensus, how should this be seen?",
+   "options_en": [
+    "Don't stake your life on waiting for your parents' apology; the way out is on your side",
+    "Accept that childhood has decided everything and lower your expectations of yourself",
+    "Cut off contact completely at once, since that is the only reliable way to stop the harm",
+    "Keep pressing, since a parental apology is the precondition for truly moving on"
+   ],
+   "explanation_en": "The consensus is that childhood wounds are real but not a verdict, and the most practical point is not to stake your life on changing your parents or waiting for an apology. Participants disagreed on how to handle the relationship, and none treated cutting ties as the only way out."
+  },
+  {
+   "id": "5f0e3a90ef",
+   "question": "一位经济尚未独立、仍和持续羞辱自己的家人住在一起的年轻人想「走出来」。按辩论总结里被点破的那个隐含前提，第一步应该是什么？",
+   "options": [
+    "先为这段经历赋予意义，意义会让外在处境自然改变",
+    "先争取安全与距离，内心功课在此之前是奢侈",
+    "先写下自己反复上演的模式，看见它就能让伤害停下来",
+    "先尽孝并耐心劝谏，等家人回心转意后再考虑离开"
+   ],
+   "answer": 1,
+   "explanation": "总结指出，几乎所有「走出来」的方法都默认你已离开持续伤害你的环境；对仍困在其中的人，先谈整合、赋义是奢侈，他们首先需要安全与距离。涉及持续羞辱时，规则的第一条是保护自己、减少暴露。",
+   "question_en": "A young person who isn't financially independent and still lives with family members who keep humiliating them wants to \"move past it.\" Given the hidden assumption the debate summary exposes, what comes first?",
+   "options_en": [
+    "Giving the experience meaning, since meaning will change the outward situation by itself",
+    "Securing safety and distance; inner work is a luxury before that",
+    "Writing down the pattern you keep reenacting, since seeing it will make the harm stop",
+    "Being dutiful and gently remonstrating, and only leaving once the family comes around"
+   ],
+   "explanation_en": "The summary notes that nearly every way of \"moving on\" assumes you've already left the environment that keeps hurting you. For someone still inside it, integration and meaning-making are a luxury; what they need first is safety and distance. Where humiliation is ongoing, the first rule is to protect yourself and reduce exposure."
+  },
+  {
+   "id": "6564197e69",
+   "question": "关于「能不能改变父母」，辩论总结里认为较现实的希望在哪里？",
+   "options": [
+    "不求他们内心觉醒，而是重写相处规则，比如一骂人就挂电话",
+    "耐心沟通到他们真正共情，并亲口承认造成过伤害",
+    "等自己也成为父母，父母自然会换位理解",
+    "只能在彻底原谅与彻底决裂之间二选一"
+   ],
+   "answer": 0,
+   "explanation": "总结说改变父母的人格或让他们共情通常很难，但家庭是互动系统，具体行为可以被改变：越界就暂停、尊重边界才有更多相处。这比「原谅/决裂」二选一更贴近现实。",
+   "question_en": "On whether parents can be changed, where does the debate summary locate the more realistic hope?",
+   "options_en": [
+    "Not in their inner awakening but in rewriting the rules of contact, such as hanging up when they insult you",
+    "In communicating patiently until they truly empathize and admit the harm out loud",
+    "In waiting until you are a parent yourself, when they will naturally understand",
+    "In choosing between complete forgiveness and a complete break"
+   ],
+   "explanation_en": "The summary says changing parents' personalities or getting them to empathize is usually very hard, but a family is an interactive system and specific behaviors can change: contact pauses when lines are crossed, and respecting boundaries earns more time together. That fits reality better than a forced choice between forgiving and breaking off."
+  }
+ ]
+}
