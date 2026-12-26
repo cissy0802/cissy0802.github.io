@@ -1,0 +1,69 @@
+{
+ "page": "/system-design/recommendation-system-day13.html",
+ "title": "Day 13 · 推荐系统 (Recommendation Systems) — System Design",
+ "page_en": "/system-design/recommendation-system-day13.en.html",
+ "title_en": "Day 13 · Recommendation Systems — System Design",
+ "src_hash": "e87a4186018a",
+ "questions": [
+  {
+   "id": "e060e767ee",
+   "question": "在十亿级 item 的推荐系统里，双塔召回模型为什么不能在打分前加入「该用户对该 item 类目的历史点击率」这类 user×item 交叉特征？",
+   "options": [
+    "交叉特征会让模型过拟合热门 item，所以召回阶段一律只用 ID 特征",
+    "交叉特征只在训练时可用，线上请求时根本拿不到用户的历史点击数据",
+    "交叉特征维度太高，会让 user 塔和 item 塔的向量长度不一致，无法做点积",
+    "item 向量必须能离线独立算好灌进 ANN 索引，引入交叉特征后它会依赖具体用户，无法预计算"
+   ],
+   "answer": 3,
+   "explanation": "双塔能毫秒级召回，是因为 item 向量可离线全部算好放进 ANN、线上只算一次 user 向量；一旦有 user×item 交叉，item 向量就随用户变化，十亿 item 无法为每个用户重算，ANN 也用不了。昂贵的交叉计算因此留给只面对几百个候选的精排，问题在预计算而非数据拿不到。",
+   "question_en": "In a recommender with a billion-item corpus, why can't the two-tower retrieval model use user×item cross features, such as this user's historical click rate on this item's category, before scoring?",
+   "options_en": [
+    "Cross features overfit to popular items, so the retrieval stage always uses ID features only",
+    "Cross features are only available at training time; at request time the user's click history simply isn't accessible",
+    "Cross features are high-dimensional and would make the user and item tower vectors different lengths, breaking the dot product",
+    "Item vectors must be computed independently offline and loaded into the ANN index; a cross feature makes them depend on the specific user, so they can't be precomputed"
+   ],
+   "explanation_en": "Two-tower retrieval is fast because all item vectors are computed offline into an ANN index and only one user vector is computed online. A user×item cross feature makes item vectors vary by user, so a billion items can't be recomputed per user and ANN no longer works. Expensive cross features are saved for ranking, which only sees a few hundred candidates; the issue is precomputation, not data availability."
+  },
+  {
+   "id": "ac741f3f55",
+   "question": "训练召回模型时，团队只拿「曝光了但没点击」的 item 当负样本。为什么这会让线上召回质量崩塌？",
+   "options": [
+    "曝光未点击的样本数量太少，模型无法学到足够的负例信号",
+    "曝光未点击一定代表用户不喜欢，模型会过度惩罚这些 item，导致推荐过于保守",
+    "这些样本带有延迟反馈，几天后可能变成正样本，标签不稳定",
+    "这些 item 已被漏斗筛过，分布和全库随机 item 天差地别"
+   ],
+   "answer": 3,
+   "explanation": "召回要从全库十亿里区分相关与不相关，而曝光未点击的 item 都已被召回和排序挑过，只用它们训练，模型学到的是「在好 item 里挑」，面对十亿真随机 item 时判别力崩塌，这就是样本选择偏差。正解是以全库随机和 in-batch 负样本为主，并按热度做采样偏差纠正；而且曝光未点击并不等于不喜欢，可能只是没看到。",
+   "question_en": "When training the retrieval model, a team uses only items that were shown but not clicked as negatives. Why does this cause online retrieval quality to collapse?",
+   "options_en": [
+    "There are too few shown-but-unclicked samples for the model to learn enough negative signal",
+    "Shown-but-unclicked always means the user disliked it, so the model over-penalizes these items and becomes too conservative",
+    "These samples have delayed feedback and may turn positive days later, making the labels unstable",
+    "These items were already filtered by the funnel, so their distribution is very different from random items in the corpus"
+   ],
+   "explanation_en": "Retrieval has to tell relevant from irrelevant across a billion items, but shown-but-unclicked items were already picked by retrieval and ranking. Trained only on them, the model learns to choose among good items and loses its ability to discriminate against truly random items online: sample selection bias. The fix is mostly corpus-random and in-batch negatives with popularity-based sampling-bias correction. Also, not clicking doesn't mean disliking; the user may not have seen it."
+  },
+  {
+   "id": "b0b8a42694",
+   "question": "精排模型直接用点击当相关性标签训练，上线后排在前面的 item 越来越固定。这种自我固化是怎么发生的，该怎么纠？",
+   "options": [
+    "用户的兴趣本身在变窄，模型只是如实反映；增加召回通道数量即可解决",
+    "点击数据有延迟，模型总在学旧数据；改用实时特征即可让排序恢复流动",
+    "精排模型参数太多导致过拟合，减少模型层数和特征、加强正则化就能纠正过来",
+    "点击混入了位置带来的检视概率；训练时把位置当特征、上线置为固定值"
+   ],
+   "answer": 3,
+   "explanation": "用户点第 1 位，部分原因只是它在第 1 位；直接把点击当相关 label，模型会把这些 item 排得更前、拿到更多点击、下一轮更确信，形成正反馈。纠偏要剥掉检视概率：位置当特征训练、上线置零，或按位置做 IPS 加权、用随机化流量采集无偏数据。问题出在标签混入了位置，不是兴趣变窄或模型过拟合。",
+   "question_en": "A ranking model trained directly on clicks as relevance labels ends up with the same items stuck at the top after launch. How does this self-reinforcement happen, and how do you correct it?",
+   "options_en": [
+    "Users' interests are genuinely narrowing and the model just reflects that; adding more retrieval channels solves it",
+    "Click data is delayed so the model keeps learning stale data; switching to real-time features restores movement in the ranking",
+    "The ranking model has too many parameters and overfits; cutting layers and features and adding regularization will fix it",
+    "Clicks mix in the examination probability that comes from position; train with position as a feature and fix it to a constant at serving"
+   ],
+   "explanation_en": "Users click the first slot partly just because it's first. Treating clicks as relevance labels makes the model rank those items higher, collect more clicks and grow more confident next round, a positive feedback loop. The fix strips out examination probability: position as a feature during training set to zero at serving, inverse propensity weighting by position, or randomized traffic to collect unbiased data. The flaw is position leaking into the label, not narrowing interests or overfitting."
+  }
+ ]
+}

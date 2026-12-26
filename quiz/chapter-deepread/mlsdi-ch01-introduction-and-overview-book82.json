@@ -1,0 +1,69 @@
+{
+ "page": "/chapter-deepread/mlsdi-ch01-introduction-and-overview-book82.html",
+ "title": "ML 系统设计面试 第 1 章 · 引论与概览 — 专业书籍精读 Book 82",
+ "page_en": "/chapter-deepread/mlsdi-ch01-introduction-and-overview-book82.en.html",
+ "title_en": "ML System Design Interview Ch 1 · Introduction and Overview — Books Deep-Read Book 82",
+ "src_hash": "9d5115faefc1",
+ "questions": [
+  {
+   "id": "d8c49eab2d",
+   "question": "一个推荐模型在留出的历史数据上 AUC 涨了 2 个点，上线做 A/B 测试后观看时长却纹丝不动。按 ML 系统设计七步框架的分析，最常见的原因是什么？",
+   "options": [
+    "离线数据带着旧系统的曝光偏差，或 ML 目标没对齐业务目标",
+    "A/B 测试样本量太小，只要延长测试时间，线上指标终会追上离线提升",
+    "AUC 提升 2 个点还不够大，离线指标要涨到一定幅度才会传导到业务指标",
+    "线上延迟比离线评估高，用户等不及推荐结果就离开了"
+   ],
+   "answer": 0,
+   "explanation": "离线和在线指标没有稳定的对应关系：离线数据只含旧系统曝光过的内容的反馈，没推过的根本没有标签；也可能 ML 目标与业务目标本来就没对齐。这不是幅度不够或样本不够的问题，Booking.com 对 150 个模型的复盘也显示两者没有稳定相关。",
+   "question_en": "A recommendation model gains 2 points of AUC on held-out historical data, but an online A/B test shows no change in watch time. Under the seven-step ML system design framework, what is the most common reason?",
+   "options_en": [
+    "The offline data carries the old system's exposure bias, or the ML objective isn't aligned with the business goal",
+    "The A/B test is underpowered; run it longer and the online metric will catch up with the offline gain",
+    "Two AUC points is too small; offline gains only carry over to business metrics past a certain size",
+    "Online latency is higher than in offline evaluation, so users leave before recommendations load"
+   ],
+   "explanation_en": "Offline and online metrics have no stable relationship. Offline data only contains feedback on what the old system exposed, so unshown items have no labels, and the ML objective may not be aligned with the business goal in the first place. It is not a matter of gain size or sample size; Booking.com's review of 150 production models found no stable correlation between the two."
+  },
+  {
+   "id": "0412c49a25",
+   "question": "团队想在不影响任何用户的前提下验证一个新排序模型，于是让新旧模型接收同一份流量，只把新模型的输出记录下来比对。这种做法拿不到什么？",
+   "options": [
+    "业务指标：用户根本看不到新模型的结果",
+    "模型输出的分布：新模型的预测没有返回给用户，就无法统计",
+    "线上延迟：新模型不在关键路径上，无法测出它的推理耗时",
+    "离线准确率：影子流量里没有标签，无法和历史数据比较"
+   ],
+   "answer": 0,
+   "explanation": "影子部署对用户零风险，代价是推理成本翻倍，而且拿不到业务指标，因为没人对新模型的输出做反应。新模型的输出照样被记录，分布和延迟都能比对；要看业务指标的因果效果得靠 A/B 测试。",
+   "question_en": "To validate a new ranking model without affecting any user, a team sends the same traffic to both old and new models but only logs the new model's output for comparison. What can this setup not give them?",
+   "options_en": [
+    "Business metrics, since users never see the new model's results",
+    "The output distribution, because predictions not returned to users cannot be aggregated",
+    "Online latency, because the new model is off the critical path and its inference time cannot be measured",
+    "Offline accuracy, because shadow traffic has no labels to compare against historical data"
+   ],
+   "explanation_en": "Shadow deployment carries zero user risk; the price is double the inference cost and no business metrics, since nobody reacts to the new model's output. The outputs are still logged, so distributions and latency can be compared. Measuring causal business impact takes an A/B test."
+  },
+  {
+   "id": "5d1d926af7",
+   "question": "一个排序模型上线三个月，延迟正常、错误率为零、没有任何告警，推荐质量却在慢慢下滑。按 ML 系统设计的监控思路，这说明什么？",
+   "options": [
+    "服务已稳定运行，应该把监控资源转向新模型的开发",
+    "模型没问题，下滑是业务的季节性波动",
+    "告警阈值设得太宽，把延迟和错误率的阈值调严就能及早发现",
+    "还要监控输入特征和输出预测的分布有没有偏移"
+   ],
+   "answer": 3,
+   "explanation": "ML 系统的失败是静默的：漂移的模型照样低延迟、零错误，只是质量慢慢滑坡。头号原因是数据分布漂移，所以监控必须覆盖输入输出分布和随时间的准确率，只盯运维指标等于没监控；把运维阈值调严也抓不到这种失败。",
+   "question_en": "Three months after launch, a ranking model shows normal latency, zero errors and no alerts, yet recommendation quality is slowly slipping. What does this tell you about monitoring an ML system?",
+   "options_en": [
+    "The service has stabilized, so monitoring effort should shift to developing the next model",
+    "The model is fine; the decline is seasonal business fluctuation",
+    "The alert thresholds are too loose; tightening latency and error thresholds would catch this earlier",
+    "You also need to watch for shifts in the input feature and output prediction distributions"
+   ],
+   "explanation_en": "ML systems fail silently: a drifting model still has low latency and zero errors while quality erodes. The leading cause is data distribution shift, so monitoring must cover input and output distributions and accuracy over time. Watching only operational metrics is like not monitoring at all, and tighter operational thresholds won't catch this failure."
+  }
+ ]
+}

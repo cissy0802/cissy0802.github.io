@@ -1,0 +1,69 @@
+{
+ "page": "/complexity-science/feedback-loops-topic6.html",
+ "title": "反馈回路 — 结构比意图更能决定行为 · 复杂性科学 T6",
+ "page_en": "/complexity-science/feedback-loops-topic6.en.html",
+ "title_en": "Feedback Loops — Structure Beats Intent · Complexity Science T6",
+ "src_hash": "f8ef063d98d1",
+ "questions": [
+  {
+   "id": "9a6b793381",
+   "question": "一个国家宣布：今后每年的碳排放量将稳定在当前水平，不再增加。按存量与流量的区分，大气中的二氧化碳浓度会怎样？",
+   "options": [
+    "只要排放仍高于自然吸收，浓度就会继续上升",
+    "浓度会随之稳定在当前水平，因为进入大气的量不再增加",
+    "浓度变化无法判断，因为气候系统太复杂，存量流量模型不适用",
+    "浓度会开始缓慢下降，因为排放增速已经降到零"
+   ],
+   "answer": 0,
+   "explanation": "排放是流量，浓度是存量；存量的方向由进、出两个流量谁大决定，而不是某个流量自己的升降。「排放不再增加」只是进水不再加速，只要进水仍快于出水，水位照样涨。把流量稳定误读成存量稳定，正是 Sterman 发现连 MIT 学生都普遍会犯的错。",
+   "question_en": "A country announces that its annual carbon emissions will be held at the current level from now on, with no further increase. Under the distinction between stocks and flows, what happens to atmospheric CO2 concentration?",
+   "options_en": [
+    "As long as emissions still exceed natural absorption, concentration keeps rising",
+    "Concentration stabilizes at its current level, since the amount entering the atmosphere is no longer increasing",
+    "The change can't be determined, because the climate is too complex for a stock-and-flow model to apply",
+    "Concentration starts to fall slowly, since the growth rate of emissions has dropped to zero"
+   ],
+   "explanation_en": "Emissions are a flow and concentration is a stock. A stock's direction depends on whether inflow or outflow is larger, not on whether one flow is rising or falling. Holding emissions flat only stops the inflow from speeding up; as long as inflow exceeds outflow, the level keeps rising. Mistaking a stable flow for a stable stock is the error Sterman found even among MIT students."
+  },
+  {
+   "id": "cdfe2c5432",
+   "question": "一家工厂的订单和库存总在「积压—断货—积压」之间来回摆，管理层每次发现问题都加大调整力度，摆幅却越来越大。按反馈回路的分析，问题出在哪里，该怎么改？",
+   "options": [
+    "这是正反馈在失控：应该更快、更大力度地反向调整，把偏离一次压回去",
+    "这是某个环节的人反应过度：找到并替换做出错误判断的负责人即可",
+    "带时滞的负反馈在振荡：应缩短延迟或放轻修正力度",
+    "这是外部需求的随机波动：只能多备安全库存，结构上无法改善"
+   ],
+   "answer": 2,
+   "explanation": "负反馈加时滞就会振荡：你一直在纠一个已经过时的偏差，所以总是过头，这就是牛鞭效应。振荡是延迟长度乘以修正力度的结果，缩短延迟或放轻手才管用，加大力度是唯一必错的选项。啤酒游戏表明一屋子聪明人坐在这条链上都会这样，换人改变不了回路。",
+   "question_en": "A factory's orders and inventory keep swinging between overstock and stockouts. Each time management spots a problem it adjusts harder, and the swings keep growing. According to feedback-loop analysis, what's wrong and what should change?",
+   "options_en": [
+    "A positive loop is running away: correct faster and harder in the opposite direction to push the deviation back in one go",
+    "Someone in the chain is overreacting: find and replace the person making bad calls",
+    "A delayed negative loop is oscillating: shorten the delay or soften each correction",
+    "Demand is fluctuating randomly from outside: the only option is more safety stock, since the structure can't be improved"
+   ],
+   "explanation_en": "Add a delay to a negative feedback loop and you get oscillation: you keep correcting an error that is already stale, so you always overshoot. That's the bullwhip effect. Oscillation is the product of delay length and correction strength, so shorten the delay or soften the hand; pushing harder is the one guaranteed mistake. The Beer Game shows a room of smart people all do this on such a chain, so replacing people doesn't change the loop."
+  },
+  {
+   "id": "130524823a",
+   "question": "有人读完「结构比意图更能决定行为」后说：「既然结果由回路决定，那出了问题就谁都不用负责了。」按这个框架的完整命题，这种理解错在哪里？",
+   "options": [
+    "结构决定行为只适用于机械系统，在人组成的组织里仍应首先追究个人",
+    "只要回路图画得足够精确，就能预测每个人的行为，责任自然由模型判定",
+    "结构能被人改，责任上移到「谁有权改这圈线却没改」",
+    "没有错：在回路面前个人差异被抹平，追究任何人都没有意义"
+   ],
+   "answer": 2,
+   "explanation": "完整命题是两句话：在既定结构里个人差异被抹平，所以别只怪人；但结构是人搭的、也是人能改的，所以有人得为不去改结构负责。把它读成宿命论，是把关于杠杆位置的判断错当成无人负责。回路图给的是定性直觉，地图不是地形，靠它预测每个人的行为同样是用过了头。",
+   "question_en": "After reading that structure shapes behavior more than intent, someone says, 'If outcomes are determined by loops, then nobody is responsible when things go wrong.' According to the framework's full claim, what's wrong with this reading?",
+   "options_en": [
+    "Structure-determines-behavior only applies to mechanical systems; in human organizations individuals should still be blamed first",
+    "With a precise enough loop diagram you can predict everyone's behavior, so the model itself assigns responsibility",
+    "Structures can be changed, so responsibility moves up to 'who could change the loop and didn't'",
+    "Nothing is wrong: in the face of the loop, individual differences are flattened, so blaming anyone is pointless"
+   ],
+   "explanation_en": "The full claim has two halves: within a given structure, individual differences get flattened, so don't only blame people; but structures are built by people and can be rebuilt, so someone is accountable for not changing them. Reading it as fatalism mistakes a statement about where leverage lies for 'no one is responsible.' Loop diagrams give qualitative intuition, and the map is not the territory, so using one to predict everyone's behavior overreaches too."
+  }
+ ]
+}

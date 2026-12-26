@@ -1,0 +1,69 @@
+{
+ "page": "/investing/china-market-day48.html",
+ "title": "投资经典：中国市场的特殊性 — Day 48",
+ "page_en": "/investing/china-market-day48.en.html",
+ "title_en": "Investing Classics: The Peculiarities of China's Market — Day 48",
+ "src_hash": "8c1aed6a8def",
+ "questions": [
+  {
+   "id": "ff419a94fb",
+   "question": "一位投资者持有经 VIE 结构连到境内实体的开曼公司股份，他认为只要买入价格够便宜、安全边际够厚，就能防住这类资产的风险。按中国市场投资原则的分析，这个想法错在哪里？",
+   "options": [
+    "中概股的估值本来就偏高，买入价格不可能真正便宜到形成安全边际",
+    "安全边际只适用于国企，民企的凭证风险应该靠调高折现率来处理",
+    "这类风险作用于你与现金流的连接，安全边际防不住，只能靠仓位上限",
+    "VIE 结构的风险已随中美审计协议彻底消除，安全边际再厚也是多余的"
+   ],
+   "answer": 2,
+   "explanation": "VIE 链上的结构、上市地和可转移性风险都与公司质地无关：经营完美，凭证仍可能失去交易场所。安全边际保护的是估值错误，保护不了所有权结构；对这种离散、肥尾的风险，调高折现率也是错配的工具，唯一的安全边际是仓位上限。审计协议只是让风险显著缓解，并非彻底消除。",
+   "question_en": "An investor holds Cayman-incorporated shares linked to a mainland business through a VIE structure, believing that a cheap enough purchase price and a wide margin of safety will protect against this asset's risks. According to the principles for investing in China, what's wrong with this view?",
+   "options_en": [
+    "Chinese ADR valuations are inherently high, so the price can never be cheap enough to give a margin of safety",
+    "Margin of safety only applies to SOEs; for private firms, instrument risk should be handled by raising the discount rate",
+    "This risk acts on your link to the cash flows, so a margin of safety can't help; only a position cap can",
+    "VIE risk was eliminated by the US-China audit agreement, so any margin of safety is unnecessary"
+   ],
+   "explanation_en": "Structural, listing-venue and convertibility risks along the VIE chain have nothing to do with business quality: a perfectly run company's shares can still lose their trading venue. A margin of safety protects against valuation errors, not ownership structure; for discrete, fat-tailed risk like this, raising the discount rate is also the wrong tool. The only margin of safety is a position cap. The audit agreement significantly eased the risk but did not eliminate it."
+  },
+  {
+   "id": "d5bcbb0e99",
+   "question": "A 股个人投资者持有约两成流通市值，却贡献约八成成交额。按边际定价的原则，这种结构对长期投资者意味着什么？",
+   "options": [
+    "机构占比上升后定价已够理性，错误定价基本消失",
+    "持股最多的机构决定长期价格，散户交易只是噪音，长期投资者可以忽略",
+    "散户多意味着市场整体低效，长期投资者只要逆向操作就能稳定跑赢",
+    "定价的是短周期交易者，错误定价持续更久，逆向要靠资金久期"
+   ],
+   "answer": 3,
+   "explanation": "定价的是成交最活跃的人而非持股最多的人，价格由持有期以周月计的人决定，基本面却以年计，所以错误定价窗口更长。但这是机会而非收益：逆向要靠资金久期与心理承受力。「散户多所以低效」是懒惰推论，高覆盖标的定价往往不差；机构化也不自动等于理性，抱团只是换了一种羊群。",
+   "question_en": "In China's A-share market, individual investors hold about 20% of free-float market cap but account for about 80% of trading volume. Under the marginal-pricing principle, what does this structure mean for a long-term investor?",
+   "options_en": [
+    "With more institutional ownership, pricing is rational enough that mispricing has largely vanished",
+    "Institutions holding the most shares set long-run prices; retail trading is noise that long-term investors can ignore",
+    "A retail-heavy market is inefficient across the board, so simply trading against the crowd will reliably outperform",
+    "Short-horizon traders set prices, so mispricing lasts longer and contrarians need long capital duration"
+   ],
+   "explanation_en": "The marginal price is set by whoever trades most, not whoever holds most: people with week-to-month horizons set prices while fundamentals play out over years, so mispricing windows last longer. But that is opportunity, not return; contrarian investing depends on capital duration and stamina. 'Lots of retail means inefficient' is a lazy inference, since well-covered stocks are often priced fine, and institutionalization is not automatically rational, as crowding into 'core assets' showed."
+  },
+  {
+   "id": "d3e576f041",
+   "question": "有人认为国企背后有政府兜底，所以它的股价有下限，可以放心重仓。按两种目标函数的分析，这个推理的问题是什么？",
+   "options": [
+    "国企效率普遍低于民企，就算有兜底，长期回报也不值得重仓",
+    "隐性担保保护的是债权人而非股东，救助常以稀释股权完成",
+    "政府兜底只对上市时间超过十年的国企有效，新上市的国企不享受这种保护",
+    "兜底确实存在，但国企的分红率太低，持有期回报不足以覆盖机会成本"
+   ],
+   "answer": 1,
+   "explanation": "隐性担保保护的是债权人，重组与注资常以稀释股权完成，把政府支持当作股价下限是把债券逻辑套在股票上。「国企低效、民企高效」也被明确称为过度简化：国企折价往往来自目标函数里写着就业、稳价、保供，并非管理无能。",
+   "question_en": "Some argue that because the government stands behind state-owned enterprises, their share prices have a floor, so they are safe to hold in size. Under the 'two objective functions' analysis, what is wrong with this reasoning?",
+   "options_en": [
+    "SOEs are generally less efficient than private firms, so even with a backstop their long-run returns don't justify a large position",
+    "Implicit guarantees protect creditors, not shareholders, and rescues often dilute equity",
+    "Government backing only applies to SOEs listed for more than ten years, not to newly listed ones",
+    "The backstop is real, but SOE dividend payouts are too low for holding returns to cover the opportunity cost"
+   ],
+   "explanation_en": "Implicit guarantees protect creditors; restructurings and capital injections often come through diluting shareholders, so treating state support as a price floor applies bond logic to equities. The idea that SOEs are inefficient and private firms efficient is explicitly called an oversimplification: SOE discounts usually reflect objectives like employment, price stability and supply security, not incompetent management."
+  }
+ ]
+}

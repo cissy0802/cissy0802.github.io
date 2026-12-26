@@ -1,0 +1,69 @@
+{
+ "page": "/family-craft/paper-crafts-day5.html",
+ "title": "一起做：手工与折纸",
+ "page_en": "/family-craft/paper-crafts-day5.en.html",
+ "title_en": "Make Together: Paper Crafts & Origami",
+ "src_hash": "cea054b281f4",
+ "questions": [
+  {
+   "id": "9cf50d4463",
+   "question": "把一张方纸对折两次后在边上剪几个豁口，展开得到对称的雪花。按文中的解释，对称是怎么来的？",
+   "options": [
+    "展开时折痕把纸拉平，剪口被均匀拉伸到四个方向",
+    "几层纸被同时剪开，剪口沿每条折线镜像出现",
+    "剪刀从叠层中心向外用力，各个方向受力相同所以形状均匀",
+    "纸张纤维沿折痕方向重新排列，展开后自然形成对称纹理"
+   ],
+   "answer": 1,
+   "explanation": "对折后两边互为镜像，在一边剪掉的部分，另一边同一位置也一起被剪掉；折几次就有几条对称轴，这就是轴对称。对称来自叠层同时被剪，和纸张纤维或剪刀用力方向无关。",
+   "question_en": "You fold a square of paper twice, snip a few notches along the edges, and unfold it into a symmetric snowflake. According to the explanation given, where does the symmetry come from?",
+   "options_en": [
+    "Unfolding flattens the creases and stretches each notch evenly in four directions",
+    "The stacked layers are cut together, so each notch is mirrored across every fold line",
+    "The scissors push outward from the center of the stack, spreading force evenly in every direction",
+    "The paper fibers realign along the creases, producing a symmetric texture when unfolded"
+   ],
+   "explanation_en": "Folding makes the layers mirror images of each other, so whatever you cut from one side disappears from the same spot on the other. Each fold adds a line of symmetry, which is reflective symmetry. It comes from cutting the stacked layers together, not from fiber direction or how the scissors push."
+  },
+  {
+   "id": "3fbcdd4d9d",
+   "question": "一张纸本身软塌塌的，为什么折出折痕后就能立起来、做成能装东西的纸盒？",
+   "options": [
+    "反复按压折痕把纸压得更厚更密，整张纸的硬度提高了",
+    "折纸时手上的油脂和湿气渗进纤维，干了以后纸就变硬",
+    "折痕像梁一样给纸搭出结构，决定它往哪弯",
+    "折叠把纸分成很多小块，每一小块面积小了自然不容易弯"
+   ],
+   "answer": 2,
+   "explanation": "文中把折痕比作纸的「骨头」和梁：折痕决定纸往哪弯，让平面的纸能立起来、能承重。变化来自形状带来的结构，而不是纸本身被压得更硬。",
+   "question_en": "A flat sheet of paper is floppy. Why can it stand up, or hold things as a box, once it has been folded?",
+   "options_en": [
+    "Pressing the creases compacts the paper, making the whole sheet denser and stiffer",
+    "Oil and moisture from your hands soak into the fibers while folding and harden as they dry",
+    "The creases act like beams, giving the paper a structure that sets where it bends",
+    "Folding divides the sheet into small panels, and small panels are simply harder to bend"
+   ],
+   "explanation_en": "The piece likens creases to the paper's bones, or beams: they decide which way the paper bends, letting a flat sheet stand and bear weight. The change comes from structure created by shape, not from the paper itself getting stiffer."
+  },
+  {
+   "id": "d998d28116",
+   "question": "用纸条在带缝的底纸上「一上一下」编出纸席，下一条反过来穿。为什么编完的纸条不用胶水也不会散？",
+   "options": [
+    "底纸对折后有弹性，会一直把纸条往中间挤压",
+    "纸条穿编后边缘起毛，毛边互相勾连在一起",
+    "纸条穿过窄缝时被底纸边缘卡紧，摩擦力把它们锁在原位",
+    "相邻纸条上下交错，每一条都被别的纸条压住"
+   ],
+   "answer": 3,
+   "explanation": "编织的秘密就在于「一上一下」交错：每根纸条都被相邻的纸条压住，所以松散的纸条再也散不开，衣服和凉席也是横竖线这样交织出来的。卡缝的摩擦只是次要的，下一条反着穿形成的互相压住才是关键。",
+   "question_en": "Paper strips are woven over-under through a slotted base sheet, with each next strip going the opposite way. Why does the finished mat hold together without glue?",
+   "options_en": [
+    "The folded base sheet is springy and keeps squeezing the strips toward the middle",
+    "Weaving roughens the strip edges, and the frayed fibers hook onto one another",
+    "The narrow slots grip each strip at the edges, and friction locks the strips where they are",
+    "Neighboring strips alternate over and under, so each one is pinned down by the others"
+   ],
+   "explanation_en": "The whole secret of weaving is the alternating over-under: each strip is held down by its neighbors, so loose strips can no longer come apart. Clothing and woven mats work the same way. Friction in the slots is minor; the mutual pinning from alternating rows is what does it."
+  }
+ ]
+}

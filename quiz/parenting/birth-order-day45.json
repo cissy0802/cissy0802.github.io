@@ -1,0 +1,69 @@
+{
+ "page": "/parenting/birth-order-day45.html",
+ "title": "育儿与教育：出生顺序与同胞深化 — Day 45",
+ "page_en": "/parenting/birth-order-day45.en.html",
+ "title_en": "Parenting & Education: Birth Order & Siblings, Deeper — Day 45",
+ "src_hash": "e2b5a7ba5f12",
+ "questions": [
+  {
+   "id": "9a9384f1e6",
+   "question": "一位家长观察到：8 岁的老大明显比 3 岁的老二更有责任感，于是认定「老大天生就更负责」。按大样本出生顺序研究的解读，这个判断错在哪里？",
+   "options": [
+    "老大的责任感是父母要求出来的，所以只在家里有、到了外面就没有",
+    "把年龄差带来的当下角色误当成了稳定人格",
+    "忽略了性别：出生顺序效应只在同性别的手足之间才明显",
+    "样本只有两个孩子，扩大到整个家族观察就能确认排行效应"
+   ],
+   "answer": 1,
+   "explanation": "8 岁比 3 岁更负责是年龄差，不是排行塑造的性格；Rohrer 等人与 Damian & Roberts 的大样本研究在控制家庭规模后发现，排行对人格维度几乎没有可测量影响，我们戴着标签观察又靠确认偏误强化了印象。问题不在样本不够大，扩大观察仍会被同样的偏误误导。",
+   "question_en": "A parent notices that their 8-year-old is far more responsible than their 3-year-old and concludes that firstborns are simply more responsible. According to the large-sample birth-order research, what is wrong with this conclusion?",
+   "options_en": [
+    "The firstborn's responsibility is demanded by the parents, so it shows up at home but not outside",
+    "It mistakes a role created by the age gap for a stable personality trait",
+    "It ignores gender: birth-order effects only appear clearly between same-sex siblings",
+    "Two children is too small a sample; observing the whole extended family would confirm the birth-order effect"
+   ],
+   "explanation_en": "An 8-year-old being more responsible than a 3-year-old reflects age, not a personality shaped by birth rank. Large studies by Rohrer et al. and Damian & Roberts, controlling for family size, found almost no measurable effect of birth order on personality; the impression comes from observing through a label and confirmation bias. A bigger sample observed the same way would be misled the same way."
+  },
+  {
+   "id": "0f3d25c8d3",
+   "question": "按独生子女研究的结论，独生子女家庭真正需要警惕的风险是什么？",
+   "options": [
+    "为了避免宠坏而对孩子格外严格，但这只是少数家庭的问题",
+    "大人习惯让着孩子，孩子长大后必然以自我为中心",
+    "孩子缺少手足，社交能力和性格适应会明显落后于同龄人",
+    "父母的全部期待、关注和焦虑过度聚焦在一个孩子身上"
+   ],
+   "answer": 3,
+   "explanation": "Falbo 与 Polit 的元分析发现独生子女在社交能力和性格适应上与有手足的孩子无显著差异，「小皇帝」论没有数据支撑。真正的风险是「过度聚焦」；缺少的协商练习可以由稳定玩伴、混龄社群补上，并不注定落后。",
+   "question_en": "According to the research on only children, what is the real risk an only-child family should watch for?",
+   "options_en": [
+    "Being extra strict to avoid spoiling the child, though this only affects a few families",
+    "Adults habitually giving in means the child will inevitably grow up self-centered",
+    "Lacking siblings, the child will clearly lag peers in social skills and personality adjustment",
+    "All of the parents' expectations, attention and anxiety becoming concentrated on one child"
+   ],
+   "explanation_en": "Falbo and Polit's meta-analysis found only children no different from children with siblings in social competence and personality adjustment; the 'little emperor' idea has no data behind it. The real risk is over-focus. The missing practice in negotiation can come from steady playmates and mixed-age groups, so lagging behind is not inevitable."
+  },
+  {
+   "id": "894b4a5e3a",
+   "question": "两个孩子抢同一个玩具，都跑来告状。按「当教练而不是当法官」的思路，父母为什么不该去查清谁先拿的、再判给一方？",
+   "options": [
+    "先拿的往往是老大，判给他会让小的不服",
+    "判案制造输家，还剥夺了孩子自己练习协商的机会",
+    "查清事实太费时间，不如直接把玩具收走，让两人都冷静下来",
+    "判案本身没错，只是应该等孩子情绪平复后再判，效果更好"
+   ],
+   "answer": 1,
+   "explanation": "判案会制造输赢、加深敌意，而且你永远查不清；更关键的是剥夺了孩子练习协商的机会。Kramer 的研究显示手足关系的质量可以被教，做法是描述冲突、把问题还给孩子、退后相信他们。把玩具收走同样是父母替孩子解决，孩子仍然没有练到协商。",
+   "question_en": "Two children are fighting over one toy and both come to complain. Under the 'coach, not judge' approach, why shouldn't the parent work out who had it first and award it to that child?",
+   "options_en": [
+    "The one who grabbed it first is usually the older child, so ruling for them makes the younger one resentful",
+    "Ruling creates a loser and robs the children of a chance to practice negotiating themselves",
+    "Establishing the facts takes too long; it is better to confiscate the toy so both calm down",
+    "Ruling is fine in itself; it just works better after the children have calmed down"
+   ],
+   "explanation_en": "Judging creates winners and losers, deepens hostility, and you can never get the facts straight; above all it robs the children of practice in negotiating. Kramer's research shows sibling relationship quality can be taught: describe the conflict, hand the problem back, step back and trust them. Confiscating the toy is still the parent solving it, so the children still get no practice."
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "page": "/podcast-deepread/meta-distinguished-eng-influencing-engs-failures-pod82.html",
+ "title": "The Peterman Pod × Adam Ernst — 让他赢了两次的习惯，也让一次失败多拖了一年",
+ "page_en": "/podcast-deepread/meta-distinguished-eng-influencing-engs-failures-pod82.en.html",
+ "title_en": "The Peterman Pod × Adam Ernst — The habit that won him two projects kept a failed one alive an extra year",
+ "src_hash": "13032e1530be",
+ "questions": [
+  {
+   "id": "b2a2984f6e",
+   "question": "一位工程师在两个基础设施项目上都靠「我直接替你把迁移干完」赢得了推广，第三个跨平台框架却在他埋头写了两年代码后失败。为什么同一个习惯这次不灵了？",
+   "options": [
+    "第三个框架的技术难度太高，以一个人的编码速度无法在两年内完成",
+    "公司那时已不允许工程师直接修改其他团队的代码，替人迁移行不通了",
+    "这次缺的不是代码，而是一群真正想要它的用户",
+    "第三个项目没有经理支持，缺少职权推动，光靠写代码说服不了别人"
+   ],
+   "answer": 2,
+   "explanation": "「替你干完」之所以赢，是因为当时缺的就是代码；到了这个框架，问题是没有一类工程师想要它，这个习惯反而成了不去面对问题的理由，和承诺升级同构。框架在技术上是做成了的，失败不在技术难度；它也来自经理的推动，并不缺上面的支持。",
+   "question_en": "An engineer won adoption on two infrastructure projects by simply doing other teams' migrations for them, but a third, cross-platform framework failed after two years of heads-down coding. Why didn't the same habit work this time?",
+   "options_en": [
+    "The third framework was too technically difficult for one person's coding speed to finish within two years",
+    "The company no longer let engineers edit other teams' code by then, so doing migrations for them wasn't possible",
+    "What was missing this time wasn't code but a group of users who actually wanted it",
+    "The third project lacked a manager's backing, and without authority, writing code alone couldn't persuade anyone"
+   ],
+   "explanation_en": "Doing the work for people won because code was what was missing. With this framework the problem was that no group of engineers wanted it, and the habit became a reason not to face that, mirroring escalation of commitment. The framework was technically complete, so difficulty wasn't the cause, and it came from a manager's nudge, so top-down support wasn't lacking either."
+  },
+  {
+   "id": "9a8c26bc2f",
+   "question": "那个失败的跨平台框架向全公司所有移动端工程师推广，结果到处都有零星兴趣，却没有一个团队愿意全押。这和它的另一个成功前作相比，差别在哪里？",
+   "options": [
+    "成功的那个由更资深的工程师主导，失败的这个缺少有分量的负责人",
+    "成功的那个完全开源吸引了外部社区，失败的这个只在公司内部推广",
+    "成功的那个先占住信息流这一具体场景再向外推，失败的这个一开始就撒得太广",
+    "成功的那个推广时间更长，失败的这个只推广了几个月就被叫停"
+   ],
+   "answer": 2,
+   "explanation": "复盘的三个错误之一是撒得太广、没有瞄准一类具体的工程师；成功的组件化框架先拿下信息流这种最适合它的长列表场景，再推向全公司，正是《跨越鸿沟》说的滩头阵地。两个项目出自同一位工程师，差别不在负责人的分量；失败的那个也做了约两年，并非推广太短。",
+   "question_en": "The failed cross-platform framework was pitched to every mobile engineer in the company, producing scattered interest everywhere but no team willing to go all in. How does this differ from the same engineer's earlier, successful framework?",
+   "options_en": [
+    "The successful one was led by a more senior engineer, while the failed one lacked a heavyweight owner",
+    "The successful one was fully open-sourced and drew an outside community, while the failed one was only promoted internally",
+    "The successful one first captured a specific use case, News Feed, before expanding; the failed one spread too wide from the start",
+    "The successful one was promoted for longer, while the failed one was stopped after just a few months"
+   ],
+   "explanation_en": "One of the three mistakes in the postmortem was spreading too wide without targeting a specific kind of engineer. The successful component framework first won News Feed, the nested long lists it suited best, then spread company-wide: the beachhead strategy from Crossing the Chasm. Both came from the same engineer, so owner seniority isn't the difference, and the failed one ran about two years, not a few months."
+  },
+  {
+   "id": "5ca62ad500",
+   "question": "一个对手的服务端驱动 UI 框架干脆不管数据一致性：在一个页面点赞，换个页面可能看不到。理由是六到八成的产品根本不在乎，在乎的再单独补救。回头看，这个选择意味着什么？",
+   "options": [
+    "它说明 GraphQL 本身设计有缺陷，任何基于它的框架都难以推广",
+    "它只适合小产品，在大型原生应用里不一致的问题会被放大到无法接受",
+    "是巨大的优势：先问业务需要多强的保证，再选一致性",
+    "它是一个隐患：用户迟早会注意到不一致，最后不得不整体重写"
+   ],
+   "answer": 2,
+   "explanation": "坚持一切基于当时又慢又难用的 GraphQL、在一致性上不肯让步，是复盘里的错误之一；对手放弃一致性当时让人吓坏了，事后看却是巨大的优势。这与 Dynamo 宁可让购物车分叉也不拒绝写入同构：先问业务需要多强的保证。问题出在当时的工具链和不肯让步，不是 GraphQL 本身的设计。",
+   "question_en": "A rival server-driven UI framework simply ignored data consistency: like something on one screen and another screen might not show it. The reasoning was that 60–80% of products don't care, and the ones that do can patch it separately. In hindsight, what did this choice amount to?",
+   "options_en": [
+    "Evidence that GraphQL itself is badly designed, so any framework built on it struggles to spread",
+    "Something only suited to small products; in a large native app the inconsistency would grow unacceptable",
+    "A huge advantage: ask how strong a guarantee the product needs, then choose the consistency model",
+    "A hidden liability: users would notice the inconsistency sooner or later, forcing a complete rewrite"
+   ],
+   "explanation_en": "Insisting on building everything on GraphQL, whose tooling was slow and painful at the time, and refusing to compromise on consistency was one of the mistakes in the postmortem. The rival's choice to drop consistency was alarming then but proved a huge advantage, much like Dynamo letting shopping carts diverge rather than reject a write: first ask what guarantee the business needs. The problem was the tooling of the day and the refusal to compromise, not GraphQL's design."
+  }
+ ]
+}

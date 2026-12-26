@@ -1,0 +1,69 @@
+{
+ "page": "/thinker-arena/debate.html?d=indispensable-trap",
+ "title": "辩论：太不可替代的人，反而升不上去吗？",
+ "page_en": "/thinker-arena/debate.en.html?d=indispensable-trap",
+ "title_en": "Does being irreplaceable keep you from moving up?",
+ "src_hash": "a1615bece002",
+ "questions": [
+  {
+   "id": "f5aab798df",
+   "question": "一位骨干自认是「太不可替代才升不上去」。假如上司明天说「交接完就升你」，他的第一反应是一阵空落而不是松一口气。按这场关于不可替代与晋升的讨论的结论，这说明什么？",
+   "options": [
+    "说明上司的承诺不可信，他应先要求把晋升日期和职位写进书面约定",
+    "说明他还没有准备好新岗位的能力，应该继续在现岗积累经验",
+    "卡住他的更可能是内锁：舍不得失去被需要的感觉，应先面对这份失落再谈升迁",
+    "说明组织没有给交接配资源，他应先争取一段有保障的重叠期"
+   ],
+   "answer": 2,
+   "explanation": "结论区分了两种锁：外锁是上司不放、合同不清、组织不付钱；内锁是被需要本身就是一份报酬，换岗就得重新当新手。用「交接完就升你」来测，松口气是外锁，该去谈约定和资源；空落是内锁，先静观失落、给自己适应期。写书面约定、争取重叠期都是对付外锁的办法，解决不了内锁。",
+   "question_en": "A key employee believes they are 'too indispensable to be promoted.' If their boss said tomorrow, 'Hand this off and you're promoted,' their first reaction would be a sense of emptiness rather than relief. According to the conclusion reached on indispensability and promotion, what does this indicate?",
+   "options_en": [
+    "The boss's promise is not credible, so they should first get the promotion date and role written into an agreement",
+    "They are not yet capable of the new role and should keep building experience in the current one",
+    "The lock is more likely internal: reluctance to lose the feeling of being needed, which should be faced before pushing for promotion",
+    "The organization hasn't funded the handover, so they should first secure a protected overlap period"
+   ],
+   "explanation_en": "The conclusion separates two locks. The external lock is a boss who won't let go, an unclear deal, an organization that won't pay. The internal lock is that being needed is itself a reward, and moving means being a beginner again. The test sorts them: relief points to an external lock, to be negotiated with agreements and resources; emptiness points to an internal one, best met by sitting with the loss and allowing time to adjust. Written agreements and overlap periods address the external lock, not the internal one."
+  },
+  {
+   "id": "92c0ee8af5",
+   "question": "一位工程师花两个月把自己独揽的工作全部写成文档、带出了替补，现岗没有他也能转，但晋升还是没来。按这场讨论的共识，最合理的解读是什么？",
+   "options": [
+    "交接做得还不够彻底，只要继续压缩自己在现岗的作用、把剩下的活也交出去，晋升自然会到来",
+    "交接只证明旧岗位能放手，晋升还需证明你已能胜任更高层级、公司也愿交换",
+    "说明组织在刻意压榨他，应立即停止一切交接，把剩下的筹码握在手里",
+    "说明他原本就不是因为太不可替代才卡住，交接这件事本身是白做了"
+   ],
+   "answer": 1,
+   "explanation": "共识把两个命题分开：没有你现岗能否运转，靠文档、备份和指标证明；有了你更高层级能否产生新增价值，靠跨团队成果和明确的职位窗口证明。把升不上去全归因于关键岗位，会误以为交接必然换来晋升。交接并非白做，但若组织只收交接、持续回避承诺，才该停止加码、去测外部市场。",
+   "question_en": "An engineer spends two months documenting everything only they handled and trains a backup; the team now runs fine without them, yet no promotion comes. According to the consensus reached on indispensability and promotion, what is the most reasonable reading?",
+   "options_en": [
+    "The handoff isn't thorough enough; keep shrinking your role and hand off whatever is left, and promotion will follow",
+    "A handoff only proves the old role can be released; promotion also requires showing you can work at the next level and that the company wants the trade",
+    "It shows the organization is deliberately exploiting them, so they should stop all handoffs and keep their remaining leverage",
+    "It shows indispensability was never the real obstacle, so the handoff itself was wasted effort"
+   ],
+   "explanation_en": "The consensus splits two claims: whether the current role runs without you, proven by documentation, backups and metrics; and whether you add new value at the next level, proven by cross-team results and a real opening. Blaming everything on a critical role leads people to assume a handoff guarantees promotion. The handoff wasn't wasted, but if the organization keeps taking handoffs while dodging commitments, that is when to stop escalating and test the outside market."
+  },
+  {
+   "id": "b3b3a6b805",
+   "question": "一位业务骨干完成了核心工作的交接，准备找主管谈晋升。按这场讨论给出的做法，他该怎么开口？",
+   "options": [
+    "列举这些年为团队立下的功劳，说明自己早该获得晋升",
+    "先不提交接，等主管主动发现自己的价值后再谈",
+    "提醒主管现岗仍离不开自己，晋升是留住自己的必要条件",
+    "说明旧活已有人接住，并要求接手一个更难的问题"
+   ],
+   "answer": 3,
+   "explanation": "讨论的结论是「求擢以新事，不以旧功」：把交接和下一步放进同一次谈话，说这件事已经交出去、想接手更难的问题。拿旧功或「离不开我」去要职位，是挟持而不是被使用，只会加重上级的防御性锁定；没人会把难题交给离不开原位的人。",
+   "question_en": "A key employee has handed off their core work and is about to talk to their manager about promotion. Following the approach the discussion recommends, how should they frame it?",
+   "options_en": [
+    "List the contributions they have made over the years and argue the promotion is overdue",
+    "Leave the handoff unmentioned and wait for the manager to notice their value on their own",
+    "Remind the manager the current role still depends on them, so promotion is needed to retain them",
+    "Explain that the old work is in capable hands and ask to take on a harder problem"
+   ],
+   "explanation_en": "The conclusion is to ask for advancement through new work, not past merit: put the handoff and the next step in the same conversation, saying this is handed off and you want a harder problem. Using past contributions or 'you can't do without me' as leverage reads as a hostage play, which deepens the organization's defensive lock-in; nobody hands a hard problem to someone who can't leave their seat."
+  }
+ ]
+}

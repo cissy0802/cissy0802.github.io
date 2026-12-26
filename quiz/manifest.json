@@ -6625,6 +6625,141 @@
     "285163a209",
     "cd49d0a7c0"
    ]
+  },
+  "/family-craft/paper-crafts-day5.html": {
+   "t": "一起做：手工与折纸",
+   "f": "family-craft/paper-crafts-day5.json",
+   "q": [
+    "9cf50d4463",
+    "3fbcdd4d9d",
+    "d998d28116"
+   ]
+  },
+  "/chapter-deepread/mlsdi-ch01-introduction-and-overview-book82.html": {
+   "t": "ML 系统设计面试 第 1 章 · 引论与概览 — 专业书籍精读 Book 82",
+   "f": "chapter-deepread/mlsdi-ch01-introduction-and-overview-book82.json",
+   "q": [
+    "d8c49eab2d",
+    "0412c49a25",
+    "5d1d926af7"
+   ]
+  },
+  "/parenting/birth-order-day45.html": {
+   "t": "育儿与教育：出生顺序与同胞深化 — Day 45",
+   "f": "parenting/birth-order-day45.json",
+   "q": [
+    "9a9384f1e6",
+    "0f3d25c8d3",
+    "894b4a5e3a"
+   ]
+  },
+  "/health-longevity/skin-immunity-day57.html": {
+   "t": "健康长寿 Day 57 — 皮肤的免疫与修复",
+   "f": "health-longevity/skin-immunity-day57.json",
+   "q": [
+    "a016cbfc06",
+    "6d22cdfcdd",
+    "f2166295dd"
+   ]
+  },
+  "/thinker-arena/debate.html?d=indispensable-trap": {
+   "t": "辩论：太不可替代的人，反而升不上去吗？",
+   "f": "thinker-arena/debate-indispensable-trap.json",
+   "q": [
+    "f5aab798df",
+    "92c0ee8af5",
+    "b3b3a6b805"
+   ]
+  },
+  "/biographies/sandberg-day20.html": {
+   "t": "人物传记 · Sheryl Sandberg · Day 20",
+   "f": "biographies/sandberg-day20.json",
+   "q": [
+    "4dda94abab",
+    "aaebe9ce4c",
+    "6509dd219a"
+   ]
+  },
+  "/thinker-arena/debate.html?d=trusting-first-impressions": {
+   "t": "辩论：第一印象，该信吗？",
+   "f": "thinker-arena/debate-trusting-first-impressions.json",
+   "q": [
+    "3b70b7a127",
+    "5f2020e7da",
+    "231ef8c946"
+   ]
+  },
+  "/investing/china-market-day48.html": {
+   "t": "投资经典：中国市场的特殊性 — Day 48",
+   "f": "investing/china-market-day48.json",
+   "q": [
+    "ff419a94fb",
+    "d5bcbb0e99",
+    "d3e576f041"
+   ]
+  },
+  "/sales/sales-team-process-day48.html": {
+   "t": "销售 Day 48：销售团队与流程",
+   "f": "sales/sales-team-process-day48.json",
+   "q": [
+    "7fed850dec",
+    "126795e7f3",
+    "e270c4bed4"
+   ]
+  },
+  "/health-longevity/injury-rehab-day47.html": {
+   "t": "健康长寿 Day 47 — 运动损伤与康复",
+   "f": "health-longevity/injury-rehab-day47.json",
+   "q": [
+    "bbb0a939a4",
+    "eda89a2e65",
+    "c7ec31271c"
+   ]
+  },
+  "/podcast-deepread/meta-distinguished-eng-influencing-engs-failures-pod82.html": {
+   "t": "The Peterman Pod × Adam Ernst — 让他赢了两次的习惯，也让一次失败多拖了一年",
+   "f": "podcast-deepread/meta-distinguished-eng-influencing-engs-failures-pod82.json",
+   "q": [
+    "b2a2984f6e",
+    "9a8c26bc2f",
+    "5ca62ad500"
+   ]
+  },
+  "/thinker-arena/debate.html?d=language-shapes-thought": {
+   "t": "辩论：语言塑造思维吗？说不同语言的人，看到的是不同的世界吗？",
+   "f": "thinker-arena/debate-language-shapes-thought.json",
+   "q": [
+    "b70e45f886",
+    "32f9da94e6",
+    "f65c2cd299"
+   ]
+  },
+  "/system-design/recommendation-system-day13.html": {
+   "t": "Day 13 · 推荐系统 (Recommendation Systems) — System Design",
+   "f": "system-design/recommendation-system-day13.json",
+   "q": [
+    "e060e767ee",
+    "ac741f3f55",
+    "b0b8a42694"
+   ]
+  },
+  "/complexity-science/feedback-loops-topic6.html": {
+   "t": "反馈回路 — 结构比意图更能决定行为 · 复杂性科学 T6",
+   "f": "complexity-science/feedback-loops-topic6.json",
+   "q": [
+    "9a6b793381",
+    "cdfe2c5432",
+    "130524823a"
+   ]
+  },
+  "/deep-reading/your-brain-at-work-read1018.html": {
+   "t": "《效率脑科学》",
+   "f": "deep-reading/your-brain-at-work-read1018.json",
+   "q": [
+    "6f29dd263c",
+    "931cdcece8",
+    "2c47343536"
+   ]
   }
  },
  "aliases": {

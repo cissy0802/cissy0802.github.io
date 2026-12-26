@@ -1,0 +1,69 @@
+{
+ "page": "/thinker-arena/debate.html?d=trusting-first-impressions",
+ "title": "辩论：第一印象，该信吗？",
+ "page_en": "/thinker-arena/debate.en.html?d=trusting-first-impressions",
+ "title_en": "Should we trust first impressions?",
+ "src_hash": "cc05d2ad03aa",
+ "questions": [
+  {
+   "id": "3b70b7a127",
+   "question": "晚上独自去见一位网上认识的陌生人，刚碰面就隐隐感到不安，却说不出具体原因。按这场关于第一印象的讨论的结论，最恰当的做法是什么？",
+   "options": [
+    "这份不安说明对方很可能不怀好意，应立即离开并提醒朋友远离此人",
+    "第一印象几乎不准，应压下这份不安，照原计划见面，以免冤枉对方",
+    "用这份不安调高防护，如换到公共场所，但不据此给对方定性",
+    "先当面追问对方，弄清让自己不安的原因，再决定是否继续"
+   ],
+   "answer": 2,
+   "explanation": "结论强调误判代价是否对称、行动能否撤回：一点不安足以支持换到公共场所，却不足以证明对方危险。把第一印象用于调节防护强度，而不是给人定性；压下直觉和把它升级为道德指控，是两个同样被否定的极端。",
+   "question_en": "You are meeting someone you met online, alone and at night, and feel vaguely uneasy as soon as you meet, without being able to say why. According to the conclusion reached on first impressions, what is the most sensible response?",
+   "options_en": [
+    "Treat the unease as a sign they likely mean harm, leave at once and warn friends to stay away from them",
+    "First impressions are nearly worthless, so suppress the unease and proceed as planned to avoid wronging them",
+    "Use the unease to raise your precautions, such as moving somewhere public, without passing judgment on them",
+    "Question them directly about what is making you uneasy, then decide whether to continue"
+   ],
+   "explanation_en": "The conclusion stresses whether the costs of error are symmetric and whether actions can be undone: a little unease justifies moving somewhere public but does not prove the person is dangerous. Use first impressions to adjust how much protection you take, not to pass judgment on someone. Suppressing the instinct and escalating it into a moral accusation are both rejected extremes."
+  },
+  {
+   "id": "5f2020e7da",
+   "question": "实验发现，看一张陌生面孔一百毫秒，人们对他「是否可信」的判断高度一致。为什么这种一致性不能说明判断是准的？",
+   "options": [
+    "一百毫秒太短，只要给足时间细看，判断就会变得既一致又准确",
+    "这些实验用的是演员的照片，换成真实生活中的人判断就会更准",
+    "一致只说明大家共用同一套读脸规则，和真实诚实度几乎无关",
+    "一致只因同一文化，跨文化比较才知道准不准"
+   ],
+   "answer": 2,
+   "explanation": "这些判断在人群间高度一致，却与当事人真实的诚实、能力几乎不相关；同一个人换张照片，评分差别能跟换个人一样大。给足时间结论几乎不变，只是更笃定，所以问题不在时间长短。静止面孔凝固的是那一秒的状态，而非稳定品格。",
+   "question_en": "Experiments show that after seeing an unfamiliar face for just 100 milliseconds, people agree closely on whether the person looks trustworthy. Why doesn't this agreement show the judgments are accurate?",
+   "options_en": [
+    "100 milliseconds is too short; given more time to look, judgments become both consistent and accurate",
+    "The experiments used actors' photos; with real people from everyday life the judgments would be more accurate",
+    "Agreement only shows everyone uses the same face-reading rules, which barely track real honesty",
+    "The agreement just reflects a shared culture; only cross-cultural comparison can test accuracy"
+   ],
+   "explanation_en": "These judgments are highly consistent across people yet nearly unrelated to the person's real honesty or competence; two photos of the same person can differ in rated trustworthiness as much as two different people. With more time the verdict barely changes, it just becomes more confident, so time is not the issue. A still face freezes a momentary state, not a stable character."
+  },
+  {
+   "id": "231ef8c946",
+   "question": "一位带过上百个学徒的老师傅说，他看新人第一眼就知道人品靠不靠得住。按这场讨论的共识，应该怎样看待这种直觉？",
+   "options": [
+    "识人缺少及时反馈，看手艺准不等于看人品准",
+    "直觉本质上就是偏见，无论新手老手都应完全排除",
+    "只要他能说出判断依据，这种直觉就足以作为重要决定的证据",
+    "老手的直觉是长年反馈磨出来的，在识人上同样可靠，应优先采信"
+   ],
+   "answer": 0,
+   "explanation": "直觉可信需要环境有规律、长期练习加及时反馈。看人恰恰最缺反馈：拒掉的人后来如何你永远不知道，信任的人没出事你就以为看准了。所以分歧不在「直觉还是理性」，而在哪种直觉值得信；老手在有反馈的手艺上可信，不能自动外推到识人。",
+   "question_en": "A master craftsman who has trained hundreds of apprentices says he can tell at first glance whether a newcomer is trustworthy. According to the consensus of the discussion, how should this intuition be treated?",
+   "options_en": [
+    "Judging people lacks timely feedback, so accuracy about craft doesn't mean accuracy about character",
+    "Intuition is essentially bias and should be excluded entirely, for novices and experts alike",
+    "As long as he can articulate his reasons, the intuition is sufficient evidence for important decisions",
+    "An expert's intuition is honed by years of feedback, so it is equally reliable for judging people and should be trusted first"
+   ],
+   "explanation_en": "Intuition is trustworthy when the environment is regular and there is long practice with prompt feedback. Judging people is short on feedback: you never learn how the candidate you rejected turned out, and if someone you trusted causes no trouble you assume you were right. So the question isn't intuition versus reason but which intuitions deserve trust; skill in a craft with feedback doesn't carry over automatically to judging character."
+  }
+ ]
+}

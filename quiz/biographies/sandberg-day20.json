@@ -1,0 +1,69 @@
+{
+ "page": "/biographies/sandberg-day20.html",
+ "title": "人物传记 · Sheryl Sandberg · Day 20",
+ "page_en": "/biographies/sandberg-day20.en.html",
+ "title_en": "Biographies · Sheryl Sandberg · Day 20",
+ "src_hash": "123251a3f75f",
+ "questions": [
+  {
+   "id": "4dda94abab",
+   "question": "桑德伯格 2001 年加入 Google 时，对方给的职位连头衔和职责都说不清。她从施密特的「火箭座位」建议里提炼出的职业原则是什么？",
+   "options": [
+    "在不确定的公司里，先争取一个清晰的头衔，才能保护自己的职业路径",
+    "在高速增长的系统里，上对船远比坐对座位重要",
+    "互联网崩盘时更应留在成熟机构，等行业稳定后再进入",
+    "选工作时要对照职责清单逐项比较，挑职责最明确的那份"
+   ],
+   "answer": 1,
+   "explanation": "她带着职责对照表犹豫，施密特盖住表说：有人给你火箭上的座位，别问是哪个座位，先上去。内核是在指数增长的赛道里，选对赛道比纠结头衔和座位重要。对照职责清单逐项比较，正是施密特让她放下的做法。",
+   "question_en": "When Sandberg joined Google in 2001, the role offered had no clear title or responsibilities. What career principle did she draw from Eric Schmidt's 'rocket ship' advice?",
+   "options_en": [
+    "At an uncertain company, secure a clear title first to protect your career path",
+    "In a fast-growing system, getting on the right ship matters far more than getting the right seat",
+    "During a tech crash, stay at an established institution and join the industry once it stabilizes",
+    "When choosing a job, compare responsibilities item by item and take the most clearly defined role"
+   ],
+   "explanation_en": "She was hesitating over a spreadsheet comparing job responsibilities when Schmidt covered it and said that if you're offered a seat on a rocket ship, you don't ask which seat. The core idea is that in an exponentially growing field, picking the right track beats worrying about title or seat. Comparing responsibilities line by line is exactly what Schmidt told her to set aside."
+  },
+  {
+   "id": "aaebe9ce4c",
+   "question": "对《Lean In》最重的批评是什么？",
+   "options": [
+    "过分强调制度改革，忽视了女性个人争取机会的能动性",
+    "主张女性应把家庭放在事业之前",
+    "书中的职场建议只适用于科技行业，在传统行业里行不通",
+    "把系统性歧视偷换成女性个人不够自信、不敢争取"
+   ],
+   "answer": 3,
+   "explanation": "批评者认为，把职业困境归因于女性不够自信、不敢争取，是把系统性歧视偷换成个人努力问题，忽视了没有保姆、没有积蓄的多数女性。这与基本归因错误同构：高估性格与努力、低估情境的力量。批评方向恰恰与「过分强调制度」相反。",
+   "question_en": "What is the most serious criticism leveled at Lean In?",
+   "options_en": [
+    "It overemphasizes institutional reform and neglects women's own agency in seizing opportunities",
+    "It argues that women should put family ahead of career",
+    "Its workplace advice only applies in tech and doesn't work in traditional industries",
+    "It recasts systemic discrimination as women's individual lack of confidence or ambition"
+   ],
+   "explanation_en": "Critics argue that attributing career obstacles to women not being confident or ambitious enough swaps systemic discrimination for a question of personal effort, ignoring the many women without nannies or savings. It mirrors the fundamental attribution error: overrating character and effort, underrating the situation. The criticism points the opposite way from 'too much focus on institutions.'"
+  },
+  {
+   "id": "6509dd219a",
+   "question": "丈夫猝逝后，桑德伯格与亚当·格兰特在《Option B》中提出，走出悲痛要避开「3P 陷阱」。这个陷阱指的是什么？",
+   "options": [
+    "压抑痛苦、对外表现得坚强、拒绝向他人求助",
+    "不断回想过去、比较别人的生活、预设最坏的未来",
+    "在悲痛中过早地回到工作岗位、参与社交、做出重大人生决定",
+    "把痛苦看成个人化的、普遍渗透到一切的、永久不变的"
+   ],
+   "answer": 3,
+   "explanation": "3P 指 personal、pervasive、permanent：把痛苦看成都怪自己、处处都毁了、永远如此。这像是给第一支箭的痛补上忧恼的第二支箭；避开它，才能像她说的蹬一下池底、重新浮出水面。另外几项说的是悲痛中常见的行为，不是这个框架的三个 P。",
+   "question_en": "After her husband's sudden death, Sandberg and Adam Grant wrote in Option B that recovering from grief means avoiding the 'three P's.' What are they?",
+   "options_en": [
+    "Suppressing the pain, appearing strong to others and refusing to ask for help",
+    "Dwelling on the past, comparing yourself with others and assuming the worst about the future",
+    "Returning to work, socializing and making major decisions too soon while grieving",
+    "Seeing the pain as personal, pervasive across everything, and permanent"
+   ],
+   "explanation_en": "The three P's are personal, pervasive and permanent: believing it is your fault, that everything is ruined, and that it will always be this way. It is like adding a second arrow of distress to the first arrow of pain; avoiding it is how you 'kick against the bottom and break the surface.' The other options describe common grief behaviors, not the framework's three P's."
+  }
+ ]
+}

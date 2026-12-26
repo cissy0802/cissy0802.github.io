@@ -1,0 +1,69 @@
+{
+ "page": "/thinker-arena/debate.html?d=language-shapes-thought",
+ "title": "辩论：语言塑造思维吗？说不同语言的人，看到的是不同的世界吗？",
+ "page_en": "/thinker-arena/debate.en.html?d=language-shapes-thought",
+ "title_en": "Does language shape thought? Do speakers of different languages see different worlds?",
+ "src_hash": "70b72f49ab80",
+ "questions": [
+  {
+   "id": "b70e45f886",
+   "question": "关于「语言塑造思维吗」，各方争论激烈，但在结论处达成了较大共识。下面哪种说法最贴近这个共识？",
+   "options": [
+    "语言的影响只停留在辨色、方位这类知觉边角，与制度、身份和权力无关",
+    "语言像一套会反复训练心智的默认设置，会偏置注意与归责，但人仍能翻译、反思和修正它",
+    "语言是透明的工具，只负责外化已有的思想，对人注意什么、怎么想几乎没有影响",
+    "语言是一座铁笼，说不同语言的人被锁在各自的世界里，无法真正互相理解"
+   ],
+   "answer": 1,
+   "explanation": "共识是语言既不是透明玻璃，也不是铁笼：它改变我们注意什么、如何归责、怎样进入公共讨论，但人类仍能翻译、学习、反思并修正这些偏置。分歧在影响的强度与层级；「只停在知觉边角」正是被结论超出的一方立场，结论明确说有些影响会进入制度、身份与权力。",
+   "question_en": "The debate over whether language shapes thought was heated, but it ended in fairly broad agreement. Which statement best matches that consensus?",
+   "options_en": [
+    "Language's effects stay at perceptual edges like color and direction, with no bearing on institutions, identity or power",
+    "Language works like a set of defaults that keeps training the mind, biasing attention and blame, yet people can still translate, reflect on and correct it",
+    "Language is a transparent tool that merely externalizes existing thoughts and barely affects what we notice or how we think",
+    "Language is an iron cage that locks speakers of different languages into separate worlds they cannot truly share"
+   ],
+   "explanation_en": "The consensus is that language is neither clear glass nor an iron cage: it shifts what we attend to, how we assign responsibility and how we enter public discussion, but people can still translate, learn, reflect and correct these biases. The disagreement is over strength and level; 'only perceptual edges' is a position the conclusion goes beyond, explicitly saying some effects reach institutions, identity and power."
+  },
+  {
+   "id": "32f9da94e6",
+   "question": "一份事故通报写着「系统错误发生了，造成部分用户数据丢失」。按这场关于语言与思维的讨论的结论，这种说法最现实的影响是什么，读者该怎么应对？",
+   "options": [
+    "它让人不再追问责任，应把施事者补回：谁做了什么导致错误",
+    "它说明写通报的人语言能力不足，只要换一位表达更清晰的人重写即可",
+    "它让读者无法理解事故的技术原因，应要求通报改用更专业的术语",
+    "它没问题，原因属技术细节，读者不必深究"
+   ],
+   "answer": 0,
+   "explanation": "结论认为语言最现实的力量常常不是限制你能不能想，而是改变你愿不愿意继续追问：「裁员」叫「优化」、责任人被藏进被动句，影响的是谁被看见、谁被追问、谁被原谅。应对办法是把话说具体、把被动句改成主动句，而不是追求更专业的术语。",
+   "question_en": "An incident notice says, 'A system error occurred, resulting in some user data being lost.' According to the conclusion of the debate on language and thought, what is the most practical effect of this phrasing, and how should a reader respond?",
+   "options_en": [
+    "It makes people stop asking who is responsible; restore the agent: who did what to cause the error",
+    "It shows the writer's language skills are weak, so having a clearer writer redo it would fix things",
+    "It keeps readers from understanding the technical cause, so the notice should be rewritten in more precise technical terms",
+    "It's fine; the cause is a technical detail readers needn't dig into"
+   ],
+   "explanation_en": "The conclusion holds that language's most practical power usually isn't limiting what you can think but changing whether you keep asking questions: calling layoffs 'optimization' or hiding the responsible party in a passive sentence shapes who gets seen, questioned or forgiven. The response is to make it concrete and turn passives into actives, not to ask for more technical jargon."
+  },
+  {
+   "id": "f65c2cd299",
+   "question": "有人常说「我就是一个很焦虑的人」。按这场讨论各方在操作层面悄悄合流的那一点，最值得做的调整是什么？",
+   "options": [
+    "把标签改成描述此刻的说法，比如「我此刻感到紧张」",
+    "学一门外语，用另一种语言来描述焦虑，就能摆脱母语给的情绪",
+    "干脆不去命名这种感受，任何词语都会把人困住，只有沉默最安全",
+    "找一个更准确的心理学术语来替代「焦虑」，用专业诊断来理解自己"
+   ],
+   "answer": 0,
+   "explanation": "各方方向相反，却在一个操作点上合流：重新命名，就能重新看见。最该防的是母语里那几个从不检视的词，把「我就是这种人」换成「我此刻在这么做」，牢笼就松一格。换外语或换更专业的术语都没有触及这一点，问题在于标签把一时的状态说成了固定身份。",
+   "question_en": "Someone often says, 'I'm just an anxious person.' Based on the practical point where the debate's opposing sides quietly converged, what adjustment is most worthwhile?",
+   "options_en": [
+    "Recast the label as a description of the moment, like 'I'm feeling tense right now'",
+    "Learn a foreign language and describe the anxiety in it, escaping the emotions the native language imposes",
+    "Stop naming the feeling altogether, since any word traps you and only silence is safe",
+    "Replace 'anxious' with a more precise psychological term and understand yourself through a clinical diagnosis"
+   ],
+   "explanation_en": "Though pulling in opposite directions, the sides converged on one lever: rename something and you see it anew. The words to watch most are the unexamined ones in your own language; swapping 'I'm this kind of person' for 'I'm doing this right now' loosens the cage a notch. A foreign language or a more clinical term misses the point, which is that the label turns a passing state into a fixed identity."
+  }
+ ]
+}

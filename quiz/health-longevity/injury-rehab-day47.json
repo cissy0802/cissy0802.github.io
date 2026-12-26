@@ -1,0 +1,69 @@
+{
+ "page": "/health-longevity/injury-rehab-day47.html",
+ "title": "健康长寿 Day 47 — 运动损伤与康复",
+ "page_en": "/health-longevity/injury-rehab-day47.en.html",
+ "title_en": "Health & Longevity Day 47 — Sports Injury & Rehab",
+ "src_hash": "33ba6353bba8",
+ "questions": [
+  {
+   "id": "bbb0a939a4",
+   "question": "崴脚后，有人每天长时间冰敷、早早吃抗炎药，想让炎症尽快消下去。按 PEACE & LOVE 的循证更新，这种做法的问题是什么？",
+   "options": [
+    "急性炎症是修复的启动信号，过度压制反而拖慢愈合",
+    "抗炎药会掩盖疼痛，让人误判伤情，所以只冰敷、不吃药就能加速恢复",
+    "冰敷时间太长会冻伤皮肤，只要缩短单次时间、增加次数就能更快消炎",
+    "冰敷和抗炎药方向正确，只是应该再配合几周完全静养，等完全不痛再活动"
+   ],
+   "answer": 0,
+   "explanation": "炎症招募巨噬细胞清理坏死组织、启动胶原合成，是修复的脚手架；长时间冰敷、早用抗炎药、长期制动都会让恢复更慢。冰敷的证据只支持镇痛，所以「只冰敷不吃药」同样没有加速作用；完全静养到不痛也是被否定的误区。",
+   "question_en": "After a sprained ankle, someone ices it for long stretches every day and starts anti-inflammatories early to get the inflammation down fast. Under the evidence-based PEACE & LOVE update, what is the problem?",
+   "options_en": [
+    "Acute inflammation is the signal that starts repair, so suppressing it slows healing",
+    "Anti-inflammatories mask pain and mislead you about the injury, so icing alone without drugs will speed recovery",
+    "Icing too long risks frostbite; shorter, more frequent sessions would reduce inflammation faster",
+    "Ice and anti-inflammatories are right, but should be paired with several weeks of complete rest until the pain is gone"
+   ],
+   "explanation_en": "Inflammation recruits macrophages to clear dead tissue and kicks off collagen synthesis; it is the scaffolding of repair. Prolonged icing, early anti-inflammatories and long immobilization all slow recovery. The evidence for ice supports only pain relief, so ice without drugs doesn't speed healing either, and resting until pain-free is itself a rejected myth."
+  },
+  {
+   "id": "eda89a2e65",
+   "question": "一位跟腱痛的人在做康复训练，训练时疼痛约 4/10，第二天早上回落到平时的水平。按疼痛监测模型，他应该怎么做？",
+   "options": [
+    "应改做超声和电疗等被动治疗，等完全不痛后再恢复主动训练",
+    "应立即停练、彻底休息，因为训练中出现任何疼痛都说明负荷正在加重损伤",
+    "可以维持：疼痛不超过 5/10 且 24 小时内回到基线就算安全",
+    "应马上大幅加量，因为第二天能恢复说明组织已经完全修复"
+   ],
+   "answer": 2,
+   "explanation": "疼痛监测模型的标准是负荷时疼痛不超过 5/10、且 24 小时内回落到基线；4/10 落在黄灯区，可以维持、暂不加量。可耐受疼痛下的负荷是安全且必要的，「痛就得停」和依赖被动疗法都是误区，被动疗法多为辅助、证据弱于主动训练；直接大幅加量则跳过了循序进阶。",
+   "question_en": "Someone rehabbing Achilles tendon pain feels about 4/10 pain during exercise, and by the next morning it is back to their usual level. Under the pain-monitoring model, what should they do?",
+   "options_en": [
+    "Switch to passive treatments like ultrasound and electrotherapy, resuming active training once completely pain-free",
+    "Stop and rest completely, because any pain during exercise means the load is worsening the injury",
+    "Keep going at this level: pain of 5/10 or less that returns to baseline within 24 hours counts as safe",
+    "Increase the load sharply right away, since recovering by the next day shows the tissue is fully healed"
+   ],
+   "explanation_en": "The pain-monitoring model's rule is pain no higher than 5/10 during loading, back to baseline within 24 hours. At 4/10 this sits in the amber zone: maintain, don't add yet. Loading within tolerable pain is safe and necessary; 'stop whenever it hurts' and relying on passive modalities are both myths, passive modalities being mostly adjuncts with weaker evidence. Jumping the load sharply skips gradual progression."
+  },
+  {
+   "id": "c7ec31271c",
+   "question": "一位前交叉韧带术后的运动员说自己已经完全不痛了，教练也说按时间表可以回场了。按重返运动的出口标准，最该依据什么来判断？",
+   "options": [
+    "疼痛是否完全消失：不痛就说明组织已经愈合，可以逐步恢复比赛",
+    "客观指标：患侧力量和跳跃达到健侧约九成，心理准备也过关",
+    "戴上护具能否完成专项动作，护具能补上力量差距",
+    "术后是否已经满了教练定的时间表，时间到了组织自然就恢复好了"
+   ],
+   "answer": 1,
+   "explanation": "「不痛」时力量和控制常仍缺两到三成，过早重返是二次损伤的头号原因。安全重返靠肢体对称指数约 90% 以上、功能测试、专项动作无痛和心理量表等客观标准，而非日历或主观感觉；固定时间表忽视个体差异，护具也替代不了力量与控制的重建。",
+   "question_en": "An athlete recovering from ACL surgery says they're completely pain-free, and the coach says the timeline allows a return. By return-to-sport exit criteria, what should the decision mainly rest on?",
+   "options_en": [
+    "Whether pain is completely gone, since pain-free means the tissue has healed and competition can gradually resume",
+    "Objective measures: the injured leg's strength and hops at about 90% of the other leg, plus psychological readiness",
+    "Whether sport-specific moves can be done in a brace, since the brace makes up the strength gap",
+    "Whether the coach's post-surgery timeline has elapsed, since tissue naturally recovers once the time is up"
+   ],
+   "explanation_en": "When pain is gone, strength and control are often still 20–30% short, and returning too early is the leading cause of re-injury. A safe return relies on objective criteria such as a limb symmetry index of at least 90%, functional tests, pain-free sport moves and a psychological scale, not the calendar or how it feels. Fixed timelines ignore individual healing, and braces can't replace rebuilt strength and control."
+  }
+ ]
+}

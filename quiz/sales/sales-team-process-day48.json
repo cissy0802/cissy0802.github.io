@@ -1,0 +1,69 @@
+{
+ "page": "/sales/sales-team-process-day48.html",
+ "title": "销售 Day 48：销售团队与流程",
+ "page_en": "/sales/sales-team-process-day48.en.html",
+ "title_en": "Sales Day 48: The Sales Team & Process",
+ "src_hash": "3f36851c898c",
+ "questions": [
+  {
+   "id": "7fed850dec",
+   "question": "招销售时，面试官和一位候选人聊得非常投缘，觉得「就是他了」。按销售团队建设的思路，为什么这恰恰是最需要警惕的时刻？",
+   "options": [
+    "投缘说明他外向，而外向与业绩呈负相关",
+    "自由聊天测的是他讨不讨你喜欢，而这正是销售最会伪装的",
+    "聊得投缘会让面试时间超时，导致其他候选人的评估不够充分",
+    "面试官和候选人越相似，候选人越可能在入职后与面试官发生冲突"
+   ],
+   "answer": 1,
+   "explanation": "非结构化面试把标准交给临场好感和相似性，等于专挑最易伪装的信号下注；有实验发现面试官面对随机作答的人照样形成自信印象。替代办法是同一批问题、同一把尺子打分，再加当场干一段真活。外向并非负相关，而是与业绩不呈线性关系，只是不该当筛选条件。",
+   "question_en": "While hiring a salesperson, the interviewer clicks wonderfully with one candidate and feels 'this is the one.' From the standpoint of building a sales team, why is this exactly the moment to be most wary?",
+   "options_en": [
+    "Clicking means he's extraverted, and extraversion is negatively correlated with sales results",
+    "A free-flowing chat measures whether he's likeable to you, which is exactly what salespeople fake best",
+    "Clicking makes the interview run long, leaving other candidates less thoroughly assessed",
+    "The more alike interviewer and candidate are, the likelier they are to clash after he joins"
+   ],
+   "explanation_en": "Unstructured interviews hand the standard to in-the-moment rapport and similarity, betting on the most easily faked signal; one experiment found interviewers formed confident impressions even of people answering at random. The fix is the same questions scored on the same scale, plus a live sample of the real work. Extraversion isn't negatively correlated; it just isn't linearly related to results and shouldn't be a filter."
+  },
+  {
+   "id": "126795e7f3",
+   "question": "一家公司的销售提成只按新签成交额计算，结果交接质量和老客户续费没人管。按多任务代理理论，当这些重要的事难以计量时，激励该怎么调？",
+   "options": [
+    "保持提成不变，改用每周考核 CRM 里的通话和拜访数来约束行为",
+    "调低单一可计量指标的激励强度，而不是再加一条提成去补",
+    "提高新签提成的比例，让销售赚得更多后有余力兼顾续费和交接",
+    "为交接质量和续费各增设一条提成，让每件重要的事都有对应的奖金"
+   ],
+   "answer": 1,
+   "explanation": "当一部分任务能精确计量、另一部分不能时，对可计量部分给强激励会把努力从不可计量部分抽走；Holmström 与 Milgrom 的反直觉推论是此时最优激励强度反而应更低。再加一条提成通常只会催生新的作弊面；考核 CRM 活动量则是把同样的挤出效应搬进系统。",
+   "question_en": "A company pays sales commission only on new bookings, and as a result nobody looks after handoff quality or renewals. Under multitask principal-agent theory, how should incentives change when such important work is hard to measure?",
+   "options_en": [
+    "Keep commission as is and enforce behavior by evaluating weekly CRM call and visit counts",
+    "Lower the intensity of the single measurable metric rather than adding another commission line",
+    "Raise the new-bookings rate so reps earn more and have room to attend to renewals and handoffs",
+    "Add a separate commission line for handoff quality and for renewals, so every important task has a matching bonus"
+   ],
+   "explanation_en": "When some tasks can be measured precisely and others can't, strong incentives on the measurable part pull effort away from the rest; Holmström and Milgrom's counterintuitive result is that optimal incentive intensity should then be lower. Adding another commission line mostly creates a new surface to game, and judging people on CRM activity just imports the same crowding-out into the system."
+  },
+  {
+   "id": "e270c4bed4",
+   "question": "判断一套 CRM 是否真的在承载销售流程，最朴素的检验标准是什么？",
+   "options": [
+    "每位销售每天在 CRM 里记录的通话和拜访数是否足够多",
+    "每一单是否都填满了客户行业、规模、预算等全部字段",
+    "一位销售休假两周，同事能否只看 CRM 就接手他的单",
+    "管理层能否直接从 CRM 导出完整的季度业绩报表"
+   ],
+   "answer": 2,
+   "explanation": "CRM 该让「下一步」不再只长在某个人脑子里；做不到让别人接手，存的就只是记录不是流程。所以只强制四个字段：下一步动作、谁做、哪天做完、卡在哪。为报表设计字段、拿活动量做考核、必填字段越多，正是 CRM 沦为填表刑罚、数据漂亮又无用的原因。",
+   "question_en": "What is the simplest test of whether a CRM truly carries the sales process?",
+   "options_en": [
+    "Whether each rep logs enough calls and visits in the CRM every day",
+    "Whether every deal has all fields filled in, including industry, company size and budget",
+    "Whether a colleague could take over a rep's deals from the CRM alone while that rep is away for two weeks",
+    "Whether management can export a complete quarterly performance report straight from the CRM"
+   ],
+   "explanation_en": "A CRM should make sure the next step doesn't live only in one person's head; if nobody else can take over, you're storing records, not a process. That's why only four fields are mandatory: next action, owner, due date and the specific blocker. Designing fields for reports, judging people on activity counts and piling on required fields are exactly how CRMs become a filing punishment with beautiful, useless data."
+  }
+ ]
+}

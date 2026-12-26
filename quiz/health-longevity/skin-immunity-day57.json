@@ -1,0 +1,69 @@
+{
+ "page": "/health-longevity/skin-immunity-day57.html",
+ "title": "健康长寿 Day 57 — 皮肤的免疫与修复",
+ "page_en": "/health-longevity/skin-immunity-day57.en.html",
+ "title_en": "Health & Longevity Day 57 — Skin Immunity & Repair",
+ "src_hash": "8ca7c048b4b9",
+ "questions": [
+  {
+   "id": "a016cbfc06",
+   "question": "有人觉得洗完脸皮肤紧绷才说明洗干净了。按皮肤屏障的机制，这种紧绷感说明什么？",
+   "options": [
+    "屏障脂质被剥离，过敏原和微生物更容易穿透",
+    "油脂被彻底清除，毛孔打开，后续护肤成分更容易吸收",
+    "角质层正在自我更新，紧绷是新细胞替换旧细胞的正常反应",
+    "皮肤水分充足、表面张力变大，过一会儿就会自然恢复"
+   ],
+   "answer": 0,
+   "explanation": "紧绷正是脂质被剥离、屏障受损的信号。角质层是砖墙结构，脂质是灰浆，墙一破，过敏原和微生物穿透、激活先天免疫，屏障缺陷常是炎症的起点而非结果。把紧绷当成吸收更好的前提，正是本该先修墙却在破墙上叠活性成分的误区。",
+   "question_en": "Some people feel their face is only truly clean when it feels tight after washing. In terms of how the skin barrier works, what does that tight feeling indicate?",
+   "options_en": [
+    "Barrier lipids have been stripped, letting allergens and microbes penetrate more easily",
+    "Oil has been fully removed and pores are open, so skincare ingredients will absorb better afterward",
+    "The stratum corneum is renewing itself, and tightness is the normal sign of new cells replacing old ones",
+    "The skin is well hydrated and surface tension is high, which settles back on its own shortly"
+   ],
+   "explanation_en": "Tightness is a sign that lipids have been stripped and the barrier damaged. The stratum corneum is a brick wall with lipid mortar; once breached, allergens and microbes get in and activate innate immunity, so a barrier defect is often the start of inflammation, not its result. Treating tightness as a gateway to better absorption is exactly the mistake of piling actives onto a broken wall."
+  },
+  {
+   "id": "6d22cdfcdd",
+   "question": "处理一处小擦伤，按现代循证的伤口护理原则，哪种做法愈合更快、留疤更少？",
+   "options": [
+    "用碘酒消毒后敞开不包，保持干燥透气防止细菌滋生",
+    "清水冲洗后薄涂凡士林、贴敷料保持湿润，不让它结硬痂",
+    "用双氧水反复消毒杀菌，再让伤口晾干，尽快结出一层硬痂",
+    "清水冲洗后先晾干结痂，痂掉后再涂凡士林防疤"
+   ],
+   "answer": 1,
+   "explanation": "湿性愈合是现代循证原则：Winter 1962 年实验显示湿润创面上皮化速度约为干燥结痂的 2 倍，硬痂反而阻挡上皮细胞迁移。双氧水等消毒剂反复使用会杀伤成纤维细胞、延迟愈合；先结痂再护理也错过了湿润环境最关键的阶段。",
+   "question_en": "For a minor scrape, which approach heals faster and scars less according to modern evidence-based wound care?",
+   "options_en": [
+    "Disinfect with iodine and leave it uncovered so it stays dry and breathable against bacteria",
+    "Rinse with clean water, apply a thin layer of petroleum jelly and a dressing to keep it moist, and don't let a hard scab form",
+    "Disinfect repeatedly with hydrogen peroxide, then let it air-dry so a hard scab forms quickly",
+    "Rinse with water, let it dry and scab first, then apply petroleum jelly after the scab falls off to prevent scarring"
+   ],
+   "explanation_en": "Moist healing is the evidence-based principle: Winter's 1962 experiment found moist wounds re-epithelialize about twice as fast as dry, scabbed ones, and a hard scab blocks epithelial cells from migrating. Repeated antiseptics like hydrogen peroxide kill fibroblasts and delay healing; scabbing first and treating later misses the stage where moisture matters most."
+  },
+  {
+   "id": "f2166295dd",
+   "question": "一位反复长痘的人决定改用抗菌皂、每天多洗几次脸，把脸上的细菌尽量清掉。按皮肤微生物组的观点，这样做的问题是什么？",
+   "options": [
+    "抗菌皂只杀表面细菌，毛孔深处的细菌杀不到，所以应该改用磨砂深层清洁",
+    "痤疮源于菌群失衡，过度清洁反让致病菌趁虚而入",
+    "抗菌皂会让细菌产生耐药性，应改用外用抗生素长期抑菌",
+    "痤疮主要由饮食引起，和皮肤上的细菌无关，清洁方式怎么改都没有影响"
+   ],
+   "answer": 1,
+   "explanation": "皮肤是生态系统，常驻菌能竞争排斥病原、训练 T 细胞；痤疮不是痤疮丙酸杆菌太多，而是菌株失衡叠加毛囊微环境异常，无菌皮肤反而更易被致病菌占领。外用抗生素要联合过氧化苯甲酰且短程，目标是调节而不是杀光，长期抑菌同样走错了方向。",
+   "question_en": "Someone with recurring acne switches to antibacterial soap and washes their face several extra times a day to clear away as much bacteria as possible. From the skin microbiome perspective, what is the problem?",
+   "options_en": [
+    "Antibacterial soap only kills surface bacteria and misses those deep in pores, so a scrub for deep cleaning is needed",
+    "Acne stems from microbial imbalance, and over-cleansing lets pathogens move in",
+    "Antibacterial soap breeds resistance, so long-term topical antibiotics should be used instead",
+    "Acne is mainly caused by diet and has nothing to do with skin bacteria, so changing cleansing makes no difference"
+   ],
+   "explanation_en": "Skin is an ecosystem: resident microbes crowd out pathogens and train T cells. Acne is not too much C. acnes but strain imbalance plus an abnormal follicle environment, and sterile skin is easier for pathogens to colonize. Topical antibiotics should be paired with benzoyl peroxide and kept short; the goal is to rebalance, not wipe out, so long-term suppression is the wrong direction too."
+  }
+ ]
+}

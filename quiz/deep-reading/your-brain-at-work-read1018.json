@@ -1,0 +1,69 @@
+{
+ "page": "/deep-reading/your-brain-at-work-read1018.html",
+ "title": "《效率脑科学》",
+ "page_en": "/deep-reading/your-brain-at-work-read1018.en.html",
+ "title_en": "Your Brain at Work",
+ "src_hash": "71defbacdc3b",
+ "questions": [
+  {
+   "id": "6f29dd263c",
+   "question": "开会前被老板当众挑了几处毛病，你心里很恼火。按《效率脑科学》比较的三种情绪调节策略，哪种组合最有效？",
+   "options": [
+    "面上不动声色地压住，等会议结束后再找朋友详细倾诉一遍来龙去脉",
+    "压住情绪、专注工作，因为情绪不表现出来，内心感受也会慢慢减少",
+    "详细地对自己讲述这件事让你恼火的每个原因，把情绪彻底想清楚",
+    "先用一两个词给情绪命名，再换个角度重新解释这件事"
+   ],
+   "answer": 3,
+   "explanation": "压抑效果最差：内心感受不减、生理唤醒反而升高，连对方血压也会升；贴标签简单有效，但要短，一两个词即可，展开讲述反而把情绪重新放大；重评，即换一种方式解释同一件事，最强。所以「详细讲述每个原因」和「压住不表现」都是书里明确不推荐的做法。",
+   "question_en": "Just before a meeting your boss picks apart your work in front of everyone, and you're seething. Among the three emotion-regulation strategies compared in Your Brain at Work, which combination works best?",
+   "options_en": [
+    "Keep a straight face and hold it in, then afterward tell a friend the whole story in detail",
+    "Suppress the feeling and focus on work, since an emotion you don't show will gradually fade inside too",
+    "Walk yourself through every reason the incident made you angry, thinking the emotion through completely",
+    "Name the feeling in a word or two, then reinterpret what happened from another angle"
+   ],
+   "explanation_en": "Suppression works worst: the inner feeling doesn't drop, physiological arousal rises, and even the other person's blood pressure goes up. Labeling is simple and effective but should be brief, a word or two, since elaborating stirs the emotion back up. Reappraisal, reinterpreting the same event, is the strongest. So detailed narration and suppression are both approaches the book advises against."
+  },
+  {
+   "id": "931cdcece8",
+   "question": "你卡在一个难题上已经一个小时，越想越绕不出来，而这道题需要的其实是换个思路，不是更多信息。按书中对「僵局」与顿悟的解释，最该做什么？",
+   "options": [
+    "喝杯咖啡提高警觉，在更紧迫的状态下逼自己想出答案",
+    "再集中精力硬想十五分钟，把每一种可能的思路系统地列出来逐个排除",
+    "停下来去散步或换件事做，让舞台安静下来",
+    "马上找更多相关资料和数据，信息足够了答案自然会出来"
+   ],
+   "answer": 2,
+   "explanation": "僵局时错误的思路占满舞台，每想一次就被强化一次；顿悟所需的联想信号很弱，嘈杂的舞台会把它淹没，所以要放松、发散注意。书中区分了两种难题：信息不够才需要更努力地查和算，框架错了则需要放手，继续用力或提高紧迫感只会把错误路径刻得更深。",
+   "question_en": "You've been stuck on a hard problem for an hour and the harder you think the more tangled you get, though what it really needs is a fresh angle, not more information. Following the book's account of impasses and insight, what should you do?",
+   "options_en": [
+    "Have a coffee to boost alertness and force out an answer under more urgency",
+    "Concentrate hard for another fifteen minutes, listing every possible approach and eliminating them one by one",
+    "Stop and take a walk or switch tasks, letting the stage go quiet",
+    "Immediately gather more data and references, since the answer will come once there's enough information"
+   ],
+   "explanation_en": "At an impasse the wrong line of thought fills the stage and gets reinforced every time you rehearse it. The associations insight needs are faint, and a noisy stage drowns them, so attention should relax and diffuse. The book separates two kinds of hard problems: missing information calls for more effort, but a wrong frame calls for letting go; more effort or urgency only digs the wrong path deeper."
+  },
+  {
+   "id": "2c47343536",
+   "question": "一位主管好心地问下属：「我能给你一点反馈吗？」下属却立刻开始辩护、什么也听不进去。按 SCARF 模型，最可能是哪个维度被触发了，主管可以怎么改？",
+   "options": [
+    "公平受到威胁；应给所有人同样的反馈",
+    "关联受到威胁；应先请下属吃顿饭，建立私人关系后再谈",
+    "确定感受到威胁；应提前一周通知反馈会议的时间和议程",
+    "地位受到威胁；先让对方自评，再对准他的目标"
+   ],
+   "answer": 3,
+   "explanation": "「我能给你点反馈吗」本意是帮忙，却让对方大脑里响起地位警报，防御中的大脑听不进道理。书里的建议是先让对方自评、把反馈对准他自己的目标，这样地位不受伤。其他维度确实也会引发回避反应，但这个情境里被踩中的是相对他人的重要性，也就是地位。",
+   "question_en": "A manager kindly asks a direct report, 'Can I give you some feedback?' and the person immediately gets defensive and stops listening. Under the SCARF model, which dimension was most likely triggered, and what could the manager do differently?",
+   "options_en": [
+    "Fairness was threatened; give everyone the same feedback",
+    "Relatedness was threatened; take the person to dinner and build a personal connection before talking",
+    "Certainty was threatened; announce the time and agenda of feedback meetings a week in advance",
+    "Status was threatened; have them self-assess first, then aim feedback at their goals"
+   ],
+   "explanation_en": "'Can I give you some feedback?' is meant to help, but it sets off a status alarm, and a defensive brain can't take in reasons. The book suggests letting the person self-assess first and aiming feedback at their own goals, so their status isn't hurt. Other dimensions can trigger avoidance too, but what's hit here is relative importance to others, which is status."
+  }
+ ]
+}
