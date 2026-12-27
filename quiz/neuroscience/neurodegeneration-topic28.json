@@ -1,0 +1,69 @@
+{
+ "page": "/neuroscience/neurodegeneration-topic28.html",
+ "title": "Topic 28 · 神经退行 — 神经科学",
+ "page_en": "/neuroscience/neurodegeneration-topic28.en.html",
+ "title_en": "Topic 28 · Neurodegeneration — Neuroscience",
+ "src_hash": "8745e5a55195",
+ "questions": [
+  {
+   "id": "f6ba31efdc",
+   "question": "一位老人去世后尸检发现，脑内塞满了 β-淀粉样斑块，但他生前直到最后一天都头脑清醒。按文章介绍的较站得住的解释，这说明了什么？",
+   "options": [
+    "斑块其实与阿尔茨海默无关，只是正常衰老的副产品",
+    "他的斑块还没来得及成核，所以暂时没有毒性",
+    "他的大脑清除能力特别强，把斑块的毒性全部中和了",
+    "斑块更像填埋，与认知下降对得上的是 tau"
+   ],
+   "answer": 3,
+   "explanation": "文章说斑块多不等于病重：成型斑块更像填埋甚至可能有保护性，真正有毒的是可溶的寡聚体，而在时间和空间上与认知下降对得上的是 tau。文章并未说斑块与病无关，而是把淀粉样看作扳机、tau 看作子弹。",
+   "question_en": "An autopsy finds a brain packed with amyloid-beta plaques, yet the person was mentally sharp until the end. According to the more defensible explanation the piece presents, what does this indicate?",
+   "options_en": [
+    "Plaques have nothing to do with Alzheimer's and are simply a by-product of normal aging",
+    "The plaques hadn't yet nucleated, so they weren't toxic yet",
+    "This person's clearance was strong enough to neutralize all the plaques' toxicity",
+    "Mature plaques act more like landfill; it's tau pathology that tracks cognitive decline"
+   ],
+   "explanation_en": "The piece says plaque load doesn't equal severity: mature plaques look like inert landfill, perhaps even protective; the toxic species are soluble oligomers, and tau is what matches where and when cognition fails. It doesn't claim plaques are irrelevant; it calls amyloid the trigger and tau the bullet."
+  },
+  {
+   "id": "b615863688",
+   "question": "病理蛋白已在脑区 A 扎根。脑区 B 紧贴着 A 但两者之间没有神经纤维相连；脑区 C 离 A 很远，却有一束纤维直接连着。按文章，哪里更可能先出现病变？",
+   "options": [
+    "B 和 C 同时出现，因为蛋白会经脑脊液均匀扩散",
+    "都不会，错形蛋白只能在最初起病的脑区内复制",
+    "C，因为病理沿神经连接传播，而不是向四周洇开",
+    "B，因为病变像铁锈一样从起点向邻近组织扩散"
+   ],
+   "answer": 2,
+   "explanation": "文章强调病理不是挨着谁就传给谁，而是和谁有神经连接就传给谁：隔得远但有纤维直接相连的区域，会比紧贴着却没有连线的邻居更早中招。「像铁锈一样洇开」正是文章否定的磨损式图景。",
+   "question_en": "Misfolded protein has taken hold in brain region A. Region B sits right next to A but has no fiber connection to it; region C is far away but linked to A by a direct fiber bundle. According to the piece, where is pathology more likely to appear first?",
+   "options_en": [
+    "B and C at the same time, since the protein diffuses evenly through cerebrospinal fluid",
+    "Neither, because misfolded protein can only replicate in the region where it started",
+    "C, because pathology travels along neural connections rather than seeping outward",
+    "B, because damage spreads like rust from the origin into adjacent tissue"
+   ],
+   "explanation_en": "The piece stresses that pathology passes not to whatever is nearby but to whatever is wired in: distant regions with a direct fiber link fall before adjacent but unconnected neighbors. Spreading 'like rust' is exactly the wear-and-tear picture the piece rejects."
+  },
+  {
+   "id": "80bf2bc007",
+   "question": "在同一片脑组织里，有些神经元先死光，隔壁的却几乎没事。文章认为先垮的那批共同点是什么？",
+   "options": [
+    "能耗最高：轴突长、少髓鞘、自主持续放电",
+    "它们离病理起点最近，最先接触到错形蛋白",
+    "它们在发育中最晚形成，结构上天生更脆弱",
+    "它们自己生产的病理蛋白最多，所以最先堆满"
+   ],
+   "answer": 0,
+   "explanation": "文章说选择是代谢性的：黑质多巴胺神经元轴突总长以米计、几乎没有髓鞘、还按节律自主放电，线粒体常年满负荷；内嗅皮层最先中招的细胞也是长程投射、高代谢。所以更像电网里最吃电的线路先烧断，而不是离得近或造得多。",
+   "question_en": "Within the same patch of brain tissue, some neurons die off while their neighbors are barely touched. What does the piece say the vulnerable ones have in common?",
+   "options_en": [
+    "The highest energy bill: very long axons, little myelin, constant autonomous firing",
+    "They sit closest to where the pathology started, so they meet misfolded protein first",
+    "They form last during development, so they're structurally more fragile from the start",
+    "They produce the most disease protein themselves, so they fill up first"
+   ],
+   "explanation_en": "The piece says the selection is metabolic: a substantia nigra dopamine neuron has meters of axon, almost no myelin, and fires on its own as a pacemaker, keeping its mitochondria permanently loaded; the entorhinal cells that fall first are likewise long-range and high-maintenance. It's like the most power-hungry lines in a grid burning out first, not about proximity or overproduction."
+  }
+ ]
+}

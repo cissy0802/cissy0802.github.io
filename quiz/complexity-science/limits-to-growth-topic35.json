@@ -1,0 +1,69 @@
+{
+ "page": "/complexity-science/limits-to-growth-topic35.html",
+ "title": "增长的极限与 S 曲线 — 指数在有限系统里必然折返 · 复杂性科学 T35",
+ "page_en": "/complexity-science/limits-to-growth-topic35.en.html",
+ "title_en": "Limits to Growth and the S-Curve — Exponential growth always bends · Complexity Science T35",
+ "src_hash": "5c7d98051751",
+ "questions": [
+  {
+   "id": "71deb3c968",
+   "question": "两个种群都以同样猛的速度增长，一个平滑地停在承载力附近，另一个冲过头后崩到远低于原来的水平。按文章，决定这种分岔的主要是什么？",
+   "options": [
+    "初始增长率的高低，增长越猛就越容易冲过头",
+    "个体是否足够克制，主动在接近极限前减速",
+    "承载力的绝对大小，环境越小越容易崩溃",
+    "超载信号的时滞，以及被消耗资源的恢复速度"
+   ],
+   "answer": 3,
+   "explanation": "文章说决定平滑趋近、振荡还是超调崩溃的不是增长有多猛，而是时滞和资源恢复速度；时滞长且资源恢复慢，承载力本身会被打低。它还强调意志和纪律改变不了这个结构，能改的只有测量周期和资源的再生速度。",
+   "question_en": "Two populations grow equally fast. One levels off smoothly near carrying capacity; the other overshoots and crashes far below its old level. According to the piece, what mainly decides which path a system takes?",
+   "options_en": [
+    "The initial growth rate: the faster the growth, the more likely an overshoot",
+    "Whether individuals show enough restraint to slow down before the limit",
+    "The absolute size of the carrying capacity: smaller environments crash more easily",
+    "How late the overload signal arrives, and how fast the consumed resource regenerates"
+   ],
+   "explanation_en": "The piece says the outcome (soft landing, oscillation, or overshoot and collapse) depends not on how fast growth is but on the signal delay and the resource's regeneration speed; with a long delay and slow regrowth, the ceiling itself gets damaged. It stresses that willpower and discipline don't change this structure; only shortening the measurement cycle or switching to a faster-regenerating resource does."
+  },
+  {
+   "id": "f4dd0c9592",
+   "question": "公司在旧技术路线上越来越接近天花板，一条新路线刚起步、目前性能明显更低。按 Foster 的 S 曲线判据，该怎么判断要不要换？",
+   "options": [
+    "等新路线的绝对性能追平旧路线，换代的风险才算可控",
+    "比较改进斜率和旧路线的边际产出，不比当前水平",
+    "看业内多数对手是否已经转向，跟随比抢先更安全",
+    "只要旧路线的总产出还在增长，就说明还没到换的时候"
+   ],
+   "answer": 1,
+   "explanation": "Foster 指出在换车正确的时点，新方案的绝对水平必然更低，用绝对量比较必然晚；应看旧方案边际产出是否连续下降、新方案斜率是否已超过旧方案。等性能追平正是文章说的那种「必然晚」，而旧曲线尾部总量仍在涨也不代表边际产出没在降。",
+   "question_en": "A company's established technology is nearing its ceiling, while a new approach is just getting started and currently performs clearly worse. By Richard Foster's S-curve criterion, how should it decide whether to switch?",
+   "options_en": [
+    "Wait until the new approach matches the old one's absolute performance, so the risk is manageable",
+    "Compare the rates of improvement and the old approach's marginal returns, not current levels",
+    "Watch whether most rivals have moved; following is safer than leading",
+    "As long as the old approach's total output is still rising, it isn't time to switch"
+   ],
+   "explanation_en": "Foster's point is that at the right moment to switch, the new option necessarily looks worse in absolute terms, so comparing levels always makes you late; check whether the old option's marginal return keeps falling and whether the new one's slope already exceeds it. Waiting for parity is exactly the built-in lateness the piece describes, and a still-rising total on the old curve doesn't mean marginal returns aren't falling."
+  },
+  {
+   "id": "4f6e3deeff",
+   "question": "某个指标的增长曲线明显开始变弯、增速逐年下降。按文章的观点，能从中得出什么？",
+   "options": [
+    "只要拟合足够好，就可以用这段数据把天花板估得很准",
+    "这说明已经接近承载力，剩下的空间大约等于已走过的量",
+    "这说明资源开始枯竭，应立即缩减投入以避免超调崩溃",
+    "不能据此断定接近承载力，S 形是多种机制的共同外观"
+   ],
+   "answer": 3,
+   "explanation": "文章以全球人口为例：增速见顶后下降的曲线完美符合 S 形，机制却是生育率下降的人口转变，与承载力无关；Pearl 和 Reed 拟合得很好的上限也被超出约七成。所以要事先指名约束及其度量方式，单凭形状下不了结论。",
+   "question_en": "A metric's growth curve has clearly started to bend, with the growth rate falling year after year. What does the piece say you can conclude from this?",
+   "options_en": [
+    "That with a good enough fit, these data will pin down the ceiling quite precisely",
+    "That it's nearing carrying capacity, with remaining room roughly equal to the distance covered",
+    "That a resource is running out, so inputs should be cut now to avoid overshoot and collapse",
+    "Not that it's nearing carrying capacity: an S-shape is the common look of many mechanisms"
+   ],
+   "explanation_en": "The piece's example is world population: growth peaked and then slowed in a textbook S-shape, but the cause was the demographic transition in fertility, unrelated to carrying capacity; and Pearl and Reed's well-fitting ceiling was later exceeded by about 70%. You have to name the binding constraint and how to measure it in advance; the shape alone proves nothing."
+  }
+ ]
+}

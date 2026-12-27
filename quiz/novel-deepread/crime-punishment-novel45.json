@@ -1,0 +1,69 @@
+{
+ "page": "/novel-deepread/crime-punishment-novel45.html",
+ "title": "罪与罚 — 小说精读 No.45",
+ "page_en": "/novel-deepread/crime-punishment-novel45.en.html",
+ "title_en": "Crime and Punishment — Deep Read No.45",
+ "src_hash": "1fe13452a606",
+ "questions": [
+  {
+   "id": "ea002cfa37",
+   "question": "拉斯柯尔尼科夫的「非常人」理论援引拿破仑：踩着尸体上位，后世却为他立铜像。按文章的拆解，这套理论真正的偷换在哪里？",
+   "options": [
+    "把功利主义的算术，误用到了个人的道德选择之上",
+    "把历史上的违法者，错当成了真正推动历史的人",
+    "把别人事后的追认，换成了自己事前签发的许可",
+    "把少数伟人的事迹，推广成了所有人都可以违法"
+   ],
+   "answer": 2,
+   "explanation": "文章说第一步「确有先违法后立法的人」站得住；偷换在于从「他们被后世追认」滑到「存在一类有权跨过去的人」：追认是事后由别人做出的，许可是事前由自己签发的，拿破仑的铜像是历史给的，不是动手前领到的。他的理论恰恰不是让所有人都可以，而是只给「不平常的人」发牌照。",
+   "question_en": "Raskolnikov's 'extraordinary man' theory cites Napoleon: he climbed over corpses, yet posterity raised statues to him. As the piece takes it apart, where is the theory's real sleight of hand?",
+   "options_en": [
+    "It misapplies utilitarian arithmetic to an individual's moral choices",
+    "It mistakes history's lawbreakers for the people who truly moved history forward",
+    "It swaps other people's after-the-fact vindication for a permit he issues himself in advance",
+    "It stretches the deeds of a few great men into permission for everyone to break the law"
+   ],
+   "explanation_en": "The piece grants the first step: some people did break laws that later became the new order. The switch is sliding from 'they were vindicated later' to 'there exists a class entitled to cross the line': vindication comes afterward and from others, while a permit is issued beforehand by yourself. Napoleon's statue was granted by history, not handed to him before he acted. The theory doesn't license everyone; it licenses only the 'extraordinary'."
+  },
+  {
+   "id": "69610cb74a",
+   "question": "医院在疫情中必须决定 ICU 床位给谁。借《罪与罚》中「一条命换一百条」的讨论，文章认为这类以人命为项的计算真正要守住的是什么？",
+   "options": [
+    "应当交给最有能力、最有远见的少数人来列式计算",
+    "列式、执行、审判不能同归一人，且要公开、可审查",
+    "绝不能做这种计算，人在任何情况下都不能被当作手段",
+    "只要算得足够精确，结果本身就有道德上的正当性"
+   ],
+   "answer": 1,
+   "explanation": "文章区分了「这个计算得出什么」和「谁有资格做这个计算」：可以同意分配床位时必须算，但这笔账要由公开的程序来算、能被审查、允许被推翻。拉斯柯尔尼科夫的错处在于列式、执行、审判是同一个人。文章并不主张完全拒绝计算，它指出拒绝者也要付代价。",
+   "question_en": "During a pandemic, a hospital must decide who gets ICU beds. Drawing on the 'one life for a hundred' argument in Crime and Punishment, what does the piece say such life-and-death calculations really need to safeguard?",
+   "options_en": [
+    "They should be left to the few people with the most ability and foresight",
+    "Setting up, carrying out and judging the calculation can't rest in the same hands; it must be open, reviewable and reversible",
+    "They must never be made at all, since people can never be treated as means",
+    "If the arithmetic is precise enough, the result is morally justified"
+   ],
+   "explanation_en": "The piece separates 'what the calculation yields' from 'who is entitled to make it': you can accept that bed allocation must be calculated while insisting it be done by a public procedure that can be reviewed and overturned. Raskolnikov's error was that he wrote the equation, executed it and judged it himself. The piece doesn't reject calculation outright; it notes refusal has costs too."
+  },
+  {
+   "id": "cf2292ab78",
+   "question": "拉斯柯尔尼科夫声称杀人是为了拿钱救人，作案后却把赃物压在石头底下，一个戈比也没动、甚至没数过。按文章的解读，这暴露了他真正的动机是什么？",
+   "options": [
+    "他本就只想报复放高利贷的老太婆，钱从来不是重点",
+    "想验证自己是虱子还是有权的人，为理论找实验数据",
+    "他在杀人后立刻良心发现，觉得这笔钱不配被花掉",
+    "他害怕被捕，打算等风声过去以后再用这笔钱救济家人"
+   ],
+   "answer": 1,
+   "explanation": "文章说赃物压在石头下时「拿钱去救人」的动机就露了馅；他在索尼娅面前一一否掉为钱、为家人、为当拿破仑，最后剩下的才是真的：想知道自己是一只发抖的虱子还是有权的人。他不是为钱杀人，而是为一个句子找实验数据。尾声里他至死不悔，所以「立刻良心发现」不成立。",
+   "question_en": "Raskolnikov claims he killed to use the money to help others, yet afterward he shoves the loot under a stone and never spends a kopeck, never even counts it. According to the piece, what does this reveal about his real motive?",
+   "options_en": [
+    "He only ever wanted revenge on the pawnbroker; the money was never the point",
+    "To test whether he was a trembling louse or a man with the right, getting data for a theory he'd written",
+    "His conscience struck immediately after the murder, and he felt the money shouldn't be spent",
+    "He feared arrest and planned to use the money for his family once things calmed down"
+   ],
+   "explanation_en": "The piece says the 'money to save others' motive gives itself away under that stone; before Sonya he discards money, family and playing Napoleon one by one, and what remains is true: he wanted to know whether he was a trembling louse or one who has the right. He killed not for money but to get experimental data for a sentence. In the epilogue he still doesn't repent, so 'instant remorse' doesn't fit."
+  }
+ ]
+}

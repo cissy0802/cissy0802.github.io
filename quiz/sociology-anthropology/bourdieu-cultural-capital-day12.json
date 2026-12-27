@@ -1,0 +1,69 @@
+{
+ "page": "/sociology-anthropology/bourdieu-cultural-capital-day12.html",
+ "title": "社会学与人类学 Day 12：布尔迪厄",
+ "page_en": "/sociology-anthropology/bourdieu-cultural-capital-day12.en.html",
+ "title_en": "Sociology & Anthropology Day 12: Bourdieu",
+ "src_hash": "00c89736d1c6",
+ "questions": [
+  {
+   "id": "33e5114b35",
+   "question": "想弄清一个人的社会位置，按布尔迪厄关于品味运作机制的看法，问哪个问题信息量最大？",
+   "options": [
+    "他每年在文化消费上大概花多少钱",
+    "他最喜欢的作品和艺术家是谁",
+    "他最近读过哪些书、看过哪些展览",
+    "他受不了什么、嫌什么太用力"
+   ],
+   "answer": 3,
+   "explanation": "布尔迪厄认为品味主要靠否定运作：审美对立首先是社会对立，说「太甜」「太花哨」时划的是自己和谁不同。所以问喜欢什么答案常常模糊，问受不了什么位置立刻清楚。花费只是收入一根轴，他强调还要看资本的构成。",
+   "question_en": "If you want to place someone socially, which question yields the most information, given Bourdieu's view of how taste works?",
+   "options_en": [
+    "How much they spend on culture each year",
+    "Which works and artists they love most",
+    "Which books they've read and exhibitions they've seen lately",
+    "What they can't stand, what strikes them as 'trying too hard'"
+   ],
+   "explanation_en": "Bourdieu holds that taste works chiefly by refusal: aesthetic opposition is social opposition first, so calling something 'too sweet' or 'too flashy' marks off whom you differ from. Asking what someone likes gets vague answers; asking what they can't stand locates them at once. Spending reflects only the income axis, and he insists on the composition of capital as well."
+  },
+  {
+   "id": "fbbef0550b",
+   "question": "Lareau 发现，工人阶级家庭的「自然成长」式教养让孩子在诊室里安静顺从，中产孩子则会主动质问医生。按她的提醒，该怎么理解前一种教养的劣势？",
+   "options": [
+    "它源于家长不重视教育，只要观念转变就能消除差距",
+    "它和后一种教养各有优劣，在机构里的回报也大致相当",
+    "在很多方面对孩子更好，劣势只在于学校和医院不认它",
+    "它让孩子缺乏表达能力，是一种需要被纠正的教养缺陷"
+   ],
+   "answer": 2,
+   "explanation": "Lareau 坚持一点常被引述者扔掉：自然成长给孩子多得多的自由玩耍和更亲的亲属关系，在很多方面更好；它的问题不在孩子身上，而在于学校和医院这类机构兑不出它的好处。所以既不是缺陷，也不是回报相当。",
+   "question_en": "Annette Lareau found that working-class 'natural growth' parenting leaves children quiet and deferential in the doctor's office, while middle-class children question the doctor. Per her own caveat, how should we understand the disadvantage of the former?",
+   "options_en": [
+    "It comes from parents not valuing education, and the gap would close if attitudes changed",
+    "The two styles each have pros and cons, and institutions reward them about equally",
+    "It's better for children in many ways; its only drawback is that institutions like schools and clinics don't reward it",
+    "It leaves children unable to express themselves, a parenting deficit that needs correcting"
+   ],
+   "explanation_en": "Lareau insists on a point often dropped: natural growth gives children far more free play and closer ties with relatives, and is better in many ways; the problem lies not in the child but in the fact that schools and hospitals don't cash in its benefits. So it's neither a deficit nor equally rewarded."
+  },
+  {
+   "id": "baf4a817ef",
+   "question": "Peterson 和 Kern 发现，美国高地位者不再只消费高雅文化，而是什么都听、什么都看。按文章，这对布尔迪厄的「区隔」意味着什么？",
+   "options": [
+    "区隔理论被推翻，品味已不再与社会位置相关",
+    "高地位者在向大众品味靠拢，阶层差异正在缩小",
+    "这只是世代替换造成的统计假象，同一批人并没有变",
+    "区隔还在，区分点移到听多少种、以什么姿态听"
+   ],
+   "answer": 3,
+   "explanation": "文章说杂食者的发现不推翻区隔，改的是区隔的形式：什么都听且每种都说得头头是道，本身成了新的稀缺。研究还指出这种变化既来自世代替换，也来自同一批人自己变了。",
+   "question_en": "Peterson and Kern found that high-status Americans no longer consume only highbrow culture but sample almost everything. According to the piece, what does this mean for Bourdieu's idea of distinction?",
+   "options_en": [
+    "It overturns the theory, since taste no longer tracks social position",
+    "High-status people are converging on popular taste, so class differences are shrinking",
+    "It's a statistical artifact of generational turnover; the same individuals didn't change",
+    "Distinction persists; the marker shifts from what you listen to toward how many kinds and in what stance"
+   ],
+   "explanation_en": "The piece says the omnivore finding relocates distinction rather than dissolving it: liking everything and being able to talk about each kind fluently has itself become the new scarcity. The study also found the shift came both from cohort replacement and from change within the same cohorts."
+  }
+ ]
+}

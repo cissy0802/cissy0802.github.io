@@ -1,0 +1,69 @@
+{
+ "page": "/philosophy/political-liberty-day42.html",
+ "title": "哲学经典详解：政治自由的张力 · Day 42 — Philosophy",
+ "page_en": "/philosophy/political-liberty-day42.en.html",
+ "title_en": "Philosophy Classics: The Tension of Political Liberty · Day 42 — Philosophy",
+ "src_hash": "89b5b81ddc3a",
+ "questions": [
+  {
+   "id": "1ee3fdd715",
+   "question": "一位成年人想独自去做一项只危及自己的高风险运动，亲友想以「这是为你好」为由强行阻止。按密尔的伤害原则，这种干涉是否正当？",
+   "options": [
+    "视情况而定，只要干涉的代价小于他可能受到的伤害",
+    "正当，因为社会多数人都认为这项运动过于危险",
+    "正当，只要干涉者确实出于善意，且能有效降低风险",
+    "不正当，唯一正当理由是防止伤害他人"
+   ],
+   "answer": 3,
+   "explanation": "密尔的原话是：唯一能正当地违背个人意志施加权力的理由是防止伤害他人，他自己的好处，无论身体还是道德，都不是充分理由。他尤其警惕「多数人的暴政」，所以多数人觉得危险也不是理由；按代价收益权衡是家长式逻辑，正是伤害原则要排除的。",
+   "question_en": "An adult wants to take up a high-risk sport alone, one that endangers only themselves. Friends and family want to forcibly stop them 'for their own good'. Under Mill's harm principle, is this interference legitimate?",
+   "options_en": [
+    "It depends: it's justified whenever the cost of interfering is less than the harm they might suffer",
+    "Yes, because most of society considers the sport too dangerous",
+    "Yes, as long as those interfering mean well and can genuinely reduce the risk",
+    "No: one's own good is not sufficient warrant; the only legitimate ground is preventing harm to others"
+   ],
+   "explanation_en": "Mill holds that the only purpose for which power can rightfully be exercised over someone against their will is to prevent harm to others; their own good, physical or moral, is not sufficient warrant. He especially feared the tyranny of the majority, so majority opinion is no reason either, and weighing costs against benefits is the paternalist logic the harm principle rules out."
+  },
+  {
+   "id": "25ba5dee54",
+   "question": "商鞅说：一只野兔在跑，百人去追；满市场都在卖兔，盗贼却不敢拿。按文章的解读，这说明秩序主要来自什么？",
+   "options": [
+    "刑罚足够严厉，让人不敢以身试法",
+    "统治者以身作则的德行，让百姓自觉不去争抢",
+    "名分公开确定后规则的清晰与可预期",
+    "市场供给充足，人们不必为稀缺资源而争"
+   ],
+   "answer": 2,
+   "explanation": "文章强调商鞅的核心不是残暴而是可预期性：名分一旦公开确定，连尧舜也不必争，贪盗也不敢取，差别只在规则是否明确。他恰恰把秩序从统治者的德性上移开；文章还把「重刑」列为会引发钻空子的失败模式。",
+   "question_en": "Shang Yang observed that when one hare runs loose, a hundred people chase it, yet when the market is full of hares for sale, thieves don't dare take one. According to the piece, what does this show order mainly comes from?",
+   "options_en": [
+    "Punishments severe enough that no one dares break the law",
+    "The ruler's personal virtue, which leads people to refrain from grabbing on their own",
+    "Rules made clear and predictable once ownership is publicly fixed, not how harsh the penalties are",
+    "An ample market supply, so people needn't fight over scarce goods"
+   ],
+   "explanation_en": "The piece stresses that Shang Yang's core idea is predictability, not brutality: once the 'shares', or boundaries of rights, are publicly settled, sage-kings need not contend and thieves dare not steal; the difference is only whether the rule is clear. He explicitly moves order away from the ruler's virtue, and the piece lists heavy punishment as a failure mode that invites gaming."
+  },
+  {
+   "id": "a6ba8194b6",
+   "question": "一家托儿所开始对迟接孩子的家长罚款，结果迟到反而增多，取消罚款后也没有回落。文章用孔子哪个观点来解读这个结果？",
+   "options": [
+    "「民免而无耻」：罚款把愧疚改写成了花钱买时间的交易",
+    "「有耻且格」：家长交了罚款，内心便认同了这条规则",
+    "「为你好」：罚款是家长式干涉，自然引发心理抗拒",
+    "「名分已定」：罚款让规则变清晰，家长于是更放心地迟到"
+   ],
+   "answer": 0,
+   "explanation": "文章把海法托儿所实验读成「民免而无耻」：罚款把「让老师干等」的愧疚改写成「花钱买时间」的交易，刑罚换来计算、挤掉了羞耻；还指出罚得太轻的政刑会把原有的耻感一并拆掉，所以取消罚款后也回不去。心理抗拒是文中另一条联想，对应的是密尔，不是孔子。",
+   "question_en": "A daycare began fining parents who picked up their children late; lateness went up, and stayed up even after the fine was scrapped. Which idea of Confucius does the piece use to interpret this?",
+   "options_en": [
+    "'People avoid punishment but feel no shame': the fine turned guilt into buying time, crowding out shame",
+    "'They feel shame and correct themselves': paying the fine made parents inwardly accept the rule",
+    "'For your own good': the fine was paternalistic interference that naturally provoked reactance",
+    "'Once shares are fixed': the fine made the rule clear, so parents felt freer to be late"
+   ],
+   "explanation_en": "The piece reads the Haifa daycare study as 'people evade punishment without shame': the fine recast the guilt of making teachers wait as a transaction buying extra time, so punishment bred calculation and pushed out shame; it adds that a penalty set too low can dismantle existing shame altogether, which is why removing the fine didn't restore things. Psychological reactance is a separate connection tied to Mill, not Confucius."
+  }
+ ]
+}

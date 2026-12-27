@@ -1,0 +1,69 @@
+{
+ "page": "/chapter-deepread/dataeng-ch09-serving-data-book162.html",
+ "title": "Fundamentals of Data Engineering 第 9 章 · 为分析与 ML 服务数据 — 专业书籍精读 Book 162",
+ "page_en": "/chapter-deepread/dataeng-ch09-serving-data-book162.en.html",
+ "title_en": "Fundamentals of Data Engineering Ch 9 · Serving Data for Analytics, ML, and Reverse ETL — Book Deep-Read 162",
+ "src_hash": "8b93c9655308",
+ "questions": [
+  {
+   "id": "775568784f",
+   "question": "训练一个预测订单会不会退款的模型，团队用了订单最终状态表里的字段，离线评估非常好，上线后却明显失效。最可能的原因是什么？",
+   "options": [
+    "特征用了预测那一刻还不知道的信息",
+    "离线评估选的指标不对，换个指标就能看出问题",
+    "线上流量的分布变化太快，任何模型都会很快过时",
+    "训练数据还不够多，模型没学到足够多的退款模式"
+   ],
+   "answer": 0,
+   "explanation": "书里强调训练样本的每个特征只能取预测那一刻已知的值；用了最终状态里才有的字段，等于偷看答案，离线越好、线上越惨。「训练数据越全越好」正是文中列出的易错点。",
+   "question_en": "A team trains a model to predict whether an order will be refunded, using fields from the order's final-status table. Offline evaluation looks excellent, but the model falls apart in production. What's the most likely cause?",
+   "options_en": [
+    "It broke point-in-time correctness by using information not yet known at prediction time",
+    "The offline evaluation used the wrong metric; a different one would reveal the issue",
+    "Production traffic shifts so fast that any model quickly goes stale",
+    "There wasn't enough training data for the model to learn enough refund patterns"
+   ],
+   "explanation_en": "The chapter stresses that every feature in a training example may only use values known at the moment of prediction; fields that exist only in the final state let the model peek at the answer, so the better it looks offline, the worse it does live. 'The more complete the training data, the better' is one of the listed pitfalls."
+  },
+  {
+   "id": "e4ae1a64c0",
+   "question": "模型根据数仓数据算出广告出价，经反向 ETL 写回广告平台，投放结果又流回数仓驱动下一轮出价。书里认为这种设计最需要防范什么？",
+   "options": [
+    "业务人员不愿打开 BI，导致算好的结果没人使用",
+    "同步任务偶尔失败导致数据延迟，需要加重试和补数机制",
+    "把数据复制到外部平台会让存储成本迅速上涨",
+    "逻辑出错会经反馈环自我放大，需设上限和监控"
+   ],
+   "answer": 3,
+   "explanation": "书中用的正是广告出价的例子：反向 ETL 让结果变成业务动作，逻辑有误时循环会自我放大，出价一路走高、广告费被大量烧掉，对策是设上限、加监控与人工复核。把它当成普通同步任务是文中点名的误区。",
+   "question_en": "A model computes ad bids from warehouse data, reverse ETL writes them back to the ad platform, and the campaign results flow back into the warehouse to drive the next round. What does the chapter say this design most needs to guard against?",
+   "options_en": [
+    "Business users not opening the BI tool, so the computed results go unused",
+    "Occasional sync failures causing data delays, which call for retries and backfills",
+    "Copying data to an external platform driving storage costs up quickly",
+    "A logic error amplifying itself through the feedback loop, so it needs caps, monitoring and human review"
+   ],
+   "explanation_en": "This is the chapter's own example: reverse ETL turns analysis into business action, and a logic error can feed on itself, pushing bids ever higher and burning ad spend unnoticed. The remedy is caps, monitoring and human review. Treating it as just another sync job is a pitfall the chapter names."
+  },
+  {
+   "id": "3cde8fb055",
+   "question": "公司想上线自助 BI，让所有人都能自己拖拽出报表，以为这样取数需求就会消失。书里怎么看？",
+   "options": [
+    "自助的主要障碍是工具难用，换更简单的工具即可",
+    "自助是默认最优解，开放得越彻底，取数瓶颈越少",
+    "只适合会提新问题的分析型用户，且要有边界",
+    "高管最需要自助，应优先教会他们自己拖拽报表"
+   ],
+   "answer": 2,
+   "explanation": "书中提醒自助分析在实践中常常落空：高管只想看结论，并不想自己拖表；真正需要自助的是分析型用户，并且要给有边界的自由——干净的模型、清楚的口径、合适的权限。给只看结论的人，应做好固定仪表盘。",
+   "question_en": "A company plans to roll out self-service BI so everyone can drag and drop their own reports, expecting data requests to disappear. What does the chapter say?",
+   "options_en": [
+    "The main obstacle is clunky tools; a simpler tool would fix it",
+    "Self-service is the default best answer; the more open it is, the fewer data bottlenecks",
+    "Self-service suits analytical users who ask new questions, and needs guardrails",
+    "Executives need self-service most and should be trained to build reports first"
+   ],
+   "explanation_en": "The chapter warns that self-service often falls flat in practice: executives want conclusions, not to build reports. The people who truly need it are analytical users, and they should get bounded freedom: clean models, clear metric definitions and proper permissions. Those who only want conclusions should get well-built fixed dashboards."
+  }
+ ]
+}

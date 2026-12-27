@@ -1,0 +1,69 @@
+{
+ "page": "/thinker-arena/debate.html?d=silence-as-stance",
+ "title": "辩论：沉默，算不算一种表态？",
+ "page_en": "/thinker-arena/debate.en.html?d=silence-as-stance",
+ "title_en": "Is silence a kind of stance?",
+ "src_hash": "9efe02dc16d3",
+ "questions": [
+  {
+   "id": "f3e1fb4e10",
+   "question": "群里有人转发一条关于同事的指控，你无法判断真假。按这场辩论关于沉默的共识，最恰当的做法是什么？",
+   "options": [
+    "公开声援被指控的同事，因为沉默总会被读成支持施害者",
+    "公开要求当事人马上回应澄清，用事实尽快结束争议",
+    "不对事实站队，只对程序表态：不转发、请负责人核实",
+    "在弄清真相之前保持沉默，因为不知情时开口只会添乱"
+   ],
+   "answer": 2,
+   "explanation": "共识指出，事实未明时未知的是指控真伪，未必未知的是应守的规则：不必对事实站队，但可以对程序和底线表态，例如不转发未核实信息、反对羞辱和围攻、要求保存证据并由适当渠道调查。以「不知道真相」为由全盘沉默，正是会被读成默认的那种做法。",
+   "question_en": "Someone in a group chat forwards an accusation about a colleague, and you can't tell whether it's true. By the debate's consensus on silence, what's the most fitting response?",
+   "options_en": [
+    "Publicly back the accused colleague, since silence is always read as siding with the aggressor",
+    "Publicly demand that the colleague respond right away, so the facts settle the dispute quickly",
+    "Don't take sides on the facts, but take a stand on process and limits: don't forward, oppose piling on, ask someone responsible to verify",
+    "Stay silent until the truth is clear, since speaking up without knowing only adds noise"
+   ],
+   "explanation_en": "The consensus notes that when facts are unclear, what's unknown is whether the accusation is true, not which rules should apply: you needn't take sides on the facts, but you can speak up for process and limits, such as not spreading unverified claims, opposing humiliation and mobbing, preserving evidence and routing it to proper channels. Blanket silence because 'I don't know the truth' is exactly what gets read as consent."
+  },
+  {
+   "id": "d224dd3735",
+   "question": "一个被排挤的员工想争取同事的支持。按这场辩论引用的旁观者效应研究，哪种求助方式最可能奏效？",
+   "options": [
+    "在大群里发一条「大家帮帮我」，让尽可能多的人看到",
+    "先忍着收集足够多的证据，等大家自己意识到问题",
+    "向所有同事群发一封长信，完整讲清自己的遭遇",
+    "私下请一个人做一件具体的事，比如会上讲讲所见"
+   ],
+   "answer": 3,
+   "explanation": "研究给出的反直觉答案是：人一多，责任就被摊薄，但一个点名的具体请求能把它收回来。在群里喊「大家帮帮我」常常没人应；私下请某个人做某件具体的事，成功率高得多。群发长信同样是面向一群人，没有把责任落到某个具体的人身上。",
+   "question_en": "An employee who's being frozen out wants colleagues' support. According to the bystander-effect research cited in this debate, which kind of request is most likely to work?",
+   "options_en": [
+    "Post 'please, everyone, help me' in the big group chat so as many people as possible see it",
+    "Hold out and gather plenty of evidence until people notice the problem on their own",
+    "Send a long email to all colleagues laying out the whole story",
+    "Privately ask one person for one specific thing, such as describing what they saw at tomorrow's meeting"
+   ],
+   "explanation_en": "The research's counterintuitive answer: the more people present, the more responsibility is diluted, but a specific request to a named person pulls it back. A group plea often gets no reply; privately asking one person to do one concrete thing works far better. A mass email still addresses a crowd and pins the responsibility on no one in particular."
+  },
+  {
+   "id": "9a6f6f8465",
+   "question": "开会时同事当众被羞辱，你脑子一片空白，一句话也没说出来。按这场辩论的共识，该怎么看待这次沉默？",
+   "options": [
+    "当下僵住的几秒是生理反应不必羞愧，但之后几天仍不作为就是要负责的选择",
+    "只要内心是同情受害者的，无论之后做不做什么，这次沉默都无可指责",
+    "这次沉默已经构成对施害者的默许，事后补救也无法改变它的性质",
+    "这是组织缺乏心理安全造成的，责任全在管理者，与个人无关"
+   ],
+   "answer": 0,
+   "explanation": "共识划了一条底线：冲突当下僵住的几秒是生理，几天后的沉默才是选择；一时不说可以，长期不作为不行，事后补一个动作也算数。只看动机、或把责任全推给组织，都是辩论中被吸收修正而非被采纳的单一立场。",
+   "question_en": "In a meeting, a colleague is publicly humiliated; your mind goes blank and you say nothing. By the debate's consensus, how should you view this silence?",
+   "options_en": [
+    "Freezing for a few seconds is a physiological reaction, nothing to be ashamed of, but staying inactive days later is a choice you answer for",
+    "As long as you sympathized with the victim inwardly, the silence is beyond reproach whatever you do next",
+    "The silence already amounts to consent to the aggressor, and nothing you do afterward can change that",
+    "It's caused by the organization's lack of psychological safety, so the blame lies wholly with management, not you"
+   ],
+   "explanation_en": "The consensus draws a line: freezing in the moment is physiology, while silence days later is a choice; a temporary silence is acceptable but lasting inaction is not, and a follow-up action afterward still counts. Judging purely by inner motive or blaming the organization entirely are one-sided positions the debate qualified rather than adopted."
+  }
+ ]
+}

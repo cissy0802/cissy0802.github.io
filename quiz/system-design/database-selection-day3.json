@@ -1,0 +1,69 @@
+{
+ "page": "/system-design/database-selection-day3.html",
+ "title": "Day 3 · 数据库选型 (Database Selection) — System Design",
+ "page_en": "/system-design/database-selection-day3.en.html",
+ "title_en": "Day 3 · Database Selection — System Design",
+ "src_hash": "4c1c78a8bfc7",
+ "questions": [
+  {
+   "id": "e3ae00eb2f",
+   "question": "一个新业务要选主数据库：要事务和多表查询，数据量预计几百 GB，团队也说不出特别的访问模式。按文章「资深工程师的默认」，该怎么选？",
+   "options": [
+    "选 MongoDB，schema 灵活能给未来的变化留余地",
+    "一步到位上分布式 SQL，免得以后再迁移",
+    "直接用 Postgres，除非能举出不用它的具体理由",
+    "先压测几种数据库，挑基准成绩最快的那个"
+   ],
+   "answer": 2,
+   "explanation": "文章的默认是：除非能说出 QPS、数据量或特殊访问模式上不用 Postgres 的具体原因，就用 Postgres。为「未来灵活」选 Mongo 是文章列的陷阱，选型靠约束推导而不是跑分或提前为想象的规模买单。",
+   "question_en": "A new product needs a primary database: it requires transactions and multi-table queries, expects a few hundred GB of data, and the team can't name any unusual access pattern. By the piece's 'senior engineer's default', what should they pick?",
+   "options_en": [
+    "MongoDB, since a flexible schema leaves room for future changes",
+    "Distributed SQL from day one, to avoid a migration later",
+    "Postgres, unless they can name a concrete reason not to use it",
+    "Benchmark several databases and take whichever posts the fastest numbers"
+   ],
+   "explanation_en": "The piece's default is Postgres unless you can cite a specific reason (QPS, data size, a special access pattern) not to. Choosing Mongo for 'future flexibility' is one of its listed traps, and selection is constraint derivation, not benchmarks or paying upfront for imagined scale."
+  },
+  {
+   "id": "44d50e3621",
+   "question": "文章怎样看待文档数据库「schema 灵活、加字段不用 migration」这个优点？",
+   "options": [
+    "它是 NoSQL 相对 SQL 最持久的优势，业务越成熟越值钱",
+    "它只是营销说法，实际上 NoSQL 改结构同样要停机迁移",
+    "访问模式未定型时是优势，业务稳定后反而成了负担",
+    "它的代价只在性能上，对数据质量和一致性没有影响"
+   ],
+   "answer": 2,
+   "explanation": "文章说 schema-less 在访问模式不定型时是优势，定型后反而是负担；把 MongoDB 当关系库用，业务稳定后「没有 join」会变成诅咒，只能 N+1 或数据冗余。文章还说「灵活」常是「数据脏」的别名，所以并非只有性能代价。",
+   "question_en": "How does the piece view the document database's selling point of 'flexible schema, no migrations to add a field'?",
+   "options_en": [
+    "NoSQL's most durable edge over SQL, growing more valuable as the business matures",
+    "Pure marketing: changing structure in NoSQL needs downtime migrations just the same",
+    "An asset while access patterns are unsettled, but a liability once the business stabilizes",
+    "A cost paid only in performance, with no effect on data quality or consistency"
+   ],
+   "explanation_en": "The piece says schemaless helps while access patterns are still forming and becomes a burden once they settle; using MongoDB as a relational store means the lack of joins turns into a curse, forcing N+1 queries or duplicated data. It also calls 'flexible' an alias for 'dirty data', so the cost isn't only performance."
+  },
+  {
+   "id": "3ede200b2c",
+   "question": "产品要在生产主库（Postgres）上直接跑按地区统计 GMV 这类分析查询。按文章建议，应该怎么处理？",
+   "options": [
+    "别在主库跑，改用只读副本或经 CDC 送进 OLAP",
+    "把主库整体换成列存数据库，让交易和分析共用一套存储",
+    "把分析查询挪到凌晨低峰期在主库上跑，就足以避免影响",
+    "在主库上给分析字段补齐索引，分析查询就不会再拖慢交易了"
+   ],
+   "answer": 0,
+   "explanation": "文章明确说千万别在主库上跑分析 SQL，用 read replica 或 CDC 到独立 OLAP（Snowflake / ClickHouse）。列存单行更新昂贵、不适合 OLTP，所以整库换成列存会伤交易；加索引也改变不了行存做大范围聚合要扫整行的本质。",
+   "question_en": "A team wants to run analytics, such as GMV by region, directly on the production Postgres primary. What does the piece advise?",
+   "options_en": [
+    "Keep it off the primary: use a separate read replica or stream via CDC into a columnar OLAP store",
+    "Replace the primary with a columnar database so transactions and analytics share one store",
+    "Schedule the analytic queries on the primary during off-peak hours, which is enough to avoid impact",
+    "Add indexes on the analytic columns so the queries won't slow down transactions"
+   ],
+   "explanation_en": "The piece says never run analytical SQL on the primary; use a read replica or CDC into a separate OLAP system like Snowflake or ClickHouse. Columnar stores make single-row updates expensive and don't suit OLTP, and indexes don't change the fact that a row store must read whole rows for big aggregations."
+  }
+ ]
+}

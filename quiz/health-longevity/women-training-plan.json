@@ -1,0 +1,49 @@
+{
+ "page": "/health-longevity/women-training-plan.html",
+ "title": "女性训练计划 — 4 周 · 健身房/居家双版本",
+ "page_en": "/health-longevity/women-training-plan.en.html",
+ "title_en": "Women's Training Plan — 4 Weeks · Gym & Home",
+ "src_hash": "f44c862cde8d",
+ "questions": [
+  {
+   "id": "bdde214de8",
+   "question": "按这份训练计划，做 20 分钟 Zone 2 有氧时，强度该怎么把握、之后又该怎么加量？",
+   "options": [
+    "强度和时长都不重要，只要每天出汗就算达标",
+    "心率越高燃脂越多，每次都尽量冲到最大心率的 80% 以上",
+    "能顺畅说完整句但唱不了歌；先加时长，再加坡度或强度",
+    "练到明显喘、说不出完整句才有效；先加速度，再加时长"
+   ],
+   "answer": 2,
+   "explanation": "计划给的判据是「能顺畅说完整句、但没法唱歌」，约最大心率 60–70%；加量顺序是先加时长、再加坡度或强度。它特别提醒最常见的坑是练太快，把 Zone 2 做成了 Zone 3，压住心率反而进步更快。",
+   "question_en": "In this training plan, how hard should the 20-minute Zone 2 cardio sessions feel, and how should you progress them?",
+   "options_en": [
+    "Neither intensity nor duration matters much, as long as you break a sweat every day",
+    "The higher the heart rate the more fat you burn, so aim above 80% of max every time",
+    "You can speak in full sentences but not sing; add duration first, then incline or intensity",
+    "It only works once you're breathing too hard to finish a sentence; add speed first, then duration"
+   ],
+   "explanation_en": "The plan's test is being able to talk in complete sentences but not sing, roughly 60–70% of max heart rate; progress by adding time first, then incline or intensity. It warns that the most common mistake is going too fast and turning Zone 2 into Zone 3; holding the heart rate down actually brings faster progress."
+  },
+  {
+   "id": "90b0f863e0",
+   "question": "做哑铃侧平举时，你发现自己耸肩、脖子两侧鼓起来发力。按这份计划，应该怎么处理？",
+   "options": [
+    "减点重量、放慢，先沉肩把肩胛往下压",
+    "保持重量，把手臂抬得更高过肩，让三角肌充分收缩",
+    "改用甩动借力完成目标次数，下一组再纠正动作",
+    "加大重量，让斜方肌和肩膀一起发力，练得更全面"
+   ],
+   "answer": 0,
+   "explanation": "计划说耸肩、脖子两侧鼓起来是斜方肌抢了活：要减点重量、放慢、专注把肩往下压，上肢动作先沉肩；侧平举只抬到与肩平、不过肩，「一耸肩立刻减重」。抬过肩和甩动借力都被列为错误动作。",
+   "question_en": "During dumbbell lateral raises, you notice yourself shrugging, with the sides of your neck bulging as you lift. According to this plan, what should you do?",
+   "options_en": [
+    "Drop the weight, slow down, and set your shoulder blades down and back first; go lighter rather than shrug",
+    "Keep the weight but raise your arms above shoulder height so the delts fully contract",
+    "Swing the weights to finish your target reps, and fix your form next set",
+    "Go heavier so the traps and shoulders work together for a more complete workout"
+   ],
+   "explanation_en": "The plan says shrugging with a bulging neck means the upper traps have taken over: lighten the load, slow down and focus on pressing the shoulders down, setting the shoulder blades before any upper-body move. Lateral raises go only to shoulder height, and 'the moment you shrug, reduce the weight'. Raising above the shoulder and swinging are both listed as errors."
+  }
+ ]
+}

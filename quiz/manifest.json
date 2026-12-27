@@ -6760,6 +6760,140 @@
     "931cdcece8",
     "2c47343536"
    ]
+  },
+  "/writing/academic-writing-day47.html": {
+   "t": "写作与表达：学术写作的清晰化 — Day 47",
+   "f": "writing/academic-writing-day47.json",
+   "q": [
+    "19d9242301",
+    "2ef8204b6d",
+    "4849ecc822"
+   ]
+  },
+  "/system-design/database-selection-day3.html": {
+   "t": "Day 3 · 数据库选型 (Database Selection) — System Design",
+   "f": "system-design/database-selection-day3.json",
+   "q": [
+    "e3ae00eb2f",
+    "44d50e3621",
+    "3ede200b2c"
+   ]
+  },
+  "/complexity-science/limits-to-growth-topic35.html": {
+   "t": "增长的极限与 S 曲线 — 指数在有限系统里必然折返 · 复杂性科学 T35",
+   "f": "complexity-science/limits-to-growth-topic35.json",
+   "q": [
+    "71deb3c968",
+    "f4dd0c9592",
+    "4f6e3deeff"
+   ]
+  },
+  "/chapter-deepread/dataeng-ch09-serving-data-book162.html": {
+   "t": "Fundamentals of Data Engineering 第 9 章 · 为分析与 ML 服务数据 — 专业书籍精读 Book 162",
+   "f": "chapter-deepread/dataeng-ch09-serving-data-book162.json",
+   "q": [
+    "775568784f",
+    "e4ae1a64c0",
+    "3cde8fb055"
+   ]
+  },
+  "/neuroscience/neurodegeneration-topic28.html": {
+   "t": "Topic 28 · 神经退行 — 神经科学",
+   "f": "neuroscience/neurodegeneration-topic28.json",
+   "q": [
+    "f6ba31efdc",
+    "b615863688",
+    "80bf2bc007"
+   ]
+  },
+  "/deep-reading/four-disciplines-execution-read933.html": {
+   "t": "《执行的4个原则》— 好书精读 Read 933",
+   "f": "deep-reading/four-disciplines-execution-read933.json",
+   "q": [
+    "71b1b37bdc",
+    "a0a6c5c204",
+    "f90e283b6f"
+   ]
+  },
+  "/biographies/frida-day37.html": {
+   "t": "人物传记 · Frida Kahlo · Day 37",
+   "f": "biographies/frida-day37.json",
+   "q": [
+    "dd7e5f5df4",
+    "7c758991e1",
+    "ff6f2b00a1"
+   ]
+  },
+  "/cs-papers-deepread/on-computable-numbers-paper42.html": {
+   "t": "On Computable Numbers（图灵机 / 可计算性）— IT 论文精读 Paper 42",
+   "f": "cs-papers-deepread/on-computable-numbers-paper42.json",
+   "q": [
+    "c3f975c328",
+    "9d9c8e7d9d",
+    "2577340279"
+   ]
+  },
+  "/novel-deepread/crime-punishment-novel45.html": {
+   "t": "罪与罚 — 小说精读 No.45",
+   "f": "novel-deepread/crime-punishment-novel45.json",
+   "q": [
+    "ea002cfa37",
+    "69610cb74a",
+    "cf2292ab78"
+   ]
+  },
+  "/sociology-anthropology/bourdieu-cultural-capital-day12.html": {
+   "t": "社会学与人类学 Day 12：布尔迪厄",
+   "f": "sociology-anthropology/bourdieu-cultural-capital-day12.json",
+   "q": [
+    "33e5114b35",
+    "fbbef0550b",
+    "baf4a817ef"
+   ]
+  },
+  "/thinker-arena/debate.html?d=silence-as-stance": {
+   "t": "辩论：沉默，算不算一种表态？",
+   "f": "thinker-arena/debate-silence-as-stance.json",
+   "q": [
+    "f3e1fb4e10",
+    "d224dd3735",
+    "9a6f6f8465"
+   ]
+  },
+  "/investing/cyclicals-energy-day14.html": {
+   "t": "投资经典：能源与周期股 — Day 14",
+   "f": "investing/cyclicals-energy-day14.json",
+   "q": [
+    "7c80bbe93d",
+    "eff78009ba",
+    "871a6dfd59"
+   ]
+  },
+  "/chapter-deepread/dbinternals-ch12-anti-entropy-and-dissemination-book130.html": {
+   "t": "Database Internals 第 12 章 · 反熵与传播 — 专业书籍精读 Book 130",
+   "f": "chapter-deepread/dbinternals-ch12-anti-entropy-and-dissemination-book130.json",
+   "q": [
+    "c91381f97d",
+    "a3efe9db45",
+    "7498c9fd9e"
+   ]
+  },
+  "/health-longevity/women-training-plan.html": {
+   "t": "女性训练计划 — 4 周 · 健身房/居家双版本",
+   "f": "health-longevity/women-training-plan.json",
+   "q": [
+    "bdde214de8",
+    "90b0f863e0"
+   ]
+  },
+  "/philosophy/political-liberty-day42.html": {
+   "t": "哲学经典详解：政治自由的张力 · Day 42 — Philosophy",
+   "f": "philosophy/political-liberty-day42.json",
+   "q": [
+    "1ee3fdd715",
+    "25ba5dee54",
+    "a6ba8194b6"
+   ]
   }
  },
  "aliases": {

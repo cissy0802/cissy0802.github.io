@@ -1,0 +1,69 @@
+{
+ "page": "/investing/cyclicals-energy-day14.html",
+ "title": "投资经典：能源与周期股 — Day 14",
+ "page_en": "/investing/cyclicals-energy-day14.en.html",
+ "title_en": "Investing Classics: Energy & Cyclicals — Day 14",
+ "src_hash": "b389b579955c",
+ "questions": [
+  {
+   "id": "7c80bbe93d",
+   "question": "油价高企，一家石油公司盈利创纪录，市盈率只有 5 倍，看起来非常便宜。按文章的周期股框架，该怎么读这个信号？",
+   "options": [
+    "这往往是繁荣尾声，该看油价相对长期边际成本的位置",
+    "盈利创纪录证明行业进入了新常态，可以按当前盈利做 DCF",
+    "只要需求预测仍在增长，低 P/E 就是安全边际",
+    "低 P/E 说明市场低估了它，是逆向买入的好时机"
+   ],
+   "answer": 0,
+   "explanation": "文章引 Peter Lynch 的警告：周期股盈利创纪录、P/E 极低时往往是繁荣尾声，因为峰值盈利把 P/E 压得显得便宜，而盈利即将均值回归。正确锚点是商品价格相对长期边际成本的位置；把顶部盈利当常态做 DCF 正是文中列出的误用。",
+   "question_en": "With oil prices high, an oil company posts record profits and trades at just 5 times earnings, which looks very cheap. Under the piece's framework for cyclicals, how should you read this signal?",
+   "options_en": [
+    "It's often the tail end of a boom; look at the oil price relative to long-run marginal cost, not current P/E",
+    "Record profits show the industry has reached a new normal, so a DCF on current earnings is fair",
+    "As long as demand forecasts keep rising, the low P/E is a margin of safety",
+    "A low P/E means the market undervalues it, a good moment for a contrarian buy"
+   ],
+   "explanation_en": "The piece cites Peter Lynch: when a cyclical posts record earnings at a rock-bottom P/E, the boom is often ending, because peak earnings make the multiple look cheap just before they revert. The right anchor is the commodity price versus long-run marginal cost; running a DCF on peak earnings is one of the misuses it lists."
+  },
+  {
+   "id": "eff78009ba",
+   "question": "两个金属行业：甲行业价格高、利润丰，各家都在大举扩产；乙行业价格低迷、普遍亏损，企业纷纷削减资本开支、关停产能。按资本周期框架，哪边的未来回报前景更好？",
+   "options": [
+    "两者差不多，周期股回报主要取决于下一年的需求预测",
+    "甲行业，高利润说明需求强劲，扩产会带来持续的增长",
+    "甲行业，率先扩产的企业能抢到更大的市场份额",
+    "乙行业，资本撤离处回报正在孕育，但要挑活得下来的"
+   ],
+   "answer": 3,
+   "explanation": "资本周期框架认为周期股回报主要由供给决定：资本涌入的行业回报走低，资本撤离、产能出清的行业回报回升，关键指标是行业资本开支与新增产能而非需求预测。文章同时提醒要看资产负债表，底部活不下来的公司没有反弹可言。",
+   "question_en": "Two metals industries: in A, prices are high, profits fat, and everyone is expanding capacity aggressively; in B, prices are depressed, most firms lose money, and companies are cutting capex and shutting capacity. Under the capital cycle framework, which has better prospects for future returns?",
+   "options_en": [
+    "About the same, since cyclical returns mainly depend on next year's demand forecast",
+    "A, since high profits signal strong demand and the expansion will bring sustained growth",
+    "A, since the first firms to add capacity will grab more market share",
+    "B, since returns incubate where capital flees and supply shrinks, provided you pick low-cost survivors"
+   ],
+   "explanation_en": "The capital cycle framework says cyclical returns are driven mainly by supply: returns fall where capital floods in and recover where capital leaves and capacity is cleared out, so watch industry capex and new capacity rather than demand forecasts. The piece also warns to check balance sheets, since a company that can't survive the trough gets no rebound."
+  },
+  {
+   "id": "871a6dfd59",
+   "question": "某项技术几乎肯定会在未来几十年改变世界。按文章「伟大趋势 ≠ 好生意」的原则，投资者首先该问什么？",
+   "options": [
+    "哪家公司扩张最激进、最有可能成为未来的行业龙头",
+    "政府会不会持续补贴，政策方向是否明确",
+    "哪一环有定价权和资本回报，红利最终落到谁手里",
+    "这个趋势的潜在市场规模有多大、增长速度有多快"
+   ],
+   "answer": 2,
+   "explanation": "文章以光伏为例：发电量增长数十倍，制造环节却因同质化、产能过剩沦为微利，红利被消费者与后来者拿走，激进举债扩张的 SunEdison 破产。所以要问增长是否伴随定价权与资本回报，找有壁垒的环节；只看市场规模和增速，正是被故事打动的误判。",
+   "question_en": "A technology is almost certain to change the world over the coming decades. Under the piece's principle that a great trend isn't a good business, what should an investor ask first?",
+   "options_en": [
+    "Which company is expanding most aggressively and most likely to lead the industry",
+    "Whether governments will keep subsidizing it and the policy direction is clear",
+    "Which link in the value chain has pricing power and returns on capital, and who ends up capturing the gains",
+    "How big the market for this trend is and how fast it's growing"
+   ],
+   "explanation_en": "The piece's example is solar: generation grew dozens of times over, yet manufacturing became a thin-margin commodity amid overcapacity, the gains went to consumers and latecomers, and the aggressively debt-financed SunEdison went bankrupt. So ask whether growth comes with pricing power and returns on capital, and find the links with real barriers; looking only at market size and growth is the 'too good a story' mistake."
+  }
+ ]
+}

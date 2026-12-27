@@ -1,0 +1,69 @@
+{
+ "page": "/deep-reading/four-disciplines-execution-read933.html",
+ "title": "《执行的4个原则》— 好书精读 Read 933",
+ "page_en": "/deep-reading/four-disciplines-execution-read933.en.html",
+ "title_en": "The 4 Disciplines of Execution — Deep Reading Read 933",
+ "src_hash": "e833595d462a",
+ "questions": [
+  {
+   "id": "71b1b37bdc",
+   "question": "一家公司今年有两个目标：换一家更便宜的物流供应商，以及让一线店员真正做到主动推荐附加商品。按《执行的4个原则》的判据，哪个适合用 4DX？",
+   "options": [
+    "两个都适合，凡是重要的年度目标都应套用 4DX",
+    "只有店员主动推荐这一个，它需要许多人改变日常行为",
+    "两个都不适合，4DX 只适用于降低事故这类安全目标",
+    "只有换供应商这一个，它的决策难度大、牵涉金额多"
+   ],
+   "answer": 1,
+   "explanation": "书中的判据是：目标需要「大笔一挥」还是「许多人改变行为」。换供应商有权的人签字就能落地，用 4DX 是徒增仪式；店员推荐必须落到许多人日复一日的动作上，才需要这套机制。决策难不难不是判据。",
+   "question_en": "A company has two goals this year: switch to a cheaper logistics vendor, and get frontline staff to actually suggest add-on items to customers. By the criterion in The 4 Disciplines of Execution, which one calls for 4DX?",
+   "options_en": [
+    "Both, since every important annual goal should run through 4DX",
+    "Only the add-on suggestions, since it requires many people to change daily behavior",
+    "Neither, since 4DX applies only to safety goals like cutting accidents",
+    "Only the vendor switch, since it's a hard decision with a lot of money at stake"
+   ],
+   "explanation_en": "The book's test is whether a goal needs 'a stroke of the pen' or many people changing their behavior. Switching vendors happens once someone with authority signs, so 4DX would be pointless ritual; frontline suggestions depend on many people's daily actions, which is what the system is for. How hard the decision is isn't the criterion."
+  },
+  {
+   "id": "a0a6c5c204",
+   "question": "一家建筑公司的最重要目标是大幅降低工伤事故。按书中对引领指标的要求，下面哪个最合格？",
+   "options": [
+    "甲方要求的工期紧张程度",
+    "每月下发给工人的安全手册总页数",
+    "每天几条关键安全规程的遵守率",
+    "本月发生的工伤事故起数"
+   ],
+   "answer": 2,
+   "explanation": "合格的引领指标必须既有预测性、又能由团队自己做到。规程遵守率每天可测、由工人控制且与事故率强相关；事故起数是滞后指标；工期压力可能有预测性但团队影响不了；手册页数能做到却没有预测性。",
+   "question_en": "A construction firm's wildly important goal is to sharply reduce workplace injuries. By the book's requirements for a lead measure, which of these qualifies best?",
+   "options_en": [
+    "How tight the client's construction schedule is",
+    "The number of safety-manual pages issued each month",
+    "The daily compliance rate with a few key safety rules",
+    "The number of injuries recorded this month"
+   ],
+   "explanation_en": "A valid lead measure must be both predictive and within the team's control. Rule compliance can be measured daily, is controlled by the workers, and correlates strongly with injuries; the injury count is a lag measure; schedule pressure may be predictive but the team can't influence it; manual pages are controllable but don't predict anything."
+  },
+  {
+   "id": "f90e283b6f",
+   "question": "为了让每周的 WIG 会议更高效，经理打算直接给每个人指派下周要做的事。按书中的说法，这样做的主要问题是什么？",
+   "options": [
+    "指派换来服从，做不到先找外因；认领才把责任留给本人",
+    "指派会占用会议时间，让会议超过二三十分钟的上限",
+    "指派会让旋风里的日常议题挤进会议，把它变回普通周会",
+    "指派的任务往往太大，一周内做不完，会让计分板失去意义"
+   ],
+   "answer": 0,
+   "explanation": "书中把「承诺由本人提出」列为铁律：被指派时人的心态是服从，做不到先解释外部原因；自己当众说出的承诺关乎个人信用，执行率完全不同。指派把责任转移给了指派者。会议时长和旋风入侵是另外两条约束，不是指派的核心问题。",
+   "question_en": "To make the weekly WIG session more efficient, a manager plans to assign each person's tasks for the coming week. According to the book, what's the main problem with this?",
+   "options_en": [
+    "Assignment breeds compliance, and people blame outside causes when they miss; self-chosen commitments keep the responsibility with them",
+    "Assigning takes up meeting time and pushes the session past its 20-to-30-minute limit",
+    "Assigning lets day-to-day whirlwind topics creep into the session, turning it into an ordinary staff meeting",
+    "Assigned tasks tend to be too big to finish in a week, which makes the scoreboard meaningless"
+   ],
+   "explanation_en": "The book makes self-made commitments a hard rule: when assigned, people's mindset is compliance and they explain away misses with external causes; a commitment you state publicly yourself puts your own credibility on the line, and follow-through differs sharply. Assignment shifts the responsibility to the person who assigned it. Meeting length and keeping the whirlwind out are separate rules, not the core problem here."
+  }
+ ]
+}

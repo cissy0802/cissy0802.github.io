@@ -1,0 +1,69 @@
+{
+ "page": "/biographies/frida-day37.html",
+ "title": "人物传记 · Frida Kahlo · Day 37",
+ "page_en": "/biographies/frida-day37.en.html",
+ "title_en": "Biography · Frida Kahlo · Day 37",
+ "src_hash": "69b4a96c5103",
+ "questions": [
+  {
+   "id": "dd7e5f5df4",
+   "question": "布勒东盛赞弗里达·卡罗是天生的超现实主义者，想把她纳入这场运动。她拒绝的理由是什么？",
+   "options": [
+    "她从不画梦，画的是自己的现实",
+    "她更想被归入墨西哥壁画运动，与里维拉并列",
+    "她认为超现实主义过于政治化，偏离了艺术本身",
+    "她认为自己的画技尚未成熟，配不上这个流派"
+   ],
+   "answer": 0,
+   "explanation": "她的原话是「他们以为我是超现实主义者，但我不是。我从不画梦，我画的是我自己的现实」。文章把这看作在男性与巴黎定义先锋的年代坚持自己命名自己，而不是出于政治或技法上的考虑。",
+   "question_en": "André Breton hailed Frida Kahlo as a born Surrealist and wanted to claim her for the movement. Why did she refuse?",
+   "options_en": [
+    "She never painted dreams; she painted her own reality",
+    "She preferred to be counted among the Mexican muralists, alongside Rivera",
+    "She found Surrealism too political, a departure from art itself",
+    "She felt her technique wasn't yet mature enough for the movement"
+   ],
+   "explanation_en": "Her words: 'They thought I was a Surrealist, but I wasn't. I never painted dreams. I painted my own reality.' The piece reads this as insisting on naming herself in an era when men and Paris defined the avant-garde, not as a political or technical objection."
+  },
+  {
+   "id": "7c758991e1",
+   "question": "弗里达对自己的身体和情感诚实到近乎残忍，却在大清洗真相广为人知后仍崇拜斯大林。文章从中得出什么教训？",
+   "options": [
+    "洞察不会自动跨领域迁移，对内心诚实不等于对事实诚实",
+    "她的政治立场是精心设计的形象工程，并非真实信念",
+    "长期病痛让她无法获取外界信息，盲目是环境造成的",
+    "真正的艺术家都需要一种信仰，政治狂热是她创作的燃料"
+   ],
+   "answer": 0,
+   "explanation": "文章说这提醒我们，一个领域的深刻洞察不会自动迁移到另一个领域：对自己内心的诚实与对世界事实的诚实是两种不同能力，一个人可以把对内心的诚实练到极致，对世界的事实却彻底失明。文章把她的斯大林崇拜写成真诚的盲目，而不是表演。",
+   "question_en": "Frida Kahlo was almost brutally honest about her own body and feelings, yet kept venerating Stalin long after the truth about the purges was widely known. What lesson does the piece draw?",
+   "options_en": [
+    "Deep insight in one domain doesn't carry over; honesty about your inner life and about facts in the world are separate skills",
+    "Her politics were a carefully built part of her public image, not genuine conviction",
+    "Years of illness cut her off from outside information, so her blindness was circumstantial",
+    "Every true artist needs a faith, and political zeal was the fuel for her work"
+   ],
+   "explanation_en": "The piece says insight in one field doesn't automatically transfer to another: being honest about your inner life and being honest about the world's facts are different abilities, and one can be honed to the extreme while the other stays blind. It presents her Stalinism as sincere blindness, not performance."
+  },
+  {
+   "id": "ff6f2b00a1",
+   "question": "有人把弗里达的成功总结为「把痛苦变成艺术」，并以此鼓励人们拥抱苦难。文章怎么看这种说法？",
+   "options": [
+    "说得对：只要痛苦足够深，任何人都能把它转化成杰作",
+    "说得不对：她的痛苦大多是自我神话编出来的，并不真实",
+    "说得对：她的成就几乎全靠痛苦，时代与人脉无关紧要",
+    "这是幸存者叙事：约束能逼出作品，但约束本身从不是礼物"
+   ],
+   "answer": 3,
+   "explanation": "文章说她的独特一半来自无法选择的处境，一半来自罕见的时代红利与舞台；把成功简化成「把痛苦变成艺术」是幸存者叙事，多少同样痛苦的人从未得到她那样的画笔、画室与观众。文章批评她改生年等自我神话，但没有否认她的伤病和痛苦。",
+   "question_en": "Some sum up Frida Kahlo's success as 'turning pain into art' and use it to encourage people to embrace suffering. What does the piece make of this?",
+   "options_en": [
+    "It's right: if the pain runs deep enough, anyone can turn it into a masterpiece",
+    "It's wrong: most of her suffering was invented as part of her self-mythology",
+    "It's right: her achievement rested almost entirely on pain, with timing and connections beside the point",
+    "It's survivorship storytelling: constraints can force great work, but the constraint itself is never a gift"
+   ],
+   "explanation_en": "The piece says half of her uniqueness came from circumstances she didn't choose and half from rare historical luck and a stage to stand on; reducing it to 'pain into art' is a survivor story, since many who suffered as much never got her brushes, studio or audience. It criticizes her self-mythologizing, such as changing her birth year, but never denies her injuries and pain."
+  }
+ ]
+}

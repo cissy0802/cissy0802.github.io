@@ -1,0 +1,69 @@
+{
+ "page": "/chapter-deepread/dbinternals-ch12-anti-entropy-and-dissemination-book130.html",
+ "title": "Database Internals 第 12 章 · 反熵与传播 — 专业书籍精读 Book 130",
+ "page_en": "/chapter-deepread/dbinternals-ch12-anti-entropy-and-dissemination-book130.en.html",
+ "title_en": "Database Internals Ch 12 · Anti-Entropy and Dissemination — Books Deep-Read 130",
+ "src_hash": "02e4cba13fb9",
+ "questions": [
+  {
+   "id": "c91381f97d",
+   "question": "某个 Cassandra 集群开启了读修复，团队据此认为数据终会收敛，于是不再定期跑 anti-entropy repair。书里认为这样做的问题是什么？",
+   "options": [
+    "读修复只能在节点全部在线时工作，一有节点离线就会失效",
+    "它只修被读到的数据，冷数据只能靠 repair",
+    "读修复会给每次读增加一次写往返，长期开启会拖垮读性能",
+    "读修复修复的是元数据而不是数据本身，无法消除陈旧读"
+   ],
+   "answer": 1,
+   "explanation": "书里强调三条通道互补、不可互替：读修复只修被 SELECT 覆盖到的数据，冷分区、归档数据一辈子轮不到；Cassandra 文档也写明只有基于 Merkle 树的 anti-entropy repair 才保证最终一致。阻塞式读修复确实多一次写往返，但那是延迟代价，不是不能替代 repair 的原因。",
+   "question_en": "A Cassandra cluster has read repair enabled, so the team assumes the data will converge and stops running anti-entropy repair regularly. What's wrong with this, according to the chapter?",
+   "options_en": [
+    "Read repair only works when all nodes are up and stops working as soon as one goes offline",
+    "Read repair only fixes data that gets read; cold data is never touched, and only repair guarantees convergence",
+    "Read repair adds a write round-trip to every read, so leaving it on will cripple read performance",
+    "Read repair fixes metadata rather than the data itself, so it can't remove stale reads"
+   ],
+   "explanation_en": "The chapter stresses that the three mechanisms complement rather than replace each other: read repair only covers data a SELECT touches, so cold partitions and archives are never fixed; Cassandra's docs state that only Merkle-tree anti-entropy repair guarantees eventual consistency. Blocking read repair does add a write round-trip, but that's a latency cost, not why it can't replace repair."
+  },
+  {
+   "id": "a3efe9db45",
+   "question": "一个集群的墓碑宽限期（gc_grace）是默认的 10 天，团队为了省资源改成每月跑一次全集群 repair。按书中的说法，最可能出现什么后果？",
+   "options": [
+    "只会让读延迟略有升高，对数据正确性没有影响",
+    "集群会出现脑裂，两个节点同时认为自己是主节点",
+    "写入会大面积失败，因为没有 repair 时协调者无法接受新写",
+    "已删除的数据会复活：墓碑被清掉后，落后副本把旧数据当成对方缺失补回去"
+   ],
+   "answer": 3,
+   "explanation": "墓碑过了宽限期被清理，而落后副本手上还留着老数据，下次比对时它会把「自己有、同伴没有」当成对方缺失，把删掉的数据传回来。Cassandra 把这写成正确性底线：宽限期 10 天，就至少每 7 天全集群 repair 一轮。最终一致系统没有主节点，谈不上脑裂。",
+   "question_en": "A cluster keeps the default 10-day tombstone grace period (gc_grace), but to save resources the team now runs a full-cluster repair only once a month. According to the chapter, what's the most likely result?",
+   "options_en": [
+    "Read latency rises a bit, with no effect on data correctness",
+    "The cluster splits brain, with two nodes both believing they're the primary",
+    "Writes fail widely, since coordinators can't accept new writes without repair",
+    "Deleted data comes back: once tombstones are purged, a lagging replica pushes the old data back as if the others were missing it"
+   ],
+   "explanation_en": "After the grace period, tombstones are purged while a lagging replica still holds the old data; at the next comparison it treats 'I have it, my peer doesn't' as the peer missing data and sends the deleted rows back. Cassandra makes this a correctness floor: with a 10-day grace period, repair every node at least every 7 days. A leaderless eventually consistent store has no primary to split-brain over."
+  },
+  {
+   "id": "7498c9fd9e",
+   "question": "团队想用 gossip 协议在集群里传播「谁是当前主节点」以及「这次 DDL 是否已生效」。书里对此会怎么评价？",
+   "options": [
+    "不合适，gossip 只能在小集群使用，节点多了消息量会平方增长",
+    "不合适，gossip 无交付上界、不保证顺序，应走共识",
+    "合适，只要把扇出调大，就能把传播变成确定性的",
+    "合适，gossip 收敛轮数随节点数对数增长，足够快也足够可靠"
+   ],
+   "answer": 1,
+   "explanation": "书里明确说别拿 gossip 传需要确定性的事：它只给「平均很快」，没有交付上界、也不保证顺序；「谁是主」「DDL 生效了吗」必须走共识，gossip 只适合可以晚一点知道、知道错了还能自我纠正的信息。消息量随节点数平方增长的是直接广播，gossip 恰恰对规模不敏感。",
+   "question_en": "A team wants to use gossip to propagate 'which node is the current leader' and 'has this DDL change taken effect' across the cluster. How would the chapter judge this?",
+   "options_en": [
+    "A poor fit: gossip only works in small clusters, since message volume grows quadratically with node count",
+    "A poor fit: gossip has no delivery bound and no ordering guarantee, so anything needing certainty should go through consensus",
+    "A good fit: as long as the fanout is raised, propagation becomes deterministic",
+    "A good fit: gossip converges in rounds logarithmic in cluster size, fast and reliable enough"
+   ],
+   "explanation_en": "The chapter says plainly not to use gossip for things that need certainty: it's fast on average but has no upper bound on delivery and no ordering; leadership and DDL status must go through consensus, while gossip suits information that can arrive a bit late and self-correct if wrong. Quadratic message growth is a property of direct broadcast; gossip is notably insensitive to scale."
+  }
+ ]
+}

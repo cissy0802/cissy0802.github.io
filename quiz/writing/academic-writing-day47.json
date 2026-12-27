@@ -1,0 +1,69 @@
+{
+ "page": "/writing/academic-writing-day47.html",
+ "title": "写作与表达：学术写作的清晰化 — Day 47",
+ "page_en": "/writing/academic-writing-day47.en.html",
+ "title_en": "Writing & Expression: Clarity in Academic Writing — Day 47",
+ "src_hash": "a5b722394bac",
+ "questions": [
+  {
+   "id": "19d9242301",
+   "question": "按 SPJ 的四句摘要公式写摘要，前三句都写好了，却怎么也写不出「由此意味着什么」那一句。按文章的看法，这最可能说明什么？",
+   "options": [
+    "这项工作本身的意义还没想清楚，问题不只在措辞",
+    "需要先多铺几段背景，读者才能体会结论的意义",
+    "第四句本来就可省略，三句已足以构成一篇完整的摘要",
+    "应当把方法细节补进摘要，用过程来撑起篇幅"
+   ],
+   "answer": 0,
+   "explanation": "文章说写不出第四句，往往是工作本身还没想清意义，这是思考问题而不是写作技巧问题。补背景恰恰是文章批评的「铺垫成瘾」，塞方法细节也是摘要的常见错误。",
+   "question_en": "Using Simon Peyton Jones's four-sentence abstract, you've written the first three sentences but simply can't produce the last one: what follows from the result. What does this most likely signal?",
+   "options_en": [
+    "You haven't yet worked out what the work actually means; it's not just a wording problem",
+    "You need several paragraphs of background first so readers can appreciate the result",
+    "The fourth sentence is optional; three sentences already make a complete abstract",
+    "You should pad the abstract with method details so the process carries it"
+   ],
+   "explanation_en": "The piece argues that failing to write the fourth sentence usually means the significance of the work itself hasn't been thought through, which is a thinking problem, not a writing one. Adding background is the 'addiction to preamble' it criticizes, and stuffing in method details is a listed abstract mistake."
+  },
+  {
+   "id": "2ef8204b6d",
+   "question": "一段技术论证每一步推理都成立，读起来却磕磕绊绊。按 Gopen 与 Swan 的读者期待理论，最常见的病因是什么？",
+   "options": [
+    "句子常以陌生新词开头，没接上前一句结尾",
+    "推理链条中间漏掉了几步，读者要自己补出来",
+    "句子写得太短太碎，读者难以把握整体脉络",
+    "缺少足够的文献引用，读者不敢相信每一步"
+   ],
+   "answer": 0,
+   "explanation": "文章指出学术论证难读常常不是逻辑断了，而是「旧信息—新信息」的接力断了：句首该放已知的主角，句尾放新信息，上一句结尾要接上下一句开头。题设已说明推理成立，归咎于漏步正是文章否定的看法。",
+   "question_en": "A technical argument is sound at every step, yet it reads haltingly. According to Gopen and Swan's reader-expectation theory, what is the most common cause?",
+   "options_en": [
+    "Sentences open with unfamiliar new terms instead of picking up where the previous one ended",
+    "Several steps are missing from the chain of reasoning, leaving readers to fill them in",
+    "The sentences are too short and choppy for readers to grasp the overall thread",
+    "There aren't enough citations, so readers don't trust each step"
+   ],
+   "explanation_en": "The piece says hard-to-read arguments are often not broken in logic but in the old-to-new information handoff: the topic position at the start should hold known information, the stress position at the end new information, and each sentence's ending should feed the next one's opening. The premise says the reasoning is sound, so blaming missing steps is exactly what the piece rejects."
+  },
+  {
+   "id": "4849ecc822",
+   "question": "借 Burke 的「客厅」比喻，一篇好的文献综述最终必须落在哪里？",
+   "options": [
+    "尽量完整地罗列相关文献，证明作者读得足够多",
+    "领域里一处没人解决的空白，即你出场的理由",
+    "对前人方法的优缺点做一张全面的对比表",
+    "对每篇重要文献公允地各写一句评价，不偏不倚"
+   ],
+   "answer": 1,
+   "explanation": "文章说综述要画出知识地图并标出一处 gap，没有 gap 的综述等于没给读者「所以呢」。逐篇各写一句是「点名册」式流水账，堆文献显博学也被列为常见错误：综述是筛选不是清点。",
+   "question_en": "Drawing on Kenneth Burke's 'parlor' metaphor, where must a good literature review ultimately land?",
+   "options_en": [
+    "On as complete a list of related work as possible, proving the author is well read",
+    "On an unresolved gap in the field, which is the reason your work enters the conversation",
+    "On a comprehensive comparison table of prior methods' strengths and weaknesses",
+    "On a fair one-line assessment of each important paper, without taking sides"
+   ],
+   "explanation_en": "The piece says a review should draw a map of the field and mark a gap; a review without one leaves readers asking 'so what?'. One line per paper is the roll-call style it criticizes, and piling up citations to look learned is a listed mistake: a review selects, it doesn't inventory."
+  }
+ ]
+}
