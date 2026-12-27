@@ -507,7 +507,7 @@
           <button data-cam="side" type="button" class="cam-btn btn-sm">正侧面</button>
           <button data-cam="front" type="button" class="cam-btn btn-sm">斜前方</button>
           <button data-cam="top" type="button" class="cam-btn btn-sm">俯视</button>
-          <button id="btnBoardYaw" type="button" class="btn-sm">随弯摆头：关</button>
+          <button id="btnBoardYaw" type="button" class="btn-sm active">随弯切弯：开</button>
           <button id="btnHipArc" type="button" class="btn-sm">显示胯部弧线</button>
         </div>
       </div>
@@ -2334,13 +2334,14 @@
       steep: { amp: 1.25, yawAmp: 0.68 }
     };
 
+    const Z_PER_CYCLE_3D = 5.2;
     let camYaw = (stance === 'regular' ? -1 : 1) * 0.62;
     let camPitch = 0.34;
     let camDist = 4.5;
     let targetYaw = camYaw;
     let targetPitch = camPitch;
     let targetDist = camDist;
-    let enableBoardYaw = false;
+    let enableBoardYaw = true;
     let showHipArc = false;
 
     function vSub(a, b) { return [a[0] - b[0], a[1] - b[1], a[2] - b[2]]; }
@@ -2397,7 +2398,16 @@
     }
 
     function getBoardYaw3D(p) {
-      return Math.cos(2 * Math.PI * (p - 0.28)) * TRAIL_3D[slopeKey].yawAmp;
+      const eps = 0.004;
+      const dxDp = (getPathX3D(p + eps) - getPathX3D(p - eps)) / (2 * eps);
+      let yaw = Math.atan2(dxDp, Z_PER_CYCLE_3D);
+      if (mode === 'late') {
+        const pp = ((p % 1) + 1) % 1;
+        const skid1 = Math.exp(-Math.pow((pp - 0.35) / 0.065, 2));
+        const skid2 = Math.exp(-Math.pow((pp - 0.85) / 0.065, 2));
+        yaw += skid1 * 0.35 - skid2 * 0.35;
+      }
+      return yaw;
     }
 
     function computeRider3D(p) {
@@ -2990,7 +3000,7 @@
     btnBoardYaw.addEventListener('click', () => {
       enableBoardYaw = !enableBoardYaw;
       btnBoardYaw.classList.toggle('active', enableBoardYaw);
-      btnBoardYaw.textContent = enableBoardYaw ? '随弯摆头：开' : '随弯摆头：关';
+      btnBoardYaw.textContent = enableBoardYaw ? '随弯切弯：开' : '锁定板头朝下';
       drawAll();
     });
     btnHipArc.addEventListener('click', () => {
