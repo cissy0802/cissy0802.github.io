@@ -328,6 +328,30 @@
       width: 100%;
       display: block;
     }
+    #cv3d {
+      touch-action: none;
+      cursor: grab;
+      border-radius: 10px;
+    }
+    #cv3d:active { cursor: grabbing; }
+    .legend-3d {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-top: 8px;
+      font-size: 12px;
+      color: var(--muted-foreground);
+    }
+    .dot-swatch {
+      display: inline-block;
+      width: 9px;
+      height: 9px;
+      border-radius: 999px;
+      vertical-align: middle;
+      margin-right: 4px;
+    }
 
     .cheat-sheet { user-select: text; }
     .table-wrap {
@@ -397,7 +421,7 @@
         <div>
           <h1 id="pageTitle">单板换刃全坡度交互图解 · 右脚在前（Goofy）</h1>
           <p id="pageSub" class="subtitle">
-            五视角实时同步：<span class="c-toe">左 = 前刃（压鞋舌）</span> · <span class="c-heel">右 = 后刃（勾脚踝+靠背板）</span> · <span class="c-hip">● = 胯部位置</span>
+            3D + 五面拆解实时同步：<span class="c-toe">左 = 前刃（压鞋舌）</span> · <span class="c-heel">右 = 后刃（勾脚踝+靠背板）</span> · <span class="c-hip">● = 胯部位置</span>
           </p>
         </div>
 
@@ -468,6 +492,36 @@
         </p>
       </div>
       <span id="twistReadout" class="readout">立刃 0° · 前脚 60% · 扭转差 0°</span>
+    </section>
+
+    <!-- Hero 360° 3D Interactive Snowboarder (Synced Live with All Controls!) -->
+    <section class="card">
+      <div class="panel-head" style="margin-bottom:8px;">
+        <div class="group">
+          <h2>0. 360° 3D 动态单板滑手 · 拖拽自由旋转视角</h2>
+          <span id="camReadout" class="readout">方位 35° · 仰角 20°</span>
+        </div>
+        <div class="group">
+          <button data-cam="iso" type="button" class="cam-btn btn-sm active">斜后 45°</button>
+          <button data-cam="rear" type="button" class="cam-btn btn-sm">正后方</button>
+          <button data-cam="side" type="button" class="cam-btn btn-sm">正侧面</button>
+          <button data-cam="front" type="button" class="cam-btn btn-sm">斜前方</button>
+          <button data-cam="top" type="button" class="cam-btn btn-sm">俯视</button>
+          <button id="btnBoardYaw" type="button" class="btn-sm">随弯摆头：关</button>
+          <button id="btnHipArc" type="button" class="btn-sm">显示胯部弧线</button>
+        </div>
+      </div>
+      <div>
+        <canvas id="cv3d"></canvas>
+      </div>
+      <div class="legend-3d">
+        <div class="group" style="gap:12px;">
+          <span><span class="dot-swatch" style="background:var(--chart-1)"></span>正面（雪镜 / 白拉链 / 蓝前腿 / 前刃）</span>
+          <span><span class="dot-swatch" style="background:var(--chart-2)"></span>背面（橙色背包 / 固定器背板 / 后刃）</span>
+          <span><span class="dot-swatch" style="background:var(--error)"></span>胯部皮带扣 + 雪面落点</span>
+        </div>
+        <span>按住拖动 360° 旋转 · 滚轮缩放 · 双击复位</span>
+      </div>
     </section>
 
     <!-- Main 4-Panel Grid -->
@@ -592,11 +646,13 @@
   </div>
 
   <script>
+    const cv3d = document.getElementById('cv3d');
     const cvTop = document.getElementById('cvTop');
     const cvRear = document.getElementById('cvRear');
     const cvFeet = document.getElementById('cvFeet');
     const cvWeight = document.getElementById('cvWeight');
     const cvBoot = document.getElementById('cvBoot');
+    const ctx3d = cv3d.getContext('2d');
     const ctxTop = cvTop.getContext('2d');
     const ctxRear = cvRear.getContext('2d');
     const ctxFeet = cvFeet.getContext('2d');
@@ -607,11 +663,15 @@
     const slopeBtns = document.querySelectorAll('.slope-btn');
     const modeBtns = document.querySelectorAll('.mode-btn');
     const jumpBtns = document.querySelectorAll('.jump-btn');
+    const camBtns = document.querySelectorAll('.cam-btn');
     const btnPlay = document.getElementById('btnPlay');
     const btnSpeed = document.getElementById('btnSpeed');
     const btnForceBack = document.getElementById('btnForceBack');
     const btnTiptoe = document.getElementById('btnTiptoe');
     const btnTheme = document.getElementById('btnTheme');
+    const btnBoardYaw = document.getElementById('btnBoardYaw');
+    const btnHipArc = document.getElementById('btnHipArc');
+    const camReadout = document.getElementById('camReadout');
     const scrubber = document.getElementById('scrubber');
 
     const pageTitle = document.getElementById('pageTitle');
@@ -874,6 +934,8 @@
 
     function resizeAll() {
       const wide = window.innerWidth >= 820;
+      const w3d = Math.max(280, Math.floor(cv3d.parentElement.getBoundingClientRect().width));
+      sizeCanvas(cv3d, ctx3d, Math.min(480, Math.max(340, Math.round(w3d * 0.50))));
       sizeCanvas(cvTop, ctxTop, wide ? 330 : 290);
       sizeCanvas(cvWeight, ctxWeight, 178);
       sizeCanvas(cvRear, ctxRear, wide ? 318 : 286);
@@ -892,8 +954,8 @@
 
       pageTitle.textContent = `单板换刃全坡度交互图解 · ${M.label}`;
       pageSub.innerHTML = M.isReg
-        ? '五视角实时同步：<span class="c-heel">左 = 后刃（勾脚踝+靠背板）</span> · <span class="c-toe">右 = 前刃（压鞋舌）</span> · <span class="c-hip">● = 胯部位置</span>'
-        : '五视角实时同步：<span class="c-toe">左 = 前刃（压鞋舌）</span> · <span class="c-heel">右 = 后刃（勾脚踝+靠背板）</span> · <span class="c-hip">● = 胯部位置</span>';
+        ? '3D + 五面拆解实时同步：<span class="c-heel">左 = 后刃（勾脚踝+靠背板）</span> · <span class="c-toe">右 = 前刃（压鞋舌）</span> · <span class="c-hip">● = 胯部位置</span>'
+        : '3D + 五面拆解实时同步：<span class="c-toe">左 = 前刃（压鞋舌）</span> · <span class="c-heel">右 = 后刃（勾脚踝+靠背板）</span> · <span class="c-hip">● = 胯部位置</span>';
 
       jump2.textContent = `② 引申+${M.F}压鞋舌`;
       jump3.textContent = `③ 胯过板+${M.B}跟上`;
@@ -2263,6 +2325,593 @@
       ctxBoot.restore();
     }
 
+    // =========================================================================
+    // PANEL 0: 360° INTERACTIVE 3D SNOWBOARDER (Synced Live with All Controls)
+    // =========================================================================
+    const TRAIL_3D = {
+      flat:  { amp: 0.45, yawAmp: 0.22 },
+      blue:  { amp: 1.05, yawAmp: 0.48 },
+      steep: { amp: 1.25, yawAmp: 0.68 }
+    };
+
+    let camYaw = (stance === 'regular' ? -1 : 1) * 0.62;
+    let camPitch = 0.34;
+    let camDist = 4.5;
+    let targetYaw = camYaw;
+    let targetPitch = camPitch;
+    let targetDist = camDist;
+    let enableBoardYaw = false;
+    let showHipArc = false;
+
+    function vSub(a, b) { return [a[0] - b[0], a[1] - b[1], a[2] - b[2]]; }
+    function vAdd(a, b) { return [a[0] + b[0], a[1] + b[1], a[2] + b[2]]; }
+    function vScale(a, k) { return [a[0] * k, a[1] * k, a[2] * k]; }
+    function vDot(a, b) { return a[0] * b[0] + a[1] * b[1] + a[2] * b[2]; }
+    function vCross(a, b) {
+      return [
+        a[1] * b[2] - a[2] * b[1],
+        a[2] * b[0] - a[0] * b[2],
+        a[0] * b[1] - a[1] * b[0]
+      ];
+    }
+    function vNorm(a) {
+      const l = Math.hypot(a[0], a[1], a[2]) || 1;
+      return [a[0] / l, a[1] / l, a[2] / l];
+    }
+
+    function buildCamera3D(W, H) {
+      const target = [0, 0.82, 0];
+      const cp = Math.cos(camPitch), sp = Math.sin(camPitch);
+      const sy = Math.sin(camYaw), cy = Math.cos(camYaw);
+      const pos = [
+        target[0] + camDist * cp * sy,
+        target[1] + camDist * sp,
+        target[2] - camDist * cp * cy
+      ];
+      const fwd = vNorm(vSub(target, pos));
+      let right = vCross([0, 1, 0], fwd);
+      if (Math.hypot(right[0], right[1], right[2]) < 1e-4) right = [1, 0, 0];
+      else right = vNorm(right);
+      const up = vNorm(vCross(fwd, right));
+      const focal = Math.min(W, H) * 1.18;
+
+      function project(pt) {
+        const rel = vSub(pt, pos);
+        const z = vDot(rel, fwd);
+        if (z < 0.15) return null;
+        const x = vDot(rel, right);
+        const y = vDot(rel, up);
+        const s = focal / z;
+        return { x: W / 2 + x * s, y: H / 2 - y * s, z, s };
+      }
+      return { pos, fwd, right, up, project };
+    }
+
+    function boardToWorld3D(lx, ly, lz, yawRad) {
+      const c = Math.cos(yawRad), s = Math.sin(yawRad);
+      return [lx * c + lz * s, ly, -lx * s + lz * c];
+    }
+
+    function getPathX3D(p) {
+      return getPathX(p) * TRAIL_3D[slopeKey].amp;
+    }
+
+    function getBoardYaw3D(p) {
+      return Math.cos(2 * Math.PI * (p - 0.28)) * TRAIL_3D[slopeKey].yawAmp;
+    }
+
+    function computeRider3D(p) {
+      const S = SLOPES[slopeKey];
+      const M = getStanceMeta();
+      const d = M.dir;
+      const rawFront = getFrontDeg(p);
+      const rawBack = getBackDeg(p);
+      const hipT = getHipT(p);
+      const bodyH = getBodyHeight(p);
+      const frontPct = getFrontWeightPct(p);
+      const yaw = enableBoardYaw ? d * getBoardYaw3D(p) : 0;
+
+      const isBend = mode === 'mistake';
+      const effFront = (isBend && rawFront < 0) ? rawFront * 0.38 : rawFront;
+      const effBack  = (isBend && rawBack  < 0) ? rawBack  * 0.38 : rawBack;
+
+      const boardHalfW = 0.148;
+      function deckPt(lx, lz) {
+        const t = Math.max(0, Math.min(1, (lz + 0.55) / 1.1));
+        const deg = effBack + (effFront - effBack) * t;
+        const rad = (d * deg * Math.PI) / 180;
+        const centerLift = Math.abs(Math.sin(rad)) * boardHalfW + 0.015;
+        return boardToWorld3D(lx * Math.cos(rad), centerLift - lx * Math.sin(rad), lz, yaw);
+      }
+
+      // True board-normal-aligned 3D boot frame (tilts WITH the board + +15° / -9° duck stance)
+      function makeBootFrame(bz, degHere, duckDeg) {
+        const rad = (d * degHere * Math.PI) / 180;
+        const wLat  = boardToWorld3D(Math.cos(rad), -Math.sin(rad), 0, yaw);
+        const wNorm = boardToWorld3D(Math.sin(rad),  Math.cos(rad), 0, yaw);
+        const wLong = boardToWorld3D(0, 0, 1, yaw);
+        const duckRad = (duckDeg * Math.PI) / 180;
+        const uToe  = vNorm(vAdd(vScale(wLat, -d * Math.cos(duckRad)), vScale(wLong, Math.sin(duckRad))));
+        const uUp   = wNorm;
+        const uSide = vNorm(vCross(uUp, uToe));
+        const base  = deckPt(0, bz);
+        const ankle = vAdd(base, vAdd(vScale(uToe, -0.055), vScale(uUp, 0.185)));
+        return { base, uToe, uUp, uSide, ankle, degHere };
+      }
+
+      const bootF = makeBootFrame(0.30,  effFront,  15);
+      const bootB = makeBootFrame(-0.30, effBack,   -9);
+      const ankleF = bootF.ankle;
+      const ankleB = bootB.ankle;
+
+      // Analytical 2-Bone Inverse Kinematics for human legs (rigid bones, knees always bend over +uToe)
+      const L_SHIN = 0.41;
+      const L_THIGH = 0.43;
+      function solveLegIK(ankle, hip, poleDir) {
+        const v = vSub(hip, ankle);
+        const rawDist = Math.hypot(v[0], v[1], v[2]) || 0.001;
+        const maxReach = L_SHIN + L_THIGH - 0.018;
+        const dist = Math.max(0.24, Math.min(maxReach, rawDist));
+        const uAxis = vScale(v, 1 / rawDist);
+        const proj = vDot(poleDir, uAxis);
+        let uBend = vSub(poleDir, vScale(uAxis, proj));
+        if (Math.hypot(uBend[0], uBend[1], uBend[2]) < 1e-4) uBend = [0, 0, 1];
+        else uBend = vNorm(uBend);
+        const a = (L_SHIN * L_SHIN + dist * dist - L_THIGH * L_THIGH) / (2 * dist);
+        const h = Math.sqrt(Math.max(0, L_SHIN * L_SHIN - a * a));
+        return vAdd(ankle, vAdd(vScale(uAxis, a), vScale(uBend, h)));
+      }
+
+      // Fore-aft weight shift synced continuously with Panel 4's frontPct (60/40 vs back-seat skid)
+      const rawZShift = ((frontPct - 50) / 18) * 0.16;
+      const zShift = Math.max(-0.18, Math.min(0.13, rawZShift));
+
+      // Circular-arc leg reach so hips naturally drop as edge inclination increases
+      const maxLeanRad = ((S.maxEdge * 0.85) * Math.PI) / 180;
+      const legReach = 0.64 + bodyH * 0.16;
+      const leanRad = hipT * maxLeanRad;
+
+      let hipLatVal, hipY;
+      if (isBend && hipT < 0) {
+        hipLatVal = d * (0.14 + Math.abs(hipT) * 0.12);
+        hipY = 0.78 + bodyH * 0.12;
+      } else {
+        hipLatVal = d * legReach * Math.sin(leanRad);
+        hipY = 0.18 + legReach * Math.cos(leanRad);
+      }
+
+      const hipC = boardToWorld3D(hipLatVal, hipY, zShift, yaw);
+      const hipF = boardToWorld3D(hipLatVal, hipY, zShift + 0.135, yaw);
+      const hipB = boardToWorld3D(hipLatVal, hipY, zShift - 0.135, yaw);
+
+      const kneeF = solveLegIK(ankleF, hipF, bootF.uToe);
+      const kneeB = solveLegIK(ankleB, hipB, bootB.uToe);
+
+      // Torso (fixed 0.50 length spine stacked naturally over hips, or folded sharply forward in bend mistake)
+      const L_SPINE = 0.50;
+      const spineTiltRad = (isBend && hipT < 0)
+        ? (-0.25 - Math.abs(hipT) * 0.78)
+        : (leanRad * 0.42);
+      const shLatVal = hipLatVal + d * L_SPINE * Math.sin(spineTiltRad);
+      const shY = hipY + L_SPINE * Math.cos(spineTiltRad);
+      const shC = boardToWorld3D(shLatVal, shY, zShift + 0.02, yaw);
+
+      // Orthonormal torso frame anchored cleanly to spine + board heading
+      const uUp = vNorm(vSub(shC, hipC));
+      const uBoardLong = boardToWorld3D(0, 0, 1, yaw);
+      const uFront = vNorm(vScale(vCross(uBoardLong, uUp), d));
+      const uSide = vNorm(vScale(vCross(uUp, uFront), d));
+
+      const shF = vAdd(shC, vScale(uSide,  0.185));
+      const shB = vAdd(shC, vScale(uSide, -0.185));
+
+      const head = vAdd(shC, vScale(uUp, 0.19));
+      const headLookFwd = vNorm(vAdd(vScale(uFront, 0.86), vScale(uSide, 0.51)));
+      const headRight = vNorm(vCross([0, 1, 0], headLookFwd));
+      const headUp = vNorm(vCross(headLookFwd, headRight));
+
+      // Relaxed snowboarding arms (fixed bone lengths, hands hovering at waist height over nose & tail)
+      const L_UARM = 0.27;
+      const L_FARM = 0.25;
+      const balanceLift = (1 - bodyH) * 0.12;
+      const bendDroop = (isBend && hipT < 0) ? Math.abs(hipT) : 0;
+
+      const dirUArmF = vNorm(vAdd(
+        vScale(uUp, -0.78 + balanceLift * 0.5),
+        vAdd(vScale(uSide, 0.52), vScale(uFront, 0.16 + bendDroop * 0.45))
+      ));
+      const elbowF = vAdd(shF, vScale(dirUArmF, L_UARM));
+      const dirFArmF = vNorm(vAdd(
+        vScale(uUp, -0.26 - bendDroop * 0.55),
+        vAdd(vScale(uSide, 0.54), vScale(uFront, 0.62 - bendDroop * 0.15))
+      ));
+      const handF = vAdd(elbowF, vScale(dirFArmF, L_FARM));
+
+      const dirUArmB = vNorm(vAdd(
+        vScale(uUp, -0.80 + balanceLift * 0.5),
+        vAdd(vScale(uSide, -0.48), vScale(uFront, 0.12 + bendDroop * 0.45))
+      ));
+      const elbowB = vAdd(shB, vScale(dirUArmB, L_UARM));
+      const dirFArmB = vNorm(vAdd(
+        vScale(uUp, -0.28 - bendDroop * 0.55),
+        vAdd(vScale(uSide, -0.48), vScale(uFront, 0.64 - bendDroop * 0.15))
+      ));
+      const handB = vAdd(elbowB, vScale(dirFArmB, L_FARM));
+
+      return {
+        yaw, rawFront, rawBack, effFront, effBack, hipT, bodyH,
+        deckPt, bootF, bootB, ankleF, ankleB, kneeF, kneeB,
+        hipC, hipF, hipB, shC, shF, shB, head,
+        uUp, uFront, uSide, headLookFwd, headRight, headUp,
+        elbowF, handF, elbowB, handB,
+        hipGround: [hipC[0], 0.006, hipC[2]]
+      };
+    }
+
+    function drawSeg3D(cam, a, b, color, widthPx, alpha = 1, dash = null) {
+      const pa = cam.project(a), pb = cam.project(b);
+      if (!pa || !pb) return;
+      ctx3d.save();
+      ctx3d.strokeStyle = color;
+      ctx3d.globalAlpha = alpha;
+      ctx3d.lineWidth = Math.max(1.2, widthPx * ((pa.s + pb.s) / 2) / 145);
+      ctx3d.lineCap = 'round';
+      if (dash) ctx3d.setLineDash(dash);
+      ctx3d.beginPath();
+      ctx3d.moveTo(pa.x, pa.y);
+      ctx3d.lineTo(pb.x, pb.y);
+      ctx3d.stroke();
+      ctx3d.restore();
+    }
+
+    function drawQuad3D(cam, pts, fill, stroke = null, lw = 1.1, alpha = 1) {
+      const proj = pts.map(p => cam.project(p));
+      if (proj.some(p => !p)) return;
+      ctx3d.save();
+      ctx3d.globalAlpha = alpha;
+      ctx3d.beginPath();
+      ctx3d.moveTo(proj[0].x, proj[0].y);
+      for (let i = 1; i < proj.length; i++) ctx3d.lineTo(proj[i].x, proj[i].y);
+      ctx3d.closePath();
+      if (fill) { ctx3d.fillStyle = fill; ctx3d.fill(); }
+      if (stroke) { ctx3d.strokeStyle = stroke; ctx3d.lineWidth = lw; ctx3d.stroke(); }
+      ctx3d.restore();
+    }
+
+    function drawSphere3D(cam, pt, radiusWorld, fill, stroke, alpha = 1) {
+      const p = cam.project(pt);
+      if (!p) return;
+      const r = Math.max(2.5, radiusWorld * p.s);
+      ctx3d.save();
+      ctx3d.globalAlpha = alpha;
+      ctx3d.fillStyle = fill;
+      ctx3d.beginPath();
+      ctx3d.arc(p.x, p.y, r, 0, Math.PI * 2);
+      ctx3d.fill();
+      if (stroke) { ctx3d.strokeStyle = stroke; ctx3d.lineWidth = 1.8; ctx3d.stroke(); }
+      ctx3d.restore();
+    }
+
+    function pushBoxQuads3D(list, cam, center, uX, uY, uZ, hx, hy, hz, colors) {
+      function pt(sx, sy, sz) {
+        return vAdd(
+          center,
+          vAdd(vScale(uX, sx * hx), vAdd(vScale(uY, sy * hy), vScale(uZ, sz * hz)))
+        );
+      }
+      const faces = [
+        { pts: [pt(-1,-1, 1), pt( 1,-1, 1), pt( 1, 1, 1), pt(-1, 1, 1)], fill: colors.front, stroke: colors.stroke },
+        { pts: [pt( 1,-1,-1), pt(-1,-1,-1), pt(-1, 1,-1), pt( 1, 1,-1)], fill: colors.back,  stroke: colors.stroke },
+        { pts: [pt( 1,-1, 1), pt( 1,-1,-1), pt( 1, 1,-1), pt( 1, 1, 1)], fill: colors.side,  stroke: colors.stroke },
+        { pts: [pt(-1,-1,-1), pt(-1,-1, 1), pt(-1, 1, 1), pt(-1, 1,-1)], fill: colors.side,  stroke: colors.stroke },
+        { pts: [pt(-1, 1, 1), pt( 1, 1, 1), pt( 1, 1,-1), pt(-1, 1,-1)], fill: colors.top,   stroke: colors.stroke },
+        { pts: [pt(-1,-1,-1), pt( 1,-1,-1), pt( 1,-1, 1), pt(-1,-1, 1)], fill: colors.side,  stroke: colors.stroke }
+      ];
+      faces.forEach(f => {
+        const c = [
+          (f.pts[0][0] + f.pts[1][0] + f.pts[2][0] + f.pts[3][0]) / 4,
+          (f.pts[0][1] + f.pts[1][1] + f.pts[2][1] + f.pts[3][1]) / 4,
+          (f.pts[0][2] + f.pts[1][2] + f.pts[2][2] + f.pts[3][2]) / 4
+        ];
+        const toCam = vSub(cam.pos, c);
+        const outN = vSub(c, center);
+        if (vDot(outN, toCam) <= 0) return;
+        const proj = cam.project(c);
+        list.push({ type: 'quad', pts: f.pts, fill: f.fill, stroke: f.stroke, depth: proj ? proj.z : 999 });
+      });
+    }
+
+    function draw3D(C) {
+      const M = getStanceMeta();
+      const d = M.dir;
+      const W = cv3d.clientWidth;
+      const H = cv3d.clientHeight;
+      ctx3d.clearRect(0, 0, W, H);
+
+      const bgGrad = ctx3d.createLinearGradient(0, 0, 0, H);
+      bgGrad.addColorStop(0, C.isLight ? '#f1f5f9' : '#090d16');
+      bgGrad.addColorStop(1, C.isLight ? '#e2e8f0' : '#111827');
+      ctx3d.fillStyle = bgGrad;
+      ctx3d.fillRect(0, 0, W, H);
+
+      const yawDeg = (((camYaw * 180) / Math.PI) % 360 + 360) % 360;
+      const pitchDeg = Math.round((camPitch * 180) / Math.PI);
+      camReadout.textContent = `方位 ${yawDeg.toFixed(0)}° · 仰角 ${pitchDeg}°`;
+
+      const cam = buildCamera3D(W, H);
+      const r = computeRider3D(u);
+
+      // 1. Grounded 3D snow slope grid (Y = 0)
+      const gridHalf = 3.2;
+      const step = 0.65;
+      const scrollZ = ((u * 5.2) % step);
+      const curPathX = d * getPathX3D(u);
+
+      for (let gx = -gridHalf; gx <= gridHalf + 0.01; gx += step) {
+        const xOff = gx - (curPathX % step);
+        drawSeg3D(cam, [xOff, 0, -gridHalf], [xOff, 0, gridHalf], C.muted, 1.0, 0.14);
+      }
+      for (let gz = -gridHalf; gz <= gridHalf + 0.01; gz += step) {
+        const zOff = gz - scrollZ;
+        if (zOff < -gridHalf || zOff > gridHalf) continue;
+        drawSeg3D(cam, [-gridHalf, 0, zOff], [gridHalf, 0, zOff], C.muted, 1.0, 0.14);
+      }
+
+      // Ground orientation markers right on the snow
+      drawSeg3D(cam, [0, 0.005, 1.15], [0, 0.005, 1.95], C.muted, 2.2, 0.45);
+      drawSeg3D(cam, [-0.13, 0.005, 1.75], [0, 0.005, 1.95], C.muted, 2.2, 0.45);
+      drawSeg3D(cam, [0.13, 0.005, 1.75], [0, 0.005, 1.95], C.muted, 2.2, 0.45);
+      ctx3d.save();
+      ctx3d.font = '600 12px system-ui, -apple-system, sans-serif';
+      ctx3d.textAlign = 'center';
+      const pDown = cam.project([0, 0.02, 2.18]);
+      if (pDown) { ctx3d.fillStyle = C.muted; ctx3d.fillText('下坡前进方向', pDown.x, pDown.y); }
+      const pToeZone = cam.project([-d * 1.15, 0.02, 0]);
+      if (pToeZone) { ctx3d.fillStyle = C.toe; ctx3d.globalAlpha = 0.78; ctx3d.fillText('前刃侧(面朝)', pToeZone.x, pToeZone.y); }
+      const pHeelZone = cam.project([d * 1.15, 0.02, 0]);
+      if (pHeelZone) { ctx3d.fillStyle = C.heel; ctx3d.globalAlpha = 0.78; ctx3d.fillText('后刃侧(背后)', pHeelZone.x, pHeelZone.y); }
+      ctx3d.restore();
+
+      // 2. Grounded carved snow track on the snow (Y = 0.008)
+      const trailSteps = 44;
+      const zPerCycle = 5.2;
+      for (let i = 0; i < trailSteps; i++) {
+        const dp1 = -i * 0.012, dp2 = -(i + 1) * 0.012;
+        const p1 = u + dp1, p2 = u + dp2;
+        const x1 = d * (getPathX3D(p1) - getPathX3D(u));
+        const x2 = d * (getPathX3D(p2) - getPathX3D(u));
+        const avg1 = (getFrontDeg(p1) + getBackDeg(p1)) / 2;
+        const alpha = Math.max(0.05, 0.70 * (1 - i / trailSteps));
+        drawSeg3D(cam, [x1, 0.008, dp1 * zPerCycle], [x2, 0.008, dp2 * zPerCycle], avg1 < 0 ? C.toe : C.heel, 4.0, alpha);
+      }
+
+      // Soft shadow ellipse directly under the snowboarder on the snow
+      const pShad = cam.project([r.hipC[0] * 0.45, 0.005, r.hipC[2] * 0.45]);
+      if (pShad) {
+        ctx3d.save();
+        ctx3d.fillStyle = C.isLight ? 'rgba(15,23,42,0.12)' : 'rgba(0,0,0,0.36)';
+        ctx3d.beginPath();
+        ctx3d.ellipse(pShad.x, pShad.y, 0.36 * pShad.s, 0.14 * pShad.s, 0, 0, Math.PI * 2);
+        ctx3d.fill();
+        ctx3d.restore();
+      }
+
+      // 3. 3D twistable snowboard mesh
+      const slices = 12;
+      const halfL = 0.80, halfW = 0.148;
+      const leftPts = [], rightPts = [];
+      for (let i = 0; i <= slices; i++) {
+        const s = -1 + (2 * i) / slices;
+        const lz = s * halfL;
+        const taper = Math.abs(s) > 0.78 ? Math.sqrt(Math.max(0.08, 1 - Math.pow((Math.abs(s) - 0.78) / 0.22, 2))) : 1;
+        const w = halfW * taper;
+        leftPts.push(r.deckPt(-w, lz));
+        rightPts.push(r.deckPt(+w, lz));
+      }
+
+      for (let i = 0; i < slices; i++) {
+        const deckCol = C.isLight ? 'rgba(51,65,85,0.85)' : 'rgba(203,213,225,0.22)';
+        drawQuad3D(cam, [leftPts[i], rightPts[i], rightPts[i + 1], leftPts[i + 1]], deckCol, C.border, 0.7, 1);
+      }
+
+      // Nose paint stripe on front tip
+      drawQuad3D(cam, [leftPts[slices - 2], rightPts[slices - 2], rightPts[slices - 1], leftPts[slices - 1]], C.toe, null, 0, 0.45);
+
+      const toePts = d > 0 ? leftPts : rightPts;
+      const heelPts = d > 0 ? rightPts : leftPts;
+      for (let i = 0; i < slices; i++) {
+        const isFrontHalf = i >= slices / 2;
+        const degHere = isFrontHalf ? r.effFront : r.effBack;
+        drawSeg3D(cam, toePts[i], toePts[i + 1], C.toe, degHere < -2 ? 4.4 : 2.0, degHere < -2 ? 0.98 : 0.40);
+        drawSeg3D(cam, heelPts[i], heelPts[i + 1], C.heel, degHere > 2 ? 4.4 : 2.0, degHere > 2 ? 0.98 : 0.40);
+      }
+
+      // Optional local hip rainbow arch (off by default)
+      if (showHipArc) {
+        const c1 = getShiftCenter();
+        let prevArch = null;
+        for (let i = 0; i <= 20; i++) {
+          const tp = (c1 - 0.20 + (0.40 * i) / 20 + 1) % 1;
+          const rp = computeRider3D(tp);
+          if (prevArch) drawSeg3D(cam, prevArch, rp.hipC, mode === 'mistake' ? C.hip : C.ok, 2.2, 0.55, [4, 4]);
+          prevArch = rp.hipC;
+        }
+      }
+
+      // Clean vertical hip drop-point plumb line straight down onto snow
+      drawSeg3D(cam, r.hipC, r.hipGround, C.hip, 1.8, 0.60, [4, 3]);
+      drawSphere3D(cam, r.hipGround, 0.032, C.hip, null, 0.95);
+
+      // 4. Depth-sorted 3D rider (Blue front chest + zipper + goggles vs dark back + orange backpack)
+      const primitives = [];
+      const outline = C.isLight ? '#0f172a' : '#090d16';
+      const frontLegCol = C.isLight ? '#0369a1' : '#38bdf8';
+      const backLegCol  = C.isLight ? '#475569' : '#64748b';
+
+      // Real 3D Snowboard Boots (Lower Foot + Heel-Side Upright Cuff w/ Boot Tongue + Tilted Highback)
+      [r.bootF, r.bootB].forEach((bt, idx) => {
+        const isFront = idx === 0;
+        const onToe = bt.degHere < -2 && mode !== 'mistake';
+        const onHeel = bt.degHere > 2;
+        const bootMain = isFront
+          ? (C.isLight ? '#1e3a5f' : '#1e40af')
+          : (C.isLight ? '#334155' : '#475569');
+        const bootDark = C.isLight ? '#0f172a' : '#1e293b';
+        const toeCapCol = onToe ? C.toe : (isFront ? '#0284c7' : '#64748b');
+
+        const footBoxC = vAdd(bt.base, vAdd(vScale(bt.uToe, 0.025), vScale(bt.uUp, 0.044)));
+        pushBoxQuads3D(primitives, cam, footBoxC, bt.uSide, bt.uUp, bt.uToe, 0.056, 0.040, 0.140, {
+          front: toeCapCol, back: bootDark, side: bootMain, top: bootMain, stroke: outline
+        });
+
+        const cuffC = vAdd(bt.base, vAdd(vScale(bt.uToe, -0.055), vScale(bt.uUp, 0.132)));
+        pushBoxQuads3D(primitives, cam, cuffC, bt.uSide, bt.uUp, bt.uToe, 0.052, 0.068, 0.056, {
+          front: onToe ? C.toe : (isFront ? '#38bdf8' : '#94a3b8'),
+          back: bootDark, side: bootMain, top: bootDark, stroke: outline
+        });
+
+        const hbCol = onHeel ? C.heel : (C.isLight ? '#64748b' : '#94a3b8');
+        const hbC = vAdd(bt.base, vAdd(vScale(bt.uToe, -0.125), vScale(bt.uUp, 0.145)));
+        pushBoxQuads3D(primitives, cam, hbC, bt.uSide, bt.uUp, bt.uToe, 0.056, 0.095, 0.014, {
+          front: hbCol, back: hbCol, side: bootDark, top: hbCol, stroke: outline
+        });
+      });
+
+      // Legs
+      primitives.push(
+        { type: 'seg', a: r.ankleF, b: r.kneeF, col: frontLegCol, w: 8.0 },
+        { type: 'seg', a: r.kneeF,  b: r.hipF,  col: frontLegCol, w: 8.8 },
+        { type: 'seg', a: r.ankleB, b: r.kneeB, col: backLegCol,  w: 7.5 },
+        { type: 'seg', a: r.kneeB,  b: r.hipB,  col: backLegCol,  w: 8.2 },
+        { type: 'dot', p: r.kneeF, r: 0.048, fill: frontLegCol, stroke: outline },
+        { type: 'dot', p: r.kneeB, r: 0.045, fill: backLegCol,  stroke: outline }
+      );
+
+      // Torso jacket box
+      const torsoCenter = vAdd(r.hipC, vScale(r.uUp, 0.26));
+      pushBoxQuads3D(primitives, cam, torsoCenter, r.uSide, r.uUp, r.uFront, 0.17, 0.25, 0.085, {
+        front: C.isLight ? '#0284c7' : '#0ea5e9',
+        back:  C.isLight ? '#1e293b' : '#334155',
+        side:  C.isLight ? '#0369a1' : '#0284c7',
+        top:   '#38bdf8',
+        stroke: outline
+      });
+
+      // White front zipper when chest faces camera
+      const chestSurface = vAdd(torsoCenter, vScale(r.uFront, 0.095));
+      if (vDot(r.uFront, vSub(cam.pos, chestSurface)) > 0) {
+        const zipTop = vAdd(chestSurface, vScale(r.uUp, 0.22));
+        const zipBot = vAdd(chestSurface, vScale(r.uUp, -0.22));
+        primitives.push({ type: 'seg', a: zipBot, b: zipTop, col: '#ffffff', w: 3.0, bias: -0.05 });
+      }
+
+      // Prominent orange backpack on back
+      const packCenter = vAdd(torsoCenter, vAdd(vScale(r.uFront, -0.14), vScale(r.uUp, 0.02)));
+      pushBoxQuads3D(primitives, cam, packCenter, r.uSide, r.uUp, vScale(r.uFront, -1), 0.12, 0.17, 0.065, {
+        front: '#f97316', back: '#c2410c', side: '#ea580c', top: '#fb923c', stroke: outline
+      });
+
+      // Red waist belt & hip marker
+      const beltFront = vAdd(r.hipC, vScale(r.uFront, 0.095));
+      const beltBack  = vAdd(r.hipC, vScale(r.uFront, -0.095));
+      primitives.push(
+        { type: 'seg', a: r.hipB, b: r.hipF, col: C.hip, w: 6.5 },
+        { type: 'dot', p: beltFront, r: 0.058, fill: C.hip, stroke: '#ffffff', bias: -0.04 },
+        { type: 'dot', p: beltBack,  r: 0.045, fill: C.hip, stroke: '#ffffff', bias: -0.04 }
+      );
+
+      // Arms + shoulder/elbow joints + oriented 3D mittens
+      const fArmCol = C.isLight ? '#0284c7' : '#38bdf8';
+      const bArmCol = C.isLight ? '#334155' : '#64748b';
+      const gloveCol = C.isLight ? '#1e293b' : '#0f172a';
+      primitives.push(
+        { type: 'dot', p: r.shF,    r: 0.046, fill: fArmCol, stroke: outline },
+        { type: 'seg', a: r.shF,    b: r.elbowF, col: fArmCol, w: 6.4 },
+        { type: 'dot', p: r.elbowF, r: 0.038, fill: fArmCol, stroke: outline },
+        { type: 'seg', a: r.elbowF, b: r.handF,  col: fArmCol, w: 5.4 },
+        { type: 'dot', p: r.shB,    r: 0.044, fill: bArmCol, stroke: outline },
+        { type: 'seg', a: r.shB,    b: r.elbowB, col: bArmCol, w: 6.0 },
+        { type: 'dot', p: r.elbowB, r: 0.036, fill: bArmCol, stroke: outline },
+        { type: 'seg', a: r.elbowB, b: r.handB,  col: bArmCol, w: 5.0 }
+      );
+      [[r.elbowF, r.handF, fArmCol], [r.elbowB, r.handB, bArmCol]].forEach(([elb, hnd, cuffCol]) => {
+        const uDir = vNorm(vSub(hnd, elb));
+        let uLat = vCross(uDir, [0, 1, 0]);
+        if (Math.hypot(uLat[0], uLat[1], uLat[2]) < 1e-4) uLat = [1, 0, 0];
+        else uLat = vNorm(uLat);
+        const uTop = vNorm(vCross(uLat, uDir));
+        const mittC = vAdd(hnd, vScale(uDir, 0.035));
+        pushBoxQuads3D(primitives, cam, mittC, uLat, uTop, uDir, 0.034, 0.022, 0.056, {
+          front: gloveCol, back: cuffCol, side: gloveCol,
+          top: C.isLight ? '#334155' : '#475569', stroke: outline
+        });
+      });
+
+      // White helmet + blue ski goggles
+      primitives.push({ type: 'dot', p: r.head, r: 0.125, fill: C.isLight ? '#f8fafc' : '#e2e8f0', stroke: outline });
+      const goggleCenter = vAdd(r.head, vAdd(vScale(r.headLookFwd, 0.115), vScale(r.headUp, 0.01)));
+      if (vDot(r.headLookFwd, vSub(cam.pos, goggleCenter)) > -0.15) {
+        const gPts = [
+          vAdd(goggleCenter, vAdd(vScale(r.headRight, -0.085), vScale(r.headUp, -0.038))),
+          vAdd(goggleCenter, vAdd(vScale(r.headRight,  0.085), vScale(r.headUp, -0.038))),
+          vAdd(goggleCenter, vAdd(vScale(r.headRight,  0.085), vScale(r.headUp,  0.038))),
+          vAdd(goggleCenter, vAdd(vScale(r.headRight, -0.085), vScale(r.headUp,  0.038)))
+        ];
+        primitives.push({ type: 'quad', pts: gPts, fill: '#0284c7', stroke: '#ffffff', lw: 1.5, bias: -0.08 });
+      }
+
+      // Painter's depth sort (far -> near)
+      primitives.forEach(item => {
+        if (item.depth === undefined) {
+          let mid;
+          if (item.type === 'seg') {
+            mid = [(item.a[0] + item.b[0]) / 2, (item.a[1] + item.b[1]) / 2, (item.a[2] + item.b[2]) / 2];
+          } else if (item.type === 'quad') {
+            mid = [
+              (item.pts[0][0] + item.pts[1][0] + item.pts[2][0] + item.pts[3][0]) / 4,
+              (item.pts[0][1] + item.pts[1][1] + item.pts[2][1] + item.pts[3][1]) / 4,
+              (item.pts[0][2] + item.pts[1][2] + item.pts[2][2] + item.pts[3][2]) / 4
+            ];
+          } else {
+            mid = item.p;
+          }
+          const pr = cam.project(mid);
+          item.depth = pr ? pr.z : 999;
+        }
+        if (item.bias) item.depth += item.bias;
+      });
+      primitives.sort((a, b) => b.depth - a.depth);
+
+      primitives.forEach(item => {
+        if (item.type === 'seg') drawSeg3D(cam, item.a, item.b, item.col, item.w);
+        else if (item.type === 'quad') drawQuad3D(cam, item.pts, item.fill, item.stroke, item.lw || 1.1);
+        else drawSphere3D(cam, item.p, item.r, item.fill, item.stroke);
+      });
+
+      // 5. Floating callout labels
+      ctx3d.save();
+      ctx3d.font = '600 12px system-ui, -apple-system, sans-serif';
+      const pHip = cam.project(r.hipC);
+      if (pHip) {
+        ctx3d.fillStyle = C.hip;
+        ctx3d.textAlign = 'left';
+        ctx3d.fillText('胯部', pHip.x + 14, pHip.y + 4);
+      }
+      const pNose = cam.project(r.deckPt(0, 0.90));
+      if (pNose) {
+        ctx3d.fillStyle = C.toe;
+        ctx3d.textAlign = 'center';
+        ctx3d.fillText(`板头(${M.F})`, pNose.x, pNose.y + 14);
+      }
+      const pTail = cam.project(r.deckPt(0, -0.90));
+      if (pTail) {
+        ctx3d.fillStyle = C.muted;
+        ctx3d.textAlign = 'center';
+        ctx3d.fillText(`板尾(${M.B})`, pTail.x, pTail.y + 14);
+      }
+      ctx3d.restore();
+    }
+
     function drawAll() {
       const C = getTheme();
       const frontDeg = getFrontDeg(u);
@@ -2272,6 +2921,7 @@
       const frontPct = getFrontWeightPct(u);
 
       updateCoachText(frontDeg, backDeg, hipT, frontPct);
+      draw3D(C);
       drawTop(C, frontDeg, backDeg, hipT, frontPct);
       drawWeight(C, frontPct, bodyH);
       drawRear(C, hipT, bodyH);
@@ -2280,15 +2930,74 @@
     }
 
     function tick(ts) {
-      if (lastTs !== null && playing) {
+      if (lastTs !== null) {
         const dt = Math.min(0.05, (ts - lastTs) / 1000);
-        u = (u + (dt * SPEEDS[speedIdx]) / BASE_CYCLE_SEC) % 1;
-        scrubber.value = Math.round(u * 1000);
+        if (playing) {
+          u = (u + (dt * SPEEDS[speedIdx]) / BASE_CYCLE_SEC) % 1;
+          scrubber.value = Math.round(u * 1000);
+        }
+        camYaw += (targetYaw - camYaw) * 0.16;
+        camPitch += (targetPitch - camPitch) * 0.16;
+        camDist += (targetDist - camDist) * 0.16;
       }
       lastTs = ts;
       drawAll();
       requestAnimationFrame(tick);
     }
+
+    // 3D Orbit, Zoom, Camera Presets & Toggles
+    let dragging3d = false, lastX3d = 0, lastY3d = 0;
+
+    function clearCamPresetActive() {
+      camBtns.forEach(b => b.classList.remove('active'));
+    }
+
+    function setCameraPreset(preset) {
+      const d = getStanceMeta().dir;
+      if (preset === 'iso')   { targetYaw = d * 0.62;  targetPitch = 0.34; targetDist = 4.5; }
+      if (preset === 'rear')  { targetYaw = 0;         targetPitch = 0.16; targetDist = 4.2; }
+      if (preset === 'side')  { targetYaw = d * 1.57;  targetPitch = 0.16; targetDist = 4.2; }
+      if (preset === 'front') { targetYaw = d * -2.45; targetPitch = 0.24; targetDist = 4.5; }
+      if (preset === 'top')   { targetYaw = 0;         targetPitch = 1.44; targetDist = 5.4; }
+      camBtns.forEach(b => b.classList.toggle('active', b.dataset.cam === preset));
+    }
+
+    cv3d.addEventListener('pointerdown', e => {
+      dragging3d = true;
+      lastX3d = e.clientX;
+      lastY3d = e.clientY;
+      cv3d.setPointerCapture(e.pointerId);
+      clearCamPresetActive();
+    });
+    cv3d.addEventListener('pointermove', e => {
+      if (!dragging3d) return;
+      const dx = e.clientX - lastX3d;
+      const dy = e.clientY - lastY3d;
+      lastX3d = e.clientX;
+      lastY3d = e.clientY;
+      targetYaw -= dx * 0.0095;
+      targetPitch = Math.max(0.06, Math.min(1.48, targetPitch + dy * 0.008));
+    });
+    cv3d.addEventListener('pointerup', () => { dragging3d = false; });
+    cv3d.addEventListener('pointercancel', () => { dragging3d = false; });
+    cv3d.addEventListener('wheel', e => {
+      e.preventDefault();
+      targetDist = Math.max(2.6, Math.min(7.5, targetDist + e.deltaY * 0.003));
+    }, { passive: false });
+    cv3d.addEventListener('dblclick', () => setCameraPreset('iso'));
+
+    camBtns.forEach(b => b.addEventListener('click', () => setCameraPreset(b.dataset.cam)));
+    btnBoardYaw.addEventListener('click', () => {
+      enableBoardYaw = !enableBoardYaw;
+      btnBoardYaw.classList.toggle('active', enableBoardYaw);
+      btnBoardYaw.textContent = enableBoardYaw ? '随弯摆头：开' : '随弯摆头：关';
+      drawAll();
+    });
+    btnHipArc.addEventListener('click', () => {
+      showHipArc = !showHipArc;
+      btnHipArc.classList.toggle('active', showHipArc);
+      drawAll();
+    });
 
     stanceBtns.forEach(btn => {
       btn.addEventListener('click', () => {
