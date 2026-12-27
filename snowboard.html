@@ -532,7 +532,7 @@
         <section class="card panel-grow">
           <div class="panel-head">
             <h2 id="topTitle">1. 俯视：蓝道中坡（15°）轨迹与换刃</h2>
-            <span id="topStance" class="text-xs muted">右脚在前 ↓</span>
+            <span id="topStance" class="text-xs muted">↑ 右脚在前（下坡方向）</span>
           </div>
           <div style="flex:1; min-height:290px;">
             <canvas id="cvTop"></canvas>
@@ -969,7 +969,7 @@
       specTiming.textContent = S.specTiming;
 
       topTitle.textContent = `1. 俯视：${S.name}（${S.slopeDeg}°）轨迹与换刃`;
-      topStance.textContent = `${M.F}在前 ↓`;
+      topStance.textContent = `↑ ${M.F}在前（下坡方向）`;
       feetTitle.textContent = `3. 脚下断面：${M.F}先动、${M.B}跟上（拧毛巾）`;
       feetSub.textContent = `目标立刃 ${S.maxEdge}° · ${M.F}→${M.B}差约 ${S.lagSec}`;
       bootTitle.textContent = `5. 雪鞋与固定器透视（${M.F}放大）：小腿 · 脚踝 · 鞋舌 · 背板`;
@@ -1099,23 +1099,24 @@
       const scrollPx = (u * (280 + S.slopeDeg * 7)) % 42;
       ctxTop.fillStyle = C.muted;
       ctxTop.globalAlpha = 0.28;
-      for (let ty = 30 - scrollPx; ty < H - 24; ty += 42) {
+      for (let ty = 28 + scrollPx; ty < H - 24; ty += 42) {
         if (ty < 28) continue;
         ctxTop.fillRect(cx - corridorHalf - 6, ty, 4, 2.5);
         ctxTop.fillRect(cx + corridorHalf + 2, ty, 4, 2.5);
       }
       ctxTop.globalAlpha = 1;
 
-      const boardY = H * 0.54;
+      const boardY = H * 0.56;
       const amp = corridorHalf * S.ampRatio;
       const pxPerCycle = Math.min(260, H * 0.80);
 
-      for (let i = -85; i <= 65; i++) {
+      // Travel progresses UPWARD (-Y) so the rider looks ahead over the front foot!
+      for (let i = -85; i <= 75; i++) {
         const dp = i * 0.008;
         const p1 = u + dp;
         const p2 = u + dp + 0.008;
-        const y1 = boardY + dp * pxPerCycle;
-        const y2 = boardY + (dp + 0.008) * pxPerCycle;
+        const y1 = boardY - dp * pxPerCycle;
+        const y2 = boardY - (dp + 0.008) * pxPerCycle;
         if (y2 < 28 || y1 > H - 22) continue;
 
         const x1 = cx + d * getPathX(p1) * amp;
@@ -1146,7 +1147,7 @@
       for (let cycleOffset = -1; cycleOffset <= 1; cycleOffset++) {
         [0.03, 0.53].forEach(fp => {
           const dp = (fp + cycleOffset) - u;
-          const y = boardY + dp * pxPerCycle;
+          const y = boardY - dp * pxPerCycle;
           if (y < 36 || y > H - 28) return;
           const x = cx + d * getPathX(fp) * amp;
 
@@ -1164,13 +1165,13 @@
           ctxTop.font = '12px system-ui, -apple-system, sans-serif';
           ctxTop.fillStyle = C.muted;
           ctxTop.textAlign = x > cx ? 'left' : 'right';
-          ctxTop.fillText('▼ 滚落线', x > cx ? cx - corridorHalf + 6 : cx + corridorHalf - 6, y - 4);
+          ctxTop.fillText('▲ 滚落线', x > cx ? cx - corridorHalf + 6 : cx + corridorHalf - 6, y - 4);
           ctxTop.restore();
         });
 
         [cShift, (cShift + 0.5) % 1].forEach(ep => {
           const dp = (ep + cycleOffset) - u;
-          const y = boardY + dp * pxPerCycle;
+          const y = boardY - dp * pxPerCycle;
           if (y < 36 || y > H - 28) return;
           const x = cx + d * getPathX(ep) * amp;
 
@@ -1196,7 +1197,7 @@
 
       ctxTop.save();
       ctxTop.translate(bx, boardY);
-      ctxTop.rotate(-heading);
+      ctxTop.rotate(heading);
 
       ctxTop.beginPath();
       ctxTop.roundRect(-bWid / 2, -bLen / 2, bWid, bLen, 10);
@@ -1206,24 +1207,26 @@
       ctxTop.lineWidth = 1.5;
       ctxTop.stroke();
 
+      // Front foot active edge = TOP half (-bLen/2 .. 0)
       if (Math.abs(frontDeg) > 1.5) {
         const sx = d * (frontDeg < 0 ? -bWid / 2 : bWid / 2);
         ctxTop.strokeStyle = frontDeg < 0 ? C.toe : C.heel;
         ctxTop.lineWidth = 4.5;
         ctxTop.lineCap = 'round';
         ctxTop.beginPath();
-        ctxTop.moveTo(sx, 0);
-        ctxTop.lineTo(sx, bLen / 2 - 6);
+        ctxTop.moveTo(sx, -bLen / 2 + 6);
+        ctxTop.lineTo(sx, 0);
         ctxTop.stroke();
       }
+      // Back foot active edge = BOTTOM half (0 .. +bLen/2)
       if (Math.abs(backDeg) > 1.5) {
         const sx = d * (backDeg < 0 ? -bWid / 2 : bWid / 2);
         ctxTop.strokeStyle = backDeg < 0 ? C.toe : C.heel;
         ctxTop.lineWidth = 4.5;
         ctxTop.lineCap = 'round';
         ctxTop.beginPath();
-        ctxTop.moveTo(sx, -bLen / 2 + 6);
-        ctxTop.lineTo(sx, 0);
+        ctxTop.moveTo(sx, 0);
+        ctxTop.lineTo(sx, bLen / 2 - 6);
         ctxTop.stroke();
       }
 
@@ -1234,11 +1237,12 @@
       ctxTop.roundRect(-8, 14, 16, 8, 3);
       ctxTop.stroke();
 
+      // Nose direction arrow pointing UP (-Y)
       ctxTop.fillStyle = C.fg;
       ctxTop.beginPath();
-      ctxTop.moveTo(0, bLen / 2 + 7);
-      ctxTop.lineTo(-4.8, bLen / 2 + 1);
-      ctxTop.lineTo(4.8, bLen / 2 + 1);
+      ctxTop.moveTo(0, -bLen / 2 - 7);
+      ctxTop.lineTo(-4.8, -bLen / 2 - 1);
+      ctxTop.lineTo(4.8, -bLen / 2 - 1);
       ctxTop.closePath();
       ctxTop.fill();
 
@@ -1246,7 +1250,8 @@
         ? (10 + Math.abs(hipT) * 6)
         : hipT * (14 + S.maxEdge * 0.22);
       const hipLocalX = d * rawHipX;
-      const hipLocalY = ((frontPct - 50) / 25) * 16;
+      // Front foot is UP (-Y), so higher frontPct shifts hip UP toward front foot
+      const hipLocalY = -((frontPct - 50) / 25) * 16;
 
       ctxTop.fillStyle = C.hip;
       ctxTop.beginPath();
@@ -1261,12 +1266,12 @@
       const side = bx > cx ? -1 : 1;
       const lx = bx + side * 24;
       ctxTop.textAlign = side > 0 ? 'left' : 'right';
-      ctxTop.fillStyle = C.muted;
-      ctxTop.fillText(`${M.B}(后)`, lx, boardY - 18);
+      ctxTop.fillStyle = C.fg;
+      ctxTop.fillText(`${M.F}(前)`, lx, boardY - 22);
       ctxTop.fillStyle = C.hip;
       ctxTop.fillText('● 胯部', lx, boardY + 4);
-      ctxTop.fillStyle = C.fg;
-      ctxTop.fillText(`${M.F}(前)`, lx, boardY + 26);
+      ctxTop.fillStyle = C.muted;
+      ctxTop.fillText(`${M.B}(后)`, lx, boardY + 26);
 
       ctxTop.font = '12px system-ui, -apple-system, sans-serif';
       ctxTop.fillStyle = C.muted;
