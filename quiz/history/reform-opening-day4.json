@@ -1,0 +1,69 @@
+{
+ "page": "/history/reform-opening-day4.html",
+ "title": "历史：改革开放 — Day 4",
+ "page_en": "/history/reform-opening-day4.en.html",
+ "title_en": "History: Reform & Opening — Day 4",
+ "src_hash": "8e6a7017f132",
+ "questions": [
+  {
+   "id": "978dc4c849",
+   "question": "关于包产到户与 1978 年十一届三中全会的关系，历史学者 Frederick Teiwes 的看法是什么？",
+   "options": [
+    "不是全会决定的，决议甚至反对，是自下而上的既成事实",
+    "全会先在安徽划定试点，小岗村是按决议启动的第一个村",
+    "它由邓小平在中央工作会议的闭幕讲话中首次提出",
+    "它由全会正式作出决定，再由中央自上而下地推广到全国各地"
+   ],
+   "answer": 0,
+   "explanation": "Teiwes 认为包产到户是地方先做、北京后认：万里、赵紫阳在地方的默许比中央决议更关键。小岗村按手印还早于邓的讲话一个月，决策者常常是在追认而非创造。",
+   "question_en": "What is historian Frederick Teiwes's view of how the household responsibility system related to the December 1978 Third Plenum?",
+   "options_en": [
+    "The plenum didn't decide it, and its resolution even opposed it; it became a bottom-up fait accompli in 1979–82",
+    "The plenum designated pilot sites in Anhui, and Xiaogang was the first village launched under the resolution",
+    "Deng Xiaoping first proposed it in his closing speech at the central work conference",
+    "The plenum formally adopted it, and the center then rolled it out nationwide from the top down"
+   ],
+   "explanation_en": "Teiwes sees it as local practice that Beijing later accepted: tacit approval from provincial leaders like Wan Li and Zhao Ziyang mattered more than any central resolution. Xiaogang's farmers signed their pact a month before Deng's speech, so the decision-makers were ratifying rather than creating."
+  },
+  {
+   "id": "df73141a27",
+   "question": "中国入世谈判中，朱镕基在电信、银行、保险等领域让步之大远超其他发展中国家。按 Susan Shirk 的解读，他赌的是什么？",
+   "options": [
+    "先签下再说，日后可以视国内情况选择性地执行条款",
+    "用开放市场换取美国在技术转让上的对等让步",
+    "用对外承诺锁死国内改革，压住国企的抵抗",
+    "以大幅让步换取更长的过渡期，从而保护国企免受外资冲击"
+   ],
+   "answer": 2,
+   "explanation": "Shirk 认为条款一旦签下，国内改革派就有了「国际承诺不能违反」这句话可用，这是对国企既得利益的最后一击，也是中国式改革的隐秘语法。保护国企恰好与他的意图相反；真正的承诺必须有违约成本，选择性执行就失去了锁定作用。",
+   "question_en": "In China's WTO accession talks, Zhu Rongji conceded far more in telecoms, banking, and insurance than other developing countries had. According to Susan Shirk, what was he betting on?",
+   "options_en": [
+    "Signing first and then implementing the terms selectively depending on domestic conditions",
+    "Opening markets in exchange for reciprocal US concessions on technology transfer",
+    "Using external commitments to lock in domestic reform, so reformers could cite binding international obligations against state-enterprise resistance",
+    "Trading big concessions for longer transition periods that would shield state enterprises from foreign competition"
+   ],
+   "explanation_en": "Shirk argues that once the terms were signed, reformers could say \"international commitments cannot be broken,\" a final blow against entrenched state-enterprise interests and the hidden grammar of Chinese-style reform. Shielding state enterprises is the opposite of his aim, and a commitment only binds if breaking it is costly, which selective implementation would undo."
+  },
+  {
+   "id": "8efcda138a",
+   "question": "2003 年 eBay 收购易趣进入中国，几年后却败给淘宝、退出中国。按 Kaiser Kuo 的看法，主因是什么？",
+   "options": [
+    "用全球统一架构服务本地市场，低估了淘宝的本土化",
+    "监管部门出台规定，禁止外资控股电商平台",
+    "防火长城限制了 eBay 的访问速度，使用户流向本土网站",
+    "2000 年纳斯达克崩盘之后，eBay 失去了持续投入中国市场的资金"
+   ],
+   "answer": 0,
+   "explanation": "Kaiser Kuo 明确说 eBay 败给淘宝不是因为防火长城，而是本土化能力的差距。把一切归因于「墙」正是这类分析要纠正的常见叙事；纳斯达克崩盘伤的是 2000 年前后的国内门户，与 eBay 后来的失败无关。",
+   "question_en": "eBay entered China in 2003 by acquiring EachNet, yet within a few years it lost to Taobao and pulled out. According to Kaiser Kuo, what was the main reason?",
+   "options_en": [
+    "eBay ran a local market on a single global architecture and underestimated Taobao's localization: free listings, built-in chat, and escrow payments",
+    "Regulators issued rules barring foreign companies from controlling e-commerce platforms",
+    "The Great Firewall throttled eBay's access speeds, pushing users toward domestic sites",
+    "After the 2000 Nasdaq crash, eBay lacked the funds to keep investing in the Chinese market"
+   ],
+   "explanation_en": "Kaiser Kuo says explicitly that eBay's loss wasn't about the Great Firewall but about a gap in localization. Blaming everything on the wall is exactly the common narrative his analysis corrects, and the Nasdaq crash hurt China's domestic portals around 2000, not eBay's later venture."
+  }
+ ]
+}

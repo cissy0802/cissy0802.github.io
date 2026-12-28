@@ -1,0 +1,69 @@
+{
+ "page": "/chapter-deepread/swegoogle-ch26-afterword-book206.html",
+ "title": "Software Engineering at Google 第 26 章 · 后记 — 专业书籍精读 Book 206",
+ "page_en": "/chapter-deepread/swegoogle-ch26-afterword-book206.en.html",
+ "title_en": "Software Engineering at Google Ch 26 · Afterword — Book Deep-Read 206",
+ "src_hash": "53557981f1db",
+ "questions": [
+  {
+   "id": "2a2d7f6ac1",
+   "question": "一个团队评估后决定：这个季度不升级某个底层库，因为新版本对他们没有价值；需要时他们随时能升上去。按《Google 软件工程》对「可持续」的定义，这算不可持续吗？",
+   "options": [
+    "不算：只要代码还能编译运行，就谈不上可持续的问题",
+    "算：只要落后于最新版本，就已经埋下了被锁死的隐患",
+    "算：可持续要求上游一出新版本就立即跟进，保持最新",
+    "不算：可持续指有能力应变，有意不升级是合法选择"
+   ],
+   "answer": 3,
+   "explanation": "书里的关键词是「能力」：你可以选择不做某次升级，但不能是想升也升不动。把可持续等同于「永远保持最新」是文中点名的易错点；「能跑就行」又忽略了预期寿命内响应变化的能力要求。",
+   "question_en": "After assessment, a team decides not to upgrade a low-level library this quarter because the new version offers them no value, though they could upgrade any time they need to. Under Software Engineering at Google's definition of sustainability, is this unsustainable?",
+   "options_en": [
+    "No: as long as the code still compiles and runs, sustainability isn't an issue",
+    "Yes: falling behind the latest version at all already plants the risk of being locked in",
+    "Yes: sustainability requires adopting each upstream release immediately to stay current",
+    "No: sustainability means having the capability to respond to valuable change, and deliberately not upgrading is a legitimate choice"
+   ],
+   "explanation_en": "The key word in the book is capability: you may choose to skip an upgrade, but you must not be unable to upgrade when you want to. Equating sustainability with always being current is a misreading the chapter calls out, while \"it runs, so it's fine\" ignores the requirement to be able to respond to change over the code's expected lifespan."
+  },
+  {
+   "id": "592004e62f",
+   "question": "一个 20 人的团队读完《Google 软件工程》，想带走一些做法。按后记「先看代码寿命与规模，再决定照搬多少」的判据，下面哪项最适合直接带走？",
+   "options": [
+    "连一次性脚本也配齐完整测试、兼容承诺和弃用计划",
+    "自建一套 Borg 式的计算平台，统一调度所有服务",
+    "组建专门团队，搭建大规模变更（LSC）基础设施",
+    "代码评审，加上以小测试为主的测试与持续集成"
+   ],
+   "answer": 3,
+   "explanation": "代码评审几乎无门槛，测试与 CI 只要求代码活过几个月，小团队可直接带走。Borg 式平台要多团队共享才摊得开，LSC 要代码库大到手改不动才值得建；给一次性脚本也上十年工程的投入则是过度投入，同样违背权衡与成本。",
+   "question_en": "A 20-person team has read Software Engineering at Google and wants to adopt some practices. By the afterword's criterion of weighing code lifespan and scale before copying, which is the best candidate to adopt outright?",
+   "options_en": [
+    "Giving even one-off scripts full tests, compatibility promises, and deprecation plans",
+    "Building an in-house Borg-style compute platform to schedule every service",
+    "Staffing a dedicated team to build large-scale change (LSC) infrastructure",
+    "Code review, plus testing and continuous integration built mainly on small tests"
+   ],
+   "explanation_en": "Code review has almost no prerequisites, and testing plus CI only require that code live beyond a few months, so a small team can take them as is. A Borg-style platform pays off only when many teams share it, and LSC tooling only when the codebase is too big to change by hand. Treating throwaway scripts like decade-long systems is over-investment, which also violates the trade-offs principle."
+  },
+  {
+   "id": "33d50f1e00",
+   "question": "书里说，「聪明」在编程里是夸奖，在软件工程里却可能是指控。这是为什么？",
+   "options": [
+    "巧妙的代码运行效率通常更低，规模一大就成为性能瓶颈",
+    "依赖未公开行为的巧妙代码，寿命一长、用户一多，就会被 Hyrum 定律反咬",
+    "聪明的工程师倾向独自工作，拖慢代码评审的周转",
+    "巧妙的写法往往违反统一风格指南，过不了自动格式化"
+   ],
+   "answer": 1,
+   "explanation": "寿命和规模两个乘数决定一个做法值不值：用户够多时系统每个可观察的行为都会被某人依赖，依赖未公开行为的巧思会把代码锁死。黑客松代码不必可持续，那里「聪明」也无妨；问题不在效率或风格。",
+   "question_en": "The book says being \"clever\" is praise in programming but can be an accusation in software engineering. Why?",
+   "options_en": [
+    "Clever code usually runs less efficiently and becomes a performance bottleneck at scale",
+    "Clever code that relies on undocumented behavior gets bitten by Hyrum's Law once its lifespan and user base grow",
+    "Clever engineers tend to work alone, slowing down code review turnaround",
+    "Clever constructs tend to break the shared style guide and fail auto-formatting"
+   ],
+   "explanation_en": "Lifespan and scale are the multipliers that decide whether a practice is worth it. With enough users, every observable behavior of a system will be depended on by someone, so cleverness that leans on undocumented behavior locks code in place. Hackathon code needn't be sustainable, so cleverness is fine there; the issue isn't efficiency or style."
+  }
+ ]
+}

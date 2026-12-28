@@ -1,0 +1,69 @@
+{
+ "page": "/complexity-science/emergence-topic2.html",
+ "title": "涌现 — 上面那层是怎么冒出来的 · 复杂性科学 T2",
+ "page_en": "/complexity-science/emergence-topic2.en.html",
+ "title_en": "Emergence — How the Upper Layer Arises · Complexity Science T2",
+ "src_hash": "a9f645f9cda1",
+ "questions": [
+  {
+   "id": "c105433a43",
+   "question": "幽灵堵车、温度、蚁群找到最短路径都被归为「弱涌现」。弱涌现的准确含义是什么？",
+   "options": [
+    "对初值极度敏感，误差被指数放大，所以预测有精度极限",
+    "微观细节测得还不够全，测全了就能直接写出宏观公式",
+    "原则上无法从微观推出，宏观还能反过来支配微观",
+    "原则上能从微观推出，但只能模拟一遍，没有捷径"
+   ],
+   "answer": 3,
+   "explanation": "Bedau 把弱涌现定义为只能靠模拟得到、没有近道的宏观现象，它原则上可推、只是算起来绕不过去。原则上推不出并带下向因果的是强涌现；对初值敏感说的是混沌，那是「测不准被放大」，不是「算不快省不掉」。",
+   "question_en": "Phantom traffic jams, temperature, and ants converging on the shortest path are all classed as weak emergence. What exactly does weak emergence mean?",
+   "options_en": [
+    "Extremely sensitive to initial conditions, so errors grow exponentially and prediction has a precision limit",
+    "The micro details simply haven't been measured fully yet; with complete data you could write the macro formula directly",
+    "Not derivable from the micro level even in principle, with the macro able to direct the micro",
+    "Derivable from the micro rules in principle, but only by running the full simulation, with no shortcut"
+   ],
+   "explanation_en": "Bedau defines weak emergence as macro behavior obtainable only by simulation, with no shortcut: derivable in principle, just computationally irreducible. Underivable-in-principle with downward causation is strong emergence. Sensitivity to initial conditions is chaos, a limit from amplified measurement error rather than from irreducible computation."
+  },
+  {
+   "id": "5c8f079369",
+   "question": "已知某路段的堵车根源是车流密度过高（宏观层），而不是哪个司机开得不好。按涌现的观点，下面哪个推论站得住？",
+   "options": [
+    "密度只是统计描述，真正的原因还得到每辆车的行为里找",
+    "治堵要改密度这类宏观条件，但堵车中闯红灯的车照样该罚",
+    "既然原因在宏观层，堵车里个别司机的违规就谈不上对错",
+    "应先找出堵车里开得最差的那几辆车，处罚它们以根治"
+   ],
+   "answer": 1,
+   "explanation": "「原因在宏观层」是关于解释该在哪一层的命题：要治堵得限流、错峰、加车道，惩罚某辆车没用。但它不豁免个体的违规责任；把「解释在哪一层」偷换成「谁不用负责」，正是这个观点最常被滥用的方式。",
+   "question_en": "Suppose a stretch of road jams because traffic density is too high, a macro-level cause, not because any particular driver drives badly. From the emergence perspective, which conclusion holds up?",
+   "options_en": [
+    "Density is only a statistical description; the real cause must still be found in each car's behavior",
+    "Fix the jam by changing macro conditions like density, but a car that runs a red light in the jam still deserves a ticket",
+    "Since the cause is macro-level, individual drivers' violations within the jam aren't really right or wrong",
+    "First identify the worst-driving cars in the jam and penalize them to cure it at the root"
+   ],
+   "explanation_en": "\"The cause is at the macro level\" is a claim about where the explanation lives: you fix the jam with metering, staggered hours, or extra lanes, and punishing a single car won't help. But it doesn't excuse individual violations. Swapping a claim about explanatory level for a claim about who escapes blame is exactly how the idea gets abused."
+  },
+  {
+   "id": "3b70cdc571",
+   "question": "一杯水里约有 10²³ 个分子，描述它的宏观定律却只用温度、压强、体积几个量。按粗粒化的观点，宏观定律能这么简洁是因为什么？",
+   "options": [
+    "多数微观细节对宏观不起作用，被平均掉了",
+    "水分子彼此几乎没有相互作用，所以可以分开处理",
+    "宏观层是微观层按比例缩小的缩略图，保留了每个分子的信息",
+    "这只是为计算省事做的近似，严格描述仍需追踪每个分子"
+   ],
+   "answer": 0,
+   "explanation": "粗粒化是主动揉掉微观细节、只留平均，从天文数字般的变量塌缩到三四个有效自由度——这不是近似省事，而正是宏观层存在的原因。宏观层是被平均之后的残余，不是微观的缩略图。",
+   "question_en": "A glass of water contains about 10²³ molecules, yet the macro laws describing it use only a few quantities like temperature, pressure, and volume. From the coarse-graining view, why can macro laws be so simple?",
+   "options_en": [
+    "Most micro details have no effect on macro behavior and get averaged out, leaving only a few effective degrees of freedom",
+    "Water molecules barely interact with one another, so they can be treated separately",
+    "The macro level is a scaled-down thumbnail of the micro level that preserves each molecule's information",
+    "It's just a convenient approximation; a rigorous description still has to track every molecule"
+   ],
+   "explanation_en": "Coarse-graining deliberately averages away micro detail, collapsing astronomically many variables into a handful of effective degrees of freedom. That's not a convenience shortcut; it is why a macro level exists at all. The macro layer is what survives averaging, not a thumbnail of the micro."
+  }
+ ]
+}

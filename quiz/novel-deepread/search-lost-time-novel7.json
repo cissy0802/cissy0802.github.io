@@ -1,0 +1,69 @@
+{
+ "page": "/novel-deepread/search-lost-time-novel7.html",
+ "title": "追忆似水年华 — 小说精读 No.7",
+ "page_en": "/novel-deepread/search-lost-time-novel7.en.html",
+ "title_en": "In Search of Lost Time — Novels, Deep-Read No.7",
+ "src_hash": "553588119a86",
+ "questions": [
+  {
+   "id": "2a291887a6",
+   "question": "《追忆似水年华》的玛德莱娜段落里，叙述者尝了第一口浑身一震，第二口、第三口感觉却一次比一次淡。普鲁斯特安排这个「失效」想说明什么？",
+   "options": [
+    "叙述者的童年记忆已经在衰退，只能抓住最初那一下",
+    "幸福感会因为习惯而递减，所以越珍贵的体验越该节制",
+    "这种记忆不受意志支配，刻意去要就会消失",
+    "浸过茶的点心滋味本来就会越吃越淡，这是如实的感官描写"
+   ],
+   "answer": 2,
+   "explanation": "普鲁斯特在奇迹里嵌了一个失效机制，用来证明非自主记忆不受意志支配：你一伸手要它就消失，只能等它撞上来。答案最后不是想出来的，而是自己浮上来的；这一段写的是一次没被认出来的发现，不是一段怀旧。",
+   "question_en": "In the madeleine passage of In Search of Lost Time, the narrator shudders at the first taste, but each later mouthful brings a weaker effect. What is Proust conveying with this built-in fading?",
+   "options_en": [
+    "The narrator's childhood memories are already decaying, so he can only catch the first flash",
+    "Pleasure diminishes with habituation, so the most precious experiences call for restraint",
+    "This kind of memory isn't under the will's control: reach for it and it vanishes, and whatever can be repeated isn't it",
+    "Tea-soaked cake simply tastes weaker as you go, so it's a faithful sensory description"
+   ],
+   "explanation_en": "Proust embeds a failure mechanism inside the miracle to show that involuntary memory can't be commanded: try to grab it and it slips away, so you can only wait for it to strike. The answer isn't reasoned out but surfaces on its own; the passage depicts an unrecognized discovery, not nostalgia."
+  },
+  {
+   "id": "5ccaf17b19",
+   "question": "阿尔贝蒂娜住在叙述者家里、随时能被盘问时，他觉得无聊；她一出走，立刻变得无限迷人；她死后，成了他生活的全部内容。按书中关于爱情的那条定律，这说明什么？",
+   "options": [
+    "吸引力来自不确定和够不着，几乎与对象本身无关",
+    "她离开后才显露出同住时被掩盖的真实魅力",
+    "嫉妒是爱得太深的结果，爱越深就越放不下",
+    "他是在失去她之后，才认清自己一直深爱着她"
+   ],
+   "answer": 0,
+   "explanation": "普鲁斯特写的不是「爱产生了嫉妒」，而是反过来：嫉妒是这种爱唯一的燃料，人有多不确定就爱得多用力，对象几乎可以替换。颜色不在对象上，在距离上；所以「爱得太深才嫉妒」恰好把因果搞反了。",
+   "question_en": "While Albertine lives in the narrator's home and can be questioned at any moment, he's bored; once she leaves she becomes endlessly fascinating, and after her death she fills his entire life. By the novel's law of love, what does this show?",
+   "options_en": [
+    "Attraction comes from uncertainty and unattainability, almost regardless of the person",
+    "Her departure finally revealed a real charm that cohabitation had concealed",
+    "Jealousy is the product of loving too much: the deeper the love, the harder to let go",
+    "Only after losing her does he realize he had loved her deeply all along"
+   ],
+   "explanation_en": "Proust doesn't say love breeds jealousy; he says the reverse: jealousy is the only fuel of this kind of love, so the more uncertain he is, the harder he loves, and the beloved is nearly interchangeable. The color lies in the distance, not the object, so \"jealous because he loved too much\" gets the causation backward."
+  },
+  {
+   "id": "c445a1efa2",
+   "question": "按这篇精读的分析，真正点着《追忆似水年华》这三千页的引信是什么？",
+   "options": [
+    "童年那晚母亲被他求上楼，他学会了用焦虑把爱榨取出来",
+    "阿尔贝蒂娜提到凡特伊小姐的女友，引爆了他的嫉妒",
+    "多年后那块玛德莱娜点心，让他第一次尝到了非自主记忆",
+    "斯万为奥黛特毁掉好几年，给了他一份恋爱的说明书"
+   ],
+   "answer": 0,
+   "explanation": "那一夜孩子发现，爱可以靠让对方为你担心而榨取出来，大人的规矩会在眼泪面前让步；此后对希尔贝特装作不在乎、对阿尔贝蒂娜看守审问，都是那一晚的放大版。玛德莱娜只是多年后送来的一张收据，不是引信。",
+   "question_en": "According to this close reading, what is the real fuse that ignites the three thousand pages of In Search of Lost Time?",
+   "options_en": [
+    "The childhood night his mother was coaxed upstairs, when he learned to extract love through anxiety",
+    "Albertine's mention of Mlle Vinteuil's friend, which detonated his jealousy",
+    "The madeleine, years later, which gave him his first taste of involuntary memory",
+    "Swann wasting years on Odette, which handed him an instruction manual for love"
+   ],
+   "explanation_en": "That night the child discovered that love can be extracted by making someone worry about you, and that adult rules give way before tears. His feigned indifference toward Gilberte and his surveillance and interrogation of Albertine are magnified versions of that night. The madeleine is merely a receipt delivered years later, not the fuse."
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "page": "/deep-reading/moral-sentiments-read5b.html",
+ "title": "《道德情操论》",
+ "page_en": "/deep-reading/moral-sentiments-read5b.en.html",
+ "title_en": "The Theory of Moral Sentiments",
+ "src_hash": "06c38d5de733",
+ "questions": [
+  {
+   "id": "11668906e4",
+   "question": "亚当·斯密在《道德情操论》里说，我们会同情死者，也会同情一个又唱又笑、自己毫无痛苦的失智者。他用这些例子想证明什么？",
+   "options": [
+    "同情是对他人痛苦的一种自动的身体共振，并不需要想象参与",
+    "同情只针对悲伤和不幸，对他人的喜悦我们无从同感",
+    "同情本质上是担心自己将来也落到同样的境地",
+    "同情源于对方处境加旁观者的想象，而非对方的实际情绪"
+   ],
+   "answer": 3,
+   "explanation": "死者和失智者自己什么也感受不到，旁观者却难过，这说明同情来自「如果我处在他的处境、还保有现在的理智」的想象。把同情解释成替自己担心正是斯密反驳的霍布斯式利己说；而且斯密的同情对喜悦、愤怒等任何情感都适用。",
+   "question_en": "In The Theory of Moral Sentiments, Adam Smith says we sympathize with the dead, and with a person who has lost their reason and sings and laughs without feeling any distress. What is he using these examples to show?",
+   "options_en": [
+    "Sympathy is an automatic bodily resonance with another's pain that requires no imagination",
+    "Sympathy applies only to grief and misfortune; we can't share in another's joy",
+    "Sympathy is at bottom a worry that we ourselves might someday end up in the same plight",
+    "Sympathy springs from the other's situation plus the spectator's imagination, not from what the other actually feels"
+   ],
+   "explanation_en": "The dead and the person bereft of reason feel nothing, yet onlookers grieve, so sympathy must come from imagining \"what if I were in that situation, with my present faculties.\" Reducing sympathy to fear for oneself is the Hobbesian self-interest account Smith rejects, and for Smith sympathy extends to any emotion, joy and anger included."
+  },
+  {
+   "id": "9c686f91bc",
+   "question": "斯密设想：一位欧洲人听说中国大地震、千万人遇难，照常睡个好觉；可要他为保住自己的一根小指而让那千万人死去，他却会惊骇。按斯密的说法，是什么让他拒绝这笔交换？",
+   "options": [
+    "他对遇难者的人道柔情在这一刻压过了自爱",
+    "胸中公正的旁观者，让他看清自己不比别人更重要",
+    "他担心这个选择传出去，会遭到周围所有人的谴责",
+    "他算出千万条人命的总价值远大于一根手指"
+   ],
+   "answer": 1,
+   "explanation": "斯密明说不是人道的柔情，那点微弱的火花压不住自爱，而是理性、良心、胸中的居住者。公正的旁观者起源于社会眼光，却能推翻真实舆论，所以「怕被谴责」并不是斯密的答案；功利计算更是他的道德体系所不依赖的。",
+   "question_en": "Smith imagines a European who hears that a great earthquake has swallowed millions in China and still sleeps soundly, yet would be horrified at the idea of letting those millions die to save his own little finger. According to Smith, what makes him refuse that trade?",
+   "options_en": [
+    "His humane feeling for the victims, which in that moment overpowers his self-love",
+    "The impartial spectator within his breast, which shows him he is no more important than anyone else",
+    "His fear that if the choice became known, everyone around him would condemn him",
+    "His calculation that millions of lives are worth vastly more in total than one finger"
+   ],
+   "explanation_en": "Smith says explicitly that it isn't humane tenderness, a feeble spark that can't outweigh self-love, but reason, principle, conscience, the inhabitant of the breast. The impartial spectator originates in society's gaze but can overrule actual opinion, so fear of censure isn't his answer, and utilitarian calculation plays no role in his system."
+  },
+  {
+   "id": "4bc3b237bc",
+   "question": "「看不见的手」在《道德情操论》里比《国富论》更早出场。它在这本书里指的是什么？",
+   "options": [
+    "社会舆论无形中约束每个人的言行，使之合乎道德",
+    "天意暗中安排，让行善的人最终都得到与其德行相称的福报",
+    "市场价格机制能自动把资源配置到最有效率的地方",
+    "富人的虚荣和有限的胃口，无意中把必需品分给众人"
+   ],
+   "answer": 3,
+   "explanation": "地主眼大肚小，种出的粮食终究要分给为他服务的人，于是被看不见的手引导着，把必需品分配得几乎像土地被平均分给所有居民。在这本书里它是关于虚荣如何无意中养活众人的一句反讽，不是市场效率的赞歌。",
+   "question_en": "The \"invisible hand\" appears in The Theory of Moral Sentiments before it does in The Wealth of Nations. What does it refer to in this book?",
+   "options_en": [
+    "Public opinion invisibly constraining everyone's conduct so that it stays moral",
+    "Providence quietly arranging for the virtuous to receive rewards fitting their virtue in the end",
+    "The price mechanism, which automatically allocates resources to their most efficient uses",
+    "The vanity and limited appetite of the rich, which unknowingly distribute necessities almost as if the land were divided equally"
+   ],
+   "explanation_en": "The landlord's eyes are bigger than his stomach, so the food he grows ends up going to those who serve him; led by an invisible hand, he distributes necessities nearly as if the earth had been divided equally among its inhabitants. Here it is an ironic remark about vanity feeding the many by accident, not a hymn to market efficiency."
+  }
+ ]
+}

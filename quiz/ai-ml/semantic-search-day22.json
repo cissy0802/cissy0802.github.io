@@ -1,0 +1,69 @@
+{
+ "page": "/ai-ml/semantic-search-day22.html",
+ "title": "AI/ML 详解：语义搜索 — Day 22",
+ "page_en": "/ai-ml/semantic-search-day22.en.html",
+ "title_en": "AI/ML Deep Dive: Semantic Search — Day 22",
+ "src_hash": "39e88d70c32c",
+ "questions": [
+  {
+   "id": "c121a73442",
+   "question": "做混合检索时，有人把 BM25 原始分和余弦相似度直接相加当最终分数。最可能的结果是什么？",
+   "options": [
+    "几乎只由稠密检索决定，因为余弦分更稳定、波动更小",
+    "两路优势自然互补，效果接近 RRF",
+    "长文档被系统性抬高，因为两路都偏爱词多的文档",
+    "几乎只由 BM25 决定，它的分数范围远大于余弦"
+   ],
+   "answer": 3,
+   "explanation": "BM25 分可以落在 0–30 的任意范围，余弦只在 0–1，量纲差一个数量级，直接相加等于只用了 BM25。要么先归一化（对异常值脆），要么用只看排名的 RRF 从根上回避量纲问题。",
+   "question_en": "In a hybrid search setup, someone simply adds the raw BM25 score to the cosine similarity to get a final score. What's the most likely outcome?",
+   "options_en": [
+    "Ranking is driven almost entirely by dense retrieval, since cosine scores are steadier and less volatile",
+    "The two signals complement each other naturally, performing close to RRF",
+    "Long documents get systematically boosted, since both signals favor wordier documents",
+    "Ranking is driven almost entirely by BM25, since its scores span a far wider range than cosine's 0–1"
+   ],
+   "explanation_en": "BM25 scores can land anywhere from 0 to 30 while cosine stays within 0–1, so summing them effectively means using BM25 alone. You either normalize first, which is fragile to outliers, or use RRF, which looks only at ranks and sidesteps the scale problem entirely."
+  },
+  {
+   "id": "8ac3b2c1fd",
+   "question": "个人知识库只用向量检索。搜错误码「E1043」时，返回一堆讲相近错误的笔记，偏偏漏掉精确记载 E1043 的那条。最对症的改进是什么？",
+   "options": [
+    "对错误码做同义词扩展，让向量更容易匹配到相近表述",
+    "换一个维度更高的 embedding 模型，让向量区分更细",
+    "保留一路 BM25 词法检索，与向量检索的结果按排名融合",
+    "调大 HNSW 的 ef_search，把近似最近邻的召回提到接近 100%"
+   ],
+   "answer": 2,
+   "explanation": "错误码、型号这类「字面就是答案」的内容，embedding 容易语义漂移成近义项，而 BM25 的精确匹配正是强项，所以主流做法是两路召回再用 RRF 融合。调 ef_search 只解决 ANN 漏掉真正最近邻的问题，这里的毛病是向量本身把字面差异压掉了。",
+   "question_en": "A personal knowledge base uses vector search only. A search for error code \"E1043\" returns lots of notes about similar errors but misses the one note that records E1043 exactly. What's the most targeted fix?",
+   "options_en": [
+    "Expand the error code with synonyms so the vectors match related phrasings more easily",
+    "Switch to a higher-dimensional embedding model so vectors draw finer distinctions",
+    "Add a BM25 lexical retrieval path and fuse its results with the vector results by rank",
+    "Raise HNSW's ef_search so approximate nearest-neighbor recall gets close to 100%"
+   ],
+   "explanation_en": "For content where the literal string is the answer, like error codes or model numbers, embeddings drift toward near-synonyms, while exact matching is BM25's strength; hence the standard pattern of two retrieval paths fused with RRF. Raising ef_search only addresses ANN missing the true nearest neighbor, but the problem here is that the vector itself has flattened the literal difference."
+  },
+  {
+   "id": "7e17341f91",
+   "question": "RRF 的融合分数是各路 1/(k+rank) 之和，k 通常取 60。如果把 k 调到 1000，融合行为会怎样变化？",
+   "options": [
+    "名次差异被抹平，结果趋近于数一篇文档出现在几路结果里",
+    "只保留两路都排进前列的文档，其余文档全部被丢弃",
+    "退化成按原始分数加权，又会出现量纲不一致的问题",
+    "各路的第一名分数被放大，融合几乎由每路的 top-1 主导"
+   ],
+   "answer": 0,
+   "explanation": "k 调的是头部名次的话语权：k 很大时 1/(k+0) 和 1/(k+1) 几乎相同，排名差异被抹平，融合近似成投票计数。被各路 top-1 主导是 k 很小（如 1）时的情形，方向正好相反。",
+   "question_en": "RRF scores each document as the sum of 1/(k+rank) across retrievers, with k typically set to 60. If you raise k to 1000, how does the fusion behave?",
+   "options_en": [
+    "Rank differences flatten out, and it approaches counting how many result lists a document appears in",
+    "Only documents ranked high in both lists survive, and all others are discarded",
+    "It degenerates into raw-score weighting and reintroduces the scale-mismatch problem",
+    "Each list's top result gets amplified, so fusion is dominated by every retriever's top-1"
+   ],
+   "explanation_en": "k controls how much weight the top ranks carry. With a large k, 1/(k+0) and 1/(k+1) are nearly equal, so rank differences wash out and fusion approximates a vote count. Domination by each list's top-1 happens when k is very small, such as 1, the opposite direction."
+  }
+ ]
+}

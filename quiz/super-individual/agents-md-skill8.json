@@ -1,0 +1,69 @@
+{
+ "page": "/super-individual/agents-md-skill8.html",
+ "title": "Skill 08 · AGENTS.md 与跨 Harness 可移植性 — Super Individual",
+ "page_en": "/super-individual/agents-md-skill8.en.html",
+ "title_en": "Skill 08 · AGENTS.md and Cross-Harness Portability — Super Individual",
+ "src_hash": "cf9850f7ea30",
+ "questions": [
+  {
+   "id": "13e5a605c0",
+   "question": "一个仓库只用 AGENTS.md 当正本，Claude Code（v2.1.277+）一直能直接读到它。某位开发者为放自己的沙箱地址，新加了一份 CLAUDE.local.md。默认设置下会发生什么？",
+   "options": [
+    "两份文件被拼接进上下文，CLAUDE.local.md 排在 AGENTS.md 之后",
+    "AGENTS.md 优先生效，CLAUDE.local.md 只在冲突时补充",
+    "不再读 AGENTS.md：CLAUDE.local.md 也算有 CLAUDE.md",
+    "CLAUDE.local.md 被忽略，因为它在 .gitignore 里不属于仓库约定"
+   ],
+   "answer": 2,
+   "explanation": "Claude Code 只在没有任何 CLAUDE.md（含 CLAUDE.local.md）时才读 AGENTS.md，所以加一份本地文件会让正本默认失效；要两份都读得把 Project instructions 设成 claude-md-and-agents-md。以为两份会拼接是最常见的误解。",
+   "question_en": "A repo uses AGENTS.md as its single source of truth, and Claude Code (v2.1.277+) has been reading it directly. A developer adds a CLAUDE.local.md to hold their personal sandbox URLs. With default settings, what happens?",
+   "options_en": [
+    "Both files are concatenated into context, with CLAUDE.local.md read after AGENTS.md",
+    "AGENTS.md takes precedence, and CLAUDE.local.md only fills in where they conflict",
+    "Claude Code stops reading AGENTS.md, because CLAUDE.local.md counts as having a CLAUDE.md",
+    "CLAUDE.local.md is ignored, since it is gitignored and not part of the repo's conventions"
+   ],
+   "explanation_en": "Claude Code reads AGENTS.md only when no CLAUDE.md of any kind exists, and CLAUDE.local.md counts, so adding it silently disables the canonical file. To load both, set Project instructions to claude-md-and-agents-md. Assuming the two get concatenated is the tempting mistake."
+  },
+  {
+   "id": "5875a3120b",
+   "question": "团队在 CLAUDE.md 里写了「提交前必须跑 lint」，但 agent 偶尔还是跳过。按 Claude Code 官方对这层机制的说明，正确的处理是什么？",
+   "options": [
+    "挪进 .claude/rules/ 并用 paths: 限定到提交相关文件",
+    "在 AGENTS.md 和 CLAUDE.md 里各写一遍互相强化",
+    "把这条移到文件开头并加粗强调，提高遵循度",
+    "改写成 hook，在固定生命周期点用 shell 命令执行"
+   ],
+   "answer": 3,
+   "explanation": "CLAUDE.md 的内容是作为系统提示之后的一条用户消息送进去的，不是强制配置，偶尔不照做是机制本性；必须发生的动作要写成 hook。在两份文件里重复反而制造漂移，矛盾时模型可能任挑一条。",
+   "question_en": "A team's CLAUDE.md says \"always run lint before committing,\" yet the agent occasionally skips it. Based on how Claude Code officially describes this layer, what's the right fix?",
+   "options_en": [
+    "Move it into .claude/rules/ with a paths: field scoped to commit-related files",
+    "Write it in both AGENTS.md and CLAUDE.md so each reinforces the other",
+    "Move the line to the top of the file and bold it to improve adherence",
+    "Turn it into a hook that runs a shell command at a fixed lifecycle point"
+   ],
+   "explanation_en": "CLAUDE.md content is delivered as a user message after the system prompt, not as enforced configuration, so occasional non-compliance is by design; anything that must happen belongs in a hook. Duplicating the rule across files just invites drift, and when rules conflict the model may pick either."
+  },
+  {
+   "id": "1064dde439",
+   "question": "按 /doctor 的瘦身判据，下面哪一条最值得留在每次会话都会加载的仓库级指令文件里？",
+   "options": [
+    "主要依赖及其版本清单，避免 agent 引入冲突的库",
+    "一份完整的目录结构树，帮 agent 快速定位各个模块和入口文件",
+    "只适用于 src/billing/ 目录的编码约定，以免改账单代码时出错",
+    "测试必须用 pnpm test:ci，默认命令会连真实数据库"
+   ],
+   "answer": 3,
+   "explanation": "判据是删掉模型能从代码库自己推出来的，留下推不出来的：踩过的坑、理由、与工具默认行为不同的约定。目录树和依赖清单 agent grep 一下就知道；只在某个子目录成立的约定应挪进带 paths: 的路径域规则，别占常驻上下文。",
+   "question_en": "By the slimming criterion /doctor applies, which of these most deserves a place in a repo-level instruction file that loads into every session?",
+   "options_en": [
+    "A list of key dependencies and versions so the agent doesn't add conflicting libraries",
+    "A full directory tree so the agent can quickly locate each module and entry point",
+    "Coding conventions that apply only under src/billing/, so billing changes don't go wrong",
+    "Tests here must run via pnpm test:ci, not the default command, because the default hits the real database"
+   ],
+   "explanation_en": "The rule is to cut what the model can infer from the codebase and keep what it can't: pitfalls, rationale, and conventions that differ from tool defaults. A directory tree or dependency list is one grep away, and a convention that holds only in one subdirectory belongs in a path-scoped rule with paths:, not in always-loaded context."
+  }
+ ]
+}

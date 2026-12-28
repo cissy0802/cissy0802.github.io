@@ -1,0 +1,69 @@
+{
+ "page": "/mathematics/modern-math-day29.html",
+ "title": "现代纯数学前沿 · Day 29 — Mathematics",
+ "page_en": "/mathematics/modern-math-day29.en.html",
+ "title_en": "Frontiers of Pure Mathematics · Day 29 — Mathematics",
+ "src_hash": "7cf9ef947983",
+ "questions": [
+  {
+   "id": "9900bb4e60",
+   "question": "沃尔斯 1994 年证明费马大定理，用的是什么思路？",
+   "options": [
+    "在复上半平面上直接构造出费马方程所有解对应的模形式",
+    "先用计算机把 n 一直验证到很大，再证明超过某个界的 n 都不可能有解",
+    "对每个指数 n 分别用无穷递降法，排除方程的正整数解",
+    "证明椭圆曲线都对应模形式；而费马方程若有解，会造出一条不可能对应模形式的椭圆曲线"
+   ],
+   "answer": 3,
+   "explanation": "沃尔斯根本不直接碰费马方程，而是攻模性定理（谷山–志村猜想）；弗雷发现方程的一个解能拼出一条对称得太病态、不可能是模形式的椭圆曲线，与模性定理矛盾，归谬成立。费马大定理只是这座桥建成时被顺带压碎的一块石头。",
+   "question_en": "What strategy did Wiles use to prove Fermat's Last Theorem in 1994?",
+   "options_en": [
+    "Directly construct, on the complex upper half-plane, the modular forms corresponding to every solution of Fermat's equation",
+    "Verify n by computer up to a very large bound, then prove no n beyond that bound can have solutions",
+    "Apply infinite descent separately for each exponent n to rule out positive integer solutions",
+    "Show that elliptic curves correspond to modular forms; a solution to Fermat's equation would yield an elliptic curve that couldn't be modular"
+   ],
+   "explanation_en": "Wiles never attacked the equation directly; he went after the modularity theorem (the Taniyama–Shimura conjecture). Frey had shown that a solution would produce an elliptic curve too pathologically symmetric to be modular, contradicting modularity, so the argument closes by contradiction. Fermat's theorem fell as a by-product of building the bridge."
+  },
+  {
+   "id": "b785387417",
+   "question": "2013 年张益唐证明：存在无穷多对相邻素数，间隔不超过 7000 万。这个结果真正的意义在哪里？",
+   "options": [
+    "证明了素数间隔的平均值不会超过 7000 万",
+    "证明了孪生素数猜想，即间隔为 2 的素数对有无穷多",
+    "第一次证明相邻素数的间隔有一个有限的上界反复出现，而不是可能越隔越远",
+    "找到了目前已知间隔小于 7000 万的最大一对素数"
+   ],
+   "answer": 2,
+   "explanation": "此前连「间隔有没有上界」都答不出，理论上素数可以越隔越远、永不再靠近；张益唐第一次把「墙存在」钉死，这是质变，7000 万到 2 只是量的打磨，随后很快被压到 246。孪生素数猜想（间隔 2）仍未证明；素数间隔的平均值其实随数变大而增大。",
+   "question_en": "In 2013 Yitang Zhang proved there are infinitely many pairs of consecutive primes whose gap is at most 70 million. What is the real significance of this result?",
+   "options_en": [
+    "It proved that the average gap between primes never exceeds 70 million",
+    "It proved the twin prime conjecture, that infinitely many prime pairs differ by 2",
+    "It was the first proof that some finite bound on prime gaps recurs forever, rather than primes possibly drifting ever farther apart",
+    "It found the largest known pair of primes whose gap is under 70 million"
+   ],
+   "explanation_en": "Before Zhang, no one could even say whether gaps had any recurring bound; in principle primes might keep spreading apart. He nailed down that the wall exists, a qualitative leap, while shrinking 70 million toward 2 is quantitative polishing, soon cut to 246. The twin prime conjecture (gap 2) remains open, and the average gap actually grows as numbers get larger."
+  },
+  {
+   "id": "593313ad4d",
+   "question": "佩雷尔曼用里奇流证明庞加莱猜想。里奇流是怎样让一个单连通的三维空间显出「它就是球面」的？",
+   "options": [
+    "在空间里套上绳圈，逐一检验每个绳圈能否收缩成一点",
+    "把三维空间投影成二维曲面，再用二维的「有没有洞」来判定",
+    "逐一枚举所有可能的三维闭空间，再和三维球面一一对比",
+    "让形状按曲率演化，像热扩散一样磨圆，奇点处做手术"
+   ],
+   "answer": 3,
+   "explanation": "里奇流方程让度规随里奇曲率流动，曲率高的地方收缩、低的地方膨胀，和热扩散把冷热抹匀一样；流动久了单连通空间被磨成完美球面。难点是途中鼓出细脖子并掐断形成奇点，佩雷尔曼的绝招是切掉再接着流。绳圈能否收缩是单连通的定义，不是证明方法。",
+   "question_en": "Perelman proved the Poincaré conjecture using Ricci flow. How does Ricci flow reveal that a simply connected three-dimensional space is really a sphere?",
+   "options_en": [
+    "It places loops throughout the space and checks one by one whether each can shrink to a point",
+    "It projects the space down to a two-dimensional surface and applies the 2D \"does it have a hole\" test",
+    "It enumerates every possible closed three-dimensional space and compares each one to the 3-sphere",
+    "It evolves the shape by its curvature: sharp regions shrink and flat or concave ones expand, smoothing it like heat diffusion, with surgery at singularities before continuing"
+   ],
+   "explanation_en": "Ricci flow makes the metric flow according to Ricci curvature: highly curved regions contract and less curved ones expand, just as heat diffusion evens out temperature, until a simply connected space is worn into a perfect sphere. The hard part is necks that pinch off into singularities, which Perelman handled by cutting them out and continuing the flow. Shrinkable loops define simple connectivity; they aren't the proof technique."
+  }
+ ]
+}

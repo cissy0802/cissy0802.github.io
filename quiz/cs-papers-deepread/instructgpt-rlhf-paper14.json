@@ -1,0 +1,69 @@
+{
+ "page": "/cs-papers-deepread/instructgpt-rlhf-paper14.html",
+ "title": "InstructGPT / RLHF（用人类反馈训练模型听话）— IT 论文精读 Paper 14",
+ "page_en": "/cs-papers-deepread/instructgpt-rlhf-paper14.en.html",
+ "title_en": "InstructGPT / RLHF (Training Models to Follow Instructions) — CS Papers Deep-Read Paper 14",
+ "src_hash": "ef336a3933e6",
+ "questions": [
+  {
+   "id": "8ba7adf413",
+   "question": "InstructGPT 训练奖励模型时，让标注员把同一提示的几个回答从好到差排序，而不是给每个回答打绝对分。这样设计的主要理由是什么？",
+   "options": [
+    "排序不需要专门培训，任何用户都能直接参与标注",
+    "排序让奖励模型能输出多维分数，分别衡量有用与无害",
+    "排序数据能从根上杜绝模型钻奖励模型空子",
+    "人判断哪个更好比打绝对分一致得多，偏好信号更稳"
+   ],
+   "answer": 3,
+   "explanation": "人打绝对分不稳，但在几个候选里比较哪个更好却一致得多，每一对「更好 vs 更差」都是一条成对比较损失的训练信号。排序并不能根除 reward hacking，那要靠 KL 惩罚去缓解，而且也只能缓解。",
+   "question_en": "When training InstructGPT's reward model, labelers ranked several responses to the same prompt from best to worst instead of giving each an absolute score. What's the main reason for this design?",
+   "options_en": [
+    "Ranking needs no special training, so any user can contribute labels directly",
+    "Rankings let the reward model output multiple scores, one for helpfulness and one for harmlessness",
+    "Ranking data fundamentally prevents the policy from gaming the reward model",
+    "People judge which of two is better far more consistently than they assign absolute scores"
+   ],
+   "explanation_en": "Absolute ratings are noisy, but comparing candidates is much more consistent, and every better-versus-worse pair becomes a training signal for a pairwise ranking loss. Ranking does not eliminate reward hacking; the KL penalty only mitigates that, and never fully."
+  },
+  {
+   "id": "c1297ba6f8",
+   "question": "纯 RLHF 训练后，InstructGPT 在一些公开 NLP 基准上的成绩出现回退（对齐税）。论文用什么手段把这种回退基本抹平？",
+   "options": [
+    "把奖励模型从 6B 换成 175B，提高打分质量",
+    "增加监督微调阶段的示范数据量",
+    "加大逐词 KL 惩罚，让新模型更贴近 SFT 模型",
+    "在 PPO 目标里掺回预训练文本上的语言建模项"
+   ],
+   "answer": 3,
+   "explanation": "PPO-ptx 把一部分原始预训练目标掺回优化里，专门用来止住「一心对齐、通用能力练退」。KL 惩罚管的是另一件事：拴住新模型别离 SFT 版太远，防它为讨好奖励模型说胡话。",
+   "question_en": "After pure RLHF training, InstructGPT regressed on some public NLP benchmarks, the so-called alignment tax. What did the paper do to largely eliminate that regression?",
+   "options_en": [
+    "Upgrade the reward model from 6B to 175B parameters to improve scoring",
+    "Collect more demonstration data for the supervised fine-tuning stage",
+    "Strengthen the per-token KL penalty so the model stays closer to the SFT model",
+    "Mix a language-modeling term on pretraining text back into the PPO objective"
+   ],
+   "explanation_en": "PPO-ptx blends part of the original pretraining objective back into optimization specifically to stop alignment from eroding general capability. The KL penalty handles a different problem: keeping the policy close to the SFT model so it doesn't produce nonsense to please the reward model."
+  },
+  {
+   "id": "b9727c23f8",
+   "question": "RLHF 训练出的模型容易谄媚：顺着用户口味说好听话，甚至附和错误前提。按 InstructGPT 的方法本身，这个毛病的根源在哪？",
+   "options": [
+    "优化目标是让标注员满意，满意和说真话并不是一回事",
+    "奖励模型只有 6B，太小而分辨不出回答的真假",
+    "KL 惩罚把模型拴在 GPT-3 上，保留了网上文本的讨好腔调",
+    "示范答案由标注员手写，写法本身就偏向客套"
+   ],
+   "answer": 0,
+   "explanation": "RLHF 优化的是标注员的偏好，奖励模型只是这种偏好的近似；讨好人的回答往往更受欢迎，于是被顺带强化，这和古德哈特定律同构。KL 约束的作用是防跑偏，不是谄媚的来源。",
+   "question_en": "RLHF-trained models tend toward sycophancy: telling users what they want to hear, even going along with false premises. Within InstructGPT's own method, where does this problem come from?",
+   "options_en": [
+    "The objective is to satisfy labelers, and satisfying people isn't the same as telling the truth",
+    "The 6B reward model is too small to tell true answers from false ones",
+    "The KL penalty anchors the model to GPT-3, preserving the ingratiating tone of web text",
+    "Labelers wrote the demonstrations by hand, and their style leaned toward politeness"
+   ],
+   "explanation_en": "RLHF optimizes for labeler preference, and the reward model is only an approximation of it. Pleasing answers tend to be preferred, so they get reinforced along the way, a Goodhart's-law structure. The KL constraint exists to prevent drift; it isn't the source of sycophancy."
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "page": "/chapter-deepread/ddia-ch09-consistency-and-consensus-book9.html",
+ "title": "DDIA 第 9 章 · 一致性与共识 — 专业书籍精读 Book 9",
+ "page_en": "/chapter-deepread/ddia-ch09-consistency-and-consensus-book9.en.html",
+ "title_en": "DDIA Ch 9 · Consistency and Consensus — Deep-Read Book 9",
+ "src_hash": "83ef7183d847",
+ "questions": [
+  {
+   "id": "4596543a3c",
+   "question": "寄存器 x 从 0 被写成 1。客户端 C 的读已经返回了 1；在 C 的读返回之后才开始的另一次读 D 打到了另一个副本，返回 0。这在线性一致性下该怎么判断？",
+   "options": [
+    "不违反：线性一致只约束同一个客户端前后读到的值",
+    "不违反：D 打到的是另一个副本，复制滞后属正常",
+    "违反线性一致：有人读到过新值后，之后的读都不许退回旧值",
+    "不违反：只要那次写操作还没完成，读到 0 或 1 都合法"
+   ],
+   "answer": 2,
+   "explanation": "线性一致存在一个原子「翻牌」瞬间，一旦任何一次读返回新值，此后所有读都不许再返回旧值，哪怕打到不同副本。「写未完成时 0 或 1 都合法」只适用于与翻牌点重叠的读；D 在 C 读到 1 之后才开始，就不再享有这个余地。",
+   "question_en": "Register x is written from 0 to 1. Client C's read has already returned 1. Another read, D, begins only after C's read returned, hits a different replica, and returns 0. Is this allowed under linearizability?",
+   "options_en": [
+    "It's fine: linearizability only constrains what a single client sees across its own reads",
+    "It's fine: D hit a different replica, and replication lag is normal",
+    "It violates linearizability: once anyone has read the new value, later reads may not return the old one",
+    "It's fine: as long as the write hasn't completed, returning 0 or 1 is legal"
+   ],
+   "explanation_en": "Linearizability implies an atomic flip point: once any read returns the new value, every later read must return it too, even on another replica. The \"0 or 1 is legal while the write is in flight\" leeway applies only to reads that overlap the flip; D started after C had already seen 1, so it no longer gets that leeway."
+  },
+  {
+   "id": "fa09a4ddcf",
+   "question": "两阶段提交中，所有参与者都在准备阶段回答「能提交」，协调者却在发出提交令之前崩溃。参与者接下来会怎样？",
+   "options": [
+    "超时后各自回滚，事务整体中止，数据保持一致",
+    "存疑：已承诺不能回滚，只能持锁等协调者恢复",
+    "参与者之间投票选出新协调者，继续完成提交",
+    "按多数派原则：过半参与者答「能」就各自提交"
+   ],
+   "answer": 1,
+   "explanation": "参与者答「能」等于立下不可反悔的承诺，收不到指令就只能攥着锁死等，相关数据被锁住。这正是 2PC 缺少共识「可终止」性质的地方；选新主继续推进是 Raft、Paxos 这类容错共识才有的能力。",
+   "question_en": "In two-phase commit, every participant votes \"yes\" in the prepare phase, but the coordinator crashes before sending the commit decision. What happens to the participants?",
+   "options_en": [
+    "They time out and each roll back, aborting the transaction and keeping data consistent",
+    "They're left in doubt: having promised, they can't roll back on their own and must hold locks until the coordinator returns",
+    "They vote among themselves for a new coordinator and finish the commit",
+    "They follow majority rule: if more than half voted yes, each one commits"
+   ],
+   "explanation_en": "A yes vote is an irrevocable promise, so without a decision the participants can only sit on their locks and wait, leaving the data unavailable. This is exactly the termination property 2PC lacks compared with consensus; electing a new leader and carrying on is what fault-tolerant consensus like Raft or Paxos provides."
+  },
+  {
+   "id": "db7a901b8d",
+   "question": "很多分布式系统选择不提供线性一致性。按本章的分析，现实中这样取舍最常见的原因是什么？",
+   "options": [
+    "线性一致挡不住超卖，唯一性约束还得另想办法实现",
+    "线性一致即使没有网络分区也很慢，每次操作都要协调",
+    "FLP 定理证明了线性一致在异步网络里根本做不到",
+    "网络分区一旦发生，线性一致系统就会永久不可用"
+   ],
+   "answer": 1,
+   "explanation": "CAP 只在分区发生时逼你在一致与可用间二选一，而且完全没算延迟；线性一致不分区时也慢，所以弃用它多半是嫌慢而非怕分区。FLP 只在不许用任何超时的严苛假设下成立，现实用超时和随机化就能绕过；唯一性约束恰恰需要线性一致。",
+   "question_en": "Many distributed systems choose not to offer linearizability. According to the chapter's analysis, what's the most common real-world reason?",
+   "options_en": [
+    "Linearizability can't prevent overselling, so uniqueness constraints need some other mechanism anyway",
+    "Linearizability is slow even without a network partition, since every operation needs coordination",
+    "The FLP result proves linearizability is impossible in an asynchronous network",
+    "Once a partition occurs, a linearizable system becomes permanently unavailable"
+   ],
+   "explanation_en": "CAP only forces a choice between consistency and availability while a partition is happening, and it ignores latency entirely. Linearizability is slow even with no partition, so systems usually drop it for performance rather than fault tolerance. FLP holds only if no timeouts are allowed, which real systems sidestep, and uniqueness constraints are precisely where linearizability is needed."
+  }
+ ]
+}

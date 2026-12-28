@@ -1,0 +1,69 @@
+{
+ "page": "/writing/pitch-deck-day11.html",
+ "title": "写作与表达：Pitch Deck 与故事力 — Day 11",
+ "page_en": "/writing/pitch-deck-day11.en.html",
+ "title_en": "Writing & Speaking: The Pitch Deck & Storytelling — Day 11",
+ "src_hash": "e4134ce5f071",
+ "questions": [
+  {
+   "id": "c8eda1b589",
+   "question": "一份 pitch deck 的「为什么是现在」页，下面哪种写法最符合 Andy Raskin 式战略叙事的要求？",
+   "options": [
+    "人们越来越忙，对省时工具的需求只会越来越大",
+    "我们团队在这个行业深耕十年，比任何人都更懂客户",
+    "这个市场规模高达千亿，并且仍在以每年 30% 的速度增长",
+    "去年的监管放开加上成本骤降，让这件事刚刚可行；两三年内窗口就会被挤满"
+   ],
+   "answer": 3,
+   "explanation": "Why Now 要回答五年前为什么做不成、五年后为什么会太晚：一个不可逆的变化打开了一扇窗，窗口本身就是势。市场规模属于另一张页，团队回答的是「凭什么是你」；「大家越来越忙」是人尽皆知的小变化，撑不起赢家与输家的高利害。",
+   "question_en": "For a pitch deck's \"Why now\" slide, which version best meets the bar of an Andy Raskin–style strategic narrative?",
+   "options_en": [
+    "People are getting busier, so demand for time-saving tools will only keep rising",
+    "Our team has spent ten years in this industry and understands customers better than anyone",
+    "This market is worth a hundred billion and is still growing 30% a year",
+    "Last year's deregulation plus a sharp cost drop just made this feasible, and the window will be crowded within two or three years"
+   ],
+   "explanation_en": "Why Now must explain why this couldn't be done five years ago and why five years from now will be too late: an irreversible change has opened a window, and the window itself is the momentum. Market size belongs on another slide, team answers \"why you,\" and \"people are busier\" is a minor, universally known trend that can't create real winners and losers."
+  },
+  {
+   "id": "240a7b3c8d",
+   "question": "融资进入尽调阶段，面对的是同领域专家、正在核验数据的投资人。按文中的看法，此时叙事该怎么调整？",
+   "options": [
+    "以可证伪的事实为主：外层讲故事，内层给硬数据",
+    "完全照搬路演时的十张骨架，保持叙事一致最重要",
+    "加强情绪曲线和愿景描绘，因为专家同样需要被打动",
+    "把问题讲得更疼，用更惊人的数字压住专家的质疑"
+   ],
+   "answer": 0,
+   "explanation": "听众是来「被动员」还是来「做尽调」决定了用故事还是用证据；对做尽调的专家，过度叙事会被读作在掩盖什么。夸大的数字一旦被懂行的人当场戳破，整场信任归零，这恰是最危险的做法。",
+   "question_en": "A fundraise has moved into due diligence, and the audience is now domain-expert investors verifying the numbers. Per the piece, how should the narrative adjust?",
+   "options_en": [
+    "Lead with falsifiable facts and boundary conditions: story on the outside, hard data underneath",
+    "Reuse the ten-slide roadshow skeleton unchanged, since narrative consistency matters most",
+    "Amplify the emotional arc and vision, since experts need to be moved too",
+    "Make the problem sound more painful, using more striking numbers to overpower expert skepticism"
+   ],
+   "explanation_en": "Whether the audience is there to be rallied or to do diligence determines story versus evidence; for experts doing diligence, heavy storytelling reads as hiding something. Inflated numbers that a knowledgeable listener punctures on the spot wipe out all trust, making that the riskiest move of all."
+  },
+  {
+   "id": "6bd8070ece",
+   "question": "「先让人疼，再给药」要求把问题讲疼，同时又不能夸大失真。文中给的平衡办法是什么？",
+   "options": [
+    "把疼控制在中等强度，既不轻描淡写也不过分渲染",
+    "疼要来自选得准：挑一个真实、听众能立刻代入的具体场景，用细节而非形容词",
+    "引用权威机构的宏观统计，让疼显得客观可信",
+    "问题只讲一句，把篇幅留给方案，避免被质疑夸大"
+   ],
+   "answer": 1,
+   "explanation": "疼的来源应是选得准而非说得狠：「周五加班到凌晨两点对账」胜过「效率极其低下」。可证伪的具体永远比不可证伪的夸张更有力；而把问题一笔带过、急着讲方案，正是多数 pitch 失败的原因。",
+   "question_en": "\"Make them feel the pain, then offer the cure\" means making the problem hurt without exaggerating it into distortion. What balancing approach does the piece offer?",
+   "options_en": [
+    "Keep the pain at a moderate intensity, neither downplayed nor overdramatized",
+    "The pain should come from picking well: a real, specific scenario listeners instantly relate to, told in details rather than adjectives",
+    "Cite macro statistics from authoritative institutions so the pain seems objective and credible",
+    "State the problem in one line and save the space for the solution, to avoid charges of exaggeration"
+   ],
+   "explanation_en": "The pain should come from precise selection, not forceful language: \"reconciling accounts until 2 a.m. on Friday\" beats \"extremely inefficient.\" Falsifiable specifics always outperform unfalsifiable hype, and skimming past the problem to rush to the solution is exactly why most pitches fail."
+  }
+ ]
+}

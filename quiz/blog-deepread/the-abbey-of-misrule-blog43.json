@@ -1,0 +1,69 @@
+{
+ "page": "/blog-deepread/the-abbey-of-misrule-blog43.html",
+ "title": "Paul Kingsnorth · The Abbey of Misrule — 机器不是一堆机器，是一座换了主人的王座",
+ "page_en": "/blog-deepread/the-abbey-of-misrule-blog43.en.html",
+ "title_en": "Paul Kingsnorth · The Abbey of Misrule — The Machine is a throne with a new occupant",
+ "src_hash": "1ef30ec2a1f6",
+ "questions": [
+  {
+   "id": "edb6f6d021",
+   "question": "Paul Kingsnorth 认为「机器」（金钱、国家权力与操控性技术缠成的系统）首先是一个故事。按他的逻辑，拆掉它的第一步是什么？",
+   "options": [
+    "发动足够大的政治运动，把技术的控制权夺回到民众手里",
+    "用更精确的数据和技术方案，替换掉它现有的做法",
+    "直接破坏它的关键设施，让系统停摆后再重建",
+    "不再相信它，因为任何「方案」都会被它收编"
+   ],
+   "answer": 3,
+   "explanation": "机器最了不起的天才是能吸收批评者、收编批评、再做成生意；病根又在「一切都能被修好」的信念本身，所以开任何「方案」都是在同一种病里打转。他明说拆掉它的第一步既不是搞破坏，也不是革命，而是不再相信这个故事。",
+   "question_en": "Paul Kingsnorth argues that \"the Machine\" (money, state power, and manipulative technology bound together) is first and foremost a story. By his logic, what's the first step to dismantling it?",
+   "options_en": [
+    "Build a political movement big enough to wrest control of technology back to the people",
+    "Replace its current practices with more precise data and better technical fixes",
+    "Sabotage its key infrastructure, bring the system to a halt, then rebuild",
+    "Stop believing the story, since any \"solution\" gets absorbed and co-opted by it"
+   ],
+   "explanation_en": "The Machine's genius is absorbing its critics, co-opting their critique, and often selling it back. And since the disease is the belief that everything can be fixed, any proposed solution just circles inside the same illness. He says outright that the first step is neither monkeywrenching nor revolution but to stop believing the story."
+  },
+  {
+   "id": "edc2e9b4f2",
+   "question": "启蒙运动把君主和基督一起赶下台之后，按 Kingsnorth「王座」的说法，西方文化的中心发生了什么？",
+   "options": [
+    "王座被现代国家独占，国家权力取代了宗教权威",
+    "王座由「人民」「自由」「进步」这些抽象理念轮流代管",
+    "社会真正进入了祛魅的世俗状态，不再有任何神",
+    "王座没有空着，钱坐了上去，后来「科学」也挤上去与它轮岗"
+   ],
+   "answer": 3,
+   "explanation": "由抽象词轮流代管正是启蒙运动的设想，而他说王座从没空着：每场革命都替资本清了场，钱被解放；王座上还有第二个神「科学」，他称之为假扮成方法的意识形态。所谓祛魅在他看来是个童话，现代世界是一种不承认自己是宗教的宗教。",
+   "question_en": "After the Enlightenment toppled both monarch and Christ, what happened at the center of Western culture, according to Kingsnorth's image of the throne?",
+   "options_en": [
+    "The modern state monopolized the throne, with state power replacing religious authority",
+    "The throne was held in turn by abstractions like \"the people,\" \"freedom,\" and \"progress\"",
+    "Society entered a genuinely disenchanted, secular condition with no gods at all",
+    "The throne didn't stay empty: money took the seat, and later \"Science\" squeezed in to share it in rotation"
+   ],
+   "explanation_en": "Rule by rotating abstractions is what the Enlightenment imagined, but he says the throne never sat empty: every revolution cleared the ground for capital and freed money, and a second god, Science, which he calls an ideology posing as a method, came to share it. Disenchantment, to him, is a fairy tale; modernity is a religion that won't admit it is one."
+  },
+  {
+   "id": "1359a015d5",
+   "question": "越来越多人主张「复兴基督教文明来保卫西方」。身为东正教徒的 Kingsnorth 为什么反对？",
+   "options": [
+    "西方的根源其实是启蒙理性，与基督教关系不大",
+    "这类文化战争注定失败，最后只会让对手阵营获益",
+    "基督教已经无法凝聚世俗化的现代人，强行复兴只会让西方更加分裂",
+    "把这种信仰拿来捍卫财富和强盛，它就成了机器的零件"
+   ],
+   "answer": 3,
+   "explanation": "他认为基督之道与一切文明对立：照着耶稣的话做，任何文明都建不起来；把信仰当黏合剂和武器用，就是机器又换了一身衣服。他并不否认西方的基督教根源，反而引 Dawson 说西方就是基督教世界。",
+   "question_en": "A growing number of people call for reviving Christian civilization to defend the West. Why does Kingsnorth, himself an Orthodox Christian, oppose this?",
+   "options_en": [
+    "The West's real roots lie in Enlightenment reason and have little to do with Christianity",
+    "Culture wars of this kind are bound to fail and will only benefit the opposing camp",
+    "Christianity can no longer unite secularized modern people, so forcing a revival would only divide the West further",
+    "Using a faith that teaches selling everything and not resisting evil to defend wealth and power just makes it another part of the Machine"
+   ],
+   "explanation_en": "He holds that the way of Christ stands against every civilization: take Jesus at his word and no civilization could be built. Wielding faith as glue or a weapon is the Machine changing its clothes once more. He doesn't deny the West's Christian roots; citing Dawson, he says the West simply was Christendom."
+  }
+ ]
+}

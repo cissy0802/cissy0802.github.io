@@ -1,0 +1,69 @@
+{
+ "page": "/writing/ux-writing-day23.html",
+ "title": "写作与表达：设计与设计文案 — Day 23",
+ "page_en": "/writing/ux-writing-day23.en.html",
+ "title_en": "Writing & Expression: Design & UX Copy — Day 23",
+ "src_hash": "aeb4a0bf20d7",
+ "questions": [
+  {
+   "id": "fb3299f4ca",
+   "question": "一个品牌把自己的 voice 定为「活泼俏皮」。到了支付失败页，按「一个声音，多种语气」的原则，文案该怎么处理？",
+   "options": [
+    "继续用俏皮语气加表情，保证全产品的声音一致",
+    "保持同一种人格，但收敛语气：先说没扣款，再说怎么重试",
+    "这里换成正式克制的另一套 voice，严肃页面不该沿用品牌人格",
+    "只给出错误码和客服电话，避免任何语气上的冒犯"
+   ],
+   "answer": 1,
+   "explanation": "Voice 是始终如一的人格，tone 随场景而变：严肃场景换上克制的语气，而不是换掉整个人格，也不是硬套俏皮。用户钱没付成时卖萌像在嘲笑他；把 voice 和 tone 混为一谈正是文章点名的误区。",
+   "question_en": "A brand defines its voice as \"playful and lighthearted.\" On the payment-failed page, how should the copy be handled under the \"one voice, many tones\" principle?",
+   "options_en": [
+    "Stay playful with an emoji so the product's voice stays consistent everywhere",
+    "Keep the same personality but tone it down: say the card wasn't charged, then how to retry",
+    "Switch to a separate, formal voice, since serious pages shouldn't carry the brand personality",
+    "Show only the error code and a support number to avoid any risk of tonal offense"
+   ],
+   "explanation_en": "Voice is the constant personality; tone shifts with the situation. A serious moment calls for a restrained tone, not a different persona, and certainly not forced cheerfulness, which reads as mockery when someone's payment just failed. Conflating voice with tone is exactly the mistake the piece warns against."
+  },
+  {
+   "id": "1c7d990ec8",
+   "question": "服务器宕机，用户此刻做什么都没用。按「发生了什么 + 为什么 + 怎么办」的报错原则，「怎么办」这一段该怎么写？",
+   "options": [
+    "诚实说明正在修，给一个真能做的动作，如看状态页",
+    "省掉「怎么办」，只说清发生了什么和为什么，免得给出无效建议误导用户",
+    "附上错误码，方便用户转述给客服以便排查",
+    "仍写「请重试」，至少给用户一个可以点的出路"
+   ],
+   "answer": 0,
+   "explanation": "无解时，「下一步」就是诚实加最小可行动作；明知重试没用还写「请重试」是欺骗，让用户徒劳撞墙。缺「怎么办」被视为报错最致命的缺陷，而错误码属于给开发者的日志，不该甩给普通用户。",
+   "question_en": "The server is down and nothing the user does will help right now. Under the \"what happened + why + what to do\" principle for error messages, how should the \"what to do\" part be written?",
+   "options_en": [
+    "Say honestly that it's being fixed and offer a minimal real action, like coming back later or checking the status page",
+    "Drop the \"what to do\" part and just explain what happened and why, to avoid giving useless advice that misleads users",
+    "Include the error code so the user can pass it along to support for troubleshooting",
+    "Still say \"please try again,\" so the user at least has something to click"
+   ],
+   "explanation_en": "When there's no fix, the next step is honesty plus the smallest action that actually works. Saying \"try again\" when you know retrying is useless is deceptive and leaves users banging on a wall. Omitting \"what to do\" is called the most damaging gap, and error codes belong in developer logs, not in front of ordinary users."
+  },
+  {
+   "id": "ef84aa7792",
+   "question": "从香农把信息定义为「被消除的不确定性」这个角度看，按钮上写「提交」的问题出在哪？",
+   "options": [
+    "它字数太少，承载的字符信息量不足以说明操作",
+    "它语气生硬，像系统在命令用户而不是邀请",
+    "它是英文 Submit 的直译，中文用户读起来别扭、不够自然",
+    "它能贴在任何按钮上，几乎排除不了任何可能"
+   ],
+   "answer": 3,
+   "explanation": "一个在什么场合都会出现的符号几乎不带信息；「提交」放在哪个按钮上都成立，所以没告诉用户点了会怎样。问题不在字数，「Create my account」也很短，却排除了别的可能。",
+   "question_en": "Viewed through Shannon's definition of information as reduced uncertainty, what's wrong with labeling a button \"Submit\"?",
+   "options_en": [
+    "It's too short to carry enough characters to describe the action",
+    "Its tone is curt, as if the system were ordering the user rather than inviting them",
+    "It's a literal translation that reads awkwardly and unnaturally to users in other languages",
+    "It could go on any button, so it rules out almost nothing and doesn't resolve the user's hesitation"
+   ],
+   "explanation_en": "A symbol that shows up in every context carries almost no information. \"Submit\" fits any button, so it tells users nothing about what will happen. Length isn't the issue: \"Create my account\" is short too, but it rules out the alternatives."
+  }
+ ]
+}

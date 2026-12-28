@@ -1,0 +1,69 @@
+{
+ "page": "/complexity-science/phase-transitions-universality-topic16.html",
+ "title": "相变与普适类 — 细节在临界点上不算数 · 复杂性科学 T16",
+ "page_en": "/complexity-science/phase-transitions-universality-topic16.en.html",
+ "title_en": "Phase Transitions and Universality — Details Stop Counting · Complexity Science T16",
+ "src_hash": "75ffa75366e0",
+ "questions": [
+  {
+   "id": "202260b916",
+   "question": "按重整化群的结论，决定连续相变临界指数（普适类）的只有少数几件事。对一个短程作用的三维磁体，下面哪种改动会让它换到另一个普适类？",
+   "options": [
+    "把晶格从立方排列换成另一种几何形状",
+    "把材料从铁换成镍，临界温度随之从 770 度变成 358 度",
+    "把原子之间的键能整体加强一倍",
+    "让每个单元直接影响所有单元，而不只影响紧挨着的邻居"
+   ],
+   "answer": 3,
+   "explanation": "普适类只由空间维度、序参量分量数（对称性）和相互作用射程三件事决定；改成「每个单元影响所有单元」就从短程变成平均场，β 变成 1/2。材料、Tc、晶格形状、键能都在反复粗粒化中被磨掉的那一边。",
+   "question_en": "Per the renormalization group, only a few things fix a continuous transition's critical exponents, i.e., its universality class. For a three-dimensional magnet with short-range interactions, which change would move it into a different universality class?",
+   "options_en": [
+    "Changing the lattice from a cubic arrangement to a different geometry",
+    "Switching the material from iron to nickel, so Tc shifts from 770 °C to 358 °C",
+    "Doubling the strength of the bonds between atoms across the board",
+    "Making every unit directly influence all other units, not just its nearest neighbors"
+   ],
+   "explanation_en": "A universality class is set only by spatial dimension, the number of order-parameter components (the symmetry), and the range of interaction. Letting each unit influence all others turns short-range into mean-field behavior, with β = 1/2. Material, Tc, lattice geometry, and bond strength are all among the details ground away by repeated coarse-graining."
+  },
+  {
+   "id": "829a9e954a",
+   "question": "已知系统 A 和系统 B 属于同一个普适类，并且测得了 A 的临界温度和临界指数 β。仅凭这一点，关于 B 能可靠推断出什么？",
+   "options": [
+    "B 的标度区（普适成立的走廊）有多宽",
+    "B 在远离临界点时的曲线形状",
+    "B 的临界温度大致在哪里",
+    "B 在贴近临界点时的临界指数 β"
+   ],
+   "answer": 3,
+   "explanation": "同一普适类只允许你推断贴近临界点时曲线的形状（指数）；Tc 在哪、走廊多宽、曲线多高全是材料自己的事。离开那条窄走廊，两种物质立刻各走各的路，远处的形状也不共享。",
+   "question_en": "Systems A and B are known to share a universality class, and you've measured A's critical temperature and its critical exponent β. On that basis alone, what can you reliably infer about B?",
+   "options_en": [
+    "How wide B's scaling window, the corridor where universality holds, is",
+    "The shape of B's curve far from its critical point",
+    "Roughly where B's critical temperature lies",
+    "B's critical exponent β close to its critical point"
+   ],
+   "explanation_en": "Sharing a universality class licenses conclusions only about the shape, meaning the exponents, close to the critical point. Where Tc sits, how wide the corridor is, and how tall the curve is are all material-specific. Outside that narrow corridor the two substances part ways, so the far-from-critical shape isn't shared either."
+  },
+  {
+   "id": "ddd3f72cf3",
+   "question": "铁和氙在各自的临界点附近共享同一个临界指数。按重整化群的解释，为什么材料细节恰好在临界点上不算数？",
+   "options": [
+    "临界点上不同物质的原子间作用力恰好变得一样",
+    "临界点上涨落变得极小，系统行为只剩平均值",
+    "临界点上序参量为 0，系统里已经不剩任何可区分的结构信息",
+    "关联长度发散，粗粒化能一直做，无关参数被磨到 0"
+   ],
+   "answer": 3,
+   "explanation": "每粗粒化一次，绝大多数参数会缩向 0，只剩少数相关参数决定临界行为；关联长度无穷大保证你可以一直退下去，细节才有足够空间被磨没。远离临界点时关联长度很短，退两步就没结构了，细节因而说了算。临界点上涨落恰恰遍布所有尺度，不是变小。",
+   "question_en": "Iron and xenon share the same critical exponent near their respective critical points. In the renormalization-group explanation, why do material details stop mattering precisely at the critical point?",
+   "options_en": [
+    "At the critical point, interatomic forces in different substances happen to become identical",
+    "At the critical point fluctuations become tiny, leaving only average behavior",
+    "At the critical point the order parameter is zero, so no distinguishing structural information remains",
+    "The correlation length diverges, so coarse-graining can be repeated indefinitely and irrelevant parameters get ground down to zero"
+   ],
+   "explanation_en": "Each round of coarse-graining shrinks most parameters toward zero, leaving a few relevant ones to govern critical behavior. An infinite correlation length lets you keep stepping back, giving the details room to be ground away entirely. Far from criticality the correlation length is short, structure vanishes after a couple of steps, and details rule. At the critical point fluctuations span every scale; they don't shrink."
+  }
+ ]
+}

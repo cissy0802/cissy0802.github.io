@@ -1,0 +1,69 @@
+{
+ "page": "/nobel-prizes/chemistry-2022-click-chemistry-prize23.html",
+ "title": "2022 化学奖 · 最好的化学反应，不需要聪明 — 诺奖精读",
+ "page_en": "/nobel-prizes/chemistry-2022-click-chemistry-prize23.en.html",
+ "title_en": "2022 Chemistry · The best reactions don't need to be clever — Nobel Prizes, Explained",
+ "src_hash": "2fbcd8b0940a",
+ "questions": [
+  {
+   "id": "ba8cf3f16b",
+   "question": "贝尔托齐想在活细胞表面用叠氮与炔的点击反应接上荧光分子，却没有用当时已经流行的铜催化版本。她是怎么解决的？",
+   "options": [
+    "铜会产生两种朝向的产物，她改用酰卤代替炔",
+    "铜反应太慢，她改为把细胞加热以加快环加成",
+    "铜进不了细胞，她把催化剂换成细胞自身就有的酶",
+    "铜对活细胞有毒，她改用硬弯进环里的炔，靠环张力不加铜就能快速反应"
+   ],
+   "answer": 3,
+   "explanation": "一价铜能让反应快上千万倍，但对活细胞有毒；她翻到 1961 年的报道：把炔弯进环里，它和叠氮的反应快得近乎爆发，根本不需要铜。2004 年她在人类细胞上演示这个环张力版本，没看到明显毒性。产生两种朝向是只加热时的问题，铜恰恰解决了它。",
+   "question_en": "Bertozzi wanted to attach fluorescent molecules to living cell surfaces with an azide–alkyne click reaction, but didn't use the already-popular copper-catalyzed version. How did she solve the problem?",
+   "options_en": [
+    "Copper yields products in two orientations, so she replaced the alkyne with an acyl halide",
+    "The copper reaction was too slow, so she heated the cells to speed up the cycloaddition",
+    "Copper can't enter cells, so she swapped in an enzyme the cell already has as the catalyst",
+    "Copper is toxic to living cells, so she used an alkyne bent into a ring, whose strain lets it react fast with no copper"
+   ],
+   "explanation_en": "Copper(I) speeds the reaction up roughly ten-million-fold but poisons living cells. She found a 1961 report that an alkyne forced into a ring reacts with azides almost explosively fast without any copper, and in 2004 she demonstrated this strain-promoted version in human cells with no obvious toxicity. The two-orientation problem arises from heating alone; copper is what fixed it."
+  },
+  {
+   "id": "9e900b00a8",
+   "question": "夏普莱斯 2001 年提出点击化学时，明确接受了一个代价。这个代价是什么？",
+   "options": [
+    "放弃高产率，换取能生成更多样的副产物供筛选",
+    "放弃在水和空气中反应，只在严格无水无氧的条件下进行",
+    "放弃用氮、氧原子搭桥，只让碳原子之间直接相连",
+    "放弃精确复制天然分子，换取功能相当的替代品"
+   ],
+   "answer": 3,
+   "explanation": "他主张别再执着于复制天然分子，用已有碳骨架的小块经氮或氧搭桥，挑只有一条路可走的反应；代价是拼出的分子不是天然分子的复制品，但可以找到功能相同的替代品。让碳原子直接相连恰恰是他认为最难缠、要绕开的那一步。",
+   "question_en": "When Sharpless proposed click chemistry in 2001, he explicitly accepted one trade-off. What was it?",
+   "options_en": [
+    "Giving up high yields in exchange for more diverse byproducts to screen",
+    "Giving up reactions in water and air in favor of strictly dry, oxygen-free conditions",
+    "Giving up nitrogen and oxygen bridges in favor of joining carbon atoms directly",
+    "Giving up exact copies of natural molecules in favor of functionally equivalent substitutes built from reliable modules"
+   ],
+   "explanation_en": "He urged chemists to stop chasing replicas of natural molecules and instead link pieces with complete carbon skeletons through nitrogen or oxygen bridges, using reactions with only one path to follow. The price: the results aren't copies of natural products, though they can serve the same function. Joining carbons directly is precisely the hard step he wanted to avoid."
+  },
+  {
+   "id": "3cd5638485",
+   "question": "SQ3370 是第一个在人体内用点击化学「先瞄准、后装弹」的抗癌疗法。按文中的数据，它的早期临床结果该怎么理解？",
+   "options": [
+    "证明了这个平台能在人体里安全工作，但这个药的疗效没有超过普通阿霉素",
+    "疗效明显优于标准化疗，只是因样本太小尚未获批",
+    "证明了点击反应在人体复杂环境中根本无法发生，平台走不通",
+    "药物在肿瘤外大量释放，因毒性过高而被叫停"
+   ],
+   "answer": 0,
+   "explanation": "剂量用到标准剂量的 15 倍也没出现剂量限制性毒性，但软组织肉瘤患者的客观缓解率 14.3%，没超过普通阿霉素，研究按预设标准终止。要把「平台被证明能在人体里工作」和「这一个药值得用」分开看，也别把一切早期结果都读成「只是时间问题」。",
+   "question_en": "SQ3370 was the first cancer therapy to use in-body click chemistry in a \"target first, then deliver the payload\" approach. Based on the figures reported, how should its early clinical results be read?",
+   "options_en": [
+    "It showed the platform can work safely in humans, but this drug's efficacy didn't beat ordinary doxorubicin",
+    "It clearly outperformed standard chemotherapy and awaits approval only because the sample was small",
+    "It showed click reactions simply can't occur in the complex environment of the human body, so the platform is a dead end",
+    "The drug was released widely outside the tumor and was halted for excessive toxicity"
+   ],
+   "explanation_en": "Even at 15 times the standard dose there was no dose-limiting toxicity, but the objective response rate in soft-tissue sarcoma was 14.3%, no better than plain doxorubicin, and the study stopped per its prespecified criteria. Separate \"the platform works in people\" from \"this particular drug is worth using,\" and don't read every early result as just a matter of time."
+  }
+ ]
+}

@@ -6894,6 +6894,141 @@
     "25ba5dee54",
     "a6ba8194b6"
    ]
+  },
+  "/super-individual/agents-md-skill8.html": {
+   "t": "Skill 08 · AGENTS.md 与跨 Harness 可移植性 — Super Individual",
+   "f": "super-individual/agents-md-skill8.json",
+   "q": [
+    "13e5a605c0",
+    "5875a3120b",
+    "1064dde439"
+   ]
+  },
+  "/ai-ml/semantic-search-day22.html": {
+   "t": "AI/ML 详解：语义搜索 — Day 22",
+   "f": "ai-ml/semantic-search-day22.json",
+   "q": [
+    "c121a73442",
+    "8ac3b2c1fd",
+    "7e17341f91"
+   ]
+  },
+  "/cs-papers-deepread/instructgpt-rlhf-paper14.html": {
+   "t": "InstructGPT / RLHF（用人类反馈训练模型听话）— IT 论文精读 Paper 14",
+   "f": "cs-papers-deepread/instructgpt-rlhf-paper14.json",
+   "q": [
+    "8ba7adf413",
+    "c1297ba6f8",
+    "b9727c23f8"
+   ]
+  },
+  "/writing/ux-writing-day23.html": {
+   "t": "写作与表达：设计与设计文案 — Day 23",
+   "f": "writing/ux-writing-day23.json",
+   "q": [
+    "fb3299f4ca",
+    "1c7d990ec8",
+    "ef84aa7792"
+   ]
+  },
+  "/chapter-deepread/ddia-ch09-consistency-and-consensus-book9.html": {
+   "t": "DDIA 第 9 章 · 一致性与共识 — 专业书籍精读 Book 9",
+   "f": "chapter-deepread/ddia-ch09-consistency-and-consensus-book9.json",
+   "q": [
+    "4596543a3c",
+    "fa09a4ddcf",
+    "db7a901b8d"
+   ]
+  },
+  "/complexity-science/emergence-topic2.html": {
+   "t": "涌现 — 上面那层是怎么冒出来的 · 复杂性科学 T2",
+   "f": "complexity-science/emergence-topic2.json",
+   "q": [
+    "c105433a43",
+    "5c8f079369",
+    "3b70cdc571"
+   ]
+  },
+  "/deep-reading/moral-sentiments-read5b.html": {
+   "t": "《道德情操论》",
+   "f": "deep-reading/moral-sentiments-read5b.json",
+   "q": [
+    "11668906e4",
+    "9c686f91bc",
+    "4bc3b237bc"
+   ]
+  },
+  "/complexity-science/phase-transitions-universality-topic16.html": {
+   "t": "相变与普适类 — 细节在临界点上不算数 · 复杂性科学 T16",
+   "f": "complexity-science/phase-transitions-universality-topic16.json",
+   "q": [
+    "202260b916",
+    "829a9e954a",
+    "ddd3f72cf3"
+   ]
+  },
+  "/novel-deepread/search-lost-time-novel7.html": {
+   "t": "追忆似水年华 — 小说精读 No.7",
+   "f": "novel-deepread/search-lost-time-novel7.json",
+   "q": [
+    "2a291887a6",
+    "5ccaf17b19",
+    "c445a1efa2"
+   ]
+  },
+  "/blog-deepread/the-abbey-of-misrule-blog43.html": {
+   "t": "Paul Kingsnorth · The Abbey of Misrule — 机器不是一堆机器，是一座换了主人的王座",
+   "f": "blog-deepread/the-abbey-of-misrule-blog43.json",
+   "q": [
+    "edb6f6d021",
+    "edc2e9b4f2",
+    "1359a015d5"
+   ]
+  },
+  "/history/reform-opening-day4.html": {
+   "t": "历史：改革开放 — Day 4",
+   "f": "history/reform-opening-day4.json",
+   "q": [
+    "978dc4c849",
+    "df73141a27",
+    "8efcda138a"
+   ]
+  },
+  "/nobel-prizes/chemistry-2022-click-chemistry-prize23.html": {
+   "t": "2022 化学奖 · 最好的化学反应，不需要聪明 — 诺奖精读",
+   "f": "nobel-prizes/chemistry-2022-click-chemistry-prize23.json",
+   "q": [
+    "ba8cf3f16b",
+    "9e900b00a8",
+    "3cd5638485"
+   ]
+  },
+  "/writing/pitch-deck-day11.html": {
+   "t": "写作与表达：Pitch Deck 与故事力 — Day 11",
+   "f": "writing/pitch-deck-day11.json",
+   "q": [
+    "c8eda1b589",
+    "240a7b3c8d",
+    "6bd8070ece"
+   ]
+  },
+  "/mathematics/modern-math-day29.html": {
+   "t": "现代纯数学前沿 · Day 29 — Mathematics",
+   "f": "mathematics/modern-math-day29.json",
+   "q": [
+    "9900bb4e60",
+    "b785387417",
+    "593313ad4d"
+   ]
+  },
+  "/chapter-deepread/swegoogle-ch26-afterword-book206.html": {
+   "t": "Software Engineering at Google 第 26 章 · 后记 — 专业书籍精读 Book 206",
+   "f": "chapter-deepread/swegoogle-ch26-afterword-book206.json",
+   "q": [
+    "2a2d7f6ac1",
+    "592004e62f",
+    "33d50f1e00"
+   ]
   }
  },
  "aliases": {
