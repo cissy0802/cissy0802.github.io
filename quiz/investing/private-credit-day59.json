@@ -1,0 +1,69 @@
+{
+ "page": "/investing/private-credit-day59.html",
+ "title": "投资经典：私募信贷的零售化 — Day 59",
+ "page_en": "/investing/private-credit-day59.en.html",
+ "title_en": "Investing Classics: The Retailization of Private Credit — Day 59",
+ "src_hash": "7050518cdcc0",
+ "questions": [
+  {
+   "id": "9e345a45ad",
+   "question": "某季度有 20% 的份额申请赎回一只半流动性私募信贷基金，而回购上限只有 5%，基金按比例兑付。按文章的观点，应该怎样理解这个闸门？",
+   "options": [
+    "闸门只是暂时措施，监管规定基金必须在下一季度全额兑付",
+    "闸门保护的是想赎回的投资者，确保他们最终都能按原来的净值全额拿回资金",
+    "这说明基金出现了故障或欺诈，投资者应立即追究管理人责任",
+    "这是设计好的功能：避免折价抛售，保护留下的人，代价由想退的人承担"
+   ],
+   "answer": 3,
+   "explanation": "半流动性是一份合同条款：平时为真，在所有人同时要用时按比例失效。没有闸门，管理人必须折价卖贷款兑付，损失落在不赎回者身上。BREIT 闸门断续运行十四个月，投资者被困住但基金没被迫折价抛资产；闸门保护基金，不保护你的现金流计划。",
+   "question_en": "In one quarter, holders of 20% of a semi-liquid private credit fund's shares ask to redeem, but the repurchase cap is 5%, so requests are prorated. Per the article, how should this gate be understood?",
+   "options_en": [
+    "The gate is only temporary, since regulations require full payout the following quarter",
+    "The gate protects redeeming investors, ensuring they all eventually get their money back in full at the original NAV",
+    "It signals a malfunction or fraud, and investors should hold the manager accountable at once",
+    "A designed feature: it avoids fire sales and protects those who stay, at the cost of those who want out"
+   ],
+   "explanation_en": "Semi-liquidity is a contract term: true in normal times, prorated away when everyone wants it at once. Without a gate the manager would have to sell loans at a discount, with losses falling on those who stay. BREIT's gate ran on and off for fourteen months; investors were stuck but the fund avoided fire sales. The gate protects the fund, not your cash-flow plans."
+  },
+  {
+   "id": "d39ad56f60",
+   "question": "2022 至 2023 年利率抬升期间，上市 BDC 的二级价格相对报告净值折价 10% 到 25%，同期非上市 BDC 的净值几乎不动。按文章的分析，这最主要说明什么？",
+   "options": [
+    "非上市 BDC 在造假，其报告的净值毫无参考价值",
+    "非上市 BDC 的贷款质量明显更高，因此真实风险更低",
+    "上市 BDC 的折价完全是市场情绪造成的，净值才是真实价格",
+    "平稳净值部分来自模型估值、无人每日报价，用它算风险会高估分散化"
+   ],
+   "answer": 3,
+   "explanation": "这类资产属公允价值第三层，由管理人用模型定值，波动被平滑、夏普比率偏高；两个数字不可能同时正确。文章也说平滑不等于造假，持有至到期的定值在不打算卖时是合理会计，上市折价里也混着情绪；问题在于拿平滑的曲线做组合优化。",
+   "question_en": "During the 2022–2023 rate rise, listed BDCs traded 10–25% below their reported NAV while non-traded BDCs' NAVs barely moved. Per the article, what does this mainly show?",
+   "options_en": [
+    "Non-traded BDCs are committing fraud, and their reported NAVs are worthless",
+    "Non-traded BDCs hold clearly better loans and therefore carry less real risk",
+    "The listed discount was purely market sentiment, and NAV is the true price",
+    "The calm NAV partly reflects model marks and no daily pricing, so using it for risk overstates diversification"
+   ],
+   "explanation_en": "These assets are Level 3, valued by managers' models, so volatility is smoothed and Sharpe ratios inflated; the two numbers can't both be right. The article also says smoothing isn't fraud: hold-to-maturity valuation is reasonable when you don't intend to sell, and listed discounts include sentiment. The problem is feeding smoothed curves into portfolio optimization."
+  },
+  {
+   "id": "a9d2679592",
+   "question": "英国 Woodford Equity Income 基金 2019 年暂停交易并清算，投资者损失约三成。按文章的分析，这次事故的根本错配在哪里？",
+   "options": [
+    "基金经理选股失误，买入了基本面糟糕的公司",
+    "基金使用了过高的杠杆，市场下跌时被迫平仓、损失放大",
+    "监管过严，强制基金在不利时点出售资产",
+    "每日赎回的承诺套在以年计才能变现的资产上"
+   ],
+   "answer": 3,
+   "explanation": "文章称它是外壳错配的标准教材：错配不在资产，在外壳，每日赎回承诺与底层变现周期不匹配。私募信贷的闸门正是在吸收这个教训，把代价写进条款，而条款恰是零售投资者最不读的部分。",
+   "question_en": "The UK's Woodford Equity Income Fund suspended dealing in 2019 and was liquidated, with investors losing about 30%. Per the article, what was the fundamental mismatch?",
+   "options_en": [
+    "The manager picked stocks badly, buying companies with poor fundamentals",
+    "The fund used too much leverage and was forced to sell as markets fell, magnifying losses",
+    "Overly strict regulation forced the fund to sell assets at a bad time",
+    "A daily-redemption promise wrapped around assets that took years to sell"
+   ],
+   "explanation_en": "The article calls it the textbook wrapper mismatch: the problem wasn't the assets but the wrapper, a daily-dealing promise against assets that took years to liquidate. Private credit's gates absorb this lesson by writing the cost into the terms, which retail investors are least likely to read."
+  }
+ ]
+}

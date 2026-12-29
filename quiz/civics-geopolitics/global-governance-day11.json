@@ -1,0 +1,69 @@
+{
+ "page": "/civics-geopolitics/global-governance-day11.html",
+ "title": "政治·法律·地缘：全球治理",
+ "page_en": "/civics-geopolitics/global-governance-day11.en.html",
+ "title_en": "Civics · Law · Geopolitics: Global Governance",
+ "src_hash": "24c9291d95ea",
+ "questions": [
+  {
+   "id": "c2a6e56314",
+   "question": "联合国安理会给五个常任理事国否决权，按全球治理的机制分析，这样设计的主要用意是什么？",
+   "options": [
+    "让安理会在大国冲突时能够迅速做出强制决定",
+    "只是一项过渡安排，待成员国增加后再由联合国大会多数决逐步取消",
+    "按各国对联合国的出资比例分配权力，体现出资责任",
+    "给大国不掀桌的理由，把它们留在体系内，避免重蹈国联覆辙"
+   ],
+   "answer": 3,
+   "explanation": "否决权是刻意的激励设计：给最有实力打大仗的国家一个刹车，换它们留在桌边；代价是大国当事时安理会易瘫痪。按出资加权投票是 IMF 和世行的规则。改否决权本身又需 P5 同意，形成自锁，并没有逐步取消的安排。",
+   "question_en": "The UN Security Council gives its five permanent members a veto. Per the mechanism analysis of global governance, what is this design mainly for?",
+   "options_en": [
+    "To let the Council make swift binding decisions when great powers clash",
+    "Merely a transitional arrangement, to be phased out later by General Assembly majority once membership grew",
+    "To allocate power in proportion to each state's financial contribution to the UN",
+    "To give great powers a reason not to walk away, keeping them inside and avoiding the League of Nations' fate"
+   ],
+   "explanation_en": "The veto is a deliberate incentive: a brake for the states most able to wage major war, in exchange for staying at the table; the cost is paralysis when a great power is itself a party. Contribution-weighted voting is the IMF and World Bank rule. Changing the veto itself requires P5 consent, a self-locking design, with no phase-out planned."
+  },
+  {
+   "id": "0cbd9e5f81",
+   "question": "有人说：全球气候治理推不动，是因为国际组织太官僚无能，换一批能干的人就好了。按治理赤字的分析，这个说法错在哪？",
+   "options": [
+    "它低估了国际组织的强制力，其实它们已有足够权力，只是不愿使用",
+    "它把责任推给了组织，而真正的原因是个别国家道德败坏",
+    "它忽视了气候问题本身并不紧迫，各国观望是合理的",
+    "把结构问题读成能力问题：问题全球、权力在国家，换人也补不上"
+   ],
+   "answer": 3,
+   "explanation": "治理赤字的病根是唯一能强制执行的仍是主权国家，自愿合作又受集体行动困境拖累，激励结构本身奖励拖延、惩罚合作。文章明确说这不是谁道德败坏；国际组织被授予的权力本就有限，不能不给牙齿又怪它咬不动。",
+   "question_en": "Someone says global climate governance stalls because international organizations are bureaucratic and incompetent, and better staff would fix it. Per the governance-deficit analysis, what's wrong with this?",
+   "options_en": [
+    "It underestimates international organizations' enforcement power; they have enough but choose not to use it",
+    "It blames organizations when the real cause is the moral failings of particular countries",
+    "It ignores that climate change isn't actually urgent, so countries are rational to wait",
+    "It misreads a structural problem as one of competence: problems are global, power is national, and new staff can't close the gap"
+   ],
+   "explanation_en": "The deficit stems from sovereign states remaining the only enforcers while voluntary cooperation suffers from collective-action problems, so the incentive structure itself rewards delay and punishes cooperation. The article says explicitly it isn't anyone's moral failing; organizations were given very limited power to begin with, and you can't deny them teeth then blame them for not biting."
+  },
+  {
+   "id": "b9716605c4",
+   "question": "同样是大气类全球公共品，臭氧层管制相对成功，气候治理却难得多。按文章的分析，关键差别在哪？",
+   "options": [
+    "成本收益分布不同：臭氧替代成本可控，减排则成本当下付、收益远且共享",
+    "臭氧层问题由一个霸权国家单方面出钱解决，气候问题没有",
+    "臭氧层是排他性的私人物品，可以只让出钱的国家受益",
+    "气候问题的科学证据不足，各国无法达成共识"
+   ],
+   "answer": 0,
+   "explanation": "文章把差别归到成本收益的分布上：臭氧替代技术成本可控、各国收益较明确；减排成本当下付、收益几十年后还全球共享，各国责任与发展阶段悬殊。两者都是非排他、非竞争的公共品；文章没有把臭氧的成功归于霸权供给。",
+   "question_en": "Both are atmospheric global public goods, yet ozone protection was relatively successful while climate governance is far harder. Per the article, what's the key difference?",
+   "options_en": [
+    "Cost-benefit distribution: ozone substitutes were affordable, while emission cuts cost now and pay off later and globally",
+    "Ozone depletion was solved by one hegemon paying unilaterally, which hasn't happened for climate",
+    "The ozone layer is an excludable private good that can benefit only the countries that pay",
+    "The science on climate is too weak for countries to reach consensus"
+   ],
+   "explanation_en": "The article attributes the gap to the distribution of costs and benefits: ozone substitutes were affordable and benefits fairly clear, whereas emission cuts are paid now, yield returns decades later and are shared by all, with responsibilities and development levels far apart. Both are non-excludable, non-rival public goods, and the article doesn't credit hegemonic provision for the ozone success."
+  }
+ ]
+}

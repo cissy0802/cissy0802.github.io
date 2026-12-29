@@ -1,0 +1,69 @@
+{
+ "page": "/deep-research/ai-profit-pools-deep.html",
+ "title": "AI 价值链的利润池会落在哪一层?——五层账本与一个转圈的资金环(深入版) — BigCat Deep Research",
+ "page_en": "/deep-research/ai-profit-pools-deep.en.html",
+ "title_en": "Where Will the Profit Pools of the AI Value Chain Settle? Five Layers of Ledgers and a Circular Flow of Money (Deep Dive) — BigCat Deep Research",
+ "src_hash": "8fb6f4f1807c",
+ "questions": [
+  {
+   "id": "40232be7db",
+   "question": "比较 AI 价值链各层「利润落在哪」时，为什么不宜用净利润来量云厂商这一层？",
+   "options": [
+    "净利润扣除了税费，会系统性地低估云层相对于芯片层的盈利能力",
+    "云厂商的净利润受汇率波动影响太大，季度之间不可比",
+    "云厂商不单独披露净利润，只能用收入近似",
+    "净利润含对实验室股权的估值上调，会把模型层估值重复计入"
+   ],
+   "answer": 3,
+   "explanation": "文章选用分部经营利润，理由是 2026 年净利润被前沿实验室估值重估严重扭曲：Amazon 一季税前利润约 $505 亿来自对 Anthropic 优先股的上调，Alphabet 单季净利是经营利润的 2.75 倍。拿净利润比较，等于把模型层的估值重复计进云层和芯片层。",
+   "question_en": "When comparing where profits land across the AI value chain, why is net income a poor yardstick for the cloud layer?",
+   "options_en": [
+    "Net income is after tax, so it systematically understates cloud profitability relative to the chip layer",
+    "Cloud net income swings too much with exchange rates to compare quarter to quarter",
+    "Cloud companies don't disclose net income separately, so revenue has to stand in for it",
+    "Net income includes markups on lab stakes, double-counting the model layer's valuation"
+   ],
+   "explanation_en": "The article uses segment operating profit because 2026 net income was badly distorted by revaluations of frontier labs: about $50.5B of Amazon's pretax income in one quarter came from marking up Anthropic preferred stock, and Alphabet's quarterly net income was 2.75x its operating income. Comparing on net income would count the model layer's valuation again in the cloud and chip layers."
+  },
+  {
+   "id": "de3854163c",
+   "question": "关于 AI 需求在存储芯片里造成的稀缺租金，文章的判断是什么？",
+   "options": [
+    "通用 DRAM 和 NAND 吃到的租金比 HBM 更厚，且迁移可能是暂时的",
+    "存储厂利润率仍远低于 NVIDIA，租金牢牢留在 GPU 设计环节",
+    "HBM 作为 AI 专用存储拿走了绝大部分租金，通用 DRAM 和 NAND 基本没有受益",
+    "定制芯片的兴起消灭了芯片层的利润，租金全部流向了云厂商"
+   ],
+   "answer": 0,
+   "explanation": "Micron 分部数据显示含 HBM 的 Cloud Memory 毛利 83%，低于其他事业部的约 90%：AI 造成的是整个存储市场缺货涨价。存储厂利润率已超过 NVIDIA，但 NVIDIA 计划靠自身提价把毛利拉回，所以迁移可能是暂时的；定制芯片只是在层内重新分配利润。",
+   "question_en": "What does the article conclude about the scarcity rent AI demand has created in memory chips?",
+   "options_en": [
+    "Commodity DRAM and NAND earn fatter rents than HBM, and the shift may be temporary",
+    "Memory makers' margins remain far below NVIDIA's, so the rent stays firmly with GPU design",
+    "HBM, as AI-specific memory, captures nearly all the rent while commodity DRAM and NAND barely benefit",
+    "The rise of custom chips has wiped out chip-layer profits, sending all the rent to cloud providers"
+   ],
+   "explanation_en": "Micron's segment data show the HBM-heavy Cloud Memory unit at 83% gross margin, below roughly 90% elsewhere: AI has caused a shortage and price rise across the whole memory market. Memory makers now out-earn NVIDIA, but NVIDIA plans to raise its own prices to restore margins, so the migration may be temporary; custom silicon merely redistributes profit within the chip layer."
+  },
+  {
+   "id": "4a9bcf1f92",
+   "question": "有人用光纤泡沫类比 AI 基建：建设者就算破产，留下的资产也会被后来者廉价接手、长期造福使用者。文章认为这个类比在哪里最可能失效？",
+   "options": [
+    "AI 基建主要由政府出资，不存在建设者破产的可能",
+    "光纤是模块化商品，而 GPU 是整合产品，利润一定留在建设者手里",
+    "GPU 几年就被淘汰，能廉价接手的是厂房电力和场地，不是算力",
+    "AI 的使用者是少数大公司，不像互联网那样有广泛的使用者受益"
+   ],
+   "answer": 2,
+   "explanation": "「建设者破产、使用者受益」依赖资产寿命长、能被几十年使用。GPU 会计寿命 5 到 6 年，经济寿命可能更短，所以过度建设留下的廉价遗产是晶圆厂、电力设施、已接入电网的场地和机房外壳，不是算力。",
+   "question_en": "Someone compares AI infrastructure to the fiber bubble: even if builders go bust, their assets get picked up cheaply and benefit users for decades. Where does the article say this analogy is most likely to break?",
+   "options_en": [
+    "AI infrastructure is mostly government-funded, so builders can't go bankrupt",
+    "Fiber is a modular commodity while GPUs are integrated products, so profit must stay with the builders",
+    "GPUs are obsolete within years; what's cheaply inherited is fabs, power and sites, not compute",
+    "AI's users are a few large companies, so there's no broad base of users to benefit as with the internet"
+   ],
+   "explanation_en": "'Builders go bust, users benefit' relies on long-lived assets that can be used for decades. GPUs have 5–6 year accounting lives and possibly shorter economic ones, so an overbuild would leave behind cheap fabs, power facilities, grid-connected sites and data-center shells, not compute."
+  }
+ ]
+}

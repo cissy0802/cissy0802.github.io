@@ -1,0 +1,69 @@
+{
+ "page": "/chapter-deepread/fosa-digest01-architect-soft-skills-book228.html",
+ "title": "FoSA 合辑 · 架构师的表达与职业：画清楚、管得刚好、谈得下来 — 专业书籍精读 Book 228",
+ "page_en": "/chapter-deepread/fosa-digest01-architect-soft-skills-book228.en.html",
+ "title_en": "FoSA Digest · The Architect's Craft and Career: Draw It Clearly, Steer Just Enough, Negotiate It Through — Book Deep Read 228",
+ "src_hash": "251772daa5ea",
+ "questions": [
+  {
+   "id": "06eeb0692c",
+   "question": "FoSA 建议架构师在设计早期用白板随手画图，而不是一开始就用专业工具精心绘制。主要理由是什么？",
+   "options": [
+    "专业工具画图成本太高，早期项目预算有限，应当节省",
+    "投入越久越依恋，精心画的图错了也舍不得推翻",
+    "低保真草图更符合 C4 模型的上下文层，专业工具只适合画代码层",
+    "白板图能让业务方看懂，专业工具画出的图只有开发者能读"
+   ],
+   "answer": 1,
+   "explanation": "书里叫它非理性的产物依恋：花两小时画的图你会下意识护着它。草图像便签，撕掉不心疼，所以先潦草地画，等大家点头再精画。这与 C4 分层、受众是谁无关，也不是为了省钱。",
+   "question_en": "FoSA advises architects to sketch on a whiteboard early in design rather than drawing carefully in a professional tool from the start. What's the main reason?",
+   "options_en": [
+    "Professional diagramming tools are costly, and early projects should save budget",
+    "The longer you invest, the more attached you get, so a polished diagram is hard to discard even when wrong",
+    "Low-fidelity sketches suit the C4 context level, while professional tools are only for the code level",
+    "Whiteboard sketches are readable by business stakeholders, whereas tool-drawn diagrams are only for developers"
+   ],
+   "explanation_en": "The book calls it irrational artifact attachment: after spending two hours on a diagram you unconsciously defend it. A sketch is like a sticky note you don't mind tearing up, so draw roughly first and polish once people agree. It has nothing to do with C4 levels, audiences or saving money."
+  },
+  {
+   "id": "af7bc5a53f",
+   "question": "一个团队成员彼此熟悉、人数少、经验丰富，但项目复杂且周期很长。按 FoSA 的控制力打分法，架构师该怎么定位？",
+   "options": [
+    "五个因子各按 ±20 打分加总，大致抵消就站中间，并随阶段重打",
+    "项目复杂就必须严格把控，连类设计和工具库都由架构师拍板",
+    "团队既然资深就应该尽量放手，当一个只画图、不跟进实现的扶手椅架构师",
+    "控制力取决于架构师的性格，应保持自己一贯的管理风格"
+   ],
+   "answer": 0,
+   "explanation": "书把该管多紧拆成团队熟悉度、规模、经验、项目复杂度、周期五个因子，每个记 +20 或 −20 后加总看方向；这里三项放手、两项收紧，结果偏中间。这套方法改编自弹性领导，强调控制力是随阶段调整的参数而不是性格；±20 只是启发式，不是精确公式。",
+   "question_en": "A team knows each other well, is small and experienced, but the project is complex and long-running. Under FoSA's control-scoring method, where should the architect position themselves?",
+   "options_en": [
+    "Score five factors at ±20 and sum; if they roughly cancel, sit near the middle and rescore by phase",
+    "Since the project is complex, control tightly and personally decide even class design and libraries",
+    "Since the team is senior, step back as far as possible and be an armchair architect who draws diagrams without following implementation",
+    "Control level depends on the architect's personality, so keep a consistent personal management style"
+   ],
+   "explanation_en": "The book breaks 'how tight' into five factors (team familiarity, size, experience, project complexity, duration), each scored +20 or −20 and summed; here three point to loosening and two to tightening, landing near the middle. Adapted from elastic leadership, it treats control as a parameter adjusted by phase, not personality; the ±20 values are a heuristic, not a precise formula."
+  },
+  {
+   "id": "7a9d4a2aa7",
+   "question": "两位架构师在会上争论服务之间该用消息队列还是 REST，越争越僵。按 FoSA 对架构师之间谈判的建议，最好的做法是什么？",
+   "options": [
+    "把决定权交给业务方，用对方听得懂的数字来裁决",
+    "先搬出成本和时间，用预算约束迫使对方让步",
+    "引导对方自己得出结论，而不是直接摆出自己的理由和判断",
+    "做个接近生产的概念验证，让延迟和吞吐数据说话"
+   ],
+   "answer": 3,
+   "explanation": "书的原则是演示胜过讨论：与其辩论，不如做 POC 让数据说话，咄咄逼人只会让对方更坚持。用对方语言和数字、成本留到最后是对业务方的招数；引导对方自己得出结论主要用于开发者。",
+   "question_en": "Two architects keep arguing in a meeting over whether services should use a message queue or REST, and it's getting heated. Per FoSA's advice on negotiating with other architects, what's best?",
+   "options_en": [
+    "Hand the decision to business stakeholders and settle it with numbers they understand",
+    "Lead with cost and schedule, using budget limits to force the other side to concede",
+    "Guide the other architect to reach the conclusion themselves rather than laying out your own reasons and judgment",
+    "Build a production-like proof of concept and let latency and throughput numbers decide"
+   ],
+   "explanation_en": "The book's rule is 'demonstration defeats discussion': instead of debating, build a POC and let the data talk; being combative only entrenches the other side. Speaking the other party's language and saving cost for last are tactics for business stakeholders, and guiding people to their own conclusion is aimed mainly at developers."
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "page": "/talk-deepread/ricard-habits-of-happiness-talk7.html",
+ "title": "Matthieu Ricard ·《幸福的习惯》— 幸福是一门可以练的手艺",
+ "page_en": "/talk-deepread/ricard-habits-of-happiness-talk7.en.html",
+ "title_en": "Matthieu Ricard · The habits of happiness — happiness as a trainable skill",
+ "src_hash": "3bbe6d34a2fb",
+ "questions": [
+  {
+   "id": "243fdb0964",
+   "question": "按 Matthieu Ricard 对「快乐」与「安适」的区分，下面哪种情况最能说明一个人拥有的是安适而不只是快乐？",
+   "options": [
+    "他把生活中让自己不快的条件逐一排除，因此无论遇到什么，情绪都能长期保持平稳",
+    "他学会了在负面情绪升起时迅速转移注意力，保持心情愉快",
+    "亲人去世时他深感悲伤，内心深处的宁静却没有瓦解",
+    "他找到了一种能持续带来愉悦、吃多少都不腻的活动"
+   ],
+   "answer": 2,
+   "explanation": "Ricard 把安适定义为贯穿并托住所有情绪状态的深层宁静，像海的深处不随海面风暴改变，所以人可以一边难过一边安适。靠排除不快条件维持平稳，恰恰是他批评的向外凑齐条件的幸福，缺一样就塌。",
+   "question_en": "By Matthieu Ricard's distinction between pleasure and well-being, which case best shows someone has well-being rather than mere pleasure?",
+   "options_en": [
+    "They have removed, one by one, every condition that upsets them, so whatever happens their mood stays steady",
+    "They have learned to quickly redirect attention whenever a negative emotion arises, staying cheerful",
+    "When a loved one dies they grieve deeply, yet their underlying calm does not collapse",
+    "They have found an activity that gives lasting pleasure and never grows stale however much they do it"
+   ],
+   "explanation_en": "Ricard defines well-being as a deep serenity that runs through and underlies all emotional states, like the ocean depths that storms on the surface leave unchanged, so one can be sad and still have it. Keeping steady by eliminating unpleasant conditions is exactly the outward, condition-dependent happiness he says collapses as soon as one thing is missing."
+  },
+  {
+   "id": "ac89528dd1",
+   "question": "Ricard 论证「仇恨、嫉妒不是心的本性、心可以被改造」，他的核心推理是什么？",
+   "options": [
+    "仇恨若是心的本性就该随时都在，而情绪其实来来去去",
+    "脑成像显示长期禅修者大脑结构与常人不同，说明情绪倾向可以被训练改变",
+    "两种相反的心理因素不能同时发生，所以只要培养慈爱，仇恨就会被永久消除",
+    "人类天性向善，负面情绪只是环境造成的扭曲，去掉坏环境心就会回到本来状态"
+   ],
+   "answer": 0,
+   "explanation": "他用镜子与染料的类比：镜子能映出任何脸却不被染脏；仇恨若是心的本性就该无处不在，但情绪都来来去去，所以有改造余地。「相反因素不能并存」是他给出的具体方法（配解药），不是证明心可改造的论证，也不保证永久消除。",
+   "question_en": "How does Ricard argue that hatred and jealousy are not the mind's intrinsic nature, so the mind can be transformed?",
+   "options_en": [
+    "If hatred were the mind's nature it would always be present, but emotions come and go",
+    "Brain imaging shows long-term meditators have different brain structure, proving emotional tendencies can be trained",
+    "Two opposite mental factors cannot occur at once, so cultivating love will permanently eliminate hatred",
+    "Human nature is inherently good, and negative emotions are distortions from a bad environment that vanish once it is removed"
+   ],
+   "explanation_en": "He uses the mirror and dye images: a mirror reflects any face without being stained, and if hatred were intrinsic it would be everywhere, yet emotions are transient, so there is room for change. 'Opposites can't coexist' is his method (applying antidotes), not the argument that change is possible, and it promises no permanent eradication."
+  },
+  {
+   "id": "ba391f197f",
+   "question": "关于 Ricard 2004 年 TED 演讲中展示的惊跳反射证据，后来正式发表的研究实际显示了什么？",
+   "options": [
+    "它没能重复演讲中的结果，禅修状态下的惊跳反应与分心对照完全相同",
+    "它确认了禅修者的惊跳压制是一种稳定特质，在日常状态下同样存在",
+    "它扩展到多名禅修者，证明长期禅修者对任何爆炸声都能保持完全不动",
+    "它只是单人案例，且在无预警爆炸下他与对照者基本无差别"
+   ],
+   "answer": 3,
+   "explanation": "2012 年发表的是单人案例研究：两种禅修确实让反应小于分心对照，但在最接近「突然爆炸」的无预警条件下，他与 12 名对照者大多没有差别。所以惊跳压制出现在他知道要来并刻意进入状态时，不是随身携带的特质。",
+   "question_en": "What did the eventually published study behind the startle-reflex evidence in Ricard's 2004 TED talk actually show?",
+   "options_en": [
+    "It failed to reproduce the talk's claim: startle under meditation was identical to the distraction control",
+    "It confirmed that meditators' startle suppression is a stable trait present in everyday states too",
+    "It was extended to many meditators and showed long-term practitioners stay perfectly still at any blast",
+    "It was a single-person case study, and with no warning he barely differed from controls"
+   ],
+   "explanation_en": "The 2012 paper was a case study of one person. Both meditation styles did reduce responses relative to the distraction control, but in the unwarned condition, closest to a sudden blast, most of his responses did not differ from 12 controls. The suppression appeared when he knew it was coming and deliberately entered a state, not as a portable trait."
+  }
+ ]
+}

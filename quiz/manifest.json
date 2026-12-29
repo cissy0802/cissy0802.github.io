@@ -7029,6 +7029,141 @@
     "592004e62f",
     "33d50f1e00"
    ]
+  },
+  "/talk-deepread/ricard-habits-of-happiness-talk7.html": {
+   "t": "Matthieu Ricard ·《幸福的习惯》— 幸福是一门可以练的手艺",
+   "f": "talk-deepread/ricard-habits-of-happiness-talk7.json",
+   "q": [
+    "243fdb0964",
+    "ac89528dd1",
+    "ba391f197f"
+   ]
+  },
+  "/system-design/security-day24.html": {
+   "t": "Day 24 · 安全基础 (Security) — System Design",
+   "f": "system-design/security-day24.json",
+   "q": [
+    "7805f2ca8a",
+    "7ca0a3d80e",
+    "9faca49071"
+   ]
+  },
+  "/complexity-science/ref-brusselator.html": {
+   "t": "布鲁塞尔器 · 参考库 · 复杂性科学",
+   "f": "complexity-science/ref-brusselator.json",
+   "q": [
+    "72747f6372",
+    "5bca2af6e3",
+    "1172cfa44d"
+   ]
+  },
+  "/deep-research/ai-profit-pools-deep.html": {
+   "t": "AI 价值链的利润池会落在哪一层?——五层账本与一个转圈的资金环(深入版) — BigCat Deep Research",
+   "f": "deep-research/ai-profit-pools-deep.json",
+   "q": [
+    "40232be7db",
+    "de3854163c",
+    "4a9bcf1f92"
+   ]
+  },
+  "/chapter-deepread/fosa-digest01-architect-soft-skills-book228.html": {
+   "t": "FoSA 合辑 · 架构师的表达与职业：画清楚、管得刚好、谈得下来 — 专业书籍精读 Book 228",
+   "f": "chapter-deepread/fosa-digest01-architect-soft-skills-book228.json",
+   "q": [
+    "06eeb0692c",
+    "af7bc5a53f",
+    "7a9d4a2aa7"
+   ]
+  },
+  "/art-aesthetics/color-language-day13.html": {
+   "t": "艺术与审美：色彩的语言",
+   "f": "art-aesthetics/color-language-day13.json",
+   "q": [
+    "4023403df7",
+    "9048e07e34",
+    "80cb0b0866"
+   ]
+  },
+  "/civics-geopolitics/global-governance-day11.html": {
+   "t": "政治·法律·地缘：全球治理",
+   "f": "civics-geopolitics/global-governance-day11.json",
+   "q": [
+    "c2a6e56314",
+    "0cbd9e5f81",
+    "b9716605c4"
+   ]
+  },
+  "/deep-reading/emperor-of-all-maladies-read137.html": {
+   "t": "《众病之王》",
+   "f": "deep-reading/emperor-of-all-maladies-read137.json",
+   "q": [
+    "a0bb5f4466",
+    "1f71ea9036",
+    "f8ae97b4e2"
+   ]
+  },
+  "/health-longevity/sexual-health-day41.html": {
+   "t": "健康长寿 Day 41 — 性健康与功能",
+   "f": "health-longevity/sexual-health-day41.json",
+   "q": [
+    "8edb8c1e9f",
+    "93f5a738a6",
+    "ebde335034"
+   ]
+  },
+  "/chapter-deepread/contdelivery-ch08-automated-acceptance-testing-book19.html": {
+   "t": "持续交付 第 8 章 · 自动化验收测试 — 专业书籍精读 Book 19",
+   "f": "chapter-deepread/contdelivery-ch08-automated-acceptance-testing-book19.json",
+   "q": [
+    "ffbad8c129",
+    "791b6ec640",
+    "fd8f53c4c3"
+   ]
+  },
+  "/chapter-deepread/fosa-ch01-introduction-book208.html": {
+   "t": "FoSA 第 1 章 · 引论：架构是什么、架构师做什么 — 专业书籍精读 Book 208",
+   "f": "chapter-deepread/fosa-ch01-introduction-book208.json",
+   "q": [
+    "b1c828df5f",
+    "84378efdef",
+    "0f93110e4b"
+   ]
+  },
+  "/novel-deepread/cease-understand-world-novel144.html": {
+   "t": "当我们不再理解世界 — 小说精读 No.144",
+   "f": "novel-deepread/cease-understand-world-novel144.json",
+   "q": [
+    "7d94b96c46",
+    "218d04e232",
+    "c2ed5eaee6"
+   ]
+  },
+  "/investing/private-credit-day59.html": {
+   "t": "投资经典：私募信贷的零售化 — Day 59",
+   "f": "investing/private-credit-day59.json",
+   "q": [
+    "9e345a45ad",
+    "d39ad56f60",
+    "a9d2679592"
+   ]
+  },
+  "/parenting/money-deepen-day39.html": {
+   "t": "育儿与教育：金钱观深化 — Day 39",
+   "f": "parenting/money-deepen-day39.json",
+   "q": [
+    "2ec239a303",
+    "9f65eb177b",
+    "0c4f2df53f"
+   ]
+  },
+  "/super-individual/skill-authoring-skill6.html": {
+   "t": "Skill 06 · 官方 Authoring 最佳实践精读 — Super Individual",
+   "f": "super-individual/skill-authoring-skill6.json",
+   "q": [
+    "0da5586006",
+    "297bfa3644",
+    "6c50fbfca7"
+   ]
   }
  },
  "aliases": {
@@ -7042,6 +7177,7 @@
   "/deep-research/learning-science-plain.html": "/deep-research/learning-science-deep.html",
   "/deep-research/release-detection-plain.html": "/deep-research/release-detection-deep.html",
   "/deep-research/scalable-oversight-plain.html": "/deep-research/scalable-oversight-deep.html",
-  "/deep-research/scaling-wall-plain.html": "/deep-research/scaling-wall-deep.html"
+  "/deep-research/scaling-wall-plain.html": "/deep-research/scaling-wall-deep.html",
+  "/deep-research/ai-profit-pools-plain.html": "/deep-research/ai-profit-pools-deep.html"
  }
 }

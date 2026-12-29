@@ -1,0 +1,69 @@
+{
+ "page": "/novel-deepread/cease-understand-world-novel144.html",
+ "title": "当我们不再理解世界 — 小说精读 No.144",
+ "page_en": "/novel-deepread/cease-understand-world-novel144.en.html",
+ "title_en": "When We Cease to Understand the World — Novels, Deep-Read No.144",
+ "src_hash": "bd192d466570",
+ "questions": [
+  {
+   "id": "7d94b96c46",
+   "question": "拉巴图特《当我们不再理解世界》最核心的叙事装置是什么，它为什么有效？",
+   "options": [
+    "故意把史实写错，引导读者去查证，从而反思科学史的可靠性",
+    "全书由一位虚构的叙述者贯穿，用他的回忆把五位科学家串在一起",
+    "虚构比例逐篇递增而语气不变，前面的事实替后面的虚构担保",
+    "每一篇都在页边标出哪些是史实、哪些是虚构，让读者自行判断"
+   ],
+   "answer": 2,
+   "explanation": "作者在书末说明第一篇只有一段虚构、往后比例逐篇增加，却不说哪一句是编的；正文同一种语气和密度写到底，读者带着读第一篇时的信任读完了后面的幻觉和发烧。这本书恰恰不标注虚实，没有贯穿的主人公。",
+   "question_en": "What is the central narrative device of Labatut's When We Cease to Understand the World, and why does it work?",
+   "options_en": [
+    "It deliberately gets historical facts wrong to push readers to check, prompting reflection on the reliability of history",
+    "A fictional narrator runs through the whole book, linking the five scientists through his memories",
+    "Invention rises story by story while the tone stays the same, so early facts vouch for later fiction",
+    "Each story marks in the margins which parts are history and which are invented, leaving readers to judge"
+   ],
+   "explanation_en": "An afterword says only one passage of the first piece is invented and the proportion grows thereafter, without saying which sentences; the same tone and density run throughout, so readers carry the trust earned by the first piece into the later hallucinations and fevers. The book deliberately doesn't mark fact from fiction and has no continuous protagonist."
+  },
+  {
+   "id": "218d04e232",
+   "question": "书中把弗里茨·哈伯的合成氨、伊普尔毒气和后来的齐克隆写进同一条线索。按文章的解读，拉巴图特借此想表达什么？",
+   "options": [
+    "创造与毁灭是同一种能力的不同面孔，人没法只要一半",
+    "科学本身是有罪的，科学家应当为一切后果受审",
+    "合成氨的贡献足以抵消毒气的罪责，诺贝尔奖的决定是正确的",
+    "哈伯是被军队利用的天真学者，责任在国家而不在个人"
+   ],
+   "answer": 0,
+   "explanation": "从普鲁士蓝、氰化物到齐克隆，看似化学掌故，最后合成同一样东西的不同面孔；氮肥和毒气出现在同一页，克拉拉之死夹在中间，拒绝读者把这个人切成两半。文章明说作者的意思不是科学有罪，而是理解世界与毁灭世界的能力从同一处长出；他也不替诺贝尔奖之争下判决。",
+   "question_en": "The book traces Fritz Haber's ammonia synthesis, the Ypres gas attack and later Zyklon along a single thread. Per the article's reading, what is Labatut getting at?",
+   "options_en": [
+    "Creation and destruction are faces of one capability, and you can't take only half",
+    "Science itself is guilty, and scientists should stand trial for all consequences",
+    "The benefit of ammonia synthesis outweighs the guilt of gas warfare, so the Nobel decision was right",
+    "Haber was a naive scholar exploited by the army, so responsibility lies with the state, not him"
+   ],
+   "explanation_en": "From Prussian blue to cyanide to Zyklon, what reads like chemical trivia turns out to be one thing's many faces; fertilizer and poison gas share a page, with Clara's death between them, refusing to let readers split the man in two. The article says the point isn't that science is guilty but that the power to understand and the power to destroy grow from the same place; nor does he rule on the Nobel question."
+  },
+  {
+   "id": "c2ed5eaee6",
+   "question": "文章认为《当我们不再理解世界》对量子力学的处理有一处「最漂亮、也最需要警惕」的跳跃。这指的是什么？",
+   "options": [
+    "把不确定性原理归因于测量仪器不够精密，混淆了技术限制和原理限制",
+    "把薛定谔写成哥本哈根诠释的拥护者，颠倒了他的真实立场",
+    "把「无法形成直观图像」写成「世界不可理解」，而量子力学预言极其精确",
+    "把矩阵力学和薛定谔方程写成互相矛盾的理论，忽视了它们结果一致"
+   ],
+   "answer": 2,
+   "explanation": "文章说书中科学骨架基本可靠，但不确定性和不再理解世界有时被写得像神秘启示；量子力学至今是最精确的理论之一，不理解的是诠释而非预言。书里明确写了不确定性不是仪器问题、两套理论结果一致，薛定谔一直反对哥本哈根诠释，猫正是用来嘲讽它的。",
+   "question_en": "The article says When We Cease to Understand the World makes one leap about quantum mechanics that is 'its most beautiful and most in need of caution'. What is it?",
+   "options_en": [
+    "Attributing the uncertainty principle to imprecise instruments, confusing a technical limit with a fundamental one",
+    "Portraying Schrödinger as a champion of the Copenhagen interpretation, reversing his real position",
+    "Turning 'we can't form an intuitive picture' into 'the world is unintelligible', though quantum predictions are extremely precise",
+    "Presenting matrix mechanics and Schrödinger's equation as contradictory, ignoring that they give the same results"
+   ],
+   "explanation_en": "The article says the book's scientific skeleton is largely sound, but uncertainty and 'ceasing to understand' are sometimes written as mystical revelation; quantum mechanics remains one of the most precise theories, and what's not understood is its interpretation, not its predictions. The book does say uncertainty isn't about instruments and that the two theories agree, and Schrödinger opposed Copenhagen, inventing the cat to mock it."
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "page": "/complexity-science/ref-brusselator.html",
+ "title": "布鲁塞尔器 · 参考库 · 复杂性科学",
+ "page_en": "/complexity-science/ref-brusselator.en.html",
+ "title_en": "The Brusselator · Reference Library · Complexity Science",
+ "src_hash": "8d1a55fe6ff3",
+ "questions": [
+  {
+   "id": "72747f6372",
+   "question": "布鲁塞尔器能够持续振荡，最依赖下面哪个条件？",
+   "options": [
+    "反应中包含某种特殊的催化物质，能周期性地改变反应方向",
+    "外界持续供料、清走废料，使体系始终到不了平衡",
+    "四个反应中有一步是可逆的，使体系能在两种状态间来回切换",
+    "体系里有足够多的自由变量，足以产生复杂的混沌行为"
+   ],
+   "answer": 1,
+   "explanation": "文章强调原料被外界按住、废料被清走是全部关键：有人持续付账，体系永远到不了平衡，BZ 反应最终安静下来正是因为原料用完。模型要证明的恰恰是不需要特殊成分；它的四步都不可逆，只有两个变量也不会出现混沌。",
+   "question_en": "What does the Brusselator's sustained oscillation depend on most?",
+   "options_en": [
+    "The reactions include a special catalyst that periodically reverses the direction of reaction",
+    "Reactants are fed and waste removed from outside, so the system never reaches equilibrium",
+    "One of the four reactions is reversible, letting the system switch back and forth between two states",
+    "The system has enough free variables to generate complex chaotic behavior"
+   ],
+   "explanation_en": "The article stresses that clamped reactants and removed waste are the whole key: someone keeps paying the bill, so the system never reaches equilibrium, and the real BZ reaction falls quiet precisely when its reactants run out. The model's point is that no special ingredient is needed; all four steps are irreversible, and with only two variables chaos is impossible."
+  },
+  {
+   "id": "5bca2af6e3",
+   "question": "按布鲁塞尔器给出的「振荡最小零件清单」，一个体系要自发出现持续的节律，需要哪组要素？",
+   "options": [
+    "三分子同时碰撞的反应、精确匹配的初始浓度，加上封闭的容器",
+    "严格的负反馈、可逆的反应步骤，加上接近平衡的稳定环境",
+    "强烈的正反馈、足够多的反应物种类，加上外界的周期性扰动",
+    "自催化的正反馈、带延迟的负反馈，加上不停的物料流"
+   ],
+   "answer": 3,
+   "explanation": "文章的结论是：一个自催化的正反馈、一个带延迟的负反馈、一股不停的物料流就够了，糖酵解、细胞周期、捕食者-猎物循环都装着这三样。极限环的振幅不取决于初始浓度，而体系一旦封闭或接近平衡就会停下来。",
+   "question_en": "According to the Brusselator's 'minimal parts list' for oscillation, what does a system need to produce a sustained rhythm on its own?",
+   "options_en": [
+    "A three-molecule collision step, precisely tuned initial concentrations, and a closed container",
+    "Strict negative feedback, reversible reaction steps, and a stable near-equilibrium environment",
+    "Strong positive feedback, many kinds of reactants, and periodic forcing from outside",
+    "Autocatalytic positive feedback, delayed negative feedback, and a continuous flow of matter"
+   ],
+   "explanation_en": "The article's conclusion is that autocatalytic positive feedback, delayed negative feedback and a constant throughput of matter suffice; glycolysis, the cell cycle and predator-prey cycles all share these three. A limit cycle's amplitude doesn't depend on starting concentrations, and a closed or near-equilibrium system winds down."
+  },
+  {
+   "id": "1172cfa44d",
+   "question": "有人想用布鲁塞尔器来计算某个真实 BZ 反应的振荡周期，并顺便解释它在某些条件下出现的混沌。按文章的说法，这样用错在哪里？",
+   "options": [
+    "模型只描述空间上的图灵斑图，不能用来讨论时间上的振荡",
+    "模型适用于接近平衡的体系，而 BZ 反应离平衡太远，所以结果会偏大",
+    "它只给定性结论，三分子反应是编的，二维系统也不可能出现混沌",
+    "模型参数需要先用实验数据校准，只要校准得当，周期和混沌都能算出来"
+   ],
+   "answer": 2,
+   "explanation": "文章列出它的边界：参数 A、B 不对应可测量，只给定性结论；2X+Y→3X 是为写出最短自催化项编出来的；二维连续系统被庞加莱-本迪克松定理排除了混沌。它恰恰假设体系被无限远拖离平衡，加不加扩散分别给出时间振荡和空间斑图。",
+   "question_en": "Someone wants to use the Brusselator to compute the oscillation period of a real BZ reaction, and also to explain the chaos it shows under some conditions. Per the article, what's wrong with that?",
+   "options_en": [
+    "The model only describes spatial Turing patterns and cannot address oscillation in time",
+    "The model applies to near-equilibrium systems, and BZ is too far from equilibrium, so results would come out too large",
+    "It gives only qualitative results, its three-molecule step is invented, and a two-variable system can't be chaotic",
+    "The parameters must first be calibrated to experimental data; once calibrated, both the period and the chaos can be computed"
+   ],
+   "explanation_en": "The article lists its limits: A and B map to no measurable quantity, so results are qualitative; 2X+Y→3X was invented as the shortest autocatalytic term; and the Poincaré–Bendixson theorem rules out chaos in a two-variable continuous system. It actually assumes the system is driven infinitely far from equilibrium, and with or without diffusion it yields temporal oscillation or spatial patterns."
+  }
+ ]
+}

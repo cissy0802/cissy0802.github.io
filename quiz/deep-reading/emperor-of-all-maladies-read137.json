@@ -1,0 +1,69 @@
+{
+ "page": "/deep-reading/emperor-of-all-maladies-read137.html",
+ "title": "《众病之王》",
+ "page_en": "/deep-reading/emperor-of-all-maladies-read137.en.html",
+ "title_en": "The Emperor of All Maladies",
+ "src_hash": "084e472ec4ea",
+ "questions": [
+  {
+   "id": "a0bb5f4466",
+   "question": "霍尔斯特德的根治性乳房切除术统治乳腺癌治疗几十年，按《众病之王》的分析，它最根本的方法论问题是什么？",
+   "options": [
+    "它误把癌症当成全身体液失衡，认为局部手术没有意义",
+    "它切得还太保守，没能在癌细胞从中心向外扩散之前及时把它截住",
+    "手术缺少麻醉和消毒，病人死于感染而非癌症本身",
+    "复发总被归为切得不够，理论从未被检验，直到随机试验推翻它"
+   ],
+   "answer": 3,
+   "explanation": "离心学说认为切得越宽越深越好，失败就是加码不够，于是理论不可证伪。费希尔的随机试验显示几种做法生存率无显著差别：癌症要么还局限在局部，要么早已撒向全身，手术大小不是决定性变量。认为癌症是全身体液病的是盖伦的黑胆汁说。",
+   "question_en": "Halsted's radical mastectomy dominated breast cancer treatment for decades. Per The Emperor of All Maladies, what was its fundamental methodological flaw?",
+   "options_en": [
+    "It mistook cancer for a systemic humoral imbalance, deeming local surgery pointless",
+    "It was still too conservative, failing to cut out the cancer before it spread outward from the center",
+    "Surgery lacked anesthesia and antisepsis, so patients died of infection rather than cancer",
+    "Recurrence was always blamed on not cutting enough, so the theory went untested until randomized trials overturned it"
+   ],
+   "explanation_en": "The centrifugal theory held that wider and deeper was better, and any failure meant not going far enough, making it unfalsifiable. Fisher's randomized trial found no significant survival difference: tumors were either still local or already disseminated, so the extent of surgery wasn't the deciding factor. The systemic-humor view was Galen's black-bile theory."
+  },
+  {
+   "id": "1f71ea9036",
+   "question": "某项癌症筛查推广后，被筛出的病人「确诊后生存时间」明显变长了。按书中的讨论，为什么这不足以证明筛查有效？",
+   "options": [
+    "筛查会造成辐射伤害，抵消了它延长的寿命",
+    "早确诊本身会拉长确诊后生存，还会抓到慢或无害的肿瘤，应看死亡是否减少",
+    "筛查查出的病人往往更年轻，自然寿命更长",
+    "确诊后生存时间受药物进步影响，与筛查无关"
+   ],
+   "answer": 1,
+   "explanation": "领先时间偏倚让人更早知道而不是更晚死；病程长度偏倚使筛查更易抓到长得慢、预后好的肿瘤；过度诊断把本不会致害的「癌」算进治愈名单。唯一可靠的标准是随机试验里两组的总死亡或该癌症死亡是否减少：早发现不等于活得更久。",
+   "question_en": "After a cancer screening program is rolled out, survival time after diagnosis among screened patients rises markedly. Per the book, why doesn't this prove screening works?",
+   "options_en": [
+    "Screening causes radiation harm that cancels out the extra years it adds",
+    "Earlier diagnosis lengthens post-diagnosis survival by itself and catches slow or harmless tumors; look at whether deaths fall",
+    "Screened patients tend to be younger and so naturally live longer",
+    "Post-diagnosis survival reflects advances in drugs and has nothing to do with screening"
+   ],
+   "explanation_en": "Lead-time bias means people learn earlier rather than die later; length bias makes screening favor slow-growing tumors with better prognoses; overdiagnosis adds harmless 'cancers' to the cured list. The only reliable test is whether total or cancer-specific deaths drop in randomized trials: early detection is not the same as living longer."
+  },
+  {
+   "id": "f8ae97b4e2",
+   "question": "按《众病之王》的叙述，单药化疗治疗儿童白血病为什么只带来短暂缓解，后来又是怎样被攻克的？",
+   "options": [
+    "白血病由病毒引起，后来找到了相应的抗病毒疗法",
+    "药物剂量太低，后来把单一药物的剂量一路加到足以摧毁骨髓的程度才治愈",
+    "缓解后癌细胞全部消失，复发是新的独立癌症，后来靠定期筛查早发现",
+    "单药为耐药细胞清场；靠多药联合、长期维持并攻打脑部避难所才赢"
+   ],
+   "answer": 3,
+   "explanation": "单药化疗相当于体内的自然选择，耐药细胞被留下。组合化疗利用同时对多种机制都耐药的概率极低；平克尔的全疗法再加上长期维持和脑部放疗，因为血脑屏障让大脑成了避难所。加剂量配骨髓移植是后来用于晚期乳腺癌、试验未显示获益的做法。",
+   "question_en": "Per The Emperor of All Maladies, why did single-drug chemotherapy for childhood leukemia give only brief remissions, and how was the disease eventually beaten?",
+   "options_en": [
+    "Leukemia was caused by a virus, and a matching antiviral therapy was eventually found",
+    "The dose was too low; raising a single drug all the way to marrow-destroying levels finally cured it",
+    "Remission eliminated every cancer cell, relapses were new cancers, and regular screening solved it",
+    "A single drug clears the way for resistant cells; combined drugs, long maintenance and attacking the brain sanctuary won"
+   ],
+   "explanation_en": "Single-agent therapy is natural selection inside the patient, leaving resistant cells behind. Combination therapy exploits how unlikely it is for one cell to resist several mechanisms at once; Pinkel's total therapy added long maintenance and cranial radiation because the blood-brain barrier made the brain a sanctuary. High doses with marrow transplant were later used in advanced breast cancer, where trials showed no benefit."
+  }
+ ]
+}

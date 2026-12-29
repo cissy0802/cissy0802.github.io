@@ -1,0 +1,69 @@
+{
+ "page": "/super-individual/skill-authoring-skill6.html",
+ "title": "Skill 06 · 官方 Authoring 最佳实践精读 — Super Individual",
+ "page_en": "/super-individual/skill-authoring-skill6.en.html",
+ "title_en": "Skill 06 · Reading the Official Authoring Guide — Super Individual",
+ "src_hash": "b955dd633aab",
+ "questions": [
+  {
+   "id": "0da5586006",
+   "question": "写 Claude skill 时，「SKILL.md 正文建议少于 500 行」和「Claude Code 列表里 description 加 when_to_use 按 1536 字符截断」这两条约束，哪种理解是对的？",
+   "options": [
+    "两条都是硬限制，超出任何一条 skill 都无法安装",
+    "500 行是硬限制，超了 skill 会加载失败；1536 只是建议，超了模型仍会读完",
+    "500 行是软建议，超了只是每次都吞全文；1536 是硬截断，超出部分被砍",
+    "两条都是软建议，只影响 token 开销，不影响是否被触发"
+   ],
+   "answer": 2,
+   "explanation": "文章特别点出最常见的失败模式就是把两者搞反：500 行超了什么都不会发生，只是该拆了；1536 是真砍，写在 description 末尾的关键触发词可能根本没进模型视野，于是 skill 选不中。",
+   "question_en": "When writing a Claude skill, how should you understand 'keep the SKILL.md body under 500 lines' versus 'description plus when_to_use is truncated at 1,536 characters in the Claude Code listing'?",
+   "options_en": [
+    "Both are hard limits; exceeding either prevents the skill from installing",
+    "500 lines is a hard limit and the skill fails to load beyond it; 1,536 is advisory and the model still reads it all",
+    "500 lines is a soft guideline that just costs tokens on each trigger; 1,536 is a hard cut that drops the excess",
+    "Both are soft guidelines that affect token cost only, not whether the skill is triggered"
+   ],
+   "explanation_en": "The article calls out exactly this mix-up as the common failure mode: going over 500 lines does nothing except signal it's time to split; 1,536 really truncates, so a key trigger phrase at the end of the description may never reach the model and the skill won't get picked."
+  },
+  {
+   "id": "297bfa3644",
+   "question": "官方最佳实践要求 skill 的所有 reference 文件都从 SKILL.md 直接链接，不要 SKILL.md → advanced.md → details.md 这样嵌套。背后的机制是什么？",
+   "options": [
+    "嵌套时 Claude 常用 head -100 只扫开头，拿到残缺信息",
+    "嵌套文件会在启动时全部预加载，占用大量常驻 token",
+    "嵌套层级过多会让 skill 超过 1536 字符的列表截断上限",
+    "嵌套引用会导致 YAML frontmatter 解析失败，skill 无法安装"
+   ],
+   "answer": 0,
+   "explanation": "文章引的是官方的具体行为观察：嵌套时模型常不完整读文件，只先看个开头。同一机制解释了另一条规矩：超过 100 行的 reference 开头要放目录，因为模型很可能只看到前 100 行。附带文件是用到才读，不会启动时预加载。",
+   "question_en": "Official best practice says every reference file should link directly from SKILL.md, not nest like SKILL.md → advanced.md → details.md. What's the underlying mechanism?",
+   "options_en": [
+    "With nesting, Claude often skims with head -100 and gets incomplete information",
+    "Nested files are all preloaded at startup, consuming lots of always-on tokens",
+    "Too many nesting levels push the skill past the 1,536-character listing cutoff",
+    "Nested references break YAML frontmatter parsing, so the skill can't install"
+   ],
+   "explanation_en": "The article cites a specific observed behavior: with nesting, the model often doesn't read files fully but skims the start. The same mechanism explains another rule: references over 100 lines should open with a table of contents, since the model may only see the first 100 lines. Bundled files load only when used, never at startup."
+  },
+  {
+   "id": "6c50fbfca7",
+   "question": "按 skill 写作的「自由度阶梯」，数据库迁移和代码审查这两类任务分别该怎么写指令？",
+   "options": [
+    "迁移给死命令并注明不许改参数，审查只给几个方向",
+    "数据库迁移让模型按判断执行，代码审查给出精确的命令序列",
+    "两者都写成固定的五步流程，保证每次结果一致",
+    "两者都只给方向，让模型自行选择最佳做法"
+   ],
+   "answer": 0,
+   "explanation": "判据只有一条：任务有多脆弱。迁移是两侧悬崖的窄桥，只有一条安全路径，要给死命令加护栏；代码审查是旷野，多条路都通，只给方向。把审查钉成固定步骤，模型就不会再去看这个仓库特有的坑；给迁移写「按你的判断」迟早出事。",
+   "question_en": "Under the 'degrees of freedom' ladder for writing skills, how should instructions differ for a database migration versus a code review?",
+   "options_en": [
+    "Give the migration an exact command with no flag changes; give the review just a few directions",
+    "Let the model use its judgment for the migration, and give the code review an exact command sequence",
+    "Write both as a fixed five-step procedure so results are always consistent",
+    "Give only general direction for both and let the model choose the best approach"
+   ],
+   "explanation_en": "The one criterion is how fragile the task is. A migration is a narrow bridge with cliffs on both sides, one safe path, so give exact commands with guardrails; code review is an open field where many routes work, so give direction only. Pinning review to fixed steps stops the model noticing repo-specific pitfalls, and 'use your judgment' on a migration eventually breaks something."
+  }
+ ]
+}

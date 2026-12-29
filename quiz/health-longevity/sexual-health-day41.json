@@ -1,0 +1,69 @@
+{
+ "page": "/health-longevity/sexual-health-day41.html",
+ "title": "健康长寿 Day 41 — 性健康与功能",
+ "page_en": "/health-longevity/sexual-health-day41.en.html",
+ "title_en": "Health & Longevity Day 41 — Sexual Health & Function",
+ "src_hash": "f263acb16a82",
+ "questions": [
+  {
+   "id": "8edb8c1e9f",
+   "question": "一位睾酮水平正常、没有症状的中年男性想靠补充睾酮来抗衰老。按文章的说法，结果最可能是什么？",
+   "options": [
+    "会直接诱发前列腺癌，所以只有老年人才禁用",
+    "能有效延缓衰老，但需要定期监测红细胞压积",
+    "会显著增加主要心血管事件，这正是 TRAVERSE 试验发现的风险",
+    "没有抗衰获益，反而会抑制自身产量，导致睾丸萎缩和不育"
+   ],
+   "answer": 3,
+   "explanation": "补睾酮是对有症状且实验室确诊缺乏者的治疗；对正常者无获益，外源激素通过负反馈压低 LH，内源产量随之下降。TRAVERSE 试验恰恰显示规范治疗未增加确诊者的主要心血管事件，补睾酮致前列腺癌也未被大型数据支持。",
+   "question_en": "A middle-aged man with normal testosterone and no symptoms wants to take testosterone to slow aging. Per the article, what's the most likely outcome?",
+   "options_en": [
+    "It would directly cause prostate cancer, which is why it's contraindicated only in older men",
+    "It would effectively slow aging, though hematocrit would need regular monitoring",
+    "A marked rise in major cardiovascular events, the risk the TRAVERSE trial uncovered",
+    "No anti-aging benefit; it suppresses his own production, causing testicular atrophy and infertility"
+   ],
+   "explanation_en": "Testosterone therapy is for people with symptoms plus lab-confirmed deficiency; in normal men it gives no benefit, and negative feedback lowers LH so endogenous output falls. TRAVERSE actually found proper therapy did not raise major cardiovascular events in diagnosed men, and large datasets do not support testosterone causing prostate cancer."
+  },
+  {
+   "id": "93f5a738a6",
+   "question": "一位产后女性有慢性盆腔疼痛、尿急和性交痛，她每天加倍练习 Kegel 收缩，症状却越来越重。按文章的说法，最可能的原因和对策是什么？",
+   "options": [
+    "她在收缩时没有同时收紧臀部和腹部，动作不到位",
+    "她练得还不够，应坚持至少 12 周并继续增加收缩次数",
+    "她的症状说明盆底训练对女性无效，应直接改用手术",
+    "可能是高张型盆底，需要放松和呼吸训练，并找专业评估"
+   ],
+   "answer": 3,
+   "explanation": "文章强调不是所有问题都是太弱：产后或慢性盆腔痛常是高张型，盲目猛练 Kegel 反而加重疼痛、尿急与性交痛，需要的是放松与呼吸，先辨是弱还是紧。正确的收缩也恰恰不应同时收紧臀、腹、腿。坚持 12 周是针对压力性尿失禁的强化训练。",
+   "question_en": "A postpartum woman has chronic pelvic pain, urinary urgency and painful intercourse. She doubles her daily Kegels, but symptoms worsen. Per the article, what's the likely cause and remedy?",
+   "options_en": [
+    "She isn't tightening her glutes and abdominals along with the contraction, so her technique is off",
+    "She isn't training enough and should persist for at least 12 weeks while adding more contractions",
+    "Her symptoms show pelvic floor training doesn't work for women, so she should go straight to surgery",
+    "Likely a hypertonic pelvic floor needing relaxation and breathing work plus a professional assessment"
+   ],
+   "explanation_en": "The article stresses that not every problem is weakness: postpartum or chronic pelvic pain is often hypertonic, and pushing Kegels harder worsens pain, urgency and dyspareunia; what's needed is relaxation and breathing, after first telling weak from tight. Proper contractions should in fact avoid clenching glutes, abs or thighs. The 12-week course is strengthening for stress incontinence."
+  },
+  {
+   "id": "ebde335034",
+   "question": "一位 52 岁、绝经 2 年的女性潮热严重，但因为听说 2002 年 WHI 研究显示激素治疗危险而不敢用。按文章引述的立场，该怎么看？",
+   "options": [
+    "是否启动应完全看单次 FSH 检测结果，而不是年龄或症状",
+    "WHI 已证明激素治疗对所有年龄的女性都危险，应改用睾酮",
+    "激素治疗只对骨密度有益，对潮热无效，所以不值得冒险",
+    "WHI 恐慌来自平均 63 岁的晚启动者；绝经 10 年内启动通常利大于弊"
+   ],
+   "answer": 3,
+   "explanation": "文章提到时间窗假说：60 岁前或绝经 10 年内启动，控热潮、护骨、缓泌尿生殖症状的获益大于风险；WHI 的结论来自平均 63 岁的晚启动人群，被错误套到所有人身上。围绝经期诊断靠症状和月经史，FSH 单点意义有限。",
+   "question_en": "A 52-year-old woman two years past menopause has severe hot flashes but is afraid of hormone therapy because she heard the 2002 WHI study showed it was dangerous. Per the position the article cites, how should she view this?",
+   "options_en": [
+    "The decision should rest entirely on a single FSH test rather than age or symptoms",
+    "WHI proved hormone therapy is dangerous for women of every age, so she should use testosterone instead",
+    "Hormone therapy only helps bone density and does nothing for hot flashes, so it isn't worth the risk",
+    "The WHI scare came from late starters averaging 63; started within 10 years of menopause, benefits usually outweigh risks"
+   ],
+   "explanation_en": "The article cites the timing hypothesis: started before 60 or within 10 years of menopause, the benefits (controlling hot flashes, protecting bone, easing genitourinary symptoms) outweigh the risks; WHI's findings came from late starters averaging 63 and were wrongly applied to everyone. Perimenopause is diagnosed by symptoms and menstrual history, and a single FSH reading means little."
+  }
+ ]
+}

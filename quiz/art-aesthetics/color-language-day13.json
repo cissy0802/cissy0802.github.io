@@ -1,0 +1,69 @@
+{
+ "page": "/art-aesthetics/color-language-day13.html",
+ "title": "艺术与审美：色彩的语言",
+ "page_en": "/art-aesthetics/color-language-day13.en.html",
+ "title_en": "Art & Aesthetics: The Language of Color",
+ "src_hash": "74607a1e0c69",
+ "questions": [
+  {
+   "id": "4023403df7",
+   "question": "一张海报用红绿两色各占一半，看起来很俗。如果想保留红绿这对互补色，按色彩配色的面积法则该怎么改？",
+   "options": [
+    "把两种颜色的纯度同时调高，让对比更强烈",
+    "让一种颜色占大面积，另一种只作小面积点缀",
+    "保持各占一半，但在两色交界处加一条白边隔开",
+    "再加入黄、蓝、紫等更多颜色，让画面更丰富"
+   ],
+   "answer": 1,
+   "explanation": "互补色放在一起会互相点亮，但大面积硬碰硬容易俗；诀窍是一主一辅一点缀，大致 60:30:10，大面积用一个、小面积用另一个。加更多颜色恰恰违背了「配色是减法」，新手配色乱往往是每种颜色给得太多。",
+   "question_en": "A poster split half red, half green looks tacky. If you want to keep this complementary pair, how should you fix it according to the area rule of color harmony?",
+   "options_en": [
+    "Raise the saturation of both colors to sharpen the contrast",
+    "Let one color dominate a large area and use the other only as a small accent",
+    "Keep the half-and-half split but separate the two with a white border",
+    "Add yellow, blue, purple and more colors to make it richer"
+   ],
+   "explanation_en": "Complementary colors make each other glow, but large blocks clashing head-on look cheap; the trick is a dominant, a secondary and an accent, roughly 60:30:10, with one color large and the other small. Adding more colors goes against 'harmony is subtraction': beginners' palettes look messy usually because every color gets too much space."
+  },
+  {
+   "id": "9048e07e34",
+   "question": "画家想让画中的阳光显得格外明亮，按色彩的语言一文的说法，关键手段是什么？",
+   "options": [
+    "加大调色板上颜料的种类，让光影层次更丰富",
+    "尽量用最亮、最鲜艳的颜料把受光面涂满",
+    "暖色受光面与冷色阴影并置，用冷暖对比造光",
+    "把整张画压成低饱和的灰调，再用纯白点出高光"
+   ],
+   "answer": 2,
+   "explanation": "文章说画家用冷暖关系造光：受光面暖、阴影冷，两者并置画面就有立体和光感，不是涂得多亮；印象派在明黄麦田边压一笔蓝紫阴影就是例子。丰富也不靠颜料多，大师常只用十来种颜料。低饱和灰调是莫兰迪追求安静克制的路子，不是造光。",
+   "question_en": "A painter wants the sunlight in a picture to look especially bright. According to the article on the language of color, what's the key technique?",
+   "options_en": [
+    "Use a wider range of pigments to enrich the gradations of light and shadow",
+    "Cover the lit areas with the brightest, most saturated paints available",
+    "Set warm lit areas against cool shadows, creating light through warm-cool contrast",
+    "Mute the whole painting into low-saturation grays, then pick out highlights in pure white"
+   ],
+   "explanation_en": "The article says painters build light from warm-cool relationships: warm lit faces beside cool shadows give form and luminosity, not sheer brightness; the Impressionists' blue-violet shadow beside a yellow wheat field is the example. Richness doesn't come from more pigments either; masters often used about ten. Low-saturation grays are Morandi's route to quiet restraint, not to light."
+  },
+  {
+   "id": "80cb0b0866",
+   "question": "消防车的鲜红和旧砖墙的暗红给人的感受截然不同。按色彩心理一节，这说明了什么？",
+   "options": [
+    "颜色的情绪很大程度取决于纯度与明暗，不只取决于色相",
+    "红色的含义由文化决定，所以不同场合、不同的人看到的红意思也不同",
+    "只有色相决定冷暖，纯度和明暗只影响好不好看",
+    "人对颜色的反应完全是后天联想，身体本身没有反应"
+   ],
+   "answer": 0,
+   "explanation": "文章的说法是颜色的情绪七分在纯度与明暗，不只在色相：高纯的红张扬，发灰发暗的红沉稳。这里两种红色相相同、文化也相同，所以不是文化差异造成的；文章也说颜色先作用于身体、再被文化解释。",
+   "question_en": "A fire engine's vivid red and an old brick wall's dull red feel completely different. According to the section on color psychology, what does this show?",
+   "options_en": [
+    "A color's emotional effect depends heavily on saturation and value, not just hue",
+    "Red's meaning is culturally determined, so it means different things in different settings and to different people",
+    "Only hue determines warmth or coolness; saturation and value only affect attractiveness",
+    "Our response to color is purely learned association, with no bodily reaction at all"
+   ],
+   "explanation_en": "The article says color's emotion lies mostly in saturation and lightness, not just hue: a pure red is loud, a grayed, dark red is steady. Both reds here share the same hue and culture, so it isn't a cultural difference; the article also says color acts on the body first and is then interpreted by culture."
+  }
+ ]
+}

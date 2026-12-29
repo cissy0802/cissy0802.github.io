@@ -1,0 +1,69 @@
+{
+ "page": "/chapter-deepread/fosa-ch01-introduction-book208.html",
+ "title": "FoSA 第 1 章 · 引论：架构是什么、架构师做什么 — 专业书籍精读 Book 208",
+ "page_en": "/chapter-deepread/fosa-ch01-introduction-book208.en.html",
+ "title_en": "FoSA Ch 1 · Introduction: What Architecture Is, What Architects Do — Book Deep Read 208",
+ "src_hash": "790a5c512ccc",
+ "questions": [
+  {
+   "id": "b1c828df5f",
+   "question": "按 FoSA 第 1 章对架构的四维定义，「只有业务层和服务层能访问数据库，表现层不行」和「服务之间尽量用异步消息通信」分别属于什么？",
+   "options": [
+    "前者是架构特征，描述系统成败标准；后者是架构结构，描述整体形状",
+    "前者是设计原则，可以变通；后者是架构决策，破例需审批",
+    "两者都是架构决策，都必须严格遵守",
+    "前者是架构决策，破例需审批；后者是设计原则，可按场景变通"
+   ],
+   "answer": 3,
+   "explanation": "书中正是用这两个例子区分：架构决策是系统必须遵守的硬规则，破例要走评审委员会之类的审批；设计原则是指导意见，开发者可在具体场景另选。架构特征指可用、可扩展这类 -ility，结构指采用的架构风格。",
+   "question_en": "Under FoSA Chapter 1's four-dimension definition of architecture, what are 'only the business and services layers may access the database, not the presentation layer' and 'services should prefer asynchronous messaging'?",
+   "options_en": [
+    "The first is an architecture characteristic defining success criteria; the second is the structure describing the overall shape",
+    "The first is a design principle that can be bent; the second is an architecture decision requiring approval for exceptions",
+    "Both are architecture decisions that must be strictly followed",
+    "The first is an architecture decision needing approval for exceptions; the second is a design principle that can adapt"
+   ],
+   "explanation_en": "The book uses exactly these two examples: architecture decisions are hard rules the system must follow, with exceptions going through something like a review board; design principles are guidelines developers may override in context. Characteristics are the -ilities such as availability and scalability, and structure is the architecture style."
+  },
+  {
+   "id": "84378efdef",
+   "question": "一位架构师声称自己找到了一个「只有好处、没有坏处」的设计方案。按 FoSA 第一定律，最合理的反应是什么？",
+   "options": [
+    "更可能是还没找到代价，应继续追问它换了什么",
+    "没有代价的方案说明需求过于简单，不需要架构师参与",
+    "既然没有缺点，就应把它定为团队的最佳实践在各项目推广",
+    "先上线观察，如果出了问题再说明它有代价"
+   ],
+   "answer": 0,
+   "explanation": "第一定律是软件架构里的一切都是权衡，推论是：如果觉得发现了一个不是权衡的东西，更可能是还没找到代价。这条也把「最佳实践」请下神坛：同一个选择换个上下文就可能成为负债，Segment 拆微服务后又合并回单体就是例子。",
+   "question_en": "An architect claims to have found a design with only upsides and no downsides. Under FoSA's First Law, what's the sensible response?",
+   "options_en": [
+    "More likely they haven't found the cost yet; keep asking what it trades away",
+    "A cost-free option means the requirements are too simple to need an architect",
+    "Since it has no drawbacks, adopt it as a team best practice across projects",
+    "Ship it and watch; if problems appear, then concede it has costs"
+   ],
+   "explanation_en": "The First Law says everything in software architecture is a trade-off, with the corollary that if you think you've found something that isn't, you probably just haven't identified the trade-off yet. It also dethrones 'best practices': the same choice can become a liability in another context, as with Segment merging its microservices back into a monolith."
+  },
+  {
+   "id": "0f93110e4b",
+   "question": "一套系统几年后换了新团队接手，他们能从代码看懂系统怎么运作，却把一条看似多余的关键约束拆掉了，引发故障。按 FoSA 的第二定律，原团队最该补上的是什么？",
+   "options": [
+    "画一张更完整的结构图，标出所有模块和调用关系",
+    "写更详细的代码注释，解释每个函数是怎么实现的",
+    "把这条约束改成设计原则，让新团队可以自行判断",
+    "记下关键决定为什么这么选、放弃了哪些备选"
+   ],
+   "answer": 3,
+   "explanation": "第二定律是「为什么」比「怎么做」更重要：后人能从代码看出系统怎么工作，却看不出当年为什么这么选；理由一丢，就会把关键约束当冗余拆掉。所以要把背景、决定、后果写下来，这就是后文的 ADR。代码注释和结构图解释的仍是怎么做。",
+   "question_en": "Years later a new team takes over a system. They can see from the code how it works, but they remove a key constraint that looked redundant and cause an outage. Under FoSA's Second Law, what should the original team have provided?",
+   "options_en": [
+    "A more complete structure diagram showing every module and call relationship",
+    "More detailed code comments explaining how each function is implemented",
+    "Turning the constraint into a design principle so the new team could judge for itself",
+    "A record of why key choices were made and which alternatives were rejected"
+   ],
+   "explanation_en": "The Second Law says why matters more than how: successors can read how the system works from code but not why it was chosen; once the rationale is lost, key constraints get removed as clutter. So write down context, decision and consequences, which is the ADR introduced later. Comments and diagrams still explain the how."
+  }
+ ]
+}

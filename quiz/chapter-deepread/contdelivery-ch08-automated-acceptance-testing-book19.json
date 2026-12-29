@@ -1,0 +1,69 @@
+{
+ "page": "/chapter-deepread/contdelivery-ch08-automated-acceptance-testing-book19.html",
+ "title": "持续交付 第 8 章 · 自动化验收测试 — 专业书籍精读 Book 19",
+ "page_en": "/chapter-deepread/contdelivery-ch08-automated-acceptance-testing-book19.en.html",
+ "title_en": "Continuous Delivery Ch 8 · Automated Acceptance Testing — Book Deep Read 19",
+ "src_hash": "df3ef55e08a8",
+ "questions": [
+  {
+   "id": "ffbad8c129",
+   "question": "《持续交付》第 8 章认为，自动化验收测试最大的一笔收益发生在什么时候？",
+   "options": [
+    "写代码之前，大家一起把「怎样算做完」写成可执行验收标准时",
+    "功能上线之后，验收测试在生产环境中第一次捕获到严重 bug 时",
+    "发布前夜，由独立的 QA 团队用它对整个已部署系统做最终把关时",
+    "每次回归测试时，机器替代人工节省了大量测试人日"
+   ],
+   "answer": 0,
+   "explanation": "这一章名义上讲测试、实质上讲需求：把「支持优惠券」写成具体的 Given/When/Then 时，分歧立刻现形，开工前改只是改一句话。节省人工回归是真实好处，但不是最大的那笔；书里明确反对把验收测试外包给独立 QA 团队。",
+   "question_en": "According to Chapter 8 of Continuous Delivery, when does automated acceptance testing deliver its single biggest payoff?",
+   "options_en": [
+    "Before coding, when everyone together writes 'what done means' as executable acceptance criteria",
+    "After release, when acceptance tests catch their first serious bug in production",
+    "The night before release, when an independent QA team uses them for a final check of the whole deployed system",
+    "On every regression run, when machines replace manual testers and save many person-days"
+   ],
+   "explanation_en": "The chapter is nominally about testing but really about requirements: forcing 'support coupons' into a concrete Given/When/Then exposes disagreements immediately, and fixing them before work starts costs one sentence. Saving manual regression is real but not the biggest gain, and the book explicitly opposes handing acceptance tests to a separate QA team."
+  },
+  {
+   "id": "791b6ec640",
+   "question": "登录页从「用户名 + 密码」改成「手机号 + 验证码」后，一个团队几千条验收测试大面积变红，修了两周。按第 8 章，根本问题出在哪？",
+   "options": [
+    "测试没有用 Given/When/Then 工具编写，业务方读不懂",
+    "测试没有在生产类环境中运行，导致环境配置错误",
+    "验收测试数量太多，应按 70/20/10 的比例删掉大部分端到端测试",
+    "没把「验什么」和「怎么点」分层，界面细节被复制进每条测试"
+   ],
+   "answer": 3,
+   "explanation": "书里说验收测试的维护成本几乎完全由界面细节被复制了多少份决定：分层后改动落在驱动层那一个 login() 方法上，上面几千条一个字都不用动。存亡由分层决定，不由数量决定；LMAX 跑 11,000 条端到端测试也能养得活。",
+   "question_en": "After the login page changes from 'username + password' to 'phone number + SMS code', thousands of a team's acceptance tests go red and take two weeks to fix. Per Chapter 8, what's the root problem?",
+   "options_en": [
+    "The tests weren't written with a Given/When/Then tool, so business people can't read them",
+    "The tests didn't run in a production-like environment, causing configuration errors",
+    "There are too many acceptance tests; most end-to-end tests should be cut to a 70/20/10 ratio",
+    "They didn't separate 'what to verify' from 'how to operate it', so UI details were copied into every test"
+   ],
+   "explanation_en": "The book says acceptance-test maintenance cost depends almost entirely on how many copies of UI detail exist: with layering, the change lands in the driver layer's single login() method and thousands of tests above stay untouched. Survival depends on layering, not count; LMAX sustains 11,000 end-to-end tests."
+  },
+  {
+   "id": "fd8f53c4c3",
+   "question": "为了让验收阶段跑得更快，第 8 章在处理测试数据上首选「测试隔离」。它为什么比让测试按固定顺序共享状态更好？",
+   "options": [
+    "它让测试只断言相对变化，从而能在有大量存量数据的环境里运行",
+    "它让全组共用一份预置的测试数据库，起步最快、最省事",
+    "每条测试自造数据、互不干扰，于是能任意并行，而并行是治慢的出路",
+    "它把外部系统都换成桩，去掉了最长的等待时间"
+   ],
+   "answer": 2,
+   "explanation": "测试隔离的代价是要提供造数据的手段，收益是可以任意并行、任意顺序跑；固定顺序会堵死并行，一条失败引发全线红。只断言相对变化是自适应测试；共用大胖测试库是书里的头号反模式，会互相污染、随时间腐坏。",
+   "question_en": "To speed up the acceptance stage, Chapter 8 prefers 'test isolation' for test data. Why is it better than tests sharing state in a fixed order?",
+   "options_en": [
+    "It has tests assert only relative changes, so they can run in environments full of existing data",
+    "It lets the whole team share one pre-seeded test database, the fastest and easiest way to start",
+    "Each test creates its own data and doesn't interfere, so tests run in parallel, and parallelism cures slowness",
+    "It replaces all external systems with stubs, removing the longest waits"
+   ],
+   "explanation_en": "Isolation costs you a way to create data but lets tests run in parallel and in any order; a fixed order blocks parallelism and one failure cascades. Asserting only relative changes is the adaptive-test approach, and a shared fat test database is the book's top anti-pattern, getting polluted and rotting over time."
+  }
+ ]
+}

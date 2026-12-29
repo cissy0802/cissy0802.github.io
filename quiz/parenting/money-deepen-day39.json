@@ -1,0 +1,69 @@
+{
+ "page": "/parenting/money-deepen-day39.html",
+ "title": "育儿与教育：金钱观深化 — Day 39",
+ "page_en": "/parenting/money-deepen-day39.en.html",
+ "title_en": "Parenting & Education: Deepening Money Sense — Day 39",
+ "src_hash": "ff2d9725b9fb",
+ "questions": [
+  {
+   "id": "2ec239a303",
+   "question": "孩子在玩具店说「再买一个嘛，刷卡又不花钱」。按金钱观一文的建议，下面哪种回应最合适？",
+   "options": [
+    "先给他讲清楚利润和复利这些概念，让他从原理上真正理解钱为什么是有限的",
+    "这次先满足他，等他长大自然会懂得钱的道理",
+    "说明刷卡也花有限的钱，本月预算已用完，让他选挪用下月还是记进愿望单",
+    "直接告诉他「家里没钱，买不起」，让他从小明白钱来之不易、不能乱花"
+   ],
+   "answer": 2,
+   "explanation": "文章说幼儿常以为收银台、ATM 是钱的源头、钱可以无限取，要先建立「有限」和「有来源」两个直觉，并让他看见取舍。「我们没钱」会制造匮乏焦虑，而且孩子看你照样消费也不会信；利润、复利超出认知阶段；从不让孩子看见取舍，他会默认资源无限。",
+   "question_en": "In a toy shop, a child says, 'Just buy one more, the card doesn't cost money.' Per the article on money values, which response is best?",
+   "options_en": [
+    "First explain profit and compound interest so they truly understand from first principles why money is limited",
+    "Give in this time; they'll understand money naturally when they're older",
+    "Explain the card spends limited money, this month's budget is gone, and let them borrow from next month or add it to a wish list",
+    "Tell them flatly 'We don't have money, we can't afford it' so they learn early that money is hard-earned and not to be wasted"
+   ],
+   "explanation_en": "The article notes young children often think checkouts and ATMs are where money comes from and that it's unlimited, so the first step is building two intuitions, that money is finite and comes from somewhere, while letting them see trade-offs. 'We have no money' breeds scarcity anxiety and isn't believed when they see you keep spending; profit and compounding are beyond their stage; never showing trade-offs teaches that resources are infinite."
+  },
+  {
+   "id": "9f65eb177b",
+   "question": "一个 5 岁的孩子看完动画里插播的玩具广告就喊「我要那个」。按文章的说法，家长最好怎么做？",
+   "options": [
+    "尽量不让孩子接触任何广告，等他长大再说",
+    "当侦探游戏一起问：谁做的、想让我们干嘛、会拍出缺点吗",
+    "相信孩子能自己分辨，5 岁的孩子已经知道广告是想让人花钱买东西",
+    "告诉孩子「广告都是骗人的」，以后别看"
+   ],
+   "answer": 1,
+   "explanation": "约 8 岁以下的孩子普遍理解不了广告的说服意图，会把广告当中立信息；这种说服知识不会自动长出来，需要被教。简单否定学不到判断力，一味禁止只给了无菌罩而非免疫力。四五岁只能看出广告和节目长得不一样。",
+   "question_en": "A 5-year-old sees a toy ad during a cartoon and shouts, 'I want that!' Per the article, what should the parent do?",
+   "options_en": [
+    "Keep the child away from all advertising until they're older",
+    "Play detective together: who made it, what do they want us to do, would they show the flaws?",
+    "Trust the child to judge; by five, children already know ads want people to spend money",
+    "Tell the child 'Ads are all lies' and not to watch them"
+   ],
+   "explanation_en": "Children under about eight generally don't grasp advertising's persuasive intent and take ads as neutral information; this persuasion knowledge doesn't grow on its own and must be taught. Flat denial teaches no judgment, and banning ads offers a sterile bubble instead of immunity. At four or five, kids can only tell that ads look different from shows."
+  },
+  {
+   "id": "0c4f2df53f",
+   "question": "孩子攒的零花钱要捐出去，却一脸不情愿。按文章的建议，怎样做最能让给予成为快乐的体验？",
+   "options": [
+    "告诉他懂得分享才有人喜欢，让他意识到自私的后果",
+    "捐完后在亲友面前大力表扬他的善举，好好强化他的成就感",
+    "让他自主决定、选具体对象，捐完让他看到帮到了谁",
+    "直接替他捐给一家大型慈善机构，省去他犹豫的过程"
+   ],
+   "answer": 2,
+   "explanation": "文章说主动给比被要求给更快乐，关键变量是看得见的影响：具体地帮到了某个人，快乐回路才闭合。用「自私没人喜欢」是道德绑架，把给予和羞耻挂钩；抽象地捐给慈善不如具体的对象；拿孩子的善意去邀功表演，会偷走内在动机。",
+   "question_en": "A child is reluctant to donate the pocket money they've saved. Per the article, what best makes giving a joyful experience?",
+   "options_en": [
+    "Tell them people only like kids who share, so they see the consequences of selfishness",
+    "Afterward praise their good deed warmly in front of relatives to really boost their sense of achievement",
+    "Let them decide, pick a specific cause, and afterward show them whom it helped",
+    "Donate it for them to a large charity to skip the hesitation"
+   ],
+   "explanation_en": "The article says giving freely brings more joy than being told to, and the key variable is visible impact: seeing a specific person helped closes the reward loop. 'Selfish kids aren't liked' is moral blackmail tying giving to shame; abstract charity beats nothing but loses to a concrete recipient; showing off a child's kindness for praise steals the intrinsic motive."
+  }
+ ]
+}
