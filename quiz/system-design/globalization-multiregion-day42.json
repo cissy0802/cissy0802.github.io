@@ -1,0 +1,69 @@
+{
+ "page": "/system-design/globalization-multiregion-day42.html",
+ "title": "Day 42 · 全球化与多区域 (Multi-region) — System Design",
+ "page_en": "/system-design/globalization-multiregion-day42.en.html",
+ "title_en": "Day 42 · Multi-region Architecture — System Design",
+ "src_hash": "7aad92d25e98",
+ "questions": [
+  {
+   "id": "151552fdcc",
+   "question": "多区域多活 + LWW（最后写入者胜）的方案里，哪类数据最不该交给 LWW 处理？",
+   "options": [
+    "用户资料这类整体覆盖写的数据",
+    "各区共用的系统配置这类数据",
+    "用户 last-seen 这类时间戳数据",
+    "账户余额、库存这类累加型的数据"
+   ],
+   "answer": 3,
+   "explanation": "LWW 在两区并发改同一个 key 时会静默丢掉输的那次更新。对「最新即正确」的覆盖写数据（资料、last-seen、配置）这无伤大雅；但累加型数据两区各 +1，LWW 只留一个，钱就凭空消失，必须用单写归属区串行化或 CRDT。",
+   "question_en": "In a multi-region active-active setup using last-writer-wins (LWW), which kind of data should least of all be left to LWW?",
+   "options_en": [
+    "Overwrite-style data such as user profiles",
+    "System configuration shared by all regions",
+    "Timestamp data such as a user's last-seen time",
+    "Accumulating data such as account balances or inventory"
+   ],
+   "explanation_en": "LWW silently drops the losing update when two regions change the same key concurrently. For 'latest is correct' overwrite data (profiles, last-seen, config) that is harmless; but with accumulating data, two regions each add 1 and LWW keeps only one — money vanishes — so it needs a single home-region writer or a CRDT."
+  },
+  {
+   "id": "7947463d96",
+   "question": "欧盟用户的 PII 必须留在欧盟境内。这位用户去美国出差，文章建议怎样既合规又让他访问到自己的数据？",
+   "options": [
+    "请求既然从美国发起，就按美国法规处理，不再受驻留约束",
+    "出差期间拒绝服务，等他回到欧盟后才能访问自己的数据",
+    "美国边缘收到请求后，把涉及 PII 的数据操作转发回欧盟区处理",
+    "出差期间把他的数据临时复制一份到美国区，等他回到欧盟后再删掉这份副本"
+   ],
+   "answer": 2,
+   "explanation": "数据驻留约束的是数据的物理存储位置，不是请求的发起位置。用户的归属区仍是欧盟，美国边缘按归属区把数据操作转回欧盟，只有计算在美国、数据不离境，代价是多付一次跨洋往返。临时复制到美国哪怕事后删除，也已经让 PII 出境了。",
+   "question_en": "An EU user's PII must stay inside the EU. When this user travels to the US, how does the article suggest staying compliant while still letting them reach their data?",
+   "options_en": [
+    "Since the request comes from the US, apply US rules and drop the residency constraint",
+    "Refuse service during the trip and let them access their data once back in the EU",
+    "The US edge forwards PII-touching data operations back to the EU region for processing",
+    "Temporarily copy their data to the US region during the trip and delete it on return"
+   ],
+   "explanation_en": "Residency constrains where data is physically stored, not where requests come from. The user's home region stays the EU; the US edge routes data operations back there, so only compute happens in the US and data never leaves — at the cost of a transatlantic round trip. A temporary US copy, even if later deleted, has already moved PII out."
+  },
+  {
+   "id": "b1ab15bedb",
+   "question": "加了第三个区域来提升可用性，结果可用性反而可能下降。文章说这最典型地发生在什么情况下？",
+   "options": [
+    "各区之间的复制从同步改成了异步，导致数据在故障时有一小段滞后",
+    "每个区域都部署了自包含的全栈服务，导致基础设施成本成倍增长",
+    "入口改用 Anycast 路由，TCP 连接偶尔会在中途跳到另一个区域",
+    "各区都依赖同一个全局强一致的中心组件，比如全局配置或 ID 分配服务"
+   ],
+   "answer": 3,
+   "explanation": "如果多个区共享一个全局强一致的中心组件，它的可用性就成了所有区的上界，区越多依赖越多，它一挂爆炸半径越大。只有各区真正独立时增区才增可用性，这正是「每区自包含」的深意——自包含是解药，不是病因。",
+   "question_en": "Adding a third region to raise availability can actually lower it. According to the article, when does this most typically happen?",
+   "options_en": [
+    "When cross-region replication moves from synchronous to asynchronous, leaving a small lag at failover",
+    "When every region runs a self-contained full stack, multiplying infrastructure cost",
+    "When ingress switches to Anycast routing and TCP connections occasionally jump regions mid-flight",
+    "When all regions depend on one globally strongly consistent central component, such as a global config or ID service"
+   ],
+   "explanation_en": "If regions share one globally strongly consistent central component, its availability caps them all; more regions mean more dependence and a bigger blast radius when it fails. Adding regions only helps when they are truly independent — which is the point of 'each region self-contained'; self-containment is the cure, not the cause."
+  }
+ ]
+}

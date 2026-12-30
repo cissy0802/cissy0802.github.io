@@ -1,0 +1,69 @@
+{
+ "page": "/mathematics/game-theory-day31.html",
+ "title": "博弈论的数学 · Day 31 — Mathematics",
+ "page_en": "/mathematics/game-theory-day31.en.html",
+ "title_en": "The Mathematics of Game Theory · Day 31 — Mathematics",
+ "src_hash": "e3c51784de1d",
+ "questions": [
+  {
+   "id": "729e8a9857",
+   "question": "已知某个局面是纳什均衡。下列哪一项一定成立？",
+   "options": [
+    "每个玩家用的都是不管别人怎么做都最优的策略",
+    "只要别人不变，任何一个玩家单独换策略都得不到更高收益",
+    "不存在任何另一个局面，能让所有玩家同时都变得比现在更好",
+    "所有玩家的收益加总在全部可能局面中是最高的"
+   ],
+   "answer": 1,
+   "explanation": "纳什均衡只承诺「无人想单方面偏离」，不承诺对大家最好。囚徒困境里双双招供是唯一均衡，可两人都沉默对双方都更好——所以「没有让所有人都更好的局面」恰恰不成立。占优策略均衡是更强的特例，不是纳什均衡的定义。",
+   "question_en": "A given outcome is known to be a Nash equilibrium. Which statement must be true?",
+   "options_en": [
+    "Every player is using a strategy that is best no matter what the others do",
+    "Holding everyone else fixed, no single player can gain by switching strategy alone",
+    "There is no other outcome that would make every player better off at once",
+    "The players' total payoff is the highest of all possible outcomes"
+   ],
+   "explanation_en": "A Nash equilibrium only promises that nobody wants to deviate unilaterally; it does not promise the best result for all. In the Prisoner's Dilemma mutual confession is the only equilibrium, yet mutual silence is better for both — so 'no outcome makes everyone better off' is exactly what fails. Dominant-strategy equilibrium is a stronger special case, not the definition."
+  },
+  {
+   "id": "e1a3f5d3cd",
+   "question": "在第二价格拍卖（出价最高者赢，但只付第二高价）里，为什么如实报出自己的估值是占优策略？",
+   "options": [
+    "改报价只能改变你赢不赢，赢了要付的仍是别人的第二高价",
+    "因为平台能识别虚报的出价，并会取消谎报者的资格",
+    "因为赢家要付的是自己的报价，谎报高了就会白白多付一笔钱",
+    "因为其他人都会如实报价，你跟着诚实才不会吃亏"
+   ],
+   "answer": 0,
+   "explanation": "你的报价只决定「是否赢」，不决定「赢了付多少」——付的是别人的第二高价。抬价只会让你在价格高于估值时赢下来而亏钱，压价只会让你错过本该赚的那次，所以诚实严格不吃亏，而且不依赖别人怎么报。「赢家付自己的报价」描述的是第一价格拍卖。",
+   "question_en": "In a second-price auction (the highest bidder wins but pays the second-highest bid), why is bidding your true value a dominant strategy?",
+   "options_en": [
+    "Changing your bid only changes whether you win; if you win you still pay the runner-up's bid",
+    "The platform can detect inflated bids and disqualifies anyone who misreports",
+    "The winner pays their own bid, so overstating your value means needlessly overpaying",
+    "Everyone else bids truthfully, so you avoid losing out only by being honest too"
+   ],
+   "explanation_en": "Your bid decides only whether you win, not what you pay — you pay the second-highest bid. Bidding higher can only make you win at a price above your value; bidding lower can only make you miss a profitable win. So honesty never hurts, regardless of what others do. 'The winner pays their own bid' describes a first-price auction."
+  },
+  {
+   "id": "2f2a8ebaa1",
+   "question": "三人合伙赚了一笔钱，按 Shapley 值来分。一个人的份额是怎么算出来的？",
+   "options": [
+    "只看他作为最后一个加入者时，给团队带来的那份边际增量",
+    "先按人数平均分，再按各人投入的时间多少做一次加减调整",
+    "把所有可能的加入顺序走一遍，取他每次加入时带来增量的平均",
+    "按他单独一人能创造的价值，占三人各自单干价值总和的那个比例"
+   ],
+   "answer": 2,
+   "explanation": "Shapley 值是所有入场顺序下的平均边际贡献：同一个人在不同团队里的边际贡献可能天差地别，把所有顺序一视同仁平均掉，剩下的才是他「本质上」值多少。只看「最后加入」的增量是一种常见的简化，但它会偏向某一种顺序。",
+   "question_en": "Three partners earn some money together and split it by the Shapley value. How is one person's share worked out?",
+   "options_en": [
+    "Look only at the marginal increment they add when they are the last to join",
+    "Split equally by headcount, then adjust up or down for the hours each person put in",
+    "Go through every possible joining order and average the increment they add at the moment they join",
+    "Take their stand-alone value as a fraction of the sum of all three stand-alone values"
+   ],
+   "explanation_en": "The Shapley value is the average marginal contribution over all joining orders: the same person can add wildly different amounts in different teams, and averaging over every order equally leaves what they are 'intrinsically' worth. Using only the last-to-join increment is a common shortcut, but it privileges one ordering."
+  }
+ ]
+}

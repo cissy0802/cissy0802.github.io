@@ -1,0 +1,69 @@
+{
+ "page": "/deep-reading/things-no-one-taught-us-about-love-read968.html",
+ "title": "《Things No One Taught Us About Love》",
+ "page_en": "/deep-reading/things-no-one-taught-us-about-love-read968.en.html",
+ "title_en": "Things No One Taught Us About Love",
+ "src_hash": "957f6f658a96",
+ "questions": [
+  {
+   "id": "2bdc0d1181",
+   "question": "按维克斯·金的说法，边界「由你执行，而不是由对方遵守」。下面哪一句最符合他说的边界？",
+   "options": [
+    "「算了，你想怎么说就怎么说吧，我不在乎。」",
+    "「如果你再这样说我，我就结束这次谈话。」",
+    "「你再这样说，我就把你拉黑、彻底断联。」",
+    "「你以后不许再用这种口气跟我说话。」"
+   ],
+   "answer": 1,
+   "explanation": "「你不许再这样说我」是对别人的要求，对方可以不理；「如果你再这样说，我就结束这次谈话」是你自己的行动，你永远做得到。拉黑断联是他明确反对的「墙」——边界是门，是为了让关系能继续，不是给离开找借口。",
+   "question_en": "Vex King says a boundary is 'enforced by you, not obeyed by the other person.' Which line best fits the kind of boundary he means?",
+   "options_en": [
+    "'Fine, say whatever you like; I don't care anymore.'",
+    "'If you talk to me like that again, I'll end this conversation.'",
+    "'Say that again and I'll block you and cut you off for good.'",
+    "'You are not allowed to speak to me in that tone ever again.'"
+   ],
+   "explanation_en": "'You're not allowed to talk to me like that' is a demand on someone else, which they can ignore; 'If you do it again, I'll end the conversation' is your own action, always within your power. Blocking and cutting off is the 'wall' he explicitly rejects — a boundary is a door meant to let the relationship continue, not an excuse to leave."
+  },
+  {
+   "id": "32e390f1dd",
+   "question": "书里的「复印件原理」说：你和别人之间的爱，是你和自己那段关系的复印件。文章认为对「先爱自己」最合理的理解是哪种？",
+   "options": [
+    "只要把自尊提上去，选人、相处和亲密关系里的种种问题就都会自然解决",
+    "修关系最划算处常在自我定价，而自爱和被爱可以同时生长，不必等修炼完成",
+    "关系反复出问题，根源总在于对方不够好，换一个更合适的人就能解决",
+    "不先百分之百地爱上自己，就还不配进入一段关系，也不配被任何人真正好好地爱"
+   ],
+   "answer": 1,
+   "explanation": "文章把「不先爱自己就不配被爱」列为最伤人的误读——它把方向变成了门槛。它也引用心理学批评指出，「提高自尊就能改善一切」的单向因果太干净，被好好爱过往往才是学会爱自己的起点。复印件原理恰恰要你把视线从「对方不对」拉回自己这一侧。",
+   "question_en": "The book's 'photocopy principle' says the love you share with others is a copy of your relationship with yourself. Which reading of 'love yourself first' does the article consider most reasonable?",
+   "options_en": [
+    "Raise your self-esteem and the problems of choosing partners, relating and intimacy will all fix themselves",
+    "The best lever is often your own self-valuation, and self-love and being loved can grow together — no need to finish first",
+    "If relationships keep going wrong, the root is always the other person, so find a better match",
+    "Until you love yourself one hundred percent, you aren't ready for a relationship or worthy of real love"
+   ],
+   "explanation_en": "The article lists 'you can't be loved until you love yourself' as the most damaging misreading — it turns a direction into a gate. It also cites psychological critiques that 'raise self-esteem and everything improves' is too tidy a one-way causality; being loved well is often where self-love starts. The photocopy principle pulls your gaze back from 'they're wrong' to your own side."
+  },
+  {
+   "id": "8241aa66a0",
+   "question": "伴侣三小时没回消息，你陷入强烈的恐慌。按书中「触发点」的思路，最该先做的是什么？",
+   "options": [
+    "要求对方以后无论多忙都必须及时回复，免得你一再陷入这种不安",
+    "先问自己此刻的反应和这件事的分量相不相称，不相称的部分可能是旧伤",
+    "立刻给自己设一条边界，暂时断开联系，等对方先来主动找你和解",
+    "判断对方属于回避型依恋，据此认定这段关系从根上就已经没救了"
+   ],
+   "answer": 1,
+   "explanation": "书里说，反应强度远超事情本身时，被按到的往往是一道更早的旧伤；只要求对方「别再碰我」而不处理那道伤，问题会一再重演。它也警告别把依恋类型当星座去判别人的死刑——依恋是连续的维度，而且会随关系经验改变。",
+   "question_en": "Your partner hasn't replied for three hours and you're gripped by panic. Following the book's idea of 'triggers', what should you do first?",
+   "options_en": [
+    "Insist that from now on they reply promptly however busy they are, so you stop feeling this way",
+    "Ask whether your reaction matches the weight of the event; the excess may be an old wound",
+    "Set a boundary at once and go silent until they come to you to make peace",
+    "Classify them as avoidantly attached and conclude the relationship is doomed at the root"
+   ],
+   "explanation_en": "The book says that when a reaction far outweighs the event, what's been pressed is usually an older wound; asking the other person to stop touching it without tending the wound means the pattern repeats. It also warns against using attachment styles like horoscopes to condemn others — attachment is a continuum and shifts with experience."
+  }
+ ]
+}

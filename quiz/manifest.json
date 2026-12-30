@@ -7164,6 +7164,141 @@
     "297bfa3644",
     "6c50fbfca7"
    ]
+  },
+  "/book-recommendations/translation-language-book26.html": {
+   "t": "Issue 26：翻译与语言 — 在两种语言之间，到底能不能说出\"同一件事\" | 好书推荐",
+   "f": "book-recommendations/translation-language-book26.json",
+   "q": [
+    "e2aaaea99b",
+    "d4252675d1",
+    "3fcd252174"
+   ]
+  },
+  "/mathematics/game-theory-day31.html": {
+   "t": "博弈论的数学 · Day 31 — Mathematics",
+   "f": "mathematics/game-theory-day31.json",
+   "q": [
+    "729e8a9857",
+    "e1a3f5d3cd",
+    "2f2a8ebaa1"
+   ]
+  },
+  "/talk-deepread/adichie-single-story-talk4.html": {
+   "t": "Chimamanda Ngozi Adichie ·《单一故事的危险》— 伤人的不是假故事，是只有一个故事",
+   "f": "talk-deepread/adichie-single-story-talk4.json",
+   "q": [
+    "6252cb2261",
+    "0b5f5bb88e",
+    "10fb205582"
+   ]
+  },
+  "/novel-deepread/catcher-rye-novel74.html": {
+   "t": "麦田里的守望者 — 小说精读 No.74",
+   "f": "novel-deepread/catcher-rye-novel74.json",
+   "q": [
+    "ee09115cc1",
+    "d912347bfd",
+    "a11943f1d5"
+   ]
+  },
+  "/parenting/philosophy-day38.html": {
+   "t": "育儿与教育：儿童哲学 — Day 38",
+   "f": "parenting/philosophy-day38.json",
+   "q": [
+    "3412465d51",
+    "e3db51a349",
+    "ecf61aa995"
+   ]
+  },
+  "/chapter-deepread/aposd-ch14-choosing-names-book178.html": {
+   "t": "A Philosophy of Software Design 第 14 章 · 命名 — 专业书籍精读 Book 178",
+   "f": "chapter-deepread/aposd-ch14-choosing-names-book178.json",
+   "q": [
+    "7921b5c7c3",
+    "6e1982344d",
+    "da52169647"
+   ]
+  },
+  "/novel-deepread/huckleberry-finn-novel135.html": {
+   "t": "哈克贝利·费恩历险记 — 小说精读 No.135",
+   "f": "novel-deepread/huckleberry-finn-novel135.json",
+   "q": [
+    "fc6d5f4874",
+    "3e40524875",
+    "540bf290c4"
+   ]
+  },
+  "/leadership/ethical-boundaries-day28.html": {
+   "t": "领导力 Day 28：道德底线与说不",
+   "f": "leadership/ethical-boundaries-day28.json",
+   "q": [
+    "0241ce0f00",
+    "dc137cb33c",
+    "b3e178c4d2"
+   ]
+  },
+  "/biographies/altman-day8.html": {
+   "t": "人物传记 · Sam Altman · Day 8",
+   "f": "biographies/altman-day8.json",
+   "q": [
+    "0cbed27251",
+    "f50281ee05",
+    "fe74168cd5"
+   ]
+  },
+  "/system-design/globalization-multiregion-day42.html": {
+   "t": "Day 42 · 全球化与多区域 (Multi-region) — System Design",
+   "f": "system-design/globalization-multiregion-day42.json",
+   "q": [
+    "151552fdcc",
+    "7947463d96",
+    "b1ab15bedb"
+   ]
+  },
+  "/deep-reading/things-no-one-taught-us-about-love-read968.html": {
+   "t": "《Things No One Taught Us About Love》",
+   "f": "deep-reading/things-no-one-taught-us-about-love-read968.json",
+   "q": [
+    "2bdc0d1181",
+    "32e390f1dd",
+    "8241aa66a0"
+   ]
+  },
+  "/talk-deepread/haidt-moral-roots-talk48.html": {
+   "t": "Jonathan Haidt ·《The moral roots of liberals and conservatives》— 左右之争不是有没有道德，是道德调音台的旋钮拧法不同",
+   "f": "talk-deepread/haidt-moral-roots-talk48.json",
+   "q": [
+    "846ba9e1c0",
+    "4bf5fb6b99",
+    "9c9f4f3343"
+   ]
+  },
+  "/chapter-deepread/gaisdi-ch11-text-to-video-generation-book103.html": {
+   "t": "GenAI 系统设计 第 11 章 · 文生视频 — 专业书籍精读 Book 103",
+   "f": "chapter-deepread/gaisdi-ch11-text-to-video-generation-book103.json",
+   "q": [
+    "c908d2d44f",
+    "06b904c5e4",
+    "85c4f13e28"
+   ]
+  },
+  "/mathematics/competition-math-day59.html": {
+   "t": "数学竞赛思维 · Day 59 — Mathematics",
+   "f": "mathematics/competition-math-day59.json",
+   "q": [
+    "63a6ed219c",
+    "a88cf239ce",
+    "b020676d76"
+   ]
+  },
+  "/health-longevity/weight-loss-day25.html": {
+   "t": "健康长寿 Day 25 — 科学减重",
+   "f": "health-longevity/weight-loss-day25.json",
+   "q": [
+    "a689168885",
+    "054296e7b6",
+    "8b0d0243b5"
+   ]
   }
  },
  "aliases": {

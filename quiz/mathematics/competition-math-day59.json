@@ -1,0 +1,69 @@
+{
+ "page": "/mathematics/competition-math-day59.html",
+ "title": "数学竞赛思维 · Day 59 — Mathematics",
+ "page_en": "/mathematics/competition-math-day59.en.html",
+ "title_en": "The Competition Mindset · Day 59 — Mathematics",
+ "src_hash": "bdb77159b275",
+ "questions": [
+  {
+   "id": "63a6ed219c",
+   "question": "想证明某个状态从起点出发、无论怎么操作都到不了，用「不变量」的思路需要做什么？",
+   "options": [
+    "先证明目标状态确实存在，再说明从起点出发找不到通往它的路",
+    "找一个每次合法操作都不改变的量，且它在起点和目标上取值不同",
+    "找一个每步都严格减小的量，证明这个操作过程必然会停下来",
+    "穷举足够多的操作序列，确认其中没有任何一条能到达目标状态"
+   ],
+   "answer": 1,
+   "explanation": "不变量把「穷举无穷条操作序列」压成「算两个数、比一下」：操作动不了它，而起点与目标取值不同，路就不存在。穷举再多也不是证明。每步严格减小的量是它的孪生兄弟「单变量」，用来证明过程必然终止，而不是证明不可达。",
+   "question_en": "To prove a target state can never be reached from the start no matter what moves are made, what does the invariant approach require?",
+   "options_en": [
+    "First prove the target state exists, then show no path from the start leads to it",
+    "Find a quantity that no legal move changes, and that takes different values at the start and the target",
+    "Find a quantity that strictly decreases at every step, proving the process must stop",
+    "Try enough move sequences to confirm that none of them reaches the target"
+   ],
+   "explanation_en": "An invariant collapses 'check infinitely many move sequences' into 'compute two numbers and compare': moves can't change it, and if start and target differ, no path exists. Exhaustive trying is never a proof. A strictly decreasing quantity is its twin, the monovariant, used to prove termination, not unreachability."
+  },
+  {
+   "id": "a88cf239ce",
+   "question": "关于用「单变量」（每步严格下降、映到良序集的度量）证明程序终止，下列哪一说法正确？",
+   "options": [
+    "停机问题说明任何具体程序的终止性都不可能被证明，单变量也不例外",
+    "找到这样的度量就足以证明终止，但找不到并不说明程序不终止",
+    "只要程序每一步都让某个量发生变化，它就必然会在有限步内停下来",
+    "找到这样的度量是程序终止的充要条件，找不到就说明程序会死循环"
+   ],
+   "answer": 1,
+   "explanation": "单变量给的是充分条件：良序集里没有无穷下降链，所以每步严格下降必然终止。但停机问题说明「是否存在这样的度量」整体不可判定，实践中只能为具体程序去找，找到了就证明了，找不到不代表不终止。只是「变化」不够，必须单向、严格下降到一个良序集上。",
+   "question_en": "About proving program termination with a monovariant (a measure into a well-ordered set that strictly decreases each step), which statement is correct?",
+   "options_en": [
+    "The halting problem means no specific program's termination can ever be proved, monovariants included",
+    "Finding such a measure proves termination, but failing to find one doesn't show the program runs forever",
+    "As long as every step changes some quantity, the program must stop in finitely many steps",
+    "Such a measure exists exactly when the program terminates, so failing to find one means it loops forever"
+   ],
+   "explanation_en": "A monovariant is a sufficient condition: a well-ordered set has no infinite descending chain, so strict decrease forces termination. But the halting problem makes 'does such a measure exist' undecidable in general; in practice you look for one per program — finding it proves termination, not finding it proves nothing. Mere change is not enough; it must strictly decrease into a well-ordered set."
+  },
+  {
+   "id": "b020676d76",
+   "question": "用 1×4 的砖块（可横可竖）铺满 10×10 的棋盘是不可能的。文章用什么论证说明这一点？",
+   "options": [
+    "按普通黑白棋盘二染色后，黑格和白格的数目不相等，砖块却总是压住一黑一白",
+    "棋盘四个角上的格子只能被竖着放的砖块盖住，而竖砖的数量必然不够用",
+    "按四条斜带循环涂四色后，每块砖恰好各压一格每种颜色，而四色格数并不相等",
+    "100 不能被 4 整除，所以 25 块砖的总面积永远对不上棋盘的格子总数"
+   ],
+   "answer": 2,
+   "explanation": "染色把不变量显影出来：按斜带涂成 4 色，每块 1×4 无论横竖都恰好压过每种颜色各一格，要铺满四色就必须一样多，而它们不一样多。100 恰好能被 4 整除，面积不是障碍；普通黑白二染色下 10×10 黑白数目相等，抓不到矛盾——这正是要换一种染色的原因。",
+   "question_en": "Tiling a 10×10 board with 1×4 bricks (horizontal or vertical) is impossible. What argument does the article use to show this?",
+   "options_en": [
+    "With ordinary black-white coloring the counts differ, yet each brick always covers one black and one white",
+    "The corner cells can only be covered by vertical bricks, and there can never be enough of those",
+    "Color the board in four cyclic diagonal stripes; each brick covers one cell of every color, but the four color counts differ",
+    "100 isn't divisible by 4, so the area of 25 bricks can never match the number of cells"
+   ],
+   "explanation_en": "Coloring makes an invariant visible: with four diagonal color stripes, every 1×4 brick, either way, covers exactly one cell of each color, so a tiling needs equal color counts — and they aren't equal. 100 is divisible by 4, so area is no obstacle; ordinary black-white coloring gives equal counts on a 10×10 board and finds no contradiction — which is why a different coloring is needed."
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "page": "/talk-deepread/adichie-single-story-talk4.html",
+ "title": "Chimamanda Ngozi Adichie ·《单一故事的危险》— 伤人的不是假故事，是只有一个故事",
+ "page_en": "/talk-deepread/adichie-single-story-talk4.en.html",
+ "title_en": "Chimamanda Ngozi Adichie · \"The danger of a single story\" — what harms isn't the false story but the only one",
+ "src_hash": "6823e696bac1",
+ "questions": [
+  {
+   "id": "6252cb2261",
+   "question": "Adichie 在演讲里照实承认非洲有灾难、有强奸、有贫困。她说的「单一故事」的问题到底出在哪？",
+   "options": [
+    "这些故事只有由非洲本地人亲自来讲述，才有资格被人相信",
+    "这些故事多半是西方媒体夸大或虚构出来的，并不反映非洲的真实情况",
+    "这些故事可能是真的，问题在于它们成了关于这群人的唯一故事",
+    "只要把负面故事换成积极正面的故事，刻板印象就会自然消失"
+   ],
+   "answer": 2,
+   "explanation": "她的核心句是：刻板印象的问题不在于不真实，而在于不完整。演讲刻意不否认负面故事是真的，所以「多半是虚构」恰恰是她没说、也不想说的话；她要的也不是用正面故事替换，而是故事的平衡。",
+   "question_en": "Adichie openly admits that Africa has catastrophes, rape and poverty. So what exactly is wrong with a 'single story'?",
+   "options_en": [
+    "Such stories only deserve belief when they are told by Africans themselves",
+    "Such stories are mostly exaggerated or invented by Western media and do not reflect reality",
+    "The stories may be true; the problem is that they become the only story told about those people",
+    "Swap the negative stories for positive ones and the stereotypes will disappear on their own"
+   ],
+   "explanation_en": "Her key line: the problem with stereotypes is not that they are untrue but that they are incomplete. The talk pointedly does not deny that the negative stories are true, so 'mostly invented' is exactly what she does not claim; nor does she want positive stories to replace them — she wants a balance of stories."
+  },
+  {
+   "id": "0b5f5bb88e",
+   "question": "Adichie 借伊博语 nkali（大致是「比另一个人更大」）来谈权力。按她的说法，权力最关键的是什么？",
+   "options": [
+    "让自己讲的那个故事成为关于此人的定论",
+    "用苦难故事为自己争取同情和援助",
+    "能够讲述别人故事、替别人发声的能力",
+    "判定一个故事是真是假的最终裁决权"
+   ],
+   "answer": 0,
+   "explanation": "她说权力不只是讲述另一个人故事的能力，更是让那个故事成为关于这个人的定论的能力。「能讲别人的故事」是她明确说的「不只是」那一层，真正的分量在「定论」。",
+   "question_en": "Adichie uses the Igbo word nkali (roughly 'to be greater than another') to talk about power. In her account, what is the crucial part of that power?",
+   "options_en": [
+    "Making your story the definitive story of that person",
+    "Using stories of suffering to win sympathy and aid",
+    "Being able to tell other people's stories and speak for them",
+    "Having the final say on whether a story is true or false"
+   ],
+   "explanation_en": "She says power is not just the ability to tell another person's story but to make it the definitive story of that person. 'Being able to tell others' stories' is the 'not just' layer she explicitly goes beyond; the weight lies in making it definitive."
+  },
+  {
+   "id": "10fb205582",
+   "question": "文章引用 Paluck 在卢旺达做的随机对照实验，检验「多听不同的故事能否减少偏见」。结果是什么？",
+   "options": [
+    "听众的规范认知和行为变了，但个人信念几乎没变",
+    "听众的个人信念变了，但实际行为几乎没有变化",
+    "和解广播剧与健康广播剧相比，没有任何可测的差别",
+    "听众的个人信念明显改变，偏见因此大幅减少"
+   ],
+   "answer": 0,
+   "explanation": "Paluck 发现和解广播剧改变了听众关于周围人期待什么的认知以及行为，但「几乎没有改变个人信念」，通婚一项甚至略往反方向动。所以故事确实管用，只是走的不是「改变信念」那扇门——这正是演讲被转用时最常被误读的因果链。",
+   "question_en": "The article cites Paluck's randomized field experiment in Rwanda testing whether hearing other stories reduces prejudice. What did it find?",
+   "options_en": [
+    "Listeners' perceived norms and behavior shifted, but their personal beliefs barely moved",
+    "Listeners' personal beliefs changed, but their actual behavior barely moved",
+    "The reconciliation drama made no measurable difference compared with the health drama",
+    "Listeners' personal beliefs changed markedly, so prejudice fell sharply"
+   ],
+   "explanation_en": "Paluck found that the reconciliation drama changed listeners' sense of what others expected and their behavior, but 'did little to change listeners' personal beliefs' — the intermarriage item even moved slightly the wrong way. Stories do work, just not through the 'change beliefs' door that later users of the talk assumed."
+  }
+ ]
+}

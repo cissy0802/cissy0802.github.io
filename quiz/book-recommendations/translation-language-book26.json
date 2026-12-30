@@ -1,0 +1,69 @@
+{
+ "page": "/book-recommendations/translation-language-book26.html",
+ "title": "Issue 26：翻译与语言 — 在两种语言之间，到底能不能说出\"同一件事\" | 好书推荐",
+ "page_en": "/book-recommendations/translation-language-book26.en.html",
+ "title_en": "Issue 26: Translation & Language — between two tongues, can you ever say \"the same thing\"? | Book Recommendations",
+ "src_hash": "d02ca7767a73",
+ "questions": [
+  {
+   "id": "e2aaaea99b",
+   "question": "Eco 主张翻译是一场「谈判」，可以改动表面来追求效果对等。他用什么标准把「翻译」和「改写」分开？",
+   "options": [
+    "好的译文原则上能被另一位译者大致回译到接近原文",
+    "只要读者的反应和原文读者一样，改动多大都可以",
+    "译文必须完整保住原文的格律与韵脚，才算真正的翻译",
+    "译文必须逐字对应原文，不能增删任何一个词"
+   ],
+   "answer": 0,
+   "explanation": "Eco 设的底线是「可逆性」：改动只为补偿损失，好译文仍能被大致回译到原文，越过这条线就成了改写。最诱人的错项是「只看读者反应、改多大都行」——效果对等是目标，但谈判有边界，不是借口自由发挥。",
+   "question_en": "Eco calls translation a 'negotiation' in which the surface may be changed for equivalent effect. What test does he use to separate translation from rewriting?",
+   "options_en": [
+    "A good translation could, in principle, be back-translated by another translator to something close to the original",
+    "Any amount of change is fine as long as readers react the way the original's readers did",
+    "It only counts as translation if the original's meter and rhyme are fully preserved",
+    "The translation must match the original word for word, adding or dropping nothing"
+   ],
+   "explanation_en": "Eco's floor is reversibility: changes exist to compensate for losses, and a good translation can still be roughly back-translated. The tempting wrong answer is 'any change is fine if the effect matches' — equivalent effect is the goal, but the negotiation has limits and is no licence for free invention."
+  },
+  {
+   "id": "d4252675d1",
+   "question": "有人说葡萄牙语的 saudade、中文的「缘分」是「不可译」的。按 Bellos 的观点，这种说法错在哪？",
+   "options": [
+    "把「没有现成的对应词」误当成了「意义无法传达」",
+    "只要保住原词的发音和形式，意义自然就传过去了",
+    "意义封存在词典里，词典上没有对应词就确实译不出来",
+    "这些词只能音译，因为它们锁着外人进不去的文化"
+   ],
+   "answer": 0,
+   "explanation": "Bellos 认为凡是能说出来的都能翻译，也许要多用几个词、加一句解释；意义在用法与语境里，不在词典里。「意义封存在词典里」正是他要推倒的看法——他甚至说词典是翻译的结果而非前提。",
+   "question_en": "People say words like Portuguese saudade or Chinese yuanfen are 'untranslatable'. According to Bellos, what is wrong with that claim?",
+   "options_en": [
+    "It mistakes 'there is no ready-made equivalent word' for 'the meaning cannot be conveyed'",
+    "If you keep the original word's sound and form, the meaning carries over by itself",
+    "Meaning lives in the dictionary, so a missing dictionary equivalent really does block translation",
+    "Such words can only be transliterated, since they hold a culture outsiders cannot enter"
+   ],
+   "explanation_en": "Bellos holds that whatever can be said can be translated, perhaps with more words or a gloss; meaning lives in use and context, not in dictionaries. 'Meaning is sealed in the dictionary' is exactly the view he knocks down — he even says dictionaries are a product of translation, not its precondition."
+  },
+  {
+   "id": "3fcd252174",
+   "question": "纳博科夫译《叶甫盖尼·奥涅金》时放弃格律与押韵、追求字面精确并加大量注释。Hofstadter 为什么强烈反对？",
+   "options": [
+    "他认为注释太多太繁，会让普通读者跟不上原文的情节",
+    "他认为字面精确不够，应该连原文的语序一起保留",
+    "他认为诗根本不可译，任何译法都不如读原文",
+    "他认为形式就是内容，丢掉格律等于丢了诗的灵魂"
+   ],
+   "answer": 3,
+   "explanation": "Hofstadter 的核心主张是形式本身就是内容：只保字面、丢掉音乐，是「保住了诗的尸体，丢了它的命」。所以他宁可推崇字面改动更大、但重建了格律韵脚的 Falen 译本。他不是说诗不可译——他收集了几百种译法，恰恰相信可以译成诗。",
+   "question_en": "Nabokov translated Eugene Onegin by dropping meter and rhyme for literal accuracy, backed by heavy notes. Why does Hofstadter object so strongly?",
+   "options_en": [
+    "He thinks so many notes keep ordinary readers from following the plot",
+    "He thinks literal accuracy is not enough and the original word order should be kept too",
+    "He thinks poetry is untranslatable, so no version can match the original",
+    "He holds that form is content, so dropping the meter loses the poem's soul"
+   ],
+   "explanation_en": "Hofstadter's core claim is that form is the content: keeping the literal sense while losing the music keeps the corpse and loses the life. That is why he prefers Falen's version, which rebuilds meter and rhyme even at the cost of bigger literal changes. He does not think poetry is untranslatable — he collected hundreds of versions precisely because he believes poems can be translated as poems."
+  }
+ ]
+}

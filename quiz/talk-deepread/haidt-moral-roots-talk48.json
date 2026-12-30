@@ -1,0 +1,69 @@
+{
+ "page": "/talk-deepread/haidt-moral-roots-talk48.html",
+ "title": "Jonathan Haidt ·《The moral roots of liberals and conservatives》— 左右之争不是有没有道德，是道德调音台的旋钮拧法不同",
+ "page_en": "/talk-deepread/haidt-moral-roots-talk48.en.html",
+ "title_en": "Jonathan Haidt · \"The moral roots of liberals and conservatives\" — left and right are not moral and amoral, just knobs set differently",
+ "src_hash": "f8506c48ebb2",
+ "questions": [
+  {
+   "id": "846ba9e1c0",
+   "question": "截至文章写作时，海特的道德基础理论经过十几年检验，处境如何？",
+   "options": [
+    "理论得到全面确认，各项效应量也和台上展示的网站数据完全一致",
+    "五因子结构在 27 国都稳定复现了，只是左右两派的差异在其他国家并不存在",
+    "左右两派道德权重不同站住了，但「五个独立的天生基础」这个结构没站稳",
+    "整个理论都已被证伪，自由派和保守派在道德权重上其实没有任何差异"
+   ],
+   "answer": 2,
+   "explanation": "2021 年的元分析确认了基本差异，但自家网站数据的效应量约是独立样本的两倍；27 国检验里五因子结构没能稳定收敛，批评者指出各基础高度重叠，海特团队自己也在 2023 年把公平拆成两块、变成六个。描述站住了，理论结构被削弱。",
+   "question_en": "After more than a decade of testing, where does Haidt's moral foundations theory stand as of the article's writing?",
+   "options_en": [
+    "The theory is fully confirmed, with effect sizes matching the website data shown on stage",
+    "The five-factor structure replicated cleanly across 27 countries, but the left-right difference is absent abroad",
+    "The left-right difference in moral weighting has held up, but the structure of five independent innate foundations has not",
+    "The whole theory has been falsified; liberals and conservatives turn out not to differ in moral weighting at all"
+   ],
+   "explanation_en": "A 2021 meta-analysis confirmed the basic difference, though the website's own data showed effects about twice those of independent samples; across 27 countries the five-factor model failed to converge cleanly, critics showed the foundations overlap heavily, and Haidt's own team split fairness in 2023 to make six. The description held; the theoretical structure weakened."
+  },
+  {
+   "id": "4bf5fb6b99",
+   "question": "海特用费尔和加赫特的公共品博弈（允许惩罚搭便车者后合作回升）来证明保守派多出来的三块也是道德。文章指出这里的论证跳跃在哪？",
+   "options": [
+    "惩罚搭便车者体现的是公平/互惠，自由派同样认可，并不能证明忠诚、权威、纯洁必不可少",
+    "池子实际只放大了 1.6 倍而不是台上说的翻倍，因此实验里的合作根本不可能出现回升",
+    "海特把第七轮才引入惩罚这一关键细节记错了，导致实验结论在台上被讲反",
+    "这个实验的样本只有几十人且从未被复现，因此不能拿来支持任何一种道德理论"
+   ],
+   "answer": 0,
+   "explanation": "论文证明的是惩罚占便宜者能维持合作，驱动它的是对占便宜者的愤怒，更接近五块里的公平/互惠——自由派同样认可的那块。台上是用一个关于公平的实验，替另外三块作了证。文章还特意说「第七轮引入惩罚」这一处海特说得准；1.6 倍只是细节出入，不改结论。",
+   "question_en": "Haidt cites Fehr and Gächter's public goods game (cooperation recovers once free riders can be punished) to show that conservatives' extra three foundations are moral too. Where does the article locate the leap in this argument?",
+   "options_en": [
+    "Punishing free riders reflects fairness/reciprocity, which liberals share, so it doesn't show loyalty, authority or purity are needed",
+    "The pot was multiplied by 1.6, not doubled as claimed on stage, so cooperation could never have recovered",
+    "Haidt misremembered that punishment was introduced in round seven, so he told the result backwards on stage",
+    "The experiment had only a few dozen subjects and was never replicated, so it can't support any moral theory"
+   ],
+   "explanation_en": "The paper shows that punishing cheaters sustains cooperation, driven by anger at free riders — closer to the fairness/reciprocity foundation, which liberals also endorse. On stage, an experiment about fairness was made to testify for the other three. The article even notes Haidt got the round-seven detail right; the 1.6x figure is a minor slip that doesn't change the result."
+  },
+  {
+   "id": "9c9f4f3343",
+   "question": "演讲里说「自由派是两个频道的道德，保守派是五个频道」。文章核对 2009 年的正式论文后，指出这句话该怎么理解？",
+   "options": [
+    "保守派对伤害和公平两块的重视程度明显低于自由派很多",
+    "自由派对伤害和公平的认可相对高于另三块，不是另三块归零",
+    "两派对五块基础的认可程度相同，只是用词习惯有所不同",
+    "自由派对忠诚、权威、纯洁三块的关切在数据里基本为零"
+   ],
+   "answer": 1,
+   "explanation": "论文措辞更收敛：自由派对伤害和公平的认可相对高于另外三块，保守派五块认可得更平均。「两个频道」是相对倾斜，不是另外三个旋钮归零；台上曲线也显示伤害和公平两条线两派都高，只是从左到右微微下斜。",
+   "question_en": "The talk says liberals have a 'two-channel' morality and conservatives a 'five-channel' one. Having checked the 2009 paper, how does the article say this should be understood?",
+   "options_en": [
+    "Conservatives value harm and fairness far less than liberals do",
+    "Liberals endorse harm and fairness relatively more than the other three, not the other three at zero",
+    "Both sides endorse all five equally and merely use different vocabulary",
+    "Liberals' concern for loyalty, authority and purity is essentially zero in the data"
+   ],
+   "explanation_en": "The paper is more measured: liberals endorse harm and fairness relatively more than the other three, while conservatives endorse all five more evenly. 'Two channels' is a relative tilt, not three knobs turned to zero; the stage chart itself shows both sides high on harm and fairness, sloping only slightly from left to right."
+  }
+ ]
+}

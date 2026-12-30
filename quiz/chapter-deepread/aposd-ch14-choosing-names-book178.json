@@ -1,0 +1,69 @@
+{
+ "page": "/chapter-deepread/aposd-ch14-choosing-names-book178.html",
+ "title": "A Philosophy of Software Design 第 14 章 · 命名 — 专业书籍精读 Book 178",
+ "page_en": "/chapter-deepread/aposd-ch14-choosing-names-book178.en.html",
+ "title_en": "A Philosophy of Software Design Ch 14 · Choosing Names — Book Deep-Read Book 178",
+ "src_hash": "9c45201f7682",
+ "questions": [
+  {
+   "id": "7921b5c7c3",
+   "question": "你绞尽脑汁也想不出一个又准又短的名字给某个方法。按 Ousterhout 的观点，这最可能说明什么？",
+   "options": [
+    "先随便起一个能用的名字，等代码稳定以后再回头统一改名",
+    "这个方法可能职责不清或同时在做几件事，该先考虑拆分或重新定义",
+    "这只是词汇量的问题，多查一查同义词词典，总能找到那个最合适的词",
+    "应该用一个五六个词的长名字，把它做的每件事都写进名字里"
+   ],
+   "answer": 1,
+   "explanation": "「难以起名」是本章的红旗之一：起不出精确直观的名字，往往说明这个东西没有清晰定义或单一用途，该做的是回头改设计，而不是翻词典。随便起一个等于把这个设计信号掐掉，而且名字一扩散改名成本会迅速上升。",
+   "question_en": "You cannot come up with a name for some method that is both precise and short. In Ousterhout's view, what does this most likely indicate?",
+   "options_en": [
+    "Pick any workable name for now and do a consistent rename once the code settles",
+    "The method may lack a clear purpose or be doing several things, so consider splitting or redefining it",
+    "It's just a vocabulary problem; a thesaurus will eventually turn up the right word",
+    "Use a five- or six-word name that spells out everything the method does"
+   ],
+   "explanation_en": "'Hard to pick name' is one of the chapter's red flags: if no precise, intuitive name comes, the thing probably lacks a clean definition or single purpose, and the fix is in the design, not the thesaurus. Picking any name silences the signal, and renaming gets costly once the name spreads to callers."
+  },
+  {
+   "id": "6e1982344d",
+   "question": "一个能删除任意一段文本区间的方法，参数被命名为 selection。按本章的判据，这个名字的毛病是什么？",
+   "options": [
+    "太长：参数名应当尽量短，用一个字母就足够了",
+    "太窄：读者会以为它只能删用户选中的那一段文字",
+    "太泛：selection 几乎能套在任何东西上，不传达信息",
+    "不一致：同一个概念在别的文件里用了不同的名字"
+   ],
+   "answer": 1,
+   "explanation": "本章把「太泛」和「太窄」都算命名病。这里的方法能删任何区间，不只是用户选中的那段，叫 selection 会让读者低估它的能力或读进不存在的约束，改成 range 才贴切。太泛的例子是 data、getCount、blinkStatus 这一类。",
+   "question_en": "A method that can delete any range of text has a parameter named selection. By the chapter's criteria, what is wrong with that name?",
+   "options_en": [
+    "Too long: parameter names should be minimal, and one letter would do",
+    "Too narrow: readers will think it can only delete the text the user has selected",
+    "Too vague: 'selection' could apply to almost anything, so it conveys nothing",
+    "Inconsistent: the same concept goes by a different name in other files"
+   ],
+   "explanation_en": "The chapter treats both vagueness and over-narrowness as naming diseases. This method deletes any range, not just the user's selection, so 'selection' makes readers underestimate it or read in a constraint that isn't there; 'range' fits. Vague examples are things like data, getCount, blinkStatus."
+  },
+  {
+   "id": "da52169647",
+   "question": "关于名字该多长，Go 社区偏爱短名字，Ousterhout 偏爱精确。两边都认可的那条规则是什么？",
+   "options": [
+    "名字越短越好，因为长名字会遮住代码在做什么",
+    "名字在离声明越远的地方被使用，就越该描述充分",
+    "名字越长越清楚，所以任何变量都该用完整描述",
+    "名字长短属于作者个人风格，由写代码的人决定"
+   ],
+   "answer": 1,
+   "explanation": "共识是距离规则：只跨几行的循环里用 i 完全可以，跨函数、跨文件被使用的名字则要描述充分；公开接口的名字尤其值得多花时间。作者还强调可读性要由读者判定，而不是作者——所以「由写代码的人决定」正好说反了。",
+   "question_en": "On name length, the Go community prefers short names and Ousterhout prefers precision. What rule do both sides accept?",
+   "options_en": [
+    "Shorter is always better, because long names hide what the code is doing",
+    "The farther from its declaration a name is used, the more descriptive it should be",
+    "Longer is always clearer, so every variable deserves a full description",
+    "Name length is personal style, so it's up to whoever writes the code"
+   ],
+   "explanation_en": "The shared ground is the distance rule: i is fine in a loop spanning a few lines, while names used across functions or files must be descriptive, and public interface names deserve extra care. The author also insists readability is judged by the reader, not the writer — so 'up to whoever writes the code' gets it backwards."
+  }
+ ]
+}

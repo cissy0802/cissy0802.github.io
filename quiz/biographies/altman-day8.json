@@ -1,0 +1,69 @@
+{
+ "page": "/biographies/altman-day8.html",
+ "title": "人物传记 · Sam Altman · Day 8",
+ "page_en": "/biographies/altman-day8.en.html",
+ "title_en": "Biography · Sam Altman · Day 8",
+ "src_hash": "b9aacce76dd0",
+ "questions": [
+  {
+   "id": "0cbed27251",
+   "question": "文章认为 2019 年 OpenAI 改成「有上限利润」结构，到 2023 年 11 月暴露了一个根本的 bug。这个 bug 是什么？",
+   "options": [
+    "非营利身份限制了 OpenAI 向员工发放股权，导致核心研究员接连跳槽离开",
+    "监督权留在非营利董事会、员工的财务激励放在营利公司，两者分离过远时监督会先失效",
+    "微软的投资让它在结构上取得了控股权，董事会因此失去了任命 CEO 的权力",
+    "100 倍的回报上限定得太低，导致外部投资者不愿意再继续为训练更大的模型提供资金"
+   ],
+   "answer": 1,
+   "explanation": "文章说这次改组把「使命的监督权」和「组织内人的财务激励」做了分离：监督留在非营利董事会，激励放进营利公司。11 月的风波里，董事会解雇了 CEO，绝大多数员工却站在另一边联署施压，结果监督者出局——这就是「激励与监督分离到一定程度，监督会先死」。",
+   "question_en": "The article argues that OpenAI's 2019 switch to a 'capped-profit' structure had a fundamental bug that surfaced in November 2023. What was it?",
+   "options_en": [
+    "Nonprofit status kept OpenAI from granting staff equity, so key researchers kept leaving",
+    "Oversight stayed with the nonprofit board while staff's financial incentives sat in the for-profit arm; pulled too far apart, oversight fails first",
+    "Microsoft's investment gave it structural control, so the board lost the power to appoint the CEO",
+    "The 100x return cap was set too low, so outside investors stopped funding the training of large models"
+   ],
+   "explanation_en": "The article says the restructuring separated oversight of the mission from the financial incentives of the people inside: oversight stayed with the nonprofit board, incentives went to the for-profit arm. In November the board fired the CEO, yet almost all staff signed on the other side, and the overseers were the ones pushed out — 'when incentives and oversight drift far enough apart, oversight dies first.'"
+  },
+  {
+   "id": "f50281ee05",
+   "question": "2014 年 Paul Graham 选 28 岁的 Altman 接任 YC 总裁时，他最显眼的履历是一家几乎不算成功的公司。文章认为 PG 真正看中的是什么？",
+   "options": [
+    "他做兼职 partner 三年里攒下的判断创业公司的记录",
+    "他在斯坦福读计算机时积累下的深厚技术功底",
+    "他创办 Loopt 时证明出的出色产品能力和执行力",
+    "他为 Loopt 七年里融到数千万美元的筹资本事"
+   ],
+   "answer": 0,
+   "explanation": "文章说 Loopt 恰恰证明了他做产品不算强；PG 看上的是他 2011 年起在 YC 兼职 partner 期间建立的判断记录。这是一次从「做事的人」到「判断做事者的人」的切换——判断力能在不亲自做事的位置上复利，执行力一离场就归零。",
+   "question_en": "When Paul Graham picked 28-year-old Altman to run YC in 2014, his most visible credential was a barely successful company. What does the article say Graham actually valued?",
+   "options_en": [
+    "The track record of judging startups he built over three years as a part-time partner",
+    "The deep technical grounding he built while studying computer science at Stanford",
+    "The outstanding product sense and execution he proved while running Loopt",
+    "His knack for raising tens of millions of dollars for Loopt over seven years"
+   ],
+   "explanation_en": "The article notes that Loopt, if anything, showed he was not a strong product builder; Graham valued the judgment record he built as a part-time YC partner from 2011. It was a switch from doer to judge of doers — judgment compounds even when you are not doing the work, while execution drops to zero once you step away."
+  },
+  {
+   "id": "fe74168cd5",
+   "question": "Altman 对不同对象讲不同版本的习惯，在 YC 被称为读人能力，到 OpenAI 董事会却成了被比对出来的失信证据。文章给读者的启示是什么？",
+   "options": [
+    "当工具让定制多个版本几乎零成本，应主动坚持对所有人只说一个版本",
+    "这纯粹是个人道德问题，跟信息怎么流动、系统怎么设计并没有关系",
+    "按对象调整说法是 AI 时代最核心的资产，应该借助工具大胆放大它",
+    "只要避免留下书面记录，对不同的人讲不同的版本就不会被比对出来"
+   ],
+   "answer": 0,
+   "explanation": "文章说 LLM 会让每个人都拥有「对每个收件人定制不同版本」的工具，这时必须主动把「单一版本」当作人生算法；它强调这不是道德选择而是系统设计——信息会流动、版本会被对照，系统终将按你的最差代价结算。",
+   "question_en": "Altman's habit of telling different people different versions was called reading people at YC but became evidence of dishonesty once the OpenAI board compared notes. What lesson does the article draw for readers?",
+   "options_en": [
+    "When tools make tailoring multiple versions nearly free, deliberately hold to telling everyone one version",
+    "It's purely a question of personal ethics and has nothing to do with how information flows or how systems are designed",
+    "Tailoring your message to each listener is the key asset of the AI era, so amplify it with tools",
+    "As long as you leave no written record, different versions for different people won't get compared"
+   ],
+   "explanation_en": "The article says LLMs will give everyone a tool for tailoring a different version to each recipient, so one must deliberately adopt 'a single version' as a life algorithm; it stresses this is system design rather than a moral choice — information flows, versions get compared, and the system will eventually settle at your worst-case cost."
+  }
+ ]
+}

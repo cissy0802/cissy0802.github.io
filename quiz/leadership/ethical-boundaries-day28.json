@@ -1,0 +1,69 @@
+{
+ "page": "/leadership/ethical-boundaries-day28.html",
+ "title": "领导力 Day 28：道德底线与说不",
+ "page_en": "/leadership/ethical-boundaries-day28.en.html",
+ "title_en": "Leadership Day 28: Ethical Boundaries & Saying No",
+ "src_hash": "185877de4f0b",
+ "questions": [
+  {
+   "id": "0241ce0f00",
+   "question": "季度末数字不达标，老板说：「把那个还没上线的功能也算进本季已交付。」按文章，你的第一反应最好是什么？",
+   "options": [
+    "不跟老板正面讨论，立刻越级找他的上级或合规部门，举报这条不合规的指令",
+    "当场明确指出这就是数据造假，表明自己的底线，拒绝在这件事上做任何让步",
+    "先按老板说的算进去，等这个季度过去之后，再找一个合适的时机向合规部门私下说明情况",
+    "问清他是想列进「已规划」还是算进「已交付」，借「想写对」给他台阶并为自己争取时间"
+   ],
+   "answer": 3,
+   "explanation": "文章的第一原则是先分诊、再买时间：用澄清问句逼出真实意图，同时给对方一个把话收回的台阶。当场对抗是「赢了立场，输了影响力」；先照做是把可能违法的指令吞下；一上来就越级是把第④档当第一档用，会烧光信用。",
+   "question_en": "At quarter's end the numbers are short and your boss says: 'Count that unlaunched feature as delivered this quarter.' Per the article, what is the best first response?",
+   "options_en": [
+    "Skip any discussion and go straight over his head to his boss or compliance to report the order",
+    "Say on the spot that this is falsifying data, state your line clearly, and refuse to give any ground",
+    "Count it as he says for now, then quietly raise it with compliance once the quarter is over",
+    "Ask whether he means listing it as 'planned' or counting it as 'delivered', using 'I want to get this right' to give him an out and buy time"
+   ],
+   "explanation_en": "The article's first principle is triage, then buy time: a clarifying question surfaces the real intent and lets the other person back down gracefully. Confronting on the spot wins the point but loses influence; complying first swallows a possibly illegal order; jumping straight to escalation uses the top rung first and burns your credibility."
+  },
+  {
+   "id": "dc137cb33c",
+   "question": "同事的发布卡住了，他要你「这次就跳过 code review 直接上线，我们已经测过了」。按文章的拒绝阶梯，哪种回应最好？",
+   "options": [
+    "直接把这件事升级给双方的经理和合规负责人，让更高一层的人来做最终决定",
+    "坚定地说「不行，流程就是流程」，然后不再多做解释，免得给对方逐条反驳的机会",
+    "这一次先让他上线，事后再补一次完整 review，同时把这件事详细记录下来，留作证据",
+    "不跳过 review，但立刻安排快速 review、让他备好回滚，再一起找 PM 要缓冲"
+   ],
+   "answer": 3,
+   "explanation": "这是第②档「拒绝动作 + 给出帮助」：守住底线，又帮对方达成真实目标，你站在他这边解决问题。「流程就是流程」是第③档，立场对但只给了「不」没给出路；直接升级是把高成本的档位当第一档用。",
+   "question_en": "A peer's release is stuck and they ask you to 'skip code review this once — we've already tested it.' On the article's refusal ladder, which response is best?",
+   "options_en": [
+    "Escalate straight to both managers and the compliance lead and let someone higher up decide",
+    "Say firmly 'No, process is process' and explain no further, so they have nothing to argue against",
+    "Let them ship this once, run a full review afterward, and keep a written record of it as evidence",
+    "Refuse to skip review, but line up a fast-track review now, ask them to prep a rollback script, and go to the PM together for slack"
+   ],
+   "explanation_en": "This is rung two, 'refuse the action and offer help': you hold the line while helping them reach their real goal, standing beside them rather than opposite. 'Process is process' is rung three — the right stance, but only a no with no way forward; escalating straight away uses an expensive rung first."
+  },
+  {
+   "id": "b3e178c4d2",
+   "question": "在 Hirschman 的 Exit（离开）、Voice（发声）、Loyalty（忠诚）框架里，文章怎样看待 loyalty？",
+   "options": [
+    "发声一旦失败，就该转为无限期的忠诚忍耐",
+    "它只是离开前的过渡，迟早都会转成离开",
+    "它的价值在于给发声争取时间，而不是替代发声",
+    "它本身就是职场美德，忍耐越久越说明你可靠"
+   ],
+   "answer": 2,
+   "explanation": "文章说把 loyalty 误当美德是常见错误：无限期忍耐不是忠诚，是温水煮青蛙式的自我背叛。Hirschman 的洞见是 loyalty 的价值在于给 voice 争取时间。它还让你自问：现在的留下，是在给发声争取时间，还是已经滑成了惯性？",
+   "question_en": "In Hirschman's framework of Exit, Voice and Loyalty, how does the article view loyalty?",
+   "options_en": [
+    "Once voice has failed, you should switch to enduring loyally for good",
+    "It is only a waystation before exit and always turns into leaving",
+    "Its value lies in buying time for voice, not in replacing voice",
+    "It is a workplace virtue in itself; the longer you endure, the more reliable you are"
+   ],
+   "explanation_en": "The article calls treating loyalty as a virtue a common mistake: endless endurance is not loyalty but slow self-betrayal. Hirschman's insight is that loyalty's value is buying time for voice. It asks you to check whether your staying is buying time for voice or has slid into inertia."
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "page": "/parenting/philosophy-day38.html",
+ "title": "育儿与教育：儿童哲学 — Day 38",
+ "page_en": "/parenting/philosophy-day38.en.html",
+ "title_en": "Parenting & Education: Philosophy for Children — Day 38",
+ "src_hash": "1afacd4b3d83",
+ "questions": [
+  {
+   "id": "3412465d51",
+   "question": "按文章的建议，下列哪种情况下最不该用「你觉得呢？」把问题踢回给孩子？",
+   "options": [
+    "孩子问热狗算不算一种三明治",
+    "孩子问朋友作弊该不该告诉老师",
+    "孩子问为什么不能用手去碰插座",
+    "孩子问我死了以后还会不会是我"
+   ],
+   "answer": 2,
+   "explanation": "文章明确要分场景：安全、是非分明的事（不能碰电、不能打人）要给明确答案和边界，那是安全感的来源；开放的大问题、定义游戏和价值权衡才用「你觉得呢」。把两者混淆，孩子会觉得父母没主见。",
+   "question_en": "Following the article's advice, in which situation should you least of all bounce the question back with 'What do you think?'",
+   "options_en": [
+    "Your child asks whether a hot dog counts as a sandwich",
+    "Your child asks whether to tell the teacher a friend cheated",
+    "Your child asks why they can't touch the electrical socket",
+    "Your child asks whether they'll still be them after they die"
+   ],
+   "explanation_en": "The article insists on separating cases: safety and clear right-and-wrong matters (don't touch electricity, don't hit) need firm answers and limits, which is where a child's sense of security comes from; open big questions, definition games and value trade-offs are where 'what do you think?' belongs. Mixing the two makes parents look like they have no view."
+  },
+  {
+   "id": "e3db51a349",
+   "question": "和孩子讨论「好朋友考试作弊，老师问起来，该说实话还是替朋友保密」时，文章建议父母怎么做？",
+   "options": [
+    "先明确告诉孩子诚实永远最重要，再请他说说自己为什么同意这个结论",
+    "追问说与不说各会怎样、有没有第三种办法，让孩子在诚实与忠诚之间掂量",
+    "先判断孩子处在 Kohlberg 的哪个阶段，再挑一个略高一级的说法去教他",
+    "避开这类没有标准答案的灰色例子，只拿黑白分明的情境来训练判断力"
+   ],
+   "answer": 1,
+   "explanation": "文章说道德常常不是对错之分，而是价值之间的权衡，所以要探索孩子的推理而不是直接给结论；用大人的结论碾压推理，结论对了但思考没发生。它也提醒重点不在给孩子的「阶段」排名，回避灰色地带反而会削弱道德判断力。",
+   "question_en": "When discussing 'your best friend cheated on a test and the teacher asks you — tell the truth or cover for them?', what does the article suggest parents do?",
+   "options_en": [
+    "First tell the child plainly that honesty always comes first, then ask why they agree with that conclusion",
+    "Ask what would follow from telling or not, and whether there's a third way, so the child weighs honesty against loyalty",
+    "First work out which Kohlberg stage the child is at, then teach them a view one stage higher",
+    "Avoid grey cases with no set answer and train judgment only on clear-cut situations"
+   ],
+   "explanation_en": "The article says morality is often a weighing of values rather than right versus wrong, so you explore the child's reasoning instead of handing down a verdict; overriding it with the adult answer gets the right conclusion but no thinking. It also says the point is not ranking the child's 'stage', and that avoiding grey areas weakens moral judgment."
+  },
+  {
+   "id": "ecf61aa995",
+   "question": "玩「热狗算不算三明治」时，孩子说「不算，因为面包没分开」。按文章，父母接下来最好怎么做？",
+   "options": [
+    "抛出一个反例，比如「那汉堡呢？」，让他自己修正定义",
+    "直接指出他这个定义的漏洞在哪，免得他养成思考不严谨的习惯",
+    "告诉他词典里三明治的标准定义，然后结束这轮讨论",
+    "换一道有唯一正确答案的题，免得孩子越想越糊涂"
+   ],
+   "answer": 0,
+   "explanation": "文章的做法是用反例逼出概念的边界，让孩子在反例里反复修正自己的定义；它特别提醒别急着纠错，漏洞正是思考的燃料，要让他自己撞见。好的思辨题本来就没有标准答案。",
+   "question_en": "Playing 'is a hot dog a sandwich?', your child says 'No, because the bread isn't split.' Per the article, what is the best next move?",
+   "options_en": [
+    "Offer a counterexample such as 'What about a hamburger?' and let them revise the definition",
+    "Point out the hole in their definition right away so they don't get sloppy habits",
+    "Give them the dictionary definition of a sandwich and close the discussion",
+    "Switch to a puzzle with one right answer so the child doesn't get confused"
+   ],
+   "explanation_en": "The article's method is to use counterexamples to expose a concept's edges and let the child keep revising the definition; it warns against rushing to correct — the holes are the fuel for thinking, and the child should bump into them. Good thinking puzzles have no set answer."
+  }
+ ]
+}

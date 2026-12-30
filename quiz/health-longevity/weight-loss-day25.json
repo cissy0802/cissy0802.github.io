@@ -1,0 +1,69 @@
+{
+ "page": "/health-longevity/weight-loss-day25.html",
+ "title": "健康长寿 Day 25 — 科学减重",
+ "page_en": "/health-longevity/weight-loss-day25.en.html",
+ "title_en": "Health & Longevity Day 25 — Evidence-Based Weight Loss",
+ "src_hash": "bcd0e7f300b6",
+ "questions": [
+  {
+   "id": "a689168885",
+   "question": "减重几周后体重停滞不动。按文章，下面哪种理解与应对最恰当？",
+   "options": [
+    "说明缺口还不够狠，应该把每天的热量缺口一口气加大到 TDEE 的四成左右才行",
+    "说明能量平衡在这个阶段失效了，热量摄入多少已经不再决定体重",
+    "说明代谢已经被节食永久减坏了，以后无论怎么吃都很难再减下去",
+    "体重轻了总消耗变低、适应性产热和依从性下滑叠加所致，应调整而不是加大缺口"
+   ],
+   "answer": 3,
+   "explanation": "平台期是生物学适应，不是意志力差：体重轻了总消耗也低、静息能耗降幅超出体重能解释的部分、加上依从性下滑。能量平衡仍然成立，只是摄入与消耗互相牵动；缺口越狠，适应越强、掉肌越多，文章建议不超过 TDEE 的 25%，并可插入饮食间歇。「代谢被减坏」是它列出的误区，代谢可以恢复。",
+   "question_en": "After a few weeks of dieting, weight stalls. Per the article, which understanding and response fits best?",
+   "options_en": [
+    "The deficit isn't harsh enough; raise it to around 40 percent of TDEE",
+    "Energy balance has stopped applying at this stage, so how much you eat no longer drives weight",
+    "Dieting has permanently broken your metabolism, so losing more will be hard no matter what you eat",
+    "Lower total expenditure at a lighter weight, adaptive thermogenesis and slipping adherence add up; adjust rather than deepen the deficit"
+   ],
+   "explanation_en": "A plateau is biological adaptation, not weak willpower: a lighter body burns less, resting expenditure drops more than weight loss explains, and adherence slips. Energy balance still holds; intake and expenditure just pull on each other. Harsher deficits mean stronger adaptation and more muscle loss — the article caps them at 25 percent of TDEE and suggests diet breaks. 'Broken metabolism' is a listed myth; metabolism recovers."
+  },
+  {
+   "id": "054296e7b6",
+   "question": "文章说减脂期的蛋白需求反而高于增肌期。原因是什么？",
+   "options": [
+    "减脂期的运动量通常更大，消耗掉的蛋白质比平时要多得多",
+    "蛋白质本身几乎不含热量，多吃一些也不会影响热量缺口",
+    "热量缺口本身在加速分解肌肉，需要更多蛋白来维持肌肉合成",
+    "减脂期身体会优先把摄入的蛋白直接转化成能量来燃烧脂肪"
+   ],
+   "answer": 2,
+   "explanation": "热量缺口下肌肉蛋白合成下降、分解上升，身体会同时烧脂肪和肌肉，所以缺口越大蛋白越要取上限（1.6–2.4 g/kg），并配合抗阻训练给出「保留这块肌肉」的信号。蛋白当然有热量，它的优势是饱腹感强、食物热效应高。",
+   "question_en": "The article says protein needs are actually higher while cutting fat than while building muscle. Why?",
+   "options_en": [
+    "People usually exercise more while cutting, so they burn through far more protein than usual",
+    "Protein has almost no calories, so eating more of it doesn't affect the deficit",
+    "The calorie deficit itself speeds muscle breakdown, so more protein is needed to sustain muscle synthesis",
+    "While cutting, the body converts dietary protein straight into energy to burn fat"
+   ],
+   "explanation_en": "In a deficit, muscle protein synthesis falls and breakdown rises, so the body burns muscle along with fat; the bigger the deficit, the closer to the upper range (1.6–2.4 g/kg) you go, paired with resistance training to signal 'keep this muscle'. Protein certainly has calories; its edge is strong satiety and a high thermic effect."
+  },
+  {
+   "id": "8b0d0243b5",
+   "question": "关于司美格鲁肽、替尔泊肽这类 GLP-1 药物，文章的定位是什么？",
+   "options": [
+    "可以完全取代生活方式的改变，用药期间不需要再管饮食和训练",
+    "管理食欲生理的强力工具，停药普遍反弹，用药期仍须高蛋白加抗阻",
+    "效果和安慰剂差不多，减重主要靠的还是服药者自己的心理暗示",
+    "能一劳永逸地治愈肥胖，减到目标体重后就可以直接停药不再复胖"
+   ],
+   "answer": 1,
+   "explanation": "STEP 1、SURMOUNT-1 显示平均减重约 15–21%，证据很硬；但停药一年体重约回涨三分之二，说明它管理的是食欲生理而非治愈肥胖。用药期不补蛋白、不练抗阻，肌肉可占减重的 25–40%——所以是工具，不是魔法。",
+   "question_en": "How does the article position GLP-1 drugs such as semaglutide and tirzepatide?",
+   "options_en": [
+    "A full substitute for lifestyle change, so diet and training no longer matter while on it",
+    "A powerful tool for managing appetite physiology; weight usually returns after stopping, and protein plus resistance training are still needed",
+    "About as effective as placebo, with most of the weight loss coming from the user's expectations",
+    "A one-time cure for obesity: reach your goal weight, stop the drug, and the weight stays off"
+   ],
+   "explanation_en": "STEP 1 and SURMOUNT-1 show average losses of about 15–21 percent — strong evidence; but about two-thirds of the weight returns within a year of stopping, so the drugs manage appetite physiology rather than cure obesity. Without enough protein and resistance training, muscle can make up 25–40 percent of the loss — a tool, not magic."
+  }
+ ]
+}

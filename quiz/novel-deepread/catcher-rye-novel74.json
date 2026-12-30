@@ -1,0 +1,69 @@
+{
+ "page": "/novel-deepread/catcher-rye-novel74.html",
+ "title": "麦田里的守望者 — 小说精读 No.74",
+ "page_en": "/novel-deepread/catcher-rye-novel74.en.html",
+ "title_en": "The Catcher in the Rye — Novels, Deep-Read No.74",
+ "src_hash": "9ebe01dc96a5",
+ "questions": [
+  {
+   "id": "ee09115cc1",
+   "question": "「麦田里的守望者」这个志向，来自霍尔顿对彭斯一句歌词的误听。文章怎样解读这个误听？",
+   "options": [
+    "原诗本来讲的就是在麦田悬崖边拯救孩子，他的理解其实完全准确",
+    "他是故意改掉歌词，用来讽刺那些假模假式的大人",
+    "误听说明他读书太少，是作者在借此嘲笑他的浅薄",
+    "原诗讲的是相逢，他听成了抓住，暴露出他害怕一切坠落与改变"
+   ],
+   "answer": 3,
+   "explanation": "彭斯原诗是「if a body meet a body」，讲相逢；霍尔顿听成「catch」。文章说想「遇见」就得承认对方会变、会走，想「抓住」是因为害怕一切坠落——而纠正他的恰是一个十岁的孩子，他自己才是悬崖边最需要被接住的人。",
+   "question_en": "Holden's dream of being 'the catcher in the rye' comes from mishearing a line by Burns. How does the article read that mishearing?",
+   "options_en": [
+    "The poem really is about saving children at the field's edge, so he understood it perfectly",
+    "He changes the lyric on purpose to mock the phony adults around him",
+    "The slip shows how little he reads, and the author is mocking his shallowness",
+    "The poem is about meeting; he hears 'catching', which exposes his fear of every fall and every change"
+   ],
+   "explanation_en": "Burns wrote 'if a body meet a body' — a song about meeting; Holden hears 'catch'. The article says wanting to meet means accepting that people change and leave, while wanting to catch comes from fearing every fall — and the one who corrects him is a ten-year-old, making him the one at the cliff edge who most needs catching."
+  },
+  {
+   "id": "d912347bfd",
+   "question": "结尾在旋转木马旁，菲比探身去够金环，霍尔顿怕她掉下来，却什么也没说、什么也没做。文章认为这一刻意味着什么？",
+   "options": [
+    "他决定第二天就带着菲比一起逃往西部去",
+    "他终于当上了守望者，在悬崖边护住了妹妹",
+    "他第一次决定放手，让孩子去冒会掉下去的险",
+    "他彻底心灰意冷，对身边的一切都不再在乎"
+   ],
+   "answer": 2,
+   "explanation": "文章说守望者的梦想不是被谁驳倒的，而是在旋转木马旁被他自己轻轻放下：孩子要够金环就让他们够，掉下来就掉下来。这是一个立志接住所有孩子的人第一次学会放手，不是梦想的实现，也不是麻木——他说那一刻高兴得差点哭出来。",
+   "question_en": "At the carousel, Phoebe leans out for the gold ring; Holden fears she will fall but says and does nothing. What does the article take this moment to mean?",
+   "options_en": [
+    "He decides to run off west with Phoebe the very next day",
+    "He finally becomes the catcher and keeps his sister safe at the cliff's edge",
+    "For the first time he chooses to let go and let a child take a risk of falling",
+    "He has given up entirely and no longer cares about anything around him"
+   ],
+   "explanation_en": "The article says the catcher dream is not refuted by anyone; he quietly sets it down himself by the carousel — if kids want to grab the ring you have to let them, and if they fall they fall. It is the first time someone bent on catching every child learns to let go; not the dream fulfilled, not numbness — he says he was so happy he nearly cried."
+  },
+  {
+   "id": "a11943f1d5",
+   "question": "文章说要给这个故事找一根「引信」，它既不是被开除，也不是室友那场约会。引信是什么？",
+   "options": [
+    "同学詹姆斯·卡斯尔不肯收回一句话，穿着他的毛衣从窗口跳了下去",
+    "三年前弟弟艾里死于白血病，他砸碎了车库所有的窗户",
+    "琼·加拉格尔和他认识两年却始终没接到他的电话",
+    "安托里尼先生深夜在黑暗里抚摸他头的那一幕"
+   ],
+   "answer": 1,
+   "explanation": "文章认为此后的一切——满嘴的「假模假式」、憎恨改变、想把东西装进玻璃柜、想接住所有孩子——都是艾里之死那一夜的余波：一个没能接住弟弟的人，要接住全世界的孩子。卡斯尔跳楼和安托里尼那只手都是重要情节，但都不是源头。",
+   "question_en": "The article looks for the story's 'fuse' and says it is neither the expulsion nor the roommate's date. What is it?",
+   "options_en": [
+    "His classmate James Castle, refusing to take back a remark, jumping from a window in Holden's sweater",
+    "His brother Allie's death from leukemia three years earlier, when he smashed every garage window",
+    "Jane Gallagher, whom he knew for two years but never actually phoned",
+    "Mr. Antolini stroking his head in the dark late at night"
+   ],
+   "explanation_en": "The article argues that everything after — the constant 'phony', the hatred of change, the wish for glass cases, the dream of catching every child — is the aftershock of the night Allie died: someone who could not catch his brother wants to catch every child. Castle's fall and Antolini's hand matter, but neither is the source."
+  }
+ ]
+}

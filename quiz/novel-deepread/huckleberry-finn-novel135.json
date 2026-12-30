@@ -1,0 +1,69 @@
+{
+ "page": "/novel-deepread/huckleberry-finn-novel135.html",
+ "title": "哈克贝利·费恩历险记 — 小说精读 No.135",
+ "page_en": "/novel-deepread/huckleberry-finn-novel135.en.html",
+ "title_en": "Adventures of Huckleberry Finn — Novels, Deep-Read No.135",
+ "src_hash": "cff1ae578f09",
+ "questions": [
+  {
+   "id": "fc6d5f4874",
+   "question": "哈克说出「那好吧，我就下地狱」并撕掉告密信。按文章的解读，哈克的「良心」是什么角色？",
+   "options": [
+    "良心和心在这一刻完全一致，两者都要求他把吉姆从奴隶制里救出来",
+    "良心是他对沃森小姐的怨恨，撕信是为了报复这个逼他读书的人",
+    "良心是蓄奴社会灌给他的是非，他让心赢了，却仍认定自己在堕落",
+    "良心终于让他想通奴隶制是错的，他从此成了自觉的废奴主义者"
+   ],
+   "answer": 2,
+   "explanation": "吐温把这本书概括为一颗健全的心与一颗畸形的良心相撞、良心输了。哈克的良心是岸上的好人教出来的，所以他越清醒越想出卖吉姆；他每次让心赢，又每次把这解释为自己的堕落——到最后也只认定自己是坏孩子，并没有得到一个更好的原则。",
+   "question_en": "Huck says 'All right, then, I'll go to hell' and tears up the letter. In the article's reading, what role does Huck's 'conscience' play?",
+   "options_en": [
+    "Conscience and heart agree completely here, both telling him to free Jim from slavery",
+    "It is his grudge against Miss Watson, and tearing up the letter is revenge for her lessons",
+    "It is the slave society's sense of right he absorbed; his heart wins, yet he still believes he is damning himself",
+    "It finally shows him slavery is wrong, and from then on he is a conscious abolitionist"
+   ],
+   "explanation_en": "Twain summed the book up as a sound heart colliding with a deformed conscience, and the conscience losing. Huck's conscience was taught by the decent people on shore, so the clearer it is, the more it tells him to betray Jim; each time his heart wins, he reads it as his own fall — and to the end he only concludes he is a bad boy, never gaining a better principle."
+  },
+  {
+   "id": "3e40524875",
+   "question": "文章说回头看，全书真正的「引信」不是吉姆逃跑，也不是哈克装死。它指向的是什么？",
+   "options": [
+    "汤姆·索亚明知吉姆已经自由，却仍把营救当成书本游戏来玩",
+    "虔诚、真心为哈克好的沃森小姐，为八百块决定把吉姆卖到下游",
+    "国王和公爵为了区区四十块钱，背着哈克把吉姆卖给了下游的费尔普斯家",
+    "酒鬼父亲把哈克锁在林中木屋里，还发酒疯拿着刀满屋追他"
+   ],
+   "answer": 1,
+   "explanation": "文章的要害是：沃森小姐不是恶人。岸上的格兰杰福德家、心软的萨莉阿姨都是她的变体——善良、守规矩，同时把买卖人当成天经地义。哈克的良心正是这些好人教出来的。父亲和骗子的恶一眼可见，文章强调的恰恰是藏在好人身上的那种。",
+   "question_en": "Looking back, the article says the book's real 'fuse' is neither Jim's escape nor Huck faking his death. What does it point to?",
+   "options_en": [
+    "Tom Sawyer treating the rescue as a storybook game even though he knows Jim is already free",
+    "Pious Miss Watson, who sincerely wants Huck saved, deciding to sell Jim downriver for eight hundred dollars",
+    "The king and the duke selling Jim behind Huck's back to the Phelps farm for a mere forty dollars",
+    "Huck's drunken father locking him in the woods cabin and chasing him around with a knife"
+   ],
+   "explanation_en": "The article's point is that Miss Watson is not a villain. The Grangerfords and soft-hearted Aunt Sally are her variants — kind, law-abiding, and taking the buying and selling of people for granted. Huck's conscience was taught by exactly such people. Pap's and the con men's wickedness is obvious; the article stresses the kind hidden in good people."
+  },
+  {
+   "id": "540bf290c4",
+   "question": "哈克说汽船炸了，「没有，太太，炸死了一个黑人」，萨莉阿姨答「那还算走运，有时候会伤着人」。文章认为这段的力量从哪来？",
+   "options": [
+    "哈克是在故意试探萨莉阿姨，用反话讽刺她对黑人的冷漠",
+    "作者借叙述者之口直接站出来谴责南方，把奴隶制的残忍一五一十说得明明白白",
+    "萨莉阿姨在这里被塑造成故意残忍的反派，好衬托出哈克的善良",
+    "两人都毫无恶意地寒暄，作者不加评论，把「黑人不算人」摊给读者自己判断"
+   ],
+   "answer": 3,
+   "explanation": "这是「冷面反讽」：说话双方都无恶意，哈克只是摸准了一个南方主妇会觉得这个回答最自然，萨莉阿姨接得像接一句天气。吐温一个形容词都没加，判断完全交给读者——它的刺正来自顺口，而不是谁站出来批判。",
+   "question_en": "Huck says a steamboat blew up and nobody was hurt — it only killed a Black man — and Aunt Sally replies that it was lucky, since sometimes people do get hurt. Where does the article locate the power of this exchange?",
+   "options_en": [
+    "Huck is deliberately testing Aunt Sally, using irony to mock her coldness toward Black people",
+    "The author steps in through the narrator to condemn the South and spell out slavery's cruelty",
+    "Aunt Sally is cast here as a deliberately cruel villain to set off Huck's goodness",
+    "Both speak without malice and the author adds no comment, leaving readers to see that a Black man didn't count as a person"
+   ],
+   "explanation_en": "This is deadpan irony: neither speaker means harm — Huck simply knows a Southern housewife will find this answer natural, and she takes it like a remark about the weather. Twain adds not one adjective and leaves the judgment entirely to the reader; the sting comes from how casual it is, not from anyone condemning it."
+  }
+ ]
+}

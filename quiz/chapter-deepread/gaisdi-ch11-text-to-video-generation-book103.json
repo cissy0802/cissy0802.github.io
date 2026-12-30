@@ -1,0 +1,69 @@
+{
+ "page": "/chapter-deepread/gaisdi-ch11-text-to-video-generation-book103.html",
+ "title": "GenAI 系统设计 第 11 章 · 文生视频 — 专业书籍精读 Book 103",
+ "page_en": "/chapter-deepread/gaisdi-ch11-text-to-video-generation-book103.en.html",
+ "title_en": "GenAI System Design Ch 11 · Text-to-Video Generation — Books Deep-Read 103",
+ "src_hash": "6526341fb7f9",
+ "questions": [
+  {
+   "id": "c908d2d44f",
+   "question": "把文生图模型逐帧独立生成，再用插帧把运动抹顺——文章为什么说这在纯文生视频里基本不可用？",
+   "options": [
+    "插帧的算力开销太大，比直接用原生时空模型一次生成整段视频还要更贵",
+    "逐帧生成的失败是语义漂移，相邻帧已不是同一个东西，插帧只能平滑、救不了",
+    "文生图模型本身画质不够，单张图都画不好，后面再怎么补帧也无济于事",
+    "插帧只能把帧率翻倍，最多也只能补到 24 fps，达不到电影级的流畅程度"
+   ],
+   "answer": 1,
+   "explanation": "插帧的前提是相邻两帧本来就是同一个场景的两个瞬间，它救得了抖动，救不了「换了个东西」：第 40 帧和第 41 帧的猫压根不是同一只，插出来只会是两只猫的糊状混合。所以时间必须进入生成过程本身，而不是接在它后面。",
+   "question_en": "Why does the article say generating frames independently with a text-to-image model and then smoothing motion with frame interpolation is basically unusable for pure text-to-video?",
+   "options_en": [
+    "Interpolation is so compute-heavy that it costs more than generating the whole clip with a native spatiotemporal model",
+    "Independent frames fail through semantic drift — neighbors aren't the same thing anymore — and interpolation only smooths",
+    "Image models simply aren't good enough to draw a single frame well, so no amount of interpolation helps",
+    "Interpolation can only double the frame rate and tops out at 24 fps, short of cinematic smoothness"
+   ],
+   "explanation_en": "Interpolation assumes neighboring frames are two moments of the same scene; it fixes jitter but not 'it turned into something else'. If the cat in frame 40 and frame 41 are different cats, the in-between is a blurry blend of two cats. So time must enter generation itself rather than being bolted on afterward."
+  },
+  {
+   "id": "06b904c5e4",
+   "question": "多数视频模型把全 3D 注意力拆成「帧内空间注意力 + 跨帧时间注意力」，省下约 20 倍算力。这种分解的代价是什么？",
+   "options": [
+    "它只能用于生成几乎静止的画面，任何运动都会让画面出现明显的抖动",
+    "需要的文本-视频配对数据比全注意力多得多，而视频数据本来就很稀缺",
+    "一个 token 无法在一步里同时看到别的位置和别的时刻，大幅运镜时容易露馅",
+    "无法继承原有文生图模型的画质和提示词服从度，只能把整个模型完全从头开始重新训练"
+   ],
+   "answer": 2,
+   "explanation": "分解后，长程时空关联只能靠多层堆叠间接建立，所以最容易在「大幅运镜」「物体快速横穿画面」这类同时挪位置又挪时刻的场景上露馅——这正是全时空注意力路线的动机。而「充气」做法恰恰保留了图像模型的空间层，画质与服从度原样继承、所需视频数据更少。",
+   "question_en": "Most video models split full 3D attention into in-frame spatial attention plus cross-frame temporal attention, saving about 20x compute. What is the cost of this factorization?",
+   "options_en": [
+    "It only works for nearly static shots; any motion makes the picture visibly jitter",
+    "It needs far more paired text-video data than full attention does, and video data is already scarce",
+    "A token can't see other positions and other moments in a single step, so big camera moves tend to expose it",
+    "It can't inherit the image model's quality and prompt adherence and must be trained entirely from scratch"
+   ],
+   "explanation_en": "With factorization, long-range spatiotemporal links can only be built indirectly by stacking layers, so it struggles most with big camera moves or objects crossing the frame fast — the motivation for full spatiotemporal attention. 'Inflation' in fact keeps the image model's spatial layers, inheriting quality and prompt adherence and needing less video data."
+  },
+  {
+   "id": "85c4f13e28",
+   "question": "级联管线先在低分辨率、低帧率上生成骨架，再做时间超分和空间超分。如果基础模型给出的运动本身就有错，后面两级会怎样？",
+   "options": [
+    "空间超分放大画面时会把运动上的错误平均、淡化掉",
+    "时间超分在补中间帧时会顺便把错误的运动纠正回来",
+    "只会把这个错误放大得更清楚，因为误差沿流水线逐级累积",
+    "两级各自引入的误差方向相反，最终会大致互相抵消"
+   ],
+   "answer": 2,
+   "explanation": "级联划算在于把最难最贵的一步只放在最小画布上做一次，但它是一条误差会累积的流水线：内容、构图与大致运动都在基础模型那步定下，后两级只做局部连贯和放大，基础模型给错的运动只会被放大得更清楚。",
+   "question_en": "A cascade first generates a skeleton at low resolution and low frame rate, then applies temporal and spatial super-resolution. If the base model's motion is wrong to begin with, what do the later stages do?",
+   "options_en": [
+    "Spatial super-resolution averages out and softens motion errors while upscaling",
+    "Temporal super-resolution corrects the wrong motion while filling in frames",
+    "They only make the error more visible, since errors accumulate down the pipeline",
+    "The two stages add errors in opposite directions that roughly cancel out"
+   ],
+   "explanation_en": "A cascade pays off by doing the hardest, priciest step once on the smallest canvas, but it is a pipeline where errors accumulate: content, layout and rough motion are fixed in the base stage, and the later stages only add local continuity and resolution, so bad motion just gets rendered more clearly."
+  }
+ ]
+}
