@@ -1,0 +1,69 @@
+{
+ "page": "/complexity-science/ref-nk-landscape.html",
+ "title": "NK 适应性景观 · 参考库 · 复杂性科学",
+ "page_en": "/complexity-science/ref-nk-landscape.en.html",
+ "title_en": "The NK Fitness Landscape · Reference · Complexity Science",
+ "src_hash": "7a3c7a5a5f00",
+ "questions": [
+  {
+   "id": "5dc7a7a849",
+   "question": "NK 模型里，Kauffman 所说的「复杂性灾难」指的是什么？",
+   "options": [
+    "K 越大，全局最优就越高，只是变得越来越难找到",
+    "K 越小，地形越平坦，搜索就越容易停在半山腰上",
+    "部件数 N 越大，配置数就指数爆炸，根本算不过来",
+    "K 越大，行走到达的峰越接近随机配置的平均值"
+   ],
+   "answer": 3,
+   "explanation": "要点是：K 大不只是更难找到最优，连找到的那个次优也变得不值钱。K = 0 时只有一座山，任何起点都能走到同一顶点。",
+   "question_en": "In the NK model, what does Kauffman's \"complexity catastrophe\" refer to?",
+   "options_en": [
+    "As K grows, the global optimum gets higher, it just becomes harder and harder to find",
+    "As K shrinks, the landscape flattens and search tends to stall halfway up",
+    "As N grows, configurations explode exponentially and can no longer be computed",
+    "As K grows, the peaks a walk reaches approach the average of random configurations"
+   ],
+   "explanation_en": "The point is that large K does not merely make the optimum harder to find; even the suboptimum you reach becomes worthless. At K = 0 there is a single peak that every starting point reaches."
+  },
+  {
+   "id": "6c579eb3ef",
+   "question": "按 NK 模型的推论，为什么模块化会是一种如此普遍的演化产物？",
+   "options": [
+    "模块化让全局最优变得更高，同时也更容易被找到",
+    "切成模块等于压低 K，牺牲些协同，换小步改进重新有效",
+    "模块化让地形不再随环境变化，搜索结果可以长期保持下去",
+    "模块化提高了 K，让部件之间的协同更强，峰也就更高"
+   ],
+   "answer": 1,
+   "explanation": "模块化把依赖关在模块内部，K 降下来，地形变平滑，渐进搜索重新管用；代价是峰会矮一点。这正是近可分解性论证的定量版本。",
+   "question_en": "According to the NK model, why is modularity such a common product of evolution?",
+   "options_en": [
+    "Modularity makes the global optimum both higher and easier to find",
+    "Modules lower K, trading some synergy for small improvements working again",
+    "Modularity stops the landscape from shifting with the environment, so search results last",
+    "Modularity raises K, so parts cooperate more strongly and peaks get higher"
+   ],
+   "explanation_en": "Modules keep dependencies internal, lowering K and smoothing the landscape so incremental search works again; the price is somewhat lower peaks. It is the quantitative version of the near-decomposability argument."
+  },
+  {
+   "id": "f715eab295",
+   "question": "Jan Rivkin 2000 年用 NK 论证：高 K 的战略即使被竞争对手完全看见，也难被抄走。原因是什么？",
+   "options": [
+    "抄错一两个部件就掉进谷里，部件又多到无法穷举",
+    "竞争对手缺乏同等规模的资金，无法投入相同的资源",
+    "高 K 战略的地形每天都在变化，抄过来时已经过时了",
+    "专利和保密协议从法律上阻止了竞争对手的模仿"
+   ],
+   "answer": 0,
+   "explanation": "高 K 时翻转一个部件会搅乱许多依赖它的贡献，几乎抄对还不够，差一两处就可能跌回谷底。NK 的地形本身是静止的，难抄的原因不在环境变化。",
+   "question_en": "Jan Rivkin argued with the NK model in 2000 that a high-K strategy is hard to copy even when competitors can see it completely. Why?",
+   "options_en": [
+    "Copying one or two parts wrong drops you into a valley, and there are too many parts to try them all",
+    "Competitors lack funding on the same scale and cannot commit the same resources",
+    "A high-K strategy's landscape changes daily, so any copy is outdated on arrival",
+    "Patents and confidentiality agreements legally block competitors from imitating it"
+   ],
+   "explanation_en": "With high K, flipping one part disturbs many contributions that depend on it, so a near-copy is not enough; missing one or two pieces can drop you into a valley. The NK landscape itself is static, so the difficulty has nothing to do with a changing environment."
+  }
+ ]
+}

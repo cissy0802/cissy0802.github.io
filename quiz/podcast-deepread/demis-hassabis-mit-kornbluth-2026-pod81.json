@@ -1,0 +1,69 @@
+{
+ "page": "/podcast-deepread/demis-hassabis-mit-kornbluth-2026-pod81.html",
+ "title": "MIT McGovern Institute × Demis Hassabis — 数学先被攻下，是因为答案可以检验",
+ "page_en": "/podcast-deepread/demis-hassabis-mit-kornbluth-2026-pod81.en.html",
+ "title_en": "MIT McGovern Institute × Demis Hassabis — Math Fell First Because Its Answers Can Be Checked",
+ "src_hash": "095513989a82",
+ "questions": [
+  {
+   "id": "f30f8f3376",
+   "question": "Hassabis 解释为什么 AI 在数学和代码上进展最快。他给出的核心理由是什么？",
+   "options": [
+    "互联网上数学和代码的训练文本，比其他任何领域都多得多",
+    "它们可以验证：能随时检查答案，合成数据也造不完",
+    "它们主要靠记住已有的解法，并不需要真正的创造性",
+    "它们比化学和生物简单得多，需要搜索的组合空间小得多"
+   ],
+   "answer": 1,
+   "explanation": "他强调快不是因为简单，而是因为可验证：能自动检查答案，就能一边出题一边解题、拿结果训练下一代，AlphaZero 就是这样。化学、生物要靠湿实验检验，所以慢。",
+   "question_en": "Hassabis explains why AI is advancing fastest in math and code. What is his core reason?",
+   "options_en": [
+    "There is far more math and code training text online than for any other field",
+    "They are verifiable: answers can be checked anytime, and synthetic data is unlimited",
+    "They mostly require recalling existing solutions and need no real creativity",
+    "They are much simpler than chemistry and biology, with far smaller spaces to search"
+   ],
+   "explanation_en": "He stresses that they are fast not because they are simple but because they are verifiable: answers can be checked automatically, so one system can pose problems, another solve them, and the results train the next version, as with AlphaZero. Chemistry and biology need wet-lab checks, which is why they are slower."
+  },
+  {
+   "id": "00d37059f4",
+   "question": "Hassabis 说「提出黎曼猜想，比证明它难得多」。这句话为他的「可验证」框架划出了什么边界？",
+   "options": [
+    "AI 已经会提出新猜想了，短板在于证明的能力不足",
+    "黎曼猜想本身无法形式化，所以不能交给机器来验证",
+    "验证器能帮你找答案，帮不了你决定问什么",
+    "数学证明的搜索空间实在太大，连验证器也无能为力"
+   ],
+   "answer": 2,
+   "explanation": "可验证领域里搜索有地图，但提出一个值得证明的命题根本没有验证器可用。这也是他认为今天还不是 AGI 的理由之一：缺少真正的发明能力，也就是人带来的「品味」。",
+   "question_en": "Hassabis says \"it's much harder to come up with the Riemann hypothesis than it is to solve it.\" What limit does this draw for his verifiability framework?",
+   "options_en": [
+    "AI can already pose new conjectures; its weak spot is the ability to prove them",
+    "The Riemann hypothesis itself cannot be formalized, so it can't be handed to a machine",
+    "A verifier can help find answers but not decide which questions to ask",
+    "The search space of mathematical proofs is so vast that even a verifier is helpless"
+   ],
+   "explanation_en": "In verifiable domains search has a map, but there is no verifier for proposing a statement worth proving. That is one reason he says we are not yet at AGI: there is no real capacity for invention, the \"taste\" humans bring."
+  },
+  {
+   "id": "4249e17ce3",
+   "question": "Hassabis 原本设想在类似 CERN 的国际机构里稳步研发通用 AI。按他的说法，打乱这个计划的主要是什么？",
+   "options": [
+    "各国政府抢先立法监管，迫使研发从学界转入企业",
+    "语言比预想容易，网上的文字像现成的石油",
+    "AlphaFold 的成功让投资人要求 DeepMind 立刻商业化",
+    "算力价格骤降，让许多小公司也训练得起大模型"
+   ],
+   "answer": 1,
+   "explanation": "他原以为语言更难，要先弄懂抽象概念；结果 Transformer 加 RLHF 让人类堆在网上的文字成了现成燃料。燃料来得太早，技术被提前推进商业场，而国际机构又比 90 年代弱得多。",
+   "question_en": "Hassabis had imagined developing general AI steadily inside a CERN-like international institution. By his account, what mainly upended that plan?",
+   "options_en": [
+    "Governments rushed to regulate, forcing research from academia into companies",
+    "Language proved easier than expected, and online text was like oil already in the ground",
+    "AlphaFold's success led investors to demand DeepMind commercialize at once",
+    "Compute prices collapsed, letting many small companies afford large models"
+   ],
+   "explanation_en": "He had thought language would be harder, requiring an understanding of abstract concepts first; instead Transformers plus RLHF turned the text humans had piled online into ready fuel. The fuel arrived early, the technology was pushed into the market ahead of schedule, and international institutions were much weaker than in the 1990s."
+  }
+ ]
+}

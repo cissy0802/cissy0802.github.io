@@ -1,0 +1,69 @@
+{
+ "page": "/physics/heat-temperature-day6.html",
+ "title": "物理：热与温度 · Day 6",
+ "page_en": "/physics/heat-temperature-day6.en.html",
+ "title_en": "Physics: Heat & Temperature · Day 6",
+ "src_hash": "b3d5e51b3279",
+ "questions": [
+  {
+   "id": "0f7ec0a242",
+   "question": "有人设计了一台机器，不违反能量守恒，只想把大海里的热全部抽出来变成功，不往任何更冷的地方排热。它为什么注定失败？",
+   "options": [
+    "没有温差热就没有流向，抽不出功，违反第二定律",
+    "摩擦损耗永远无法彻底消除，所以工程上根本造不出来",
+    "它输出的功比投入的能量还多，违反了第一定律（能量守恒）",
+    "海水里的热能总量其实太少，不够长期驱动这台机器运转"
+   ],
+   "answer": 0,
+   "explanation": "这是第二类永动机：能量守恒没被违反，能量也没用完，只是没了温差就变得没法用。把它说成违反能量守恒是混淆了两类永动机。",
+   "question_en": "Someone designs a machine that respects energy conservation and only aims to turn heat drawn from the ocean entirely into work, without dumping any heat somewhere colder. Why must it fail?",
+   "options_en": [
+    "Without a temperature difference heat has no direction to flow, so no work: a second-law violation",
+    "Friction losses can never be fully eliminated, so it simply cannot be engineered",
+    "It puts out more work than the energy it takes in, violating the first law (energy conservation)",
+    "The ocean actually holds too little heat to keep the machine running for long"
+   ],
+   "explanation_en": "This is a perpetual motion machine of the second kind: energy is conserved and not used up, but without a temperature difference it cannot be turned into work. Calling it a violation of energy conservation confuses the two kinds."
+  },
+  {
+   "id": "aee871b00b",
+   "question": "电厂为什么宁可用几百度的高温高压蒸汽，也不用大量温吞的热水来发电？",
+   "options": [
+    "高温蒸汽在管道里流动时摩擦更小，减少了大量不可逆损失",
+    "换成蒸汽这种工作物质，就可以把效率推到卡诺上限以上",
+    "效率上限由两端绝对温度之比决定，温差越大越好",
+    "蒸汽携带的热量总量比同样质量的热水多得多，所以发电更多"
+   ],
+   "answer": 2,
+   "explanation": "卡诺效率 = 1 − T冷/T热，只取决于两端温度，与燃料和工作物质无关。热水的温度离环境太近，效率极低；发电要的不是「有多少热」，而是「热从多高掉到多低」。",
+   "question_en": "Why do power plants use steam at several hundred degrees rather than large amounts of lukewarm hot water?",
+   "options_en": [
+    "High-temperature steam flows through pipes with less friction, cutting large irreversible losses",
+    "Switching to steam as the working substance pushes efficiency above the Carnot limit",
+    "The efficiency ceiling is set by the ratio of absolute temperatures, so a bigger gap is better",
+    "Steam carries far more total heat than the same mass of hot water, so it generates more power"
+   ],
+   "explanation_en": "Carnot efficiency is 1 − T_cold/T_hot, set by the two temperatures alone and independent of fuel or working substance. Hot water is too close to ambient to be efficient; what matters is not how much heat there is but how far it falls."
+  },
+  {
+   "id": "8e2bf8f68f",
+   "question": "有些系统可以有「负温度」。按严格的温度定义，负温度意味着什么？",
+   "options": [
+    "比绝对零度还冷：分子运动停止之后开始反方向运动",
+    "是测量误差造成的假象，按严格定义其实并不存在",
+    "只是摄氏温标下低于零度的另一种说法，并没有特别之处",
+    "比任何正温度都热：加能量反而让熵下降"
+   ],
+   "answer": 3,
+   "explanation": "严格定义看的是加一点能量熵变多少。自旋系统这类有能量上限的系统，多数粒子被推到高能态后再加能量熵反而下降，温度就成了负的；它接触普通物体时热总是从它流出。",
+   "question_en": "Some systems can have a negative temperature. Under the strict definition of temperature, what does it mean?",
+   "options_en": [
+    "Colder than absolute zero: molecules stop and then begin moving in reverse",
+    "An artifact of measurement error that does not exist under the strict definition",
+    "Just another way of saying below zero on the Celsius scale, nothing special",
+    "Hotter than any positive temperature: adding energy lowers the entropy"
+   ],
+   "explanation_en": "The strict definition asks how much entropy changes when a bit of energy is added. In systems with an energy ceiling, such as spins, once most particles are pushed to high-energy states, adding more energy lowers entropy and the temperature turns negative; in contact with ordinary matter, heat always flows out of it."
+  }
+ ]
+}

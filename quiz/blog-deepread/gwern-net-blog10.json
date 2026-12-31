@@ -1,0 +1,69 @@
+{
+ "page": "/blog-deepread/gwern-net-blog10.html",
+ "title": "Gwern Branwen · Gwern.net — 一个人怎么查明真相，并且不让答案跟着互联网一起蒸发",
+ "page_en": "/blog-deepread/gwern-net-blog10.en.html",
+ "title_en": "Gwern Branwen · Gwern.net — How one person finds out what's true, and keeps the answer from evaporating along with the internet",
+ "src_hash": "74a41e6978b1",
+ "questions": [
+  {
+   "id": "c9d436eae8",
+   "question": "Gwern 用一个红外灯断续一年多，发现使用日和状态评分强相关（效应量 0.455）；改成每天抛硬币决定用不用、跑了 167 天后，效应量掉到 0.07。他认为早先那个相关主要来自什么？",
+   "options": [
+    "安慰剂效应：他知道自己照过了，所以觉得状态更好",
+    "那盏廉价安防灯功率太低，本来就照不出任何效果",
+    "反向因果：状态好的日子他更容易想起来去照",
+    "小样本造成的随机波动，多记录一段时间就会消失"
+   ],
+   "answer": 2,
+   "explanation": "他事先怀疑的就是反向因果。随机化实验并没有盲法，他仍然知道哪天照了，安慰剂效应照样在场，效应却塌了，因此不能用安慰剂来解释；他的结论是早先结果主要由反向因果驱动。",
+   "question_en": "Gwern used an infrared lamp on and off for over a year and found usage days strongly correlated with his mood ratings (effect size 0.455). After 167 days of flipping a coin each day to decide, the effect fell to 0.07. What did he conclude drove the earlier correlation?",
+   "options_en": [
+    "Placebo: he knew he had used it, so he felt better",
+    "The cheap security lamp was too weak to have any effect at all",
+    "Reverse causation: on good days he was more likely to remember to use it",
+    "Random noise from a small sample that would vanish with more days of records"
+   ],
+   "explanation_en": "Reverse causation was his suspicion from the start. The randomized trial was not blinded, so he still knew when he had used the lamp and placebo was still present, yet the effect collapsed; placebo cannot explain it. He concluded the earlier result was driven mainly by reverse causation."
+  },
+  {
+   "id": "17da413596",
+   "question": "Gwern 算过一个鱼油自我实验的「信息价值」，得到 (0.20 × 0.30 × 540) − 41 = −9，于是没做。他给的理由是什么？",
+   "options": [
+    "实验的花费会超过他一整年买鱼油的钱，经济上不划算",
+    "鱼油已有大量随机试验证明有效，没必要自己再测一遍",
+    "低功效实验即使跑出「无效」，也不足以让他改变原有行为",
+    "鱼油的效果要好几年才会显现，自我实验的周期太短了"
+   ],
+   "answer": 2,
+   "explanation": "他把「该不该信」挪成「为改进这个信念值得花多少、花了会不会改行为」。他还算过，功效能到 40% 时这笔账变成 +23.8，就值得做了，说明问题在实验能否改变决定，而不在鱼油本身。",
+   "question_en": "Gwern computed the value of information for a fish-oil self-experiment as (0.20 × 0.30 × 540) − 41 = −9 and skipped it. What was his reason?",
+   "options_en": [
+    "The experiment would cost more than a whole year's supply of fish oil, so it doesn't pay",
+    "Many randomized trials had already shown fish oil works, so there was no need to test it himself",
+    "A low-power experiment, even with a null result, could not change his behavior",
+    "Fish oil takes years to show effects, far too long for a self-experiment"
+   ],
+   "explanation_en": "He turned \"should I believe this?\" into \"how much is it worth spending to improve this belief, and would I act differently?\" He also computed that at 40% power the value becomes +23.8 and worth running, so the issue was whether the experiment could change his decision, not fish oil itself."
+  },
+  {
+   "id": "aede32e5d7",
+   "question": "Gwern 解释「为什么相关性通常不等于因果」时，给出的自己的核心理由是什么？",
+   "options": [
+    "大多数观察到的相关，都是 p 值操纵制造出来的假阳性",
+    "稠密因果图里，间接路径远多于直接因果边",
+    "真实的因果效应通常太小，往往被样本里的噪声淹没了",
+    "测量误差会在本来毫不相关的变量之间凭空制造出相关"
+   ],
+   "answer": 1,
+   "explanation": "他认为样本够大时一切都相关，这些相关是真的，并非假阳性；问题在于稠密图里间接路径的数量增长远快于直接边，任意一条相关落在直接因果边上的概率极小。人的直觉长在稀疏世界里，所以系统性地低估混杂。",
+   "question_en": "When Gwern explains why correlation usually is not causation, what is his own core reason?",
+   "options_en": [
+    "Most observed correlations are false positives manufactured by p-hacking",
+    "In a dense causal graph, indirect paths vastly outnumber direct causal edges",
+    "True causal effects are usually so small that sampling noise drowns them out",
+    "Measurement error conjures up correlations between variables that are entirely unrelated"
+   ],
+   "explanation_en": "He holds that with enough data everything is correlated, and those correlations are real rather than false positives; the problem is that in a dense graph indirect paths multiply far faster than direct edges, so any given correlation is very unlikely to sit on a direct causal edge. Human intuition grew up in sparse worlds, so we systematically underestimate confounding."
+  }
+ ]
+}

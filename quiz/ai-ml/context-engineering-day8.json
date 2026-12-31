@@ -1,0 +1,69 @@
+{
+ "page": "/ai-ml/context-engineering-day8.html",
+ "title": "AI/ML 详解：Context 工程 — Day 8",
+ "page_en": "/ai-ml/context-engineering-day8.en.html",
+ "title_en": "AI/ML Deep Dive: Context Engineering — Day 8",
+ "src_hash": "d6772603f320",
+ "questions": [
+  {
+   "id": "0706e5406d",
+   "question": "使用 prompt caching 时，下面哪种做法最符合文章说的命中规则？",
+   "options": [
+    "给每轮都在变的对话历史也打上缓存标记，缓存越多越省",
+    "措辞稍改也没关系，缓存是按语义相似度来判断命中的",
+    "不变的 system prompt 放最前，变动的问题放最后",
+    "用户问题放在最前面，好让模型优先注意到它"
+   ],
+   "answer": 2,
+   "explanation": "缓存要求前缀逐 token 完全一致，改一个标点就失效，所以不变内容必须放前面。对话历史每轮都变，打缓存标记几乎不会命中，反而每次都按贵 25% 的写入价付费。",
+   "question_en": "When using prompt caching, which practice best fits the hit rules the article describes?",
+   "options_en": [
+    "Also mark the history, which changes every turn, as cacheable; more caching saves more",
+    "Small wording changes are fine, since hits are judged by semantic similarity",
+    "Put the fixed system prompt first and the changing question last",
+    "Put the user's question first so the model notices it before anything else"
+   ],
+   "explanation_en": "A cache hit requires the prefix to match token for token, so a single changed punctuation mark breaks it, which is why unchanging content goes first. History changes every turn, so marking it almost never hits and pays the 25% higher write price each time."
+  },
+  {
+   "id": "7f3f44c318",
+   "question": "压缩长对话的上下文时，按文章的经验法则，哪类信息可以放心压成摘要？",
+   "options": [
+    "讨论过、但最后没有采纳的方案",
+    "已经确认下来的关键决策",
+    "用户亲口说过的偏好原话",
+    "对话里出现的数字、代码和 ID"
+   ],
+   "answer": 0,
+   "explanation": "文章说压缩是有损编码，要明确愿意丢什么：用户原话偏好要逐字保留，数字、代码和 ID 不压，已确认的决策压进几条摘要几乎一定丢；讨论过但没采纳的方案才可以压。",
+   "question_en": "When compressing a long conversation's context, which kind of information does the article's rule of thumb say can safely be summarized?",
+   "options_en": [
+    "Options that were discussed but not adopted",
+    "Key decisions that have already been confirmed",
+    "The user's stated preferences in their own words",
+    "Numbers, code and IDs that appeared in the conversation"
+   ],
+   "explanation_en": "The article treats compression as lossy encoding where you must decide what to lose: keep the user's own words verbatim, don't compress numbers, code or IDs, and confirmed decisions almost always get lost in a short summary; options discussed but not adopted are what can be compressed."
+  },
+  {
+   "id": "9cf63c8d48",
+   "question": "文章认为 LLM 的 memory 系统最大的失败模式是什么？",
+   "options": [
+    "记住的东西太多，把上下文窗口撑爆了",
+    "检索速度太慢，拖累了每一次回答的延迟",
+    "错误事实被持久化，持续污染之后的回答",
+    "各家工具的记忆格式互不兼容，无法共享"
+   ],
+   "answer": 2,
+   "explanation": "例子是把一次气话「用户讨厌 Python」当成事实存下，从此影响后续回答。对策是给记忆打置信度、让用户能查看和删除、定期审计；记忆是检索后只注入相关几条，不会整个塞进窗口。",
+   "question_en": "What does the article see as the biggest failure mode of LLM memory systems?",
+   "options_en": [
+    "It remembers so much that the context window overflows",
+    "Retrieval is so slow that it drags down every response's latency",
+    "A wrong fact gets persisted and keeps contaminating later answers",
+    "Each tool's memory format is incompatible with the others, so nothing can be shared"
+   ],
+   "explanation_en": "The example is storing an offhand \"the user hates Python\" as fact, which then colors every later answer. The remedies are confidence scores, letting users view and delete memories, and periodic audits; memory is retrieved and only a few relevant items are injected, so it doesn't flood the window."
+  }
+ ]
+}

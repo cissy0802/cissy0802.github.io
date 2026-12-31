@@ -1,0 +1,69 @@
+{
+ "page": "/podcast-deepread/controlling-dopamine-motivation-focus-satisfaction-pod33.html",
+ "title": "Huberman Lab × Andrew Huberman — 快乐是相对值：峰越高，之后的谷越深",
+ "page_en": "/podcast-deepread/controlling-dopamine-motivation-focus-satisfaction-pod33.en.html",
+ "title_en": "Huberman Lab × Andrew Huberman — Pleasure is relative: the higher the peak, the deeper the trough",
+ "src_hash": "62c3381a15dd",
+ "questions": [
+  {
+   "id": "f9c89d58bf",
+   "question": "有人工作日游泳几公里、周中吃特别对胃口的东西、周末喝酒跳舞，每项都不过分，几年后却觉得「倦怠了」。按 Huberman 的多巴胺模型，最主要的原因是什么？",
+   "options": [
+    "高强度运动长期消耗多巴胺前体，靠日常饮食根本补不回来",
+    "各项活动都从同一种多巴胺货币里提款，叠加拉低了基线",
+    "其中某一项活动单独过量，已经悄悄发展成了真正的成瘾",
+    "工作压力让皮质醇长期偏高，持续压制了多巴胺的合成"
+   ],
+   "answer": 1,
+   "explanation": "Huberman 说渴望、动机和快乐只用多巴胺这一种货币，单项不过分的活动从同一个账户提款，几年下来基线被拉低。他说的问题恰恰不在某一项过量，而在叠加。",
+   "question_en": "Someone swims a few kilometers on workdays, eats especially tasty food midweek, and drinks and dances on weekends. None of it is excessive, yet after a few years they feel burned out. On Huberman's dopamine model, what is the main reason?",
+   "options_en": [
+    "Intense exercise keeps depleting dopamine precursors faster than an ordinary diet can replace them",
+    "All the activities draw on one dopamine currency, and together they drag the baseline down",
+    "One of the activities has quietly grown, on its own, into a genuine addiction",
+    "Chronic work stress keeps cortisol high, which steadily suppresses dopamine synthesis"
+   ],
+   "explanation_en": "Huberman says craving, motivation and pleasure share one currency, dopamine. Activities that are each moderate all withdraw from the same account and lower the baseline over the years. The problem he describes is the stacking, not any single excess."
+  },
+  {
+   "id": "1169c5385c",
+   "question": "Huberman 建议进健身房前抛硬币决定带不带音乐，而不是「每逢第三次不听音乐」。他为什么坚持要真随机？",
+   "options": [
+    "每三次才停一次的频率太低，对多巴胺峰值的削减远远不够",
+    "抛硬币把决定交给外部，能省下每次进门前纠结所消耗的意志力",
+    "抛硬币本身带来一点悬念，能在训练前额外释放一小份多巴胺",
+    "固定间隔的规律会被大脑预期到，只有不可预测的奖励才起作用"
+   ],
+   "answer": 3,
+   "explanation": "他借的是赌场的间歇奖励：有时多、有时少、有时没有，让人回头的是不可预测性。每逢第三次不听是可预测的规律，不算间歇，所以要真随机。",
+   "question_en": "Huberman suggests flipping a coin before the gym to decide whether to bring music, rather than skipping music every third session. Why does he insist it be truly random?",
+   "options_en": [
+    "Skipping only every third session is far too infrequent to blunt the dopamine peaks",
+    "Flipping outsources the decision and saves the willpower spent agonizing at the door each time",
+    "The suspense of the flip itself releases a small extra dose of dopamine before training",
+    "A fixed schedule gets anticipated by the brain; only unpredictable reward works"
+   ],
+   "explanation_en": "He borrows the casino's intermittent reward: sometimes a lot, sometimes a little, sometimes nothing. Unpredictability is what keeps people coming back. Skipping every third time is a predictable rule, not intermittent, so it has to be random."
+  },
+  {
+   "id": "1a423d83d3",
+   "question": "节目说冷水浸泡让多巴胺升到基线的 2.5 倍、「堪比可卡因」。页面的说法核查指出的关键问题是什么？",
+   "options": [
+    "研究其实发现多巴胺升高后很快崩落，和「不会崩」正好相反",
+    "测的是血浆多巴胺，和大鼠脑内透析的可卡因数据不是一把尺子",
+    "研究只招募了女性受试者，结论无法直接推广到男性身上",
+    "研究用的水温低到日常生活中根本无法复现，实际意义很小"
+   ],
+   "answer": 1,
+   "explanation": "Šrámek 2000 测的是血里的多巴胺，进不了大脑；可卡因的数字来自大鼠脑内微透析，两者不可比。受试者是年轻男性，摘要也没有报告「先升后崩」。",
+   "question_en": "The episode says cold-water immersion raises dopamine to 2.5 times baseline, comparable to cocaine. What key problem does the page's fact-check point out?",
+   "options_en": [
+    "The study actually found dopamine crashed soon after rising, the opposite of the no-crash claim",
+    "It measured plasma dopamine, a different ruler from the rat-brain microdialysis behind the cocaine figure",
+    "The study recruited only women, so the result cannot be extended directly to men",
+    "The water was so cold that ordinary people could never reproduce it, so it has little practical meaning"
+   ],
+   "explanation_en": "Šrámek 2000 measured dopamine in the blood, which does not reach the brain; the cocaine number comes from microdialysis in rat brains, so they are not comparable. The subjects were young men, and the abstract reports no crash."
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "page": "/novel-deepread/vanity-fair-novel132.html",
+ "title": "名利场 — 小说精读 No.132",
+ "page_en": "/novel-deepread/vanity-fair-novel132.en.html",
+ "title_en": "Vanity Fair — Novels, Deep-Read No.132",
+ "src_hash": "d53d51267f65",
+ "questions": [
+  {
+   "id": "790430d8d0",
+   "question": "《名利场》里，爱米丽亚把拍卖会上被买回送来的旧钢琴当作亡夫乔治的遗物供了十几年。得知买琴的其实是都宾之后，按这篇精读的解读，发生了什么？",
+   "options": [
+    "她怎么也不肯相信，坚持认为这架琴是乔治买的",
+    "琴一下子不那么珍贵了：她爱的是自己给琴编的故事",
+    "她从此更加珍惜这架琴，并且由此当场爱上了都宾",
+    "她把琴卖掉，表示要和过去的生活彻底一刀两断"
+   ],
+   "answer": 1,
+   "explanation": "那一章就叫「旧钢琴」：同一件东西，只换了送礼人的名字，就从圣物变回了一件家具。她并没有因此爱上都宾，这篇精读强调的是她爱的是自己编的故事。",
+   "question_en": "In Vanity Fair, Amelia treasures for years the little piano bought back at auction and sent to her, believing it came from her late husband George. On this close reading, what happens when she learns Dobbin bought it?",
+   "options_en": [
+    "She simply refuses to believe it and insists George bought the piano",
+    "The piano suddenly matters less: what she loved was the story she had built around it",
+    "She treasures the piano even more and falls in love with Dobbin on the spot",
+    "She sells the piano to show a complete break with her past life"
+   ],
+   "explanation_en": "The chapter is titled \"The Old Piano\": the same object, with only the giver's name changed, turns from a relic back into furniture. She does not fall for Dobbin because of it; the reading's point is that she loved the story she told herself."
+  },
+  {
+   "id": "e6624c80c6",
+   "question": "乔斯买了一笔对蓓基有利的巨额寿险，几年后死在亚琛，蓓基在场。萨克雷是怎么处理蓓基的嫌疑的？",
+   "options": [
+    "蓓基在结尾向爱米丽亚坦白了一切，并求得了她的原谅",
+    "保险公司的律师查清了真相，蓓基最终被法庭定了罪",
+    "正文明确写出蓓基下了毒，并安排她在小说结尾受审",
+    "正文不指控，但一幅插图的标题呼应了早年那出哑谜戏"
+   ],
+   "answer": 3,
+   "explanation": "律师说这是最黑的一桩案子却什么也查不出。萨克雷把谜底放在插图里：蓓基躲在帘后握着小瓶，标题回到冈特大厦那晚她扮演的弑夫者，当年满座宾客的寒战其实是对的。",
+   "question_en": "Jos takes out a large life insurance policy that benefits Becky and dies a few years later in Aachen with Becky at his side. How does Thackeray handle the suspicion against her?",
+   "options_en": [
+    "Becky confesses everything to Amelia at the end and is forgiven by her",
+    "The insurance company's lawyer uncovers the truth and a court convicts Becky",
+    "The text states outright that Becky poisoned him and has her stand trial at the end",
+    "The text never accuses her, but an illustration's caption echoes the earlier charade"
+   ],
+   "explanation_en": "The lawyer calls it the blackest case he has seen but can prove nothing. Thackeray puts the answer in a picture: Becky behind a curtain holding a vial, captioned with the husband-killer she played at Gaunt House. The guests' chill that night was right."
+  },
+  {
+   "id": "27ba8a6e71",
+   "question": "蓓基拿出滑铁卢前夜乔治塞给她、求她私奔的那张字条，交给爱米丽亚。这篇精读如何评价这一举动？",
+   "options": [
+    "动机未必高尚，却是唯一一次有人把她当成年人对待",
+    "蓓基想借此讨好都宾，好换取他在经济上的长期接济",
+    "字条说服了原本坚决拒绝都宾的爱米丽亚，促成二人复合",
+    "出于报复，蓓基想亲手毁掉爱米丽亚对乔治的全部回忆"
+   ],
+   "answer": 0,
+   "explanation": "精读称之为「最不温柔的人，做了最温柔的事」。它还特意点出一个细节：爱米丽亚此前已经给都宾写了信，她不是被字条说服的，字条只是让她不必再假装。",
+   "question_en": "Becky hands Amelia the note George slipped into her bouquet the night before Waterloo, asking her to run away with him. How does this close reading judge the act?",
+   "options_en": [
+    "The motive may not be noble, but it is the only time anyone treats Amelia as an adult",
+    "Becky wants to win Dobbin's favor in exchange for long-term financial support",
+    "The note persuades Amelia, who had firmly rejected Dobbin, and brings them together",
+    "It is revenge: Becky wants to destroy every memory Amelia has of George"
+   ],
+   "explanation_en": "The reading calls it the least tender person doing the tenderest thing. It also points out that Amelia had already written to Dobbin: the note did not persuade her, it only let her stop pretending."
+  }
+ ]
+}

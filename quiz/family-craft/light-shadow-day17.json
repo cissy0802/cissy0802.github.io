@@ -1,0 +1,49 @@
+{
+ "page": "/family-craft/light-shadow-day17.html",
+ "title": "一起做：光影游戏",
+ "page_en": "/family-craft/light-shadow-day17.en.html",
+ "title_en": "Doing Together: Light & Shadow Play",
+ "src_hash": "4749064802a0",
+ "questions": [
+  {
+   "id": "29a700b119",
+   "question": "用手电和白墙玩影子剧场，想让一只小纸兔在墙上变成又大又模糊的「巨兽」，应该怎么摆？",
+   "options": [
+    "手电不动，换一只更亮的手电",
+    "把纸偶贴近墙面、远离手电",
+    "把纸偶移近手电、远离墙面",
+    "纸偶不动，把手电往远处挪"
+   ],
+   "answer": 2,
+   "explanation": "手电的光从一个小点向外散开，挡得越靠近光源，遮住的光锥张得越开，墙上的影子就越大越糊；贴近墙则又小又清楚。把手电挪远反而让影子变小，换亮手电不改变大小。",
+   "question_en": "Playing shadow theater with a flashlight and a white wall, how should you position a small paper rabbit to turn its shadow into a big, blurry giant?",
+   "options_en": [
+    "Keep everything in place and switch to a brighter flashlight",
+    "Move the puppet right up to the wall, away from the flashlight",
+    "Move the puppet closer to the flashlight and away from the wall",
+    "Keep the puppet still and move the flashlight farther away"
+   ],
+   "explanation_en": "Light spreads out from a small point, so the closer the puppet is to the source, the wider the cone it blocks and the larger and blurrier the shadow; near the wall it is small and sharp. Moving the light away shrinks the shadow, and a brighter light doesn't change its size."
+  },
+  {
+   "id": "b0d21cd11d",
+   "question": "晴天想用喷壶在院子里造出一小条彩虹，按文章的做法应该怎么站？",
+   "options": [
+    "侧对太阳，把水雾喷在自己脚边",
+    "站进阴影里，对着屋里的灯喷",
+    "面对太阳，朝太阳的方向喷水雾",
+    "背对太阳，往前方的空中喷一片水雾"
+   ],
+   "answer": 3,
+   "explanation": "水雾里的每颗小水珠都像一个小棱镜，把白光按颜色拆开，彩虹出现在背对太阳的方向。文章也提醒任何时候都别直视太阳。",
+   "question_en": "On a sunny day, how should you stand to make a small rainbow with a spray bottle, following the article?",
+   "options_en": [
+    "Side-on to the sun, spraying the mist at your feet",
+    "Standing in the shade, spraying toward an indoor lamp",
+    "Facing the sun, spraying the mist toward it",
+    "With your back to the sun, spraying a mist into the air in front of you"
+   ],
+   "explanation_en": "Each droplet in the mist acts like a tiny prism that splits white light into colors, and the rainbow appears opposite the sun. The article also warns never to look straight at the sun."
+  }
+ ]
+}

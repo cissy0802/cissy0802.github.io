@@ -7299,6 +7299,140 @@
     "054296e7b6",
     "8b0d0243b5"
    ]
+  },
+  "/podcast-deepread/controlling-dopamine-motivation-focus-satisfaction-pod33.html": {
+   "t": "Huberman Lab × Andrew Huberman — 快乐是相对值：峰越高，之后的谷越深",
+   "f": "podcast-deepread/controlling-dopamine-motivation-focus-satisfaction-pod33.json",
+   "q": [
+    "f9c89d58bf",
+    "1169c5385c",
+    "1a423d83d3"
+   ]
+  },
+  "/deep-research/automation-irony-deep.html": {
+   "t": "自动化的反讽:AI 越好,人握的终审越会退化吗?(深入版) — BigCat Deep Research",
+   "f": "deep-research/automation-irony-deep.json",
+   "q": [
+    "d0a492a340",
+    "a15a996b2b",
+    "a67a349ea2"
+   ]
+  },
+  "/mathematics/graphical-models-day41.html": {
+   "t": "概率图模型 · Day 41 — Mathematics",
+   "f": "mathematics/graphical-models-day41.json",
+   "q": [
+    "a50ea3467f",
+    "39259d5812",
+    "eeca2a122b"
+   ]
+  },
+  "/super-individual/agentic-ide-day25.html": {
+   "t": "Day 25 · Agentic IDE — Super Individual",
+   "f": "super-individual/agentic-ide-day25.json",
+   "q": [
+    "f77d047323",
+    "54f87b229c",
+    "5ffe48d563"
+   ]
+  },
+  "/novel-deepread/vanity-fair-novel132.html": {
+   "t": "名利场 — 小说精读 No.132",
+   "f": "novel-deepread/vanity-fair-novel132.json",
+   "q": [
+    "790430d8d0",
+    "e6624c80c6",
+    "27ba8a6e71"
+   ]
+  },
+  "/physics/heat-temperature-day6.html": {
+   "t": "物理：热与温度 · Day 6",
+   "f": "physics/heat-temperature-day6.json",
+   "q": [
+    "0f7ec0a242",
+    "aee871b00b",
+    "8e2bf8f68f"
+   ]
+  },
+  "/blog-deepread/gwern-net-blog10.html": {
+   "t": "Gwern Branwen · Gwern.net — 一个人怎么查明真相，并且不让答案跟着互联网一起蒸发",
+   "f": "blog-deepread/gwern-net-blog10.json",
+   "q": [
+    "c9d436eae8",
+    "17da413596",
+    "aede32e5d7"
+   ]
+  },
+  "/health-longevity/travel-jetlag-day60.html": {
+   "t": "健康长寿 Day 60 — 旅行与时差",
+   "f": "health-longevity/travel-jetlag-day60.json",
+   "q": [
+    "a9e7933e3b",
+    "195357ef32",
+    "608886255a"
+   ]
+  },
+  "/complexity-science/ref-nk-landscape.html": {
+   "t": "NK 适应性景观 · 参考库 · 复杂性科学",
+   "f": "complexity-science/ref-nk-landscape.json",
+   "q": [
+    "5dc7a7a849",
+    "6c579eb3ef",
+    "f715eab295"
+   ]
+  },
+  "/podcast-deepread/demis-hassabis-mit-kornbluth-2026-pod81.html": {
+   "t": "MIT McGovern Institute × Demis Hassabis — 数学先被攻下，是因为答案可以检验",
+   "f": "podcast-deepread/demis-hassabis-mit-kornbluth-2026-pod81.json",
+   "q": [
+    "f30f8f3376",
+    "00d37059f4",
+    "4249e17ce3"
+   ]
+  },
+  "/leadership/apolitical-survival-day27.html": {
+   "t": "领导力 Day 27：不玩政治者的生存",
+   "f": "leadership/apolitical-survival-day27.json",
+   "q": [
+    "0f5fe29bf0",
+    "d3ea60bea3",
+    "1bde2d2ff2"
+   ]
+  },
+  "/investing/tech-internet-day15.html": {
+   "t": "投资经典：科技股与互联网 — Day 15",
+   "f": "investing/tech-internet-day15.json",
+   "q": [
+    "f6c3191fcb",
+    "6313dfc899",
+    "08c67c62c5"
+   ]
+  },
+  "/ai-ml/context-engineering-day8.html": {
+   "t": "AI/ML 详解：Context 工程 — Day 8",
+   "f": "ai-ml/context-engineering-day8.json",
+   "q": [
+    "0706e5406d",
+    "7f3f44c318",
+    "9cf63c8d48"
+   ]
+  },
+  "/synthesis/power-laws.html": {
+   "t": "幂律：一条直线，三张面额不同的提货单 · 跨站合成 Syn 12",
+   "f": "synthesis/power-laws.json",
+   "q": [
+    "caf299c465",
+    "9db132a8c4",
+    "0262fb776a"
+   ]
+  },
+  "/family-craft/light-shadow-day17.html": {
+   "t": "一起做：光影游戏",
+   "f": "family-craft/light-shadow-day17.json",
+   "q": [
+    "29a700b119",
+    "b0d21cd11d"
+   ]
   }
  },
  "aliases": {
@@ -7313,6 +7447,7 @@
   "/deep-research/release-detection-plain.html": "/deep-research/release-detection-deep.html",
   "/deep-research/scalable-oversight-plain.html": "/deep-research/scalable-oversight-deep.html",
   "/deep-research/scaling-wall-plain.html": "/deep-research/scaling-wall-deep.html",
-  "/deep-research/ai-profit-pools-plain.html": "/deep-research/ai-profit-pools-deep.html"
+  "/deep-research/ai-profit-pools-plain.html": "/deep-research/ai-profit-pools-deep.html",
+  "/deep-research/automation-irony-plain.html": "/deep-research/automation-irony-deep.html"
  }
 }

@@ -1,0 +1,69 @@
+{
+ "page": "/mathematics/graphical-models-day41.html",
+ "title": "概率图模型 · Day 41 — Mathematics",
+ "page_en": "/mathematics/graphical-models-day41.en.html",
+ "title_en": "Probabilistic Graphical Models · Day 41 — Mathematics",
+ "src_hash": "6888411bed56",
+ "questions": [
+  {
+   "id": "a50ea3467f",
+   "question": "草地湿了，原因可能是夜里下雨，也可能是洒水器开过，两者本来互不相关。看到草地湿之后，又得知昨夜确实下过雨。按贝叶斯网络，你对「洒水器开过」的信念会怎样？",
+   "options": [
+    "下降：观测到共同结果让两个原因相关，雨已把湿解释掉",
+    "不变：下雨和洒水器本来就相互独立，知道一个不会影响另一个",
+    "不变：草地湿已经被观测到，这就切断了两个原因之间的所有路径",
+    "上升：两条证据都指向草地湿，彼此互相印证，信念应该更强"
+   ],
+   "answer": 0,
+   "explanation": "这叫解释消解：两个原因本来独立，一旦观测到它们的共同结果，就会凭空相关。观测共同结果不是切断路径，恰恰打开了路径，所以雨的证据会压低洒水器的可能性。",
+   "question_en": "Wet grass could be caused by rain overnight or by the sprinkler, and the two are otherwise unrelated. After seeing the wet grass, you learn it did rain last night. In a Bayesian network, what happens to your belief that the sprinkler ran?",
+   "options_en": [
+    "It drops: observing the common effect couples the causes, and rain explains the wetness away",
+    "It stays the same: rain and the sprinkler are independent, so knowing one says nothing about the other",
+    "It stays the same: observing the wet grass blocks every path between the two causes",
+    "It rises: both pieces of evidence point to wet grass and corroborate each other, so belief should grow"
+   ],
+   "explanation_en": "This is explaining away: two independent causes become dependent once their common effect is observed. Observing the collider opens the path rather than blocking it, so evidence of rain lowers the probability of the sprinkler."
+  },
+  {
+   "id": "39259d5812",
+   "question": "按这篇讲贝叶斯网络的说法，一张网络真正的信息量主要在哪里？",
+   "options": [
+    "节点的数量：变量越多，网络能够表达的联合分布也就越丰富",
+    "画出的箭头：每条箭头都记录了一个变量对另一个变量的直接影响",
+    "条件概率表里的数值：数值越精确，网络对分布的刻画就越丰富",
+    "没画出的边：每条缺边都断言一组条件独立"
+   ],
+   "answer": 3,
+   "explanation": "文章说「真正的信息在那些没画出的边里」：缺边断言条件独立，联合分布才从 2^n 塌成一堆小表的乘积。建模就是负责任地声明什么与什么无关。",
+   "question_en": "According to this piece on Bayesian networks, where does most of a network's information actually lie?",
+   "options_en": [
+    "In the number of nodes: the more variables, the richer the joint distribution the network can express",
+    "In the drawn arrows: each records one variable's direct influence on another variable",
+    "In the numbers of the conditional probability tables: the more precise, the richer the description",
+    "In the missing edges: each absent edge asserts a set of conditional independences"
+   ],
+   "explanation_en": "The piece says the real information is in the edges not drawn: missing edges assert conditional independence, which is what shrinks the joint from 2^n entries to a product of small tables. Modeling means responsibly declaring what is unrelated to what."
+  },
+  {
+   "id": "eeca2a122b",
+   "question": "隐马尔可夫模型的前向算法把计算量从 O(|S|^T) 降到 O(|S|²T)，靠的是什么？",
+   "options": [
+    "每一步只保留概率最高的那条路径，其余的路径全部直接丢掉不算",
+    "假设各个时刻的观测彼此完全独立，于是可以把它们逐个相乘",
+    "停在同一状态的不同历史对未来影响一样，可以合并成一个数",
+    "对所有隐藏路径做随机抽样，再用样本的平均值来近似总和"
+   ],
+   "answer": 2,
+   "explanation": "马尔可夫性质说未来只依赖当前状态，所以方括号里的求和把所有通往状态 j 的历史并成一个数。只留最优路径是把求和换成取最大的 Viterbi，算的是另一件事，不是前向概率。",
+   "question_en": "The forward algorithm for hidden Markov models cuts the cost from O(|S|^T) to O(|S|²T). What makes this possible?",
+   "options_en": [
+    "At each step only the most probable path is kept and every other path is simply dropped",
+    "Observations at different times are assumed fully independent, so they can just be multiplied one by one",
+    "Different histories ending in the same state affect the future identically, so they merge into one number",
+    "All hidden paths are randomly sampled and the sum is approximated by the sample average"
+   ],
+   "explanation_en": "The Markov property says the future depends only on the current state, so the bracketed sum folds every history leading to state j into one number. Keeping only the best path is Viterbi, which swaps the sum for a max and computes something else."
+  }
+ ]
+}

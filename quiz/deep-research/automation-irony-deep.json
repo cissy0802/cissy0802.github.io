@@ -1,0 +1,69 @@
+{
+ "page": "/deep-research/automation-irony-deep.html",
+ "title": "自动化的反讽:AI 越好,人握的终审越会退化吗?(深入版) — BigCat Deep Research",
+ "page_en": "/deep-research/automation-irony-deep.en.html",
+ "title_en": "The Ironies of Automation: The Better the AI, the Faster the Human Veto Decays? (Deep Dive) — BigCat Deep Research",
+ "src_hash": "8e5c43cdf0fe",
+ "questions": [
+  {
+   "id": "d0a492a340",
+   "question": "有人说：「自动化越可靠，人监控它就越省心、越安全。」按 Parasuraman 等 1993 年的多任务实验，更准确的看法是什么？",
+   "options": [
+    "可靠性高低影响不大，真正决定漏检多少的是操作者的飞行经验",
+    "恒定高可靠反而最危险：它教人把注意力挪走，漏检最多",
+    "漏检主要是操作者懒散造成的，只要加强纪律、反复叮嘱就能消除",
+    "可靠性越高漏检就越少，因为本来需要人去发现的故障就更少了"
+   ],
+   "answer": 1,
+   "explanation": "实验里自动化恒定可靠时故障检出率只有 33%，可靠性波动时升到 82%，单任务纯监控约 97%。漏检是多任务下的注意分配问题，不是人懒；综述还指出叮嘱和训练防不住，专家也会犯。",
+   "question_en": "Someone says: \"The more reliable the automation, the less worry and the safer the human monitoring it.\" Based on Parasuraman et al.'s 1993 multitask experiment, what is the more accurate view?",
+   "options_en": [
+    "Reliability matters little; what really decides the number of misses is the operator's flight experience",
+    "Constant high reliability is the most dangerous: it teaches people to look away, so misses peak",
+    "Misses mainly come from operator laziness and can be removed with discipline and repeated reminders",
+    "Higher reliability means fewer misses, since there are simply fewer failures for a human to catch"
+   ],
+   "explanation_en": "Detection of automation failures averaged only 33% under constant reliability, rose to 82% when reliability varied, and was about 97% in single-task monitoring. Misses reflect attention allocation under multitasking, not laziness; the review adds that reminders and training don't prevent it and experts are affected too."
+  },
+  {
+   "id": "a15a996b2b",
+   "question": "药物警报被医生 override 的比例高达 49%–96%。文章怎么解读这个数字？",
+   "options": [
+    "说明人已经无法履行终审职责，应把开药决定直接交给系统执行",
+    "说明医生普遍陷入了自动化自满，对机器给出的提示一律视而不见",
+    "主因是警报特异度太差，是可工程化的告警设计问题",
+    "说明资历越深的医生越不信任系统，因此需要把警报改成强制执行"
+   ],
+   "answer": 2,
+   "explanation": "复核中评审专家 95.6% 认同医生 override 有效警报的决定，被 override 后观察到不良事件的只有 2.3%–6%。文章的结论是：给「人不可靠」定罪之前，先检查是不是系统在滥发信号。",
+   "question_en": "Physicians override drug alerts 49%–96% of the time. How does the article interpret this number?",
+   "options_en": [
+    "Humans can no longer serve as the final check, so prescribing should be handed straight to the system",
+    "Physicians have widely fallen into automation complacency and ignore whatever the machine says",
+    "Mainly the alerts' poor specificity, an engineerable alert-design problem",
+    "The more senior the physician, the less they trust the system, so alerts should be made mandatory"
+   ],
+   "explanation_en": "On review, experts agreed with 95.6% of physicians' overrides of valid alerts, and adverse events followed only 2.3%–6% of overrides. The article's lesson: before convicting humans of unreliability, check whether the system is spamming signals."
+  },
+  {
+   "id": "a67a349ea2",
+   "question": "2025 年的波兰内镜研究发现，引入 AI 后资深医生不用 AI 时的腺瘤检出率从 28.4% 降到 22.4%。按文章的读法，部署 AI 时应该怎么对待这项结果？",
+   "options": [
+    "它已经证明 AI 会让医生技能退化，因此应当停止使用 AI 辅助肠镜",
+    "它已被多个独立团队复现，证据强度超过了在场增益的那项 RCT meta",
+    "在场增益有 RCT 支撑，撤后退化只是未确认的信号，两本账都要记",
+    "撤走 AI 后的下降和在场增益大致抵消，所以 AI 的净效益接近于零"
+   ],
+   "answer": 2,
+   "explanation": "AI 在场的增益有 21 项 RCT 的 meta（RR 1.24）；撤后退化只有这一项回顾性前后对照研究，存在未排除的混杂，至今没有直接独立复现。所以是假说而非定论，评估部署要同时记 AI 在场和不在场两本账。",
+   "question_en": "A 2025 Polish endoscopy study found that after AI was introduced, senior doctors' adenoma detection rate without AI fell from 28.4% to 22.4%. On the article's reading, how should this result inform AI deployment?",
+   "options_en": [
+    "It has proven that AI deskills doctors, so AI-assisted colonoscopy should be stopped",
+    "It has been replicated by several independent teams, making it stronger than the RCT meta-analysis",
+    "The gain with AI present is RCT-backed; the decline after removal is an unconfirmed signal, so keep both ledgers",
+    "The drop after removing AI roughly cancels the gain with it, so the net benefit is close to zero"
+   ],
+   "explanation_en": "The gain with AI present comes from a meta-analysis of 21 RCTs (RR 1.24); the decline after removal rests on one retrospective before-after study with unexcluded confounders and no direct independent replication. It is a hypothesis, not a verdict, and deployment needs both ledgers: performance with AI and without it."
+  }
+ ]
+}

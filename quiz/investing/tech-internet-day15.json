@@ -1,0 +1,69 @@
+{
+ "page": "/investing/tech-internet-day15.html",
+ "title": "投资经典：科技股与互联网 — Day 15",
+ "page_en": "/investing/tech-internet-day15.en.html",
+ "title_en": "Investing Classics: Tech & the Internet — Day 15",
+ "src_hash": "0755c631c29b",
+ "questions": [
+  {
+   "id": "f6c3191fcb",
+   "question": "微软在 1999 年底是无可争议的伟大公司，却用了约 16 年才重新站上 2000 年的股价。文章用这个例子说明什么？",
+   "options": [
+    "只要公司握有平台定价权，买入时的估值就无关紧要",
+    "科技公司的护城河比传统行业脆弱，很难长期维持",
+    "伟大的公司加上过高的买入价，仍可能是糟糕的投资",
+    "伟大的公司终究会回本，所以只要长期持有总能赚钱"
+   ],
+   "answer": 2,
+   "explanation": "文章的原则是区分伟大的公司和伟大的投资：一个关乎生意质量，一个关乎你付出的价格。思科、微软、亚马逊同在一个泡沫里，分出三种命运的是价格。",
+   "question_en": "At the end of 1999 Microsoft was an undisputedly great company, yet its stock took about 16 years to regain its 2000 price. What does the article use this example to show?",
+   "options_en": [
+    "If a company holds platform pricing power, the entry valuation doesn't matter",
+    "Tech moats are more fragile than traditional ones and rarely last long",
+    "A great company bought at too high a price can still be a bad investment",
+    "Great companies always recover eventually, so holding long enough always pays"
+   ],
+   "explanation_en": "The article's principle is to separate a great company from a great investment: one is about business quality, the other about the price you pay. Cisco, Microsoft and Amazon went through the same bubble, and price is what split their fates."
+  },
+  {
+   "id": "6313dfc899",
+   "question": "2000 年前后的光纤狂热，按文章的说法，留给投资者最主要的教训是什么？",
+   "options": [
+    "技术革命能建成基础设施，却可能让早期出资人血本无归",
+    "光纤需求本身是虚构的，互联网流量后来并没有真正增长",
+    "泡沫只会在技术趋势本身为假的时候才会出现",
+    "泡沫里卖铲子的设备商最安全，无论如何总能稳稳获利"
+   ],
+   "answer": 0,
+   "explanation": "暗光纤后来被廉价接盘，支撑了流媒体与云时代，趋势是真的；但 WorldCom 等早期出资人破产。文章还专门提醒，卖铲子的同样受资本开支周期和产能过剩支配，并不必然安全。",
+   "question_en": "According to the article, what is the main lesson of the fiber-optic mania around 2000?",
+   "options_en": [
+    "A technological revolution can build infrastructure yet ruin its earliest investors",
+    "Fiber demand was fictional; internet traffic never really grew afterward",
+    "Bubbles only occur when the technology trend itself is false",
+    "Equipment makers selling shovels in a bubble are safest and profit no matter what"
+   ],
+   "explanation_en": "The dark fiber was later bought cheaply and carried the streaming and cloud era, so the trend was real; yet early backers like WorldCom went bankrupt. The article also warns that shovel sellers are subject to capex cycles and overcapacity, so they are not automatically safe."
+  },
+  {
+   "id": "08c67c62c5",
+   "question": "按文章的分析，下面哪种情况最会削弱一家平台的网络效应护城河？",
+   "options": [
+    "平台同时连接供需两边，一边增多就会吸引另一边",
+    "用户和供给方能低成本同时用竞品，切换也容易",
+    "公司是重资产、固定成本很高的传统线性生意",
+    "用户总数已经越过临界点，市场开始走向赢家通吃"
+   ],
+   "answer": 1,
+   "explanation": "文章列出的失效场景是多归属成本低、切换成本低、子网络割裂或被强制互通。越过临界点和双边结构恰恰是网络效应增强的条件；重资产与否和网络效应无关。",
+   "question_en": "According to the article, which situation most weakens a platform's network-effect moat?",
+   "options_en": [
+    "The platform connects supply and demand, and growth on one side draws the other",
+    "Users and suppliers can cheaply use rivals at once, and switching is easy",
+    "The company is an asset-heavy traditional linear business with high fixed costs",
+    "The user base has passed the tipping point and the market is tipping to winner-take-all"
+   ],
+   "explanation_en": "The failure cases the article lists are cheap multi-homing, low switching costs, fragmented subnetworks or mandated interoperability. Passing the tipping point and two-sided structure are conditions that strengthen network effects, and asset intensity has nothing to do with them."
+  }
+ ]
+}

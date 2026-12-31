@@ -1,0 +1,69 @@
+{
+ "page": "/synthesis/power-laws.html",
+ "title": "幂律：一条直线，三张面额不同的提货单 · 跨站合成 Syn 12",
+ "page_en": "/synthesis/power-laws.en.html",
+ "title_en": "Power Laws: One Straight Line, Three Claim Tickets of Different Value · Synthesis 12",
+ "src_hash": "30e771a55c0e",
+ "questions": [
+  {
+   "id": "caf299c465",
+   "question": "Harchol-Balter 和 Downey 1997 年发现 UNIX 进程寿命呈重尾分布。他们据此给出的调度规则是什么？",
+   "options": [
+    "优先迁移刚启动的进程，因为它们剩下的运行时间最多",
+    "迁走活得最久的进程，它们剩余期望寿命最长",
+    "随机挑选进程迁移，因为重尾下的寿命根本无法预测",
+    "已经跑了很久的进程快要结束了，不必再迁移它们"
+   ],
+   "answer": 1,
+   "explanation": "重尾下「已经很大是还会更大的证据」：已知超过 x，最终值的期望是 x·β/(β−1)。「跑了很久快结束了」正是当时人人都信、被这条性质推翻的直觉；只有活得最久的进程大概率还会活够久，摊得薄迁移开销。",
+   "question_en": "In 1997 Harchol-Balter and Downey found that UNIX process lifetimes are heavy-tailed. What scheduling rule did they derive?",
+   "options_en": [
+    "Migrate newly started processes first, since they have the most run time left",
+    "Migrate the longest-lived processes, which have the longest expected remaining life",
+    "Pick processes at random, because lifetimes cannot be predicted at all under heavy tails",
+    "Processes that have run a long time are about to finish, so there is no need to move them"
+   ],
+   "explanation_en": "Under heavy tails, being large is evidence of getting larger: given that a value exceeds x, its expected final value is x·β/(β−1). \"It has run long, so it must be nearly done\" is exactly the common intuition this property overturned; only the longest-lived processes are likely to live long enough to amortize the migration cost."
+  },
+  {
+   "id": "9db132a8c4",
+   "question": "语言模型的规模定律也是双对数纸上的一条直线。为什么文章说「均值和方差可能不存在」那类幂律定理用不到它身上？",
+   "options": [
+    "它的指数只有 0.05 到 0.1，小到均值必然存在",
+    "它是两个量之间的函数，不是大小分布，损失是确定的数",
+    "Chinchilla 论文已经推翻了它，那条直线并不存在",
+    "它只在数据量上成立，在参数量上其实并不是幂律"
+   ],
+   "answer": 1,
+   "explanation": "规模定律说损失随参数量按固定次方下降，是函数型幂律；样本均值不收敛只发生在分布型幂律上。能借过去的只有关于直线本身的部分：窗口有边，外推最险，斜率要另核。Chinchilla 只是挪了最优点，直线还在。",
+   "question_en": "Language-model scaling laws are also straight lines on log-log paper. Why does the article say theorems like \"the mean and variance may not exist\" don't apply to them?",
+   "options_en": [
+    "Its exponents are only about 0.05 to 0.1, small enough that the mean must exist",
+    "It is a function between two quantities, not a size distribution; the loss is a definite number",
+    "The Chinchilla paper overturned it, so the straight line doesn't exist",
+    "It holds only in data size; in parameter count it isn't really a power law"
+   ],
+   "explanation_en": "A scaling law says loss falls as a fixed power of parameter count, a functional power law; non-converging sample means only arise for distributional power laws. What carries over is only what concerns the line itself: it holds within a window, extrapolation is riskiest, and the slope needs separate checking. Chinchilla moved the optimum; the line is still there."
+  },
+  {
+   "id": "0262fb776a",
+   "question": "系统设计站引的研究把 IT 项目超支拟合成了幂律，并据此用 P80 立预算、用期望短缺定预留金和止损线。如果哪天这批数据被判为对数正态而非幂律，按文章的分析，这套做法要怎么改？",
+   "options": [
+    "止损线要取消，因为对数正态分布没有尾部风险",
+    "基本不用改，分位数做法在对数正态下照样成立",
+    "要先重新拟合出尾指数 β，才能定出预留金",
+    "要改回用历史平均值再加一成的老办法来立预算"
+   ],
+   "answer": 1,
+   "explanation": "文章把「幂律」拆成三张提货单：用中位数、分位数、期望短缺和止损做的决定只需「重尾」这一张，不在乎是幂律还是对数正态。真正出事的是拿着第一张单子去提「均值不存在」或「富者愈富」这类更贵的货。",
+   "question_en": "The study cited by the systems-design site fits IT project overruns to a power law, and on that basis budgets at P80 and sets reserves and stop-loss lines by expected shortfall. If the data were one day judged lognormal rather than a power law, how would this practice need to change, on the article's analysis?",
+   "options_en": [
+    "Drop the stop-loss lines, since lognormal distributions carry no tail risk",
+    "Hardly at all: quantile methods hold just as well under a lognormal",
+    "First refit the tail exponent β before the reserves can be set",
+    "Go back to the old method of budgeting at the historical mean plus ten percent"
+   ],
+   "explanation_en": "The article splits \"power law\" into three claim tickets: decisions based on medians, quantiles, expected shortfall and stop-losses need only the heavy-tail ticket and don't care whether the tail is power-law or lognormal. Trouble comes from using that first ticket to claim costlier goods like \"the mean doesn't exist\" or \"rich get richer.\""
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "page": "/super-individual/agentic-ide-day25.html",
+ "title": "Day 25 · Agentic IDE — Super Individual",
+ "page_en": "/super-individual/agentic-ide-day25.en.html",
+ "title_en": "Day 25 · Agentic IDE — Super Individual",
+ "src_hash": "28185b884f16",
+ "questions": [
+  {
+   "id": "f77d047323",
+   "question": "SWE-bench 的 SOTA 已到 70% 以上，为什么文章认为这不足以证明可以让 agent 在你自己的 repo 上无人值守？",
+   "options": [
+    "70% 意味着还有三成任务失败，这个错误率对生产环境来说太高",
+    "基准只测单文件里的小改动，而真实工作中的任务几乎都跨文件",
+    "基准自带隐藏测试当 oracle，真实 repo 往往没有",
+    "基准题目大多已经泄露进了训练数据，所以分数被严重高估了"
+   ],
+   "answer": 2,
+   "explanation": "文章的论点是自主度上限取决于验证质量：SWE-bench 有隐藏测试判定改对没有，你的 repo 上「改对没」常要人读语义、跑端到端。要放手得自己造出 oracle，而不是等分数更高。",
+   "question_en": "SWE-bench state of the art is above 70%. Why does the article say this does not show you can leave an agent unattended on your own repo?",
+   "options_en": [
+    "70% still means three in ten tasks fail, an error rate too high for production",
+    "The benchmark only tests small single-file edits, while real-world tasks almost always span files",
+    "The benchmark ships hidden tests as an oracle; real repos usually don't",
+    "Most benchmark tasks have leaked into training data, so the scores are badly inflated"
+   ],
+   "explanation_en": "The article's claim is that autonomy is capped by verification: SWE-bench has hidden tests deciding whether a fix is right, while on your repo that judgment often needs a human to read semantics and run end-to-end checks. To let go you have to build the oracle yourself, not wait for higher scores."
+  },
+  {
+   "id": "54f87b229c",
+   "question": "一个团队对代码隐私要求很高，代码库又经常大规模重构。按文章对两条上下文路线的分析，它更该偏向哪一条？",
+   "options": [
+    "embedding 索引：语义召回能够自动跟上重构之后的新代码结构",
+    "agentic search：现场读最新磁盘状态，也不上传持久副本",
+    "哪条都行：两条路线已经融合，原来的那些取舍都不复存在了",
+    "embedding 索引：Merkle 增量同步可以保证索引始终零滞后"
+   ],
+   "answer": 1,
+   "explanation": "embedding 索引要把代码上传到服务器，大重构后索引会短暂失真；agentic search 不建持久索引、永远读最新状态，代价是费 token、速度慢。文章说两者在混合使用，但上传换速度、滞后对慢的取舍不会消失。",
+   "question_en": "A team has strict code-privacy requirements and does frequent large refactors. Based on the article's analysis of the two context approaches, which should it lean toward?",
+   "options_en": [
+    "Embedding index: semantic recall automatically keeps up with the post-refactor code structure",
+    "Agentic search: it reads the current disk state and uploads no persistent copy",
+    "Either one: the two approaches have merged, so the old trade-offs no longer exist",
+    "Embedding index: Merkle-based incremental sync keeps the index at zero lag at all times"
+   ],
+   "explanation_en": "An embedding index uploads code to a server and goes stale for a while after big refactors; agentic search keeps no persistent index and always reads current state, at the cost of tokens and speed. The article says the two are being combined, but the trade-offs of upload versus speed and staleness versus slowness remain."
+  },
+  {
+   "id": "5ffe48d563",
+   "question": "同一个任务并行跑 N 个 agent 再挑最好的（best-of-N），按文章的说法，什么时候这笔 token 账才划算？",
+   "options": [
+    "有比生成便宜得多的自动验证来筛候选时",
+    "只要用 git worktree 隔离好，并行跑就总是划算",
+    "模型越弱越划算，因为单次结果的方差更大",
+    "任务越模糊越划算，多跑几次总能撞上对的方向"
+   ],
+   "answer": 0,
+   "explanation": "文章说 verification 是 best-of-N 的筛子：没有自动 oracle，瓶颈只是从「写一个」搬到「人读 N 个」，不省反费。worktree 只解决文件冲突，解决不了选择成本。",
+   "question_en": "Running N agents in parallel on the same task and picking the best (best-of-N): according to the article, when does the token cost pay off?",
+   "options_en": [
+    "When automatic verification far cheaper than generation filters the candidates",
+    "As long as runs are isolated with git worktrees, running in parallel always pays",
+    "The weaker the model the better, because a single run's variance is larger",
+    "The vaguer the task the better, since more runs will eventually hit the right direction"
+   ],
+   "explanation_en": "The article calls verification the sieve for best-of-N: without an automatic oracle, the bottleneck just moves from writing one PR to a human reading N, costing more rather than less. Worktrees prevent file collisions but do nothing about the cost of selection."
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "page": "/leadership/apolitical-survival-day27.html",
+ "title": "领导力 Day 27：不玩政治者的生存",
+ "page_en": "/leadership/apolitical-survival-day27.en.html",
+ "title_en": "Leadership Day 27: Survival for the Apolitical",
+ "src_hash": "da013e79e449",
+ "questions": [
+  {
+   "id": "0f5fe29bf0",
+   "question": "推一个有争议的方案前做 pre-wire（会前预先沟通），按文章的建议，最应该优先约谈谁？",
+   "options": [
+    "所有参会者逐一约谈，确保会前每个人的意见都一致",
+    "最可能反对的人，让异议在私下有尊严地说出来",
+    "会议主持人，请他帮你控制议程和每个人的发言顺序",
+    "最支持你的人，先把赞成票锁定，会上发言才有底气"
+   ],
+   "answer": 1,
+   "explanation": "文章说只 wire 支持者是常见错误，真正的风险在反对者那里。私下先听他们的顾虑，会上已提前回应，决策会就变成确认会；它不是操纵，而是让人不必在公开场合被迫硬表态。",
+   "question_en": "Before pushing a contested proposal, you pre-wire (talk to people ahead of the meeting). According to the article, whom should you prioritize?",
+   "options_en": [
+    "Every attendee one by one, to make sure everyone agrees before the meeting",
+    "The person most likely to object, so dissent can be aired privately and with dignity",
+    "The meeting chair, to help you control the agenda and everyone's speaking order",
+    "Your strongest supporters, to lock in the yes votes so you can speak with confidence"
+   ],
+   "explanation_en": "The article calls wiring only supporters a common mistake; the real risk lies with the opponents. Hearing their concerns privately and answering them in advance turns the decision meeting into a confirmation; it is not manipulation but sparing people from having to take a hard public stance."
+  },
+  {
+   "id": "d3ea60bea3",
+   "question": "文章用累赘原理解释：为什么一个 sponsor 在你不在场的房间里替你说话，比你自己夸十次更有效？",
+   "options": [
+    "在多数组织里自夸违反了行为规范，会被扣绩效分",
+    "sponsor 押上自己的信用是昂贵信号，自夸几乎零成本",
+    "sponsor 的职级通常更高，决策者必须服从他的意见",
+    "自夸要花更多时间准备材料，效率不如让别人代讲"
+   ],
+   "answer": 1,
+   "explanation": "累赘原理说信号可信是因为发出它有代价。sponsor 的背书是别人替你付的代价，所以稀缺且可信；自夸是经济学说的廉价话。这和职级高低无关。",
+   "question_en": "The article uses the handicap principle to explain why a sponsor speaking for you in a room you are not in beats praising yourself ten times. Why?",
+   "options_en": [
+    "In most organizations self-promotion breaks conduct norms and costs you performance points",
+    "The sponsor stakes their own credibility, a costly signal; self-praise costs almost nothing",
+    "The sponsor usually outranks you, so decision-makers must defer to them",
+    "Self-promotion takes more time to prepare and is less efficient than having someone else speak"
+   ],
+   "explanation_en": "The handicap principle says a signal is credible because it is costly to send. A sponsor's endorsement is a cost someone else pays on your behalf, which makes it scarce and believable; self-praise is cheap talk. Rank has nothing to do with it."
+  },
+  {
+   "id": "1bde2d2ff2",
+   "question": "研究显示女性主动争取资源或自我推销时更容易遭遇反弹（likability penalty）。文章给女性领导者的出路是什么？",
+   "options": [
+    "多找几位 mentor，先积累足够多的建议再行动",
+    "更大声地自我推销，用数据压住所有的质疑",
+    "建立会替你说话的盟友和 sponsor 网络",
+    "保持低调，相信作品最终会自己替你说话"
+   ],
+   "answer": 2,
+   "explanation": "文章说对女性「用作品说话」失效得更彻底，大声推销的反弹又更大，所以出路是第三方背书：别人夸你，不算你不讨喜。它还指出女性常被过度指导、却缺少 sponsor，再多 mentor 解决不了问题。",
+   "question_en": "Research shows women face more backlash (a likability penalty) when they push for resources or promote themselves. What way out does the article offer women leaders?",
+   "options_en": [
+    "Find several more mentors and gather enough advice before acting",
+    "Promote yourself more loudly and silence every doubt with data",
+    "Build a network of allies and sponsors who speak for you",
+    "Stay low-key and trust that your work will eventually speak for you"
+   ],
+   "explanation_en": "The article says letting the work speak fails even more completely for women, and loud self-promotion draws more backlash, so the way out is third-party endorsement: someone else praising you doesn't make you unlikable. It also notes women tend to be over-mentored and under-sponsored, so more mentors won't fix it."
+  }
+ ]
+}

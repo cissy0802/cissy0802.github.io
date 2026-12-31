@@ -1,0 +1,69 @@
+{
+ "page": "/health-longevity/travel-jetlag-day60.html",
+ "title": "健康长寿 Day 60 — 旅行与时差",
+ "page_en": "/health-longevity/travel-jetlag-day60.en.html",
+ "title_en": "Health & Longevity Day 60 — Travel & Jet Lag",
+ "src_hash": "9e1bae485ebd",
+ "questions": [
+  {
+   "id": "a9e7933e3b",
+   "question": "为什么向东飞通常比向西飞更难倒时差？",
+   "options": [
+    "向东飞之后白天的日照时间变短，光照授时信号不足",
+    "向东飞会跨过国际日期变更线，彻底打乱身体的日历",
+    "向东的航线通常更长，久坐和轻度缺氧带来的疲劳更重",
+    "自由运行周期略长于 24 小时，向东飞要把钟往前提"
+   ],
+   "answer": 3,
+   "explanation": "生物钟天然倾向拖长一天，向西是相位后移、顺着本性；向东要相位前移、逆着本性。所以向东协议要更积极：目的地上午多见光，下午晚些避光，就寝前补低剂量褪黑素。",
+   "question_en": "Why is jet lag usually harder after flying east than west?",
+   "options_en": [
+    "Daylight is shorter after flying east, so the light signal that resets the clock is too weak",
+    "Flying east crosses the international date line, which throws the body's calendar into disarray",
+    "Eastbound routes are usually longer, so fatigue from sitting and mild hypoxia is heavier",
+    "The free-running cycle is a bit over 24 hours, and going east means moving the clock earlier"
+   ],
+   "explanation_en": "The clock naturally tends to stretch the day, so westward travel (a phase delay) goes with it and eastward travel (a phase advance) goes against it. Eastward protocols therefore need to be more active: morning light at the destination, avoiding light in the late afternoon, and low-dose melatonin before bed."
+  },
+  {
+   "id": "195357ef32",
+   "question": "关于倒时差时用褪黑素，下面哪种理解最符合这篇文章？",
+   "options": [
+    "它是授时信号，低剂量即可，时间吃错会把钟推反",
+    "它是安眠药，剂量越高入睡越快，倒时差的效果也越好",
+    "它主要帮向西飞的人倒时差，向东飞一般不需要吃",
+    "上飞机就立刻开始吃，越早开始吃，倒时差的效果越好"
+   ],
+   "answer": 0,
+   "explanation": "文章把「褪黑素是安眠药」列为误区：它是给生物钟的时间信号，低剂量就够、高剂量不更好，吃错时间反而把钟推向反方向。Cochrane 汇总的证据显示它对向东跨多个时区最有用。",
+   "question_en": "Which understanding of melatonin for jet lag best matches this article?",
+   "options_en": [
+    "It is a timing signal: a low dose suffices, and the wrong timing pushes the clock the wrong way",
+    "It is a sleeping pill: higher doses mean faster sleep and better jet-lag relief",
+    "It mainly helps westbound travelers; those flying east usually don't need it",
+    "Start taking it as soon as you board; the earlier you start, the better it works"
+   ],
+   "explanation_en": "The article lists \"melatonin is a sleeping pill\" as a myth: it is a time cue for the body clock, low doses suffice and higher doses are no better, and taking it at the wrong time shifts the clock the wrong way. The Cochrane evidence shows it helps most for eastward travel across many time zones."
+  },
+  {
+   "id": "608886255a",
+   "question": "只出差一两天就返回，按文章的建议，时差该怎么处理？",
+   "options": [
+    "通常不调：维持出发地作息，把重要会议排在主观白天",
+    "落地后先长时间补一觉，把缺掉的睡眠一次全部还清",
+    "出发前三天就开始预调作息，落地后立刻切到当地时间",
+    "全程靠较高剂量的褪黑素，强制自己在当地夜里入睡"
+   ],
+   "answer": 0,
+   "explanation": "停留太短时，把钟调过去、回来再调回来等于倒两次时差，所以不如不调，用光照和咖啡因战术性维持清醒。预调和落地即换表是给长停留的方案。",
+   "question_en": "For a business trip of only one or two days before returning, what does the article recommend for jet lag?",
+   "options_en": [
+    "Usually don't adjust: keep home-time routines and put key meetings in your subjective day",
+    "Take a long nap right after landing to repay all the lost sleep at once",
+    "Start pre-shifting three days before departure and switch to local time on landing",
+    "Rely on fairly high doses of melatonin to force sleep during the local night"
+   ],
+   "explanation_en": "For very short stays, shifting the clock there and back means two rounds of jet lag, so it is better not to shift and to use light and caffeine tactically to stay alert. Pre-shifting and switching on landing are for longer stays."
+  }
+ ]
+}
