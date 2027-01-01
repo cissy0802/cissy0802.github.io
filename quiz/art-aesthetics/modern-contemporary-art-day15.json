@@ -1,0 +1,69 @@
+{
+ "page": "/art-aesthetics/modern-contemporary-art-day15.html",
+ "title": "艺术与审美：现代与当代艺术",
+ "page_en": "/art-aesthetics/modern-contemporary-art-day15.en.html",
+ "title_en": "Art & Aesthetics: Modern & Contemporary Art",
+ "src_hash": "0a0679cdf9e8",
+ "questions": [
+  {
+   "id": "015744c008",
+   "question": "按「从『美不美』转到『它在问什么』」的看法，杜尚《泉》（签名的量产小便池）的分量主要落在哪里？",
+   "options": [
+    "它证明了艺术圈已经失去标准，任何寻常物件只要被送进展厅就自动变得有价值",
+    "杜尚发现了工业瓷器被忽视的造型之美，并用签名让观众认真欣赏它",
+    "艺术家挑中、命名并送进展厅这个动作所抛出的问题：谁有权决定什么是艺术",
+    "它用写实手法复制日常物件，把传统技艺推到了以假乱真的极致"
+   ],
+   "answer": 2,
+   "explanation": "《泉》的分量不在瓷器本身，而在选择、命名、展示这个动作提出的问题。杜尚从没说过它美，所以「发现工业之美」恰恰读反了；「艺术圈疯了」则是只看到瓷器、没读出问题的误区。",
+   "question_en": "If you shift from asking \"is it beautiful?\" to \"what is it asking?\", where does the weight of Duchamp's Fountain (a signed, mass-produced urinal) mainly lie?",
+   "options_en": [
+    "In proving that the art world had lost all standards, so that any object placed in a gallery automatically gains value",
+    "In Duchamp's discovery of the overlooked beauty of industrial porcelain, which his signature invited viewers to admire",
+    "In the act of choosing, naming and exhibiting it, which poses the question of who gets to decide what art is",
+    "In its faithful reproduction of an everyday object, pushing traditional craft to the point of perfect illusion"
+   ],
+   "explanation_en": "The work's weight isn't in the porcelain but in the question raised by selecting, naming and exhibiting it. Duchamp never claimed it was beautiful, so \"discovering industrial beauty\" misreads him; \"the art world has gone mad\" is exactly the misreading that sees only the object and misses the question."
+  },
+  {
+   "id": "ce13eddeb4",
+   "question": "有人看完波洛克的滴画说「我家小孩也能画」。按文中的分析，这个直觉错在哪一步？",
+   "options": [
+    "它错在用写实标准去量抽象画，其实抽象画根本无所谓好坏，任何感受都同样正确",
+    "它错在忽视了市场：作品能拍出上亿，说明专业共识早已证明它比儿童涂鸦更好",
+    "把「能模仿表面」当成「能创造它」：难在有控制的节奏与情绪强度，以及第一个想到并敢做",
+    "它错在以为抽象画没有技术门槛，其实波洛克的每一笔都事先经过精确的素描起稿和多次反复修改"
+   ],
+   "answer": 2,
+   "explanation": "文章承认这个困惑有一分道理（写实门槛没了），但关键错在把模仿表面等同于创造——缺的是看不见的分寸和「第一个想到」。文章明确把价格与好坏分开，所以拿拍卖价来论证恰恰是它反对的混淆。",
+   "question_en": "Someone looks at a Pollock drip painting and says, \"My kid could do that.\" According to the analysis, where does this intuition go wrong?",
+   "options_en": [
+    "It judges abstraction by realist standards, when in fact abstract painting has no better or worse and every reaction is equally valid",
+    "It ignores the market: a painting that sells for hundreds of millions shows that expert consensus has already proven it better than a child's scribble",
+    "It confuses imitating the surface with creating it: what's hard is controlled rhythm and emotional intensity, and being the first to think of it and dare to do it",
+    "It assumes abstract painting requires no skill, when in fact every Pollock stroke was carefully sketched out in advance and revised many times"
+   ],
+   "explanation_en": "The piece grants the intuition a grain of truth (the realist threshold is gone) but says the key error is equating imitating a surface with creating it: what's missing is invisible control and being first. It explicitly separates price from quality, so citing auction prices commits the very confusion it warns against."
+  },
+  {
+   "id": "438bbfaaa7",
+   "question": "面对一件让你第一反应是「这也算艺术？」的当代作品，按文中「诚实地分级」的建议，最恰当的姿态是什么？",
+   "options": [
+    "当代艺术依赖说明牌说明它已丧失视觉力量，因此凡需要读说明才懂的作品都可以直接判为失败",
+    "只要自己没有感觉，就可以确定作品空洞，因为艺术的唯一标准就是能否直接打动观众",
+    "既然看不懂的责任多半在观众缺乏背景，就应先补课，在读懂之前不对作品表达任何好恶",
+    "分清「我没感觉」与「它没东西」：个人感受可以直说，断定作品空洞则要谨慎"
+   ],
+   "answer": 3,
+   "explanation": "文章主张看不懂的责任在双方：可能你缺背景，也可能作品本就空洞，所以要区分个人感受和对作品的判断。把责任全揽到自己身上、不敢表态，正是文章点名的误区；把「我没感觉」直接升级为「它没东西」则下结论太快。",
+   "question_en": "Facing a contemporary work whose first impression is \"how is this art?\", what stance best follows the advice to \"grade honestly\"?",
+   "options_en": [
+    "Reliance on wall labels shows contemporary art has lost its visual power, so any work that needs a label to be understood can be judged a failure",
+    "If you feel nothing, you can be sure the work is empty, since the only standard for art is whether it moves the viewer directly",
+    "Since not understanding is mostly the viewer's lack of background, do your homework first and express no like or dislike until you understand it",
+    "Separate \"I feel nothing\" from \"there's nothing there\": state your own reaction freely, but be cautious about declaring a work empty"
+   ],
+   "explanation_en": "The piece says responsibility for not understanding is shared: you may lack background, or the work may be hollow, so keep your reaction separate from a verdict on the work. Blaming yourself and withholding judgment is a misconception it names; jumping from \"I feel nothing\" to \"it's empty\" is a verdict reached too fast."
+  }
+ ]
+}

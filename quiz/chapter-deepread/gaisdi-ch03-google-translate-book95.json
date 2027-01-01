@@ -1,0 +1,69 @@
+{
+ "page": "/chapter-deepread/gaisdi-ch03-google-translate-book95.html",
+ "title": "生成式 AI 系统设计面试 第 3 章 · Google 翻译 — 专业书籍精读 Book 95",
+ "page_en": "/chapter-deepread/gaisdi-ch03-google-translate-book95.en.html",
+ "title_en": "Generative AI System Design Interview Ch 3 · Google Translate — Book Deep Read 95",
+ "src_hash": "41d07167cf71",
+ "questions": [
+  {
+   "id": "f683dd9f95",
+   "question": "在多语言翻译系统里，调高采样温度、抬高小语种的训练配额，最准确的描述是什么？",
+   "options": [
+    "一种架构选择：它决定系统用双语模型、英语枢纽还是单一多语言模型",
+    "一种数据清洗手段：它能过滤掉网页挖掘语料里的错配句对，降低幻觉",
+    "一项免费的优化：小语种数据被充分利用后，所有方向的质量都会同步提升",
+    "一个零和旋钮：长尾涨分，高资源方向就退步，本质是产品取舍"
+   ],
+   "answer": 3,
+   "explanation": "盘子就这么大，多分给谁就得少分给谁：抬高尾部配额，英法这类头部方向会略微退步，所以这是产品优先级问题而不是优化问题。把它当成全面提升，正是文中「以为加语言只涨不跌」那类误区；它也与去噪或架构选型无关。",
+   "question_en": "In a multilingual translation system, what is the most accurate description of raising the sampling temperature to give low-resource languages more of the training budget?",
+   "options_en": [
+    "An architecture choice: it determines whether the system uses bilingual models, an English pivot, or a single multilingual model",
+    "A data-cleaning technique: it filters out misaligned sentence pairs from web-mined corpora, reducing hallucination",
+    "A free optimization: once low-resource data is fully used, quality improves in every direction at once",
+    "A zero-sum dial: the long tail gains while high-resource directions regress, a product trade-off"
+   ],
+   "explanation_en": "The budget is fixed, so whatever goes to one group comes from another: upweighting the tail makes head directions like English-French slightly worse. That makes it a product-priority question, not an optimization. Treating it as a universal gain is the same mistake as assuming adding languages only helps; it has nothing to do with denoising or architecture."
+  },
+  {
+   "id": "ad0cba4035",
+   "question": "新系统的译文常用同义改写和不同句式，人工读着比旧系统更好，BLEU 却降了。按这一章的观点，这说明什么？",
+   "options": [
+    "新系统的质量确实下降了，因为 BLEU 是行业沿用二十年的客观标准，人的感受容易有偏差",
+    "只要换用 chrF 就能彻底解决问题，因为按字符计算的指标能准确识别同义改写",
+    "这说明新系统出现了幻觉，输出与原文无关的流畅句子，因此 BLEU 才会下降",
+    "BLEU 假设好译文长得像参考译文，而翻译是一对多的任务，同义改写会被扣分；应再看学习型指标和人工评估"
+   ],
+   "answer": 3,
+   "explanation": "BLEU 数的是与参考译文的 n-gram 重合，换个说法词对不上分数就掉，人读着却一样好。标准做法是 BLEU/chrF 快筛、COMET/BLEURT 把关、MQM 人工仲裁三层并用。chrF 只是对形态丰富的语言更稳，仍是重合度指标；幻觉恰恰是自动指标天然测不出的问题。",
+   "question_en": "A new system's translations often use paraphrases and different sentence structures; human readers find them better than the old system's, yet BLEU drops. What does the chapter say this shows?",
+   "options_en": [
+    "The new system's quality really did drop, since BLEU is an objective standard used for twenty years and human impressions are easily biased",
+    "Switching to chrF would fully solve it, because character-level metrics accurately recognize paraphrases",
+    "It shows the new system is hallucinating fluent sentences unrelated to the source, which is why BLEU fell",
+    "BLEU assumes good translations look like the reference, but translation is one-to-many, so paraphrases are penalized; check learned metrics and human evaluation too"
+   ],
+   "explanation_en": "BLEU counts n-gram overlap with a reference, so rewording loses points even when humans rate it just as good. Standard practice layers BLEU/chrF for quick regression, COMET/BLEURT for pre-launch gating, and MQM human review for arbitration. chrF is only more robust for morphologically rich languages and is still an overlap metric; hallucination is precisely what automatic metrics can't catch."
+  },
+  {
+   "id": "eb994f487d",
+   "question": "某低资源语言只有大量单语文本、几乎没有对照译文。用回译造合成句对时，为什么这种做法能练出真本事？",
+   "options": [
+    "因为回译会自动过滤掉所有错配句对，比网页挖掘的语料更干净",
+    "因为模型把机翻当作输出来学，能学会纠正机翻中的错误",
+    "输入端是机翻的源句、输出端是真人写的目标句，模型学到的生成分布仍然干净",
+    "因为机翻质量已经足够好，合成句对和人工译文在质量上没有差别"
+   ],
+   "answer": 2,
+   "explanation": "回译的关键在方向：拿反向模型把目标语单语文本译成源语，机翻的只是输入，模型要学着生成的仍是真人写的句子。所以题是假的、本事是真的。若把机翻放在输出端，模型学到的就是机翻的分布，这正好与它起作用的原因相反。",
+   "question_en": "A low-resource language has plenty of monolingual text but almost no parallel data. Why does back-translation produce synthetic pairs that still teach real skill?",
+   "options_en": [
+    "Because back-translation automatically filters out all misaligned pairs, making it cleaner than web-mined data",
+    "Because the model learns the machine translation as its output, and so learns to correct its errors",
+    "The source side is machine-translated while the target side is human-written, so the output distribution the model learns stays clean",
+    "Because machine translation is already good enough that synthetic pairs are indistinguishable in quality from human translations"
+   ],
+   "explanation_en": "The key is direction: a reverse model turns target-language monolingual text into source sentences, so only the input is synthetic while the model still learns to produce human-written sentences. The exercise is fake but the skill is real. Putting machine output on the target side would teach the model machine-translation style, the opposite of why this works."
+  }
+ ]
+}

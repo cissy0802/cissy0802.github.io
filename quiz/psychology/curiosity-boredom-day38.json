@@ -1,0 +1,69 @@
+{
+ "page": "/psychology/curiosity-boredom-day38.html",
+ "title": "心理学 Day 38：好奇与无聊 — 注意力的两个信号灯",
+ "page_en": "/psychology/curiosity-boredom-day38.en.html",
+ "title_en": "Psychology Day 38: Curiosity & Boredom — Two Signal Lights of Attention",
+ "src_hash": "9d4801fdba90",
+ "questions": [
+  {
+   "id": "95df1b5fb7",
+   "question": "按信息缺口理论，一个人对某领域的了解程度和他对它的好奇之间是什么关系？",
+   "options": [
+    "基本无关：好奇主要是天生性格，同一个人对各个领域的好奇程度大体一致",
+    "呈负相关：了解越少，未知越多，好奇自然越强，所以零基础的人最有学习动力",
+    "呈正相关且不断上升：了解越多越好奇，精通一门学问的人好奇心永远最旺盛",
+    "呈倒 U：全然陌生或几乎全懂时都不好奇，半懂半不懂时好奇最强"
+   ],
+   "answer": 3,
+   "explanation": "好奇在中等缺口处最强：你要懂得够多，才意识到自己缺了什么。所以「越不懂越好奇」把机制搞反了；「越懂越好奇、永不下降」忽略了全然通晓时缺口消失；文章还明确反驳好奇是天生性格。",
+   "question_en": "Under the information-gap theory, how does how much you know about a field relate to how curious you are about it?",
+   "options_en": [
+    "It's basically unrelated: curiosity is mainly an innate trait, and a person is about equally curious across all fields",
+    "It's negative: the less you know, the more is unknown, so beginners with zero background are the most motivated",
+    "It's positive and keeps rising: the more you know the more curious you get, so experts who have mastered a field are always the most curious",
+    "It's an inverted U: little curiosity when totally unfamiliar or nearly expert, peaking when you half-understand"
+   ],
+   "explanation_en": "Curiosity is strongest at a moderate gap: you need to know enough to realize what you're missing. \"Less knowledge, more curiosity\" gets the mechanism backwards; \"ever-rising\" ignores that the gap vanishes with complete mastery; and the piece explicitly rejects curiosity as a fixed trait."
+  },
+  {
+   "id": "e1adfc2999",
+   "question": "某人对一门枯燥的必修材料毫无兴趣，按文中的建议，最可能点燃好奇的做法是什么？",
+   "options": [
+    "先花少量时间建一个最小地基，读到能提出具体问题为止，让缺口感出现",
+    "完全不看任何资料，直接硬啃最难的部分，让巨大的未知激发挑战欲",
+    "先强调这门材料有多重要、考试必考，用外部压力逼自己记住",
+    "换一个本来就感兴趣的领域去学，因为好奇是性格，对没兴趣的东西培养不出来"
+   ],
+   "answer": 0,
+   "explanation": "零基础硬啃容易放弃，是因为缺口太大；先建一点框架、到能提出具体问题时，缺口才进入「够得着」的范围。外部压力换不来好奇驱动的留存；认为好奇是固定性格则是文章点名的误区。",
+   "question_en": "Someone has zero interest in a dull required subject. Per the advice, what is most likely to spark curiosity?",
+   "options_en": [
+    "Spend a little time building a minimal foundation, reading until you can pose specific questions, so that a sense of a gap appears",
+    "Skip all background and dive straight into the hardest part, letting the vast unknown trigger a sense of challenge",
+    "Stress how important the material is and that it will be tested, using external pressure to force yourself to remember it",
+    "Study a field you already like instead, since curiosity is a personality trait and can't be cultivated for things you don't care about"
+   ],
+   "explanation_en": "Diving in with no background tends to fail because the gap is too large; building a bit of scaffolding until you can ask specific questions brings the gap within reach. External pressure doesn't produce curiosity-driven retention, and treating curiosity as a fixed trait is a misconception the piece names."
+  },
+  {
+   "id": "ce94b9ed60",
+   "question": "按 Danckert 与 Eastwood 的定义，无聊与抑郁、放松的区别在哪里？",
+   "options": [
+    "无聊是懒惰或缺乏自律的表现，区别只在于当事人愿不愿意努力",
+    "无聊是能量耗尽、什么都不想做的状态，本质上是轻度的抑郁",
+    "无聊是想投入却无处投入；抑郁是没能量，放松是不想投入",
+    "无聊是注意力彻底离线的休息状态，和放松一样有助于恢复"
+   ],
+   "answer": 2,
+   "explanation": "无聊是「想投入却无法投入」的痛苦，注意力资源还在，只是没有值得投注的对象，因此它指向改变现状。把它等同于没能量的抑郁或不想投入的放松都混淆了概念；把它当成懒惰是文章明确反驳的误区。",
+   "question_en": "In Danckert and Eastwood's definition, what distinguishes boredom from depression and from relaxation?",
+   "options_en": [
+    "Boredom is a sign of laziness or lack of discipline, differing only in whether the person is willing to make an effort",
+    "Boredom is a state of exhausted energy where you don't want to do anything, essentially a mild form of depression",
+    "Boredom is wanting to engage with nothing to engage with; depression lacks energy, and relaxation doesn't want to engage",
+    "Boredom is a restful state in which attention goes fully offline, restorative in the same way as relaxation"
+   ],
+   "explanation_en": "Boredom is the distress of wanting to engage and being unable to: attention is available but has no worthwhile target, which is why it pushes toward change. Equating it with low-energy depression or disengaged relaxation confuses the concepts, and calling it laziness is a misconception the piece rejects."
+  }
+ ]
+}

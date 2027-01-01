@@ -1,0 +1,69 @@
+{
+ "page": "/deep-reading/bhagavad-gita-read33.html",
+ "title": "《薄伽梵歌》— 每日精读 READ 33",
+ "page_en": "/deep-reading/bhagavad-gita-read33.en.html",
+ "title_en": "Bhagavad Gita — Deep Reading Daily READ 33",
+ "src_hash": "7deb3982a4c6",
+ "questions": [
+  {
+   "id": "660202e5ac",
+   "question": "阿周那想「干脆什么都不做、去山里修行就清净了」。克里希纳为什么认为这条路走不通？",
+   "options": [
+    "出世修行会让他失去王位和财产，而尽武士本分能为家族带来最大的回报",
+    "山林修行太苦，普通人坚持不下来，只有少数根器极高的人才适合出世",
+    "人一刻也无法不行动，连「不作为」也是行动；问题在带着什么心做",
+    "退隐会让敌人获胜，只有打赢这场战争，他才能获得内心的清净与解脱"
+   ],
+   "answer": 2,
+   "explanation": "《歌》的前提是人逃不掉行动，躲进山洞只是换个姿势继续在动，并不能退出因果。所以它不是在比较两种活法的苦乐或回报；以「打赢才能清净」为理由，恰好把心押在了结果上，与「对果实无权」相反。",
+   "question_en": "Arjuna wonders whether he could simply stop acting and retreat to the mountains to find peace. Why does Krishna say this path doesn't work?",
+   "options_en": [
+    "Renunciation would cost him his throne and property, whereas fulfilling his warrior duty brings his family the greatest reward",
+    "Mountain asceticism is too harsh for ordinary people to sustain; only a rare few with exceptional capacity are suited to renunciation",
+    "No one can stop acting even for a moment, inaction included; the question is in what spirit you act",
+    "Withdrawing would let the enemy win, and only by winning this war can he attain inner peace and liberation"
+   ],
+   "explanation_en": "The Gita's premise is that action is inescapable: hiding in a cave is just acting in a different posture and doesn't take you out of the chain of cause and effect. It isn't weighing the hardships or rewards of two lifestyles, and \"only victory brings peace\" stakes everything on results, the opposite of having no claim to the fruits."
+  },
+  {
+   "id": "eedd9ff6b8",
+   "question": "按《歌》对「无执而为」的解释，它和「躺平」「不在乎」有什么区别？",
+   "options": [
+    "更专注地投入行动本身，只是不让「求结果」成为动机",
+    "它要求对一切事情保持麻木，不再有任何感受，这样得失就伤不到自己",
+    "二者没有本质区别：既然对果实无权，努力与否都不影响结果，顺其自然即可",
+    "它只是一种策略：暂时不想结果，是为了最终更大概率地赢得想要的回报"
+   ],
+   "answer": 0,
+   "explanation": "2.47 明说别让求结果成为动机，但也别因此滑向不作为。「心的平等」不是麻木，而是内心有不被起落牵走的定盘。把无执当成提高胜率的策略仍是在为果实而做，这正是文章在跨学科联想中指出的与「结果论」的不同之处。",
+   "question_en": "In the Gita's account of desireless action (nishkama karma), how does it differ from simply not caring or checking out?",
+   "options_en": [
+    "It means engaging more fully in the action itself, only without making the desire for results the motive",
+    "It requires becoming numb to everything and feeling nothing at all, so that gains and losses can no longer hurt you",
+    "There's no real difference: since you have no claim to the fruits, effort doesn't affect outcomes, so just let things take their course",
+    "It's just a tactic: setting results aside for now in order to raise the odds of eventually winning the reward you want"
+   ],
+   "explanation_en": "Verse 2.47 says not to let results be the motive, but also not to slip into inaction. Evenness of mind isn't numbness; it's a steady center that ups and downs can't drag away. Treating detachment as a way to win more still acts for the fruit, which is exactly how the piece distinguishes the Gita from poker-style process thinking."
+  },
+  {
+   "id": "3f426a1741",
+   "question": "按《歌》的三德说，为什么连代表清明安宁的萨埵（sattva）也被称为「一条绳」？",
+   "options": [
+    "它是最低级的一德，只有先抛弃萨埵，才能培养更高级的罗阇与答磨",
+    "它只属于婆罗门种姓，其他人追求它就是违背自己的本分",
+    "它用快乐和知识捆人，让人执著于「我很平静」的好感觉",
+    "它其实是伪装成善的激情，本质上和罗阇一样推着人追逐与占有"
+   ],
+   "answer": 2,
+   "explanation": "三德各有各的捆法：萨埵用快乐与知识，罗阇用行动的果实，答磨用怠惰与昏沉。所以《歌》不以积累萨埵为目标，而要认出「看着三德起落的我不在其中」。把萨埵说成伪装的罗阇或最低级的一德，都混淆了三者的性质。",
+   "question_en": "In the Gita's theory of the three gunas, why is even sattva, the quality of clarity and calm, called a rope?",
+   "options_en": [
+    "It is the lowest of the gunas, and only by discarding sattva can one cultivate the higher rajas and tamas",
+    "It belongs only to the Brahmin caste, so anyone else pursuing it is violating their own duty",
+    "It binds through happiness and knowledge, attaching you to the good feeling of being calm",
+    "It is really passion disguised as goodness, essentially driving people to chase and possess just as rajas does"
+   ],
+   "explanation_en": "Each guna binds in its own way: sattva through happiness and knowledge, rajas through the fruits of action, tamas through sloth and dullness. So the Gita's goal is not piling up sattva but recognizing that the self watching the gunas rise and fall is not among them. Calling sattva disguised rajas or the lowest guna confuses their natures."
+  }
+ ]
+}

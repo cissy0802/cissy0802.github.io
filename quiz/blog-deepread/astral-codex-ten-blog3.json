@@ -1,0 +1,69 @@
+{
+ "page": "/blog-deepread/astral-codex-ten-blog3.html",
+ "title": "Scott Alexander · Astral Codex Ten — 证据为什么会失效",
+ "page_en": "/blog-deepread/astral-codex-ten-blog3.en.html",
+ "title_en": "Scott Alexander · Astral Codex Ten — Why Evidence Stops Working",
+ "src_hash": "f85a1a14a060",
+ "questions": [
+  {
+   "id": "1ecf662513",
+   "question": "按 Scott Alexander 的「困住的先验」模型，为什么把怕狗的人和一条温顺的罗威纳关在一起，出来后他反而更怕狗？",
+   "options": [
+    "因为暴露时间太短，只要在屋里待得足够久，习惯化迟早会发生，先验也会被推回",
+    "因为患者根本不知道狗一般不咬人，只要把统计数据讲清楚，这种恐惧就会消失",
+    "「安不安全」本身也经过先验加工，温顺的狗被体验成恐怖，又喂强先验",
+    "因为情绪让他故意拒绝更新信念，一旦情绪平复，他就会按证据正常地调整判断"
+   ],
+   "answer": 2,
+   "explanation": "困住的先验不是「不肯更新」，而是更新方向被反转：先验把真实体验整个染色，每次良好接触都被处理成可怕经历，反过来喂强先验。患者其实完全清楚狗一般不咬人，讲统计没用；Scott 也强调这是认知现象，情绪只是制造了完美风暴，一台不带情绪的推理程序同样会犯。",
+   "question_en": "In Scott Alexander's \"trapped prior\" model, why does locking someone afraid of dogs in a room with a gentle Rottweiler leave them more afraid afterward?",
+   "options_en": [
+    "Because the exposure was too short; if they stayed in the room long enough, habituation would eventually happen and the prior would shift back",
+    "Because the patient simply doesn't know dogs rarely bite; once the statistics are explained clearly, the fear will go away",
+    "Whether it felt safe is itself filtered through the prior, so the gentle dog is experienced as terrifying, which strengthens the prior",
+    "Because emotion makes them deliberately refuse to update; once they calm down, they will adjust their judgment to the evidence normally"
+   ],
+   "explanation_en": "A trapped prior isn't a refusal to update; the direction of updating is reversed. The prior colors the actual experience, so each good encounter is processed as a frightening one that feeds the prior. Patients already know dogs rarely bite, so statistics don't help, and Scott stresses it's a cognitive phenomenon: emotion creates a perfect storm, but an emotionless reasoner could fail the same way."
+  },
+  {
+   "id": "2a08e7a24e",
+   "question": "你先凭「这种事几乎从不发生」估计某风险 99.9% 不会出现，又去问了一群专家，他们都说不会。按「几乎总是对的启发法」一文，这里最大的陷阱是什么？",
+   "options": [
+    "专家总是有意夸大风险来为自己争取经费，所以他们说不会发生，风险反而更高",
+    "启发法正确率只有 99.9%，不够可靠，应当彻底放弃启发法、对每件事都从头调查",
+    "问的专家人数太少，只要再多问几十位专家并且他们都说不会，就可以放心地提高到 99.999%",
+    "专家很可能用的就是你用的同一条启发法，并非独立证据；把他们的意见当独立证据相乘，会造出信息瀑布式的假共识"
+   ],
+   "answer": 3,
+   "explanation": "要害在于专家意见不是独立证据源：他们若只是在查同一块「不会发生」的石头，你本该停在 99.9%，却被推到 99.999%。多问几十个用同一启发法的人只会加剧这个错误。Scott 并不要人抛弃启发法，而是提醒盯住剩下那 0.1%。",
+   "question_en": "Using \"this almost never happens,\" you estimate a risk is 99.9% unlikely, then consult a group of experts who all say it won't happen. Per the essay on heuristics that almost always work, what's the biggest trap here?",
+   "options_en": [
+    "Experts always deliberately exaggerate risks to win funding, so when they say it won't happen, the risk is actually higher",
+    "A 99.9% hit rate isn't reliable enough, so you should abandon heuristics entirely and investigate everything from scratch",
+    "You asked too few experts; if dozens more also say it won't happen, you can safely raise your confidence to 99.999%",
+    "The experts are likely using the very same heuristic you are, so they aren't independent evidence; multiplying their opinions as if they were creates a false consensus through an information cascade"
+   ],
+   "explanation_en": "The crux is that expert opinion isn't an independent source: if they're all consulting the same \"it won't happen\" rock, you should stay at 99.9% rather than being pushed to 99.999%. Polling dozens more people using the same heuristic only deepens the error. Scott doesn't say to abandon heuristics; he says to watch the remaining 0.1%."
+  },
+  {
+   "id": "f73970b032",
+   "question": "一位不信任某偏颇电视台的观众，看到它报道了一起有现场画面的枪击案。按「有界的不信任」，他应当如何对待这条报道？",
+   "options": [
+    "完全不信：既然这家电视台有偏见，它报道的任何内容都可能是编造的，一律当作假消息",
+    "完全相信：只要有现场画面，任何信源的报道都可以照单全收，不必考虑其偏向",
+    "取中间值：对有偏见信源的每条报道都打五折，按一半可信来处理",
+    "可以相信：有偏见的信源在玩有规则的游戏，伪造一整起事件远超它会越的线；不信任应是一门分层级的手艺，而非开关"
+   ],
+   "answer": 3,
+   "explanation": "有偏见的信源不是随机噪声：有些线它会越（挑着说、略掉语境），有些线它不会越（伪造一场根本没发生的枪击），而大家其实都知道线在哪。学会这套规则，就能从误导你的信源里稳定地榨出真信息。一律不信和一律相信都是做烂了的两个极端；统一打折则忽略了不同层级的说法可信度不同。",
+   "question_en": "A viewer who distrusts a partisan TV channel sees it report a shooting, with live footage. Under \"bounded distrust,\" how should they treat the report?",
+   "options_en": [
+    "Disbelieve it completely: since the channel is biased, anything it reports might be invented, so treat all of it as fake",
+    "Believe it completely: as long as there is live footage, any source's report can be taken at face value regardless of its slant",
+    "Split the difference: discount every report from a biased source by half and treat it as fifty percent credible",
+    "Believe it: a biased source plays a game with rules, and fabricating an entire event is far beyond the lines it crosses; distrust should be a graded craft, not an on-off switch"
+   ],
+   "explanation_en": "A biased source isn't random noise: there are lines it crosses (selective emphasis, missing context) and lines it won't (faking a shooting that never happened), and everyone roughly knows where they are. Learning those rules lets you reliably extract true information from a source that misleads. Trusting nothing and trusting everything are the two failure modes, and a flat discount ignores that different kinds of claims carry different credibility."
+  }
+ ]
+}

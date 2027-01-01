@@ -1,0 +1,69 @@
+{
+ "page": "/investing/tax-accounts-day46.html",
+ "title": "投资经典：税务与账户结构 — Day 46",
+ "page_en": "/investing/tax-accounts-day46.en.html",
+ "title_en": "Investing Classics: Taxes & Account Structure — Day 46",
+ "src_hash": "490888ff49f5",
+ "questions": [
+  {
+   "id": "b115657f7d",
+   "question": "巴菲特算过：1 美元翻倍 20 次、税率相同，「持有到底只交一次税」和「每翻一倍交一次税」终值差近 28 倍。这个差距主要来自什么？",
+   "options": [
+    "持有到底时适用的税率更低，每次交税时的税率更高",
+    "每次卖出都要付佣金和交易费，这些成本累积起来吞掉了收益",
+    "频繁卖出会错过市场的最佳上涨时机，导致收益率本身下降",
+    "税在何时离场：递延的税留在账上继续复利"
+   ],
+   "answer": 3,
+   "explanation": "两种情形税率相同，差距全来自「税在何时离场」：未实现收益相当于财政部的无息贷款，持有越久越大，卖出才偿还。把它归因于税率差或佣金都偏离了这个例子的设定；择时收益下降也不是这里讨论的机制。",
+   "question_en": "Buffett calculated that $1 doubled 20 times at the same tax rate ends up nearly 28 times larger if taxed once at the end than if taxed at every doubling. What mainly drives that gap?",
+   "options_en": [
+    "Holding to the end qualifies for a lower tax rate, while paying at each doubling incurs a higher one",
+    "Each sale incurs commissions and trading fees, and these accumulated costs eat up the returns",
+    "Frequent selling misses the market's best rallies, lowering the rate of return itself",
+    "When the tax leaves: deferred tax stays in the account and keeps compounding"
+   ],
+   "explanation_en": "The tax rate is identical in both cases; the gap comes entirely from when the tax is paid. An unrealized gain is effectively an interest-free loan from the Treasury that grows the longer you hold and is repaid only on sale. Attributing it to rate differences or commissions departs from the example's setup, and market timing isn't the mechanism here."
+  },
+  {
+   "id": "c85eb55d74",
+   "question": "一只股票基本面已实质恶化，但再卖出要交一大笔税。按文中「别让税尾巴摇狗身」的检验法，该怎么判断？",
+   "options": [
+    "应等到它跨进长期税档再卖，无论基本面如何，持有期都是最优先的考量",
+    "抹去税收因素重做决策，若结论变成「该卖」，就别为省税死抱",
+    "应立即卖出并把全部资金转入递延账户，这样既止损又永久免税",
+    "只要卖出要交的税足够多，就应继续持有，因为省下的税是确定的收益"
+   ],
+   "answer": 1,
+   "explanation": "税务考量应是约束条件而非决策目标。为省税死抱烂资产，是用确定的价值损失换不确定的税收节省。等跨进长期税档这个问题只在基本面完好时才值得考虑；递延账户也不等于永久免税，取用时仍要计税。",
+   "question_en": "A stock's fundamentals have materially deteriorated, but selling would trigger a large tax bill. Using the piece's test against letting the tax tail wag the dog, how should you decide?",
+   "options_en": [
+    "Wait until it qualifies for the long-term rate before selling, since holding period comes first regardless of fundamentals",
+    "Redo the decision with taxes removed; if the answer becomes \"sell,\" don't cling on to save tax",
+    "Sell immediately and move all the proceeds into a tax-deferred account, which both stops the loss and makes it permanently tax-free",
+    "As long as the tax owed on sale is large enough, keep holding, since the tax saved is a guaranteed gain"
+   ],
+   "explanation_en": "Tax considerations should be a constraint, not the objective. Clinging to a deteriorating asset to save tax trades a certain loss of value for an uncertain tax saving. Waiting for the long-term bracket only makes sense when the fundamentals are intact, and a deferred account doesn't make money permanently tax-free, since withdrawals are taxed."
+  },
+  {
+   "id": "808ad04610",
+   "question": "按文中的建议，在普通应税账户里做再平衡时，哪种方式最能减少税收拖累？",
+   "options": [
+    "为了避免任何应税事件，干脆永远不再平衡，任由组合自然漂移",
+    "每季度卖出所有涨幅最大的资产，及时锁定利润以降低组合风险",
+    "用新资金和分红补低配资产，而不卖出应税浮盈",
+    "卖出浮亏资产后立刻买回同一只证券，既锁定损失又维持原有敞口"
+   ],
+   "answer": 2,
+   "explanation": "用新钱和分红补低配，不触发应税卖出。频繁卖出高涨幅资产正是周转率拖累的来源；永不再平衡会让风险敞口偏离初衷，文章明确反对；亏损卖出后 30 天内买回实质相同证券会触犯洗售规则，损失不被认可。",
+   "question_en": "Following the piece's advice, what's the best way to rebalance in an ordinary taxable account while minimizing tax drag?",
+   "options_en": [
+    "To avoid any taxable event, never rebalance at all and let the portfolio drift naturally",
+    "Sell the biggest winners every quarter to lock in profits promptly and reduce portfolio risk",
+    "Top up underweight assets with new money and dividends instead of selling taxable gains",
+    "Sell losing positions and immediately buy back the same security, locking in the loss while keeping the same exposure"
+   ],
+   "explanation_en": "New money and dividends rebalance without triggering a taxable sale. Regularly selling winners is exactly how turnover drives tax drag; never rebalancing lets risk drift from its intent, which the piece explicitly rejects; and rebuying the same security within 30 days of a loss sale runs into the wash-sale rule, so the loss isn't recognized."
+  }
+ ]
+}

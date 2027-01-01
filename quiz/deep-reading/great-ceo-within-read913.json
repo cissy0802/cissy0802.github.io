@@ -1,0 +1,69 @@
+{
+ "page": "/deep-reading/great-ceo-within-read913.html",
+ "title": "《The Great CEO Within》— 每日精读 Read 913",
+ "page_en": "/deep-reading/great-ceo-within-read913.en.html",
+ "title_en": "The Great CEO Within — Deep Reading Read 913",
+ "src_hash": "668f59501143",
+ "questions": [
+  {
+   "id": "1257424cec",
+   "question": "按「天才区」框架，创始人最难放手、也最容易困住自己的是哪一类事？",
+   "options": [
+    "卓越区的事：做得很好、别人不断指名要你做，做完却觉得空",
+    "天才区的事：只有你能做好，所以永远不能交给任何人",
+    "胜任区的事：谁都能做，但交出去需要培训，创始人懒得花时间",
+    "无能区的事：做不好又不肯承认，于是一直硬撑着亲自做"
+   ],
+   "answer": 0,
+   "explanation": "无能区的事做得烂，很容易放手；卓越区的事有三重阻力——别人指名要你、放手后质量短期下滑、「我擅长这个」已是身份的一部分。所以关键洞见落在卓越区，而不是直觉上以为的「不擅长的事」。",
+   "question_en": "In the Zone of Genius framework, which kind of work is hardest for founders to let go of and most likely to trap them?",
+   "options_en": [
+    "Zone of Excellence work: things you do very well, that others keep asking you for, but that leave you feeling empty",
+    "Zone of Genius work: things only you can do well, so they can never be handed to anyone",
+    "Zone of Competence work: things anyone could do, but handing them off requires training founders can't be bothered with",
+    "Zone of Incompetence work: things you do badly but won't admit, so you keep grinding through them yourself"
+   ],
+   "explanation_en": "Incompetence-zone work is easy to drop because you do it badly. Excellence-zone work faces three forces at once: people ask for you by name, quality dips right after you let go, and \"I'm great at this\" has become part of your identity. That's why the key insight lands there, not on the things you're bad at."
+  },
+  {
+   "id": "813d5fd275",
+   "question": "一项关键任务「由运营组的两位同事共同负责」，结果出了问题。按责任田（AOR）的思路，应如何看待和处理？",
+   "options": [
+    "应把它改成整个运营团队集体负责，扩大责任面才能避免再次掉球",
+    "两人共管是双保险，出问题说明两人都不上心，应同时追究两人的责任",
+    "应先判断谁的能力更弱，把任务交给能力更强的那一位，问题就解决了",
+    "两人共管约等于没人负责；先查表上写的是谁，每件事只写一个名字"
+   ],
+   "answer": 3,
+   "explanation": "责任扩散意味着多人共管往往双方都以为对方在管。AOR 的做法是一件事只写一个名字，出事先看表而不是先归咎态度和能力。把共管当双保险、或扩大到整个团队，都会让责任更加稀释。",
+   "question_en": "A key task is \"jointly owned by two people on the ops team,\" and it goes wrong. Following the Areas of Responsibility (AOR) approach, how should you see and handle it?",
+   "options_en": [
+    "Make the whole ops team collectively responsible instead, since spreading ownership wider prevents future drops",
+    "Two owners is a double safeguard, so a failure means both were careless and both should be held accountable",
+    "First work out who is less capable and hand the task to the stronger of the two, which solves the problem",
+    "Two owners roughly equals no owner; check whose name is on the list, and list only one name per item"
+   ],
+   "explanation_en": "Diffusion of responsibility means that with shared ownership each assumes the other is on it. AOR lists exactly one name per item and, when something drops, checks the list before blaming attitude or ability. Treating shared ownership as a safeguard, or widening it to the whole team, only dilutes responsibility further."
+  },
+  {
+   "id": "cca817acb8",
+   "question": "按书中的会议原则，判断一场周会开得好不好，最核心的标准是什么？",
+   "options": [
+    "讨论是否热烈、每个人是否都发了言，说明大家参与度高",
+    "散会时是否产生了新的「谁 · 做什么 · 何时之前」",
+    "会议是否严格按时结束，时间控制得越短越说明效率高",
+    "每个人是否都完整汇报了本周进度，让信息在会上充分同步"
+   ],
+   "answer": 1,
+   "explanation": "单向的状态更新不需要大家同时在场，应提前写成文字异步读完，会上只做需要交互的决策。所以一场只有信息同步、没有归属与期限的会，无论多热烈，产出都是零；把会上汇报当标准恰好是书要赶出会议的那部分。",
+   "question_en": "By the book's meeting principles, what is the core test of whether a weekly meeting went well?",
+   "options_en": [
+    "Whether discussion was lively and everyone spoke, showing high engagement",
+    "Whether it ended with new \"who does what by when\" commitments",
+    "Whether it ended strictly on time, with shorter meetings indicating greater efficiency",
+    "Whether everyone gave a full status report on their week, so information was thoroughly synced in the room"
+   ],
+   "explanation_en": "One-way status updates don't need everyone present; they should be written up and read beforehand, leaving the meeting for decisions that need interaction. A meeting with information but no owners or deadlines produces nothing, however lively. Using in-meeting status reports as the yardstick is exactly what the book wants out of the room."
+  }
+ ]
+}

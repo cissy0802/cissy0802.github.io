@@ -1,0 +1,69 @@
+{
+ "page": "/psychology/psychotherapy-day27.html",
+ "title": "心理学 Day 27：心理治疗派别地图 — 上百种疗法，其实只有四个家族",
+ "page_en": "/psychology/psychotherapy-day27.en.html",
+ "title_en": "Psychology Day 27: A Map of Therapy Schools — Hundreds of Methods, Really Just Four Families",
+ "src_hash": "acdd66fd594a",
+ "questions": [
+  {
+   "id": "91050f3902",
+   "question": "按「四大家族各锚定一层痛苦」的地图，不同疗法流派之间的争论常常是怎么回事？",
+   "options": [
+    "常是因为各流派的理论都已过时，现代临床只看药物治疗的效果",
+    "常是在不同楼层吵架：它们分别处理想法、关系模式、身体或意义层的痛苦，并非同一件事",
+    "常是因为越深层的疗法越高级，处理身体与潜意识的流派总是优于处理想法的流派",
+    "常是因为只有一个流派真正有效，其余流派只是换了名字的安慰剂"
+   ],
+   "answer": 1,
+   "explanation": "四个家族各盯着想法与行为、潜意识模式与关系、身体与神经系统、意义与成长中的一层，没有哪层天然更高级，要看问题卡在哪一层。认为越深越高级，正是文中拿系统杠杆点作对比时明确否认的说法。",
+   "question_en": "On the map in which each of four families of therapy targets a different layer of distress, what are disputes between schools often really about?",
+   "options_en": [
+    "Often every school's theory is outdated, and modern practice looks only at the effects of medication",
+    "Often they're arguing on different floors: each addresses distress at the level of thoughts, relational patterns, the body, or meaning, so they aren't treating the same thing",
+    "Often the deeper the level, the more advanced the therapy, so body- and unconscious-focused schools always beat thought-focused ones",
+    "Often only one school actually works, and the others are placebos under different names"
+   ],
+   "explanation_en": "The four families focus on thoughts and behavior, unconscious and relational patterns, the body and nervous system, or meaning and growth, and no layer is inherently superior; what matters is where the problem is stuck. \"Deeper is better\" is exactly what the piece denies when it contrasts its map with the leverage-points idea."
+  },
+  {
+   "id": "fea8c78e55",
+   "question": "经典 CBT 和 ACT、MBCT 等「第三波」疗法在处理负面念头时，关键区别是什么？",
+   "options": [
+    "经典 CBT 靠回溯童年经历找到念头根源；第三波则只训练积极思维，用正面想法替换负面想法",
+    "经典 CBT 挑战并改变不合理的想法；第三波不一定改想法，而是改变人与想法的关系，允许它存在而不被牵着走",
+    "经典 CBT 要求压抑念头不去想它；第三波则要求反复分析念头直到找出它的逻辑漏洞",
+    "经典 CBT 主要靠药物降低生理唤起；第三波则完全放弃行为练习，只做谈话"
+   ],
+   "answer": 1,
+   "explanation": "第三波的转向是从「改内容」到「改关系」：比如把「我搞砸了」说成「我注意到我有一个『我搞砸了』的念头」，这就是认知解离。反复分析、驳倒念头更接近经典 CBT 的路子；用积极思维替换也仍是在改内容，而不是改你与念头的关系。",
+   "question_en": "What is the key difference between classic CBT and third-wave therapies such as ACT and MBCT in handling negative thoughts?",
+   "options_en": [
+    "Classic CBT traces thoughts back to childhood experiences; the third wave only trains positive thinking, replacing negative thoughts with positive ones",
+    "Classic CBT challenges and changes irrational thoughts; the third wave doesn't necessarily change them but changes one's relationship to them, letting them be without being pulled along",
+    "Classic CBT asks you to suppress thoughts and not think about them; the third wave asks you to analyze them repeatedly until you find the logical flaw",
+    "Classic CBT mainly uses medication to lower physiological arousal; the third wave drops behavioral practice entirely in favor of talk"
+   ],
+   "explanation_en": "The third-wave shift is from changing content to changing the relationship: rephrasing \"I messed up\" as \"I notice I'm having the thought that I messed up\" is cognitive defusion. Repeatedly analyzing and refuting a thought is closer to classic CBT, and swapping in positive thoughts still targets content rather than your relationship to it."
+  },
+  {
+   "id": "2324271198",
+   "question": "关于 EMDR 治疗 PTSD，文中对证据的诚实呈现是什么？",
+   "options": [
+    "它的效果完全来自眼动刺激同步激活左右脑，这已被大量影像研究证实",
+    "它在高质量 RCT 中几乎没有效果，临床上的受欢迎只是因为来访者喜欢这个新名词",
+    "它和泛泛的支持性谈话效果相同，因此对 PTSD 不必选择专门的创伤疗法",
+    "它对 PTSD 确有较强证据，但招牌的眼动机制争议很大，起效的多半是结构化的暴露与再加工"
+   ],
+   "answer": 3,
+   "explanation": "文章区分了「有效」和「为什么有效」：EMDR 对 PTSD 证据较强，但眼动未必是关键成分。说它几乎无效，是把 Somatic Experiencing 证据偏弱的评价张冠李戴；说支持性谈话可替代，则与文中「PTSD 需要创伤聚焦疗法」的对症原则相反。",
+   "question_en": "How does the piece honestly present the evidence on EMDR for PTSD?",
+   "options_en": [
+    "Its effect comes entirely from eye movements synchronizing the left and right brain, which many imaging studies have confirmed",
+    "It shows almost no effect in high-quality RCTs, and its popularity is just because clients like the novel name",
+    "It works no better than general supportive talk, so there's no need to choose a dedicated trauma therapy for PTSD",
+    "It has fairly strong evidence for PTSD, but its signature eye-movement mechanism is highly disputed; what works is probably structured exposure and reprocessing"
+   ],
+   "explanation_en": "The piece separates whether it works from why it works: EMDR has fairly strong evidence for PTSD, but eye movements may not be the active ingredient. Calling it ineffective misapplies the weaker-evidence verdict the piece gives Somatic Experiencing, and saying supportive talk can substitute contradicts its point that PTSD calls for trauma-focused therapy."
+  }
+ ]
+}

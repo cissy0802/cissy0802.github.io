@@ -1,0 +1,69 @@
+{
+ "page": "/health-longevity/children-health-day28.html",
+ "title": "健康长寿 Day 28 — 儿童健康基础",
+ "page_en": "/health-longevity/children-health-day28.en.html",
+ "title_en": "Health & Longevity Day 28 — Childhood Health Foundations",
+ "src_hash": "d1130b4c0e0a",
+ "questions": [
+  {
+   "id": "e748c11611",
+   "question": "家长担心孩子近视，按文中的证据，最值得优先投入的干预是什么？",
+   "options": [
+    "给孩子配防蓝光眼镜，因为屏幕蓝光是近视的主要成因",
+    "每天累计约 2 小时户外自然光下的活动",
+    "尽量把孩子留在室内昏暗安静的环境中阅读，减少强光对眼睛的刺激",
+    "彻底禁止所有屏幕，只要不看屏幕，户外时间多少无关紧要"
+   ],
+   "answer": 1,
+   "explanation": "户外高照度光刺激视网膜释放多巴胺、抑制眼轴拉长，广州的学校试验也显示多给户外时间能降低近视发生率。蓝光致近视的证据薄弱；屏幕的风险主要是近距离用眼加挤占户外时间，所以只禁屏幕而不补户外抓错了杠杆。",
+   "question_en": "A parent is worried about their child developing myopia. According to the evidence presented, what intervention deserves priority?",
+   "options_en": [
+    "Get blue-light-blocking glasses, since blue light from screens is the main cause of myopia",
+    "About 2 hours a day of outdoor activity in natural light",
+    "Keep the child reading indoors in a dim, quiet environment to limit bright light hitting the eyes",
+    "Ban all screens completely; as long as there are no screens, the amount of outdoor time doesn't matter"
+   ],
+   "explanation_en": "Bright outdoor light prompts the retina to release dopamine, which restrains axial elongation, and the Guangzhou school trial found added outdoor time lowered myopia incidence. Evidence that blue light causes myopia is weak; screens' real risk is prolonged near work plus crowding out outdoor time, so banning screens without adding outdoor time misses the lever."
+  },
+  {
+   "id": "dac0ac91ff",
+   "question": "按 Satter 的「喂养责任分工」，家长和孩子在吃饭这件事上应如何分工？",
+   "options": [
+    "孩子决定吃什么、何时吃，家长只负责买单，这样才能最大限度尊重孩子的自主性",
+    "家长决定提供什么、何时提供，孩子决定吃不吃、吃多少；不强迫光盘，也不用零食当奖励",
+    "家长用甜点奖励孩子吃完蔬菜，既保证营养又让孩子对正餐保持积极性",
+    "家长决定吃什么和吃多少，确保孩子每顿都吃完足够的量，饥饱信号要靠家长来校准"
+   ],
+   "answer": 1,
+   "explanation": "强迫光盘会覆盖孩子天生的饥饱信号，削弱长期自我调节；「吃完青菜才有甜点」会抬高甜食价值、贬低正餐。但分工不等于放任：家长仍要持续提供健康选项、反复呈现新蔬菜，所以让孩子决定吃什么也不对。",
+   "question_en": "Under Satter's division of responsibility in feeding, how should parent and child divide the job at mealtimes?",
+   "options_en": [
+    "The child decides what and when to eat while the parent just pays, maximizing respect for the child's autonomy",
+    "The parent decides what is offered and when; the child decides whether and how much to eat, with no clean-plate rules and no snacks as rewards",
+    "The parent rewards finishing vegetables with dessert, ensuring nutrition while keeping the child positive about meals",
+    "The parent decides what and how much, making sure the child finishes enough at each meal, since hunger cues need adult calibration"
+   ],
+   "explanation_en": "Clean-plate rules override a child's innate hunger and fullness cues and weaken long-term self-regulation; \"vegetables first, then dessert\" inflates the value of sweets and devalues the meal. But the division isn't a free-for-all: parents still keep offering healthy options and re-presenting new vegetables, so letting the child decide what to eat is also wrong."
+  },
+  {
+   "id": "f26d0d5bc1",
+   "question": "一个小学生晚上睡得少，白天却显得特别多动、易怒、坐不住。按文中的说法，最该先考虑什么？",
+   "options": [
+    "这可能正是睡眠不足的信号：儿童缺觉常表现为多动易怒，而不是像成人那样困倦安静",
+    "这说明孩子白天运动过量，应减少体育活动来让他安静下来",
+    "这一定是 ADHD 的典型表现，应直接开始针对注意力障碍的药物治疗",
+    "这说明孩子精力旺盛、已经睡够了，可以再适当减少睡眠用来学习"
+   ],
+   "answer": 0,
+   "explanation": "儿童睡眠不足的表现常与成人相反——多动、易怒、注意力涣散，容易被误读为精力旺盛甚至误诊为 ADHD。所以把它当成「睡够了」正好读反了；直接按 ADHD 处理则跳过了先排查睡眠这一步。",
+   "question_en": "A primary-school child sleeps little at night yet seems especially hyperactive, irritable and restless during the day. Per the piece, what should be considered first?",
+   "options_en": [
+    "This may itself be a sign of insufficient sleep: sleep-deprived children often become hyperactive and irritable rather than drowsy and quiet like adults",
+    "It shows the child gets too much exercise during the day, so cut back physical activity to calm them down",
+    "It must be classic ADHD, so start medication for an attention disorder right away",
+    "It shows the child has plenty of energy and is sleeping enough, so sleep could be trimmed further for study time"
+   ],
+   "explanation_en": "Sleep loss in children often looks the opposite of adults': hyperactivity, irritability and scattered attention, easily mistaken for high energy or even misdiagnosed as ADHD. Reading it as \"well-rested\" gets it backwards, and going straight to ADHD treatment skips checking sleep first."
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "page": "/thinker-arena/debate.html?d=science-and-ought",
+ "title": "辩论：科学能告诉我们『应该』怎么做吗？",
+ "page_en": "/thinker-arena/debate.en.html?d=science-and-ought",
+ "title_en": "Can science tell us what we ought to do?",
+ "src_hash": "59094ee240a9",
+ "questions": [
+  {
+   "id": "c27108501f",
+   "question": "按这场辩论的共识，科学在「应当」问题上扮演什么角色？",
+   "options": [
+    "定不了终点，却能大幅收窄「应当」的范围，如证明规范做不到、查清后果",
+    "它与道德问题完全无关，因为价值纯属主观偏好，事实对其毫无约束",
+    "它只能解释道德的来历，一旦解释了某种本能从哪来，就等于证明了应当顺着它走",
+    "它能从脑科学和进化论的事实中直接推出唯一正确的道德结论，只是目前数据还不够"
+   ],
+   "answer": 0,
+   "explanation": "共识是科学不能独占目的，却能提高实现目的、修正错误的能力。认为科学能直接推出唯一答案，忽略了最初那一步的价值承诺无法彻底证明；说本能的来历证明应当顺着它，恰是辩论中被明确否定的社会达尔文主义式推论。",
+   "question_en": "According to the debate's consensus, what role does science play in questions of what we ought to do?",
+   "options_en": [
+    "It can't set the destination but can greatly narrow the range of oughts, for example by showing a norm is impossible or tracing consequences",
+    "It has nothing to do with morality, because values are purely subjective preferences that facts cannot constrain at all",
+    "It can only explain where morality came from, and once it explains the origin of an instinct, that proves we ought to follow it",
+    "It can derive the single correct moral conclusion directly from facts of neuroscience and evolution; we just don't have enough data yet"
+   ],
+   "explanation_en": "The consensus is that science can't monopolize ends but greatly improves our ability to pursue them and correct mistakes. Claiming it yields one answer ignores that the initial value commitment can't be fully proven; claiming an instinct's origin shows we should follow it is the Social Darwinist inference the debate explicitly rejects."
+  },
+  {
+   "id": "0e87da6918",
+   "question": "一家人为老人的治疗方案吵得不可开交，看似三观不合。按这场辩论的结论，最有效的第一步是什么？",
+   "options": [
+    "既然价值无法从事实推出，就不必查资料，各自坚持自己的判断",
+    "找一篇最新研究，按「研究表明应该」的结论直接执行，避免继续争吵",
+    "先分清谁的价值观更正确，再按那一方的价值排序做决定",
+    "先确认双方想要的结果是否一致，若一致就一起查证据"
+   ],
+   "answer": 3,
+   "explanation": "科学最能派上用场的，是把「价值不同」的争吵还原成「事实判断不同」的争吵：很多家庭冲突目标一致，分歧在后果预测。查清事实后真正的价值分歧往往只剩一小块。把「研究表明」直接当命令，是各方都反对的做法。",
+   "question_en": "A family is fighting bitterly over an elderly relative's treatment, and it looks like a clash of values. Per the debate's conclusion, what is the most useful first step?",
+   "options_en": [
+    "Since values can't be derived from facts, skip the research and let each person stand by their own judgment",
+    "Find the latest study and follow whatever \"research shows you should\" do, to end the argument",
+    "First decide whose values are more correct, then make the decision according to that person's priorities",
+    "First check whether everyone wants the same outcome; if so, look at the evidence together"
+   ],
+   "explanation_en": "Science is most useful in turning an apparent clash of values into a disagreement about facts: many family conflicts share a goal and differ on predictions. Once the facts are sorted, the genuine value disagreement usually shrinks to a small piece. Treating \"research shows\" as a direct command is something every side rejects."
+  },
+  {
+   "id": "511f2f4dff",
+   "question": "一项研究高度确定某政策能提升平均福祉。按辩论中关于伦理程序维度的结论，这是否足以证明应当推行它？",
+   "options": [
+    "足以：既然人人都厌恶痛苦，能减少总体痛苦的政策就自动获得了所有人的同意",
+    "足以：只要平均福祉提升的证据足够可靠，少数人承担的代价就被多数收益自动抵消",
+    "不足以：科学能估算后果，却不能自行生成正当的决策权限",
+    "不足以：因为任何科学研究都不可靠，政策只能依据传统和直觉来决定"
+   ],
+   "answer": 2,
+   "explanation": "结论要求把「什么结果最好」和「谁有权替谁决定」分开：分配、代表、申诉与可逆性同样决定行动是否可接受。这不是贬低证据，所以「科学不可靠」的理由错了；认为总收益自动抵消少数人代价或自动获得同意，正是这一维度要纠正的。",
+   "question_en": "A study establishes with high confidence that a policy raises average well-being. Per the debate's point about the procedural dimension of ethics, does that suffice to show it ought to be adopted?",
+   "options_en": [
+    "Yes: since everyone dislikes suffering, a policy that reduces total suffering automatically has everyone's consent",
+    "Yes: if the evidence of higher average well-being is solid, the costs borne by a minority are automatically offset by the majority's gains",
+    "No: science can estimate consequences but cannot by itself confer legitimate authority to decide",
+    "No: because no scientific study is reliable, policy can only be decided by tradition and intuition"
+   ],
+   "explanation_en": "The conclusion separates \"which outcome is best\" from \"who may decide for whom\": distribution, representation, appeal and reversibility also determine whether an action is acceptable. This isn't a dismissal of evidence, so \"science is unreliable\" is the wrong reason; assuming aggregate gains cancel minority costs or confer consent is exactly what this dimension corrects."
+  }
+ ]
+}

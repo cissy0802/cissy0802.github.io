@@ -1,0 +1,69 @@
+{
+ "page": "/health-longevity/stress-day10.html",
+ "title": "健康长寿 Day 10 — 压力与自主神经",
+ "page_en": "/health-longevity/stress-day10.en.html",
+ "title_en": "Health & Longevity Day 10 — Stress & the Autonomic Nervous System",
+ "src_hash": "25c37eff156e",
+ "questions": [
+  {
+   "id": "fec118400a",
+   "question": "按异稳态负荷的观点，判断压力是否在伤身，最该看的是什么？",
+   "options": [
+    "单次皮质醇峰值有多高：峰值越高，对身体的伤害就越大",
+    "是否感到忙碌：只要日程排得满，就一定处在有害的慢性应激中",
+    "身体反复动员后能否回到基线，而非单次峰值多高",
+    "皮质醇是否存在：皮质醇本身就是伤身的激素，越低越好"
+   ],
+   "answer": 2,
+   "explanation": "急性应激是适应性的，皮质醇动员资源、任务结束就回落；伤身的是回不到基线的反复激活。所以看单次峰值抓错了指标；把皮质醇当敌人也是文中点名的误区，问题在节律和恢复，不在它本身存在。",
+   "question_en": "From the allostatic-load perspective, what matters most in judging whether stress is harming you?",
+   "options_en": [
+    "How high a single cortisol peak goes: the higher the peak, the greater the damage",
+    "Whether you feel busy: a packed schedule always means you are in harmful chronic stress",
+    "Whether the body returns to baseline after repeated activation, not how high any single peak goes",
+    "Whether cortisol is present at all: cortisol itself is the harmful hormone, so lower is always better"
+   ],
+   "explanation_en": "Acute stress is adaptive: cortisol mobilizes resources and then falls once the task ends. The harm comes from repeated activation that never returns to baseline. So a single peak is the wrong metric, and treating cortisol as the enemy is a misconception the piece names; the problem is rhythm and recovery, not its existence."
+  },
+  {
+   "id": "1b7de32ff0",
+   "question": "按激效曲线，同样引起心率飙升的两种应激，为什么一个是「好压力」一个是「坏压力」？",
+   "options": [
+    "取决于强度：只要心率峰值足够高，就能激活适应通路带来增强",
+    "取决于频率：同一种应激重复得越多越密，适应效果就越强",
+    "取决于剂量、可控性、可恢复性与可预测性：短促、能自己结束、之后能回到基线的才落在激效区",
+    "取决于刺激的种类：温度类刺激总是有益，心理类刺激总是有害"
+   ],
+   "answer": 2,
+   "explanation": "同样的心率峰值意义截然不同：冷水浴可控、可结束、短促，是好压力；无法掌控、看不到尽头的双重负荷长期叠加，就是坏压力。文中还提醒，冷暴露越冷越久风险越高、收益很快进入平台，激效清单叠得太长反而牺牲了恢复。",
+   "question_en": "On the hormesis curve, why can two stressors that spike heart rate equally be \"good stress\" and \"bad stress\"?",
+   "options_en": [
+    "It depends on intensity: as long as the heart-rate peak is high enough, it activates adaptive pathways and makes you stronger",
+    "It depends on frequency: the more often and densely the same stress repeats, the stronger the adaptation",
+    "It depends on dose, controllability, recoverability and predictability: only stress that is brief, that you can end, and that lets you return to baseline falls in the hormetic zone",
+    "It depends on the type of stimulus: temperature stressors are always beneficial and psychological ones always harmful"
+   ],
+   "explanation_en": "The same heart-rate peak can mean very different things: a cold shower is controllable, finite and brief, so it's good stress; an unmanageable, endless work-and-caregiving load stacked over time is bad stress. The piece also warns that colder and longer raises risk while benefits plateau, and that stacking hormetic habits can sacrifice the recovery they depend on."
+  },
+  {
+   "id": "cfdaf531b1",
+   "question": "某人今早测得的 HRV 比昨天低了不少，按文中建议应怎样看待这个数字？",
+   "options": [
+    "这说明今天自主神经状态很差，应立即取消当天所有安排并卧床休息",
+    "这说明前一天的训练量不够，应当加大强度把 HRV 刺激回来",
+    "单日 HRV 噪声极大，只看 7 天滚动均值；只有持续低于个人基线，才据此减训练量、优先恢复",
+    "这说明身体已进入慢性过载，应开始长期服用助眠或抗焦虑药物"
+   ],
+   "answer": 2,
+   "explanation": "睡姿、酒精、咖啡、测量时点都会让单日 HRV 剧烈波动，只有趋势有意义。把单日数字当今天的好坏分数，正是文中点名的误区，还会让健康工具变成新的焦虑源。对女性而言，黄体期 HRV 下降也属正常生理。",
+   "question_en": "Someone's HRV this morning is noticeably lower than yesterday's. Per the piece, how should they interpret that number?",
+   "options_en": [
+    "It shows the autonomic nervous system is in bad shape today, so cancel everything and stay in bed",
+    "It shows yesterday's training was too light, so increase intensity to stimulate HRV back up",
+    "Single-day HRV is very noisy, so look only at the 7-day rolling average; only a sustained drop below your personal baseline calls for less training and more recovery",
+    "It shows the body has entered chronic overload, so begin long-term sleep or anti-anxiety medication"
+   ],
+   "explanation_en": "Sleeping position, alcohol, caffeine and measurement timing all swing daily HRV, so only the trend is meaningful. Treating one day's number as a score for the day is the misconception the piece names, and it turns a health tool into a new stressor. For women, a luteal-phase dip is also normal physiology."
+  }
+ ]
+}

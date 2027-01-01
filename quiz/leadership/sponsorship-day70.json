@@ -1,0 +1,69 @@
+{
+ "page": "/leadership/sponsorship-day70.html",
+ "title": "领导力 Day 70：赞助不掉线",
+ "page_en": "/leadership/sponsorship-day70.en.html",
+ "title_en": "Leadership Day 70: Sponsorship That Does Not Fade",
+ "src_hash": "f6088553a68b",
+ "questions": [
+  {
+   "id": "af5ab59fcf",
+   "question": "评审会上 VP 对你的跨团队迁移说：「我完全支持，需要什么随时找我。」按「赞助是可排期的工作量」的原则，最好的回应是什么？",
+   "options": [
+    "请他推荐一位职级最高的高管来做正式赞助人，以确保项目有足够分量",
+    "当场把「支持」拆成几件带日期、带署名的具体动作请他认领",
+    "约他每周听一次进度汇报，用持续的状态更新保持他对项目的关注",
+    "道谢后回去全力推进，用漂亮的执行结果证明项目值得他投入更多关注"
+   ],
+   "answer": 1,
+   "explanation": "「随时找我」外观像支持，实质是撒手，责任被平移回你。要把开放式善意压成带日期、带署名的动作。每周汇报恰恰会吃光赞助人的注意力预算；赞助效力看的是对受影响团队的实际权力，不是职级。",
+   "question_en": "At a review, a VP says of your cross-team migration: \"I fully support this, come to me anytime you need something.\" Under the principle that sponsorship is a schedulable workload, what's the best response?",
+   "options_en": [
+    "Ask them to nominate the most senior executive available as the formal sponsor, so the project carries enough weight",
+    "On the spot, break \"support\" into a few dated, named actions for them to take on",
+    "Set up a weekly progress briefing with them, keeping their attention on the project through regular status updates",
+    "Thank them and go execute hard, letting strong results prove the project deserves more of their attention"
+   ],
+   "explanation_en": "\"Come to me anytime\" looks like support but is abdication: responsibility slides back to you. Open-ended goodwill has to be compressed into dated, attributed actions. Weekly status updates drain the sponsor's attention budget, and a sponsor's effectiveness comes from real power over the affected teams, not title."
+  },
+  {
+   "id": "933782ea45",
+   "question": "按「赞助衰减剪刀差」，如果赞助人总共只能出场三次，该把出场重点放在什么时候？",
+   "options": [
+    "排在约 6–12 周：那时赞助已自然衰减，阻力却正到峰值",
+    "项目收尾复盘时，用公开表彰巩固成果、为下一次变革攒信用",
+    "阻力一出现就立刻出场，不必预先排期，按需调用才最省赞助人的带宽",
+    "kickoff 当天集中全部出场，第一印象决定了整个变革的势头"
+   ],
+   "answer": 0,
+   "explanation": "赞助可见度在 kickoff 当天最高、随后单调下降，阻力却要等人们真被要求改变时才到峰值，两线交叉处转型最易死掉。所以出场应预先排进这一段，而不是堆在 kickoff；等阻力出现再临时找人，往往调不动已转向新议题的赞助人。",
+   "question_en": "Given the \"sponsor decay scissors,\" if a sponsor can appear only three times in total, when should those appearances be concentrated?",
+   "options_en": [
+    "Around weeks 6 to 12, when sponsorship has naturally faded but resistance is peaking",
+    "At the closing retrospective, using public recognition to lock in results and bank credit for the next change",
+    "Whenever resistance first appears, with nothing scheduled in advance, since on-demand use saves the sponsor's bandwidth",
+    "All on kickoff day, since first impressions set the momentum for the whole change"
+   ],
+   "explanation_en": "Sponsor visibility peaks at kickoff and declines steadily, while resistance peaks only when people actually have to change behavior; where the lines cross is where transformations die. So appearances should be pre-booked into that window, not piled onto kickoff. Waiting for resistance to surface usually means chasing a sponsor who has already moved on."
+  },
+  {
+   "id": "a97ed53e6c",
+   "question": "你需要平级经理的两个人支持迁移，他说「这季度腾不出人」。按文中对「中层在挡」的分析，首先该做什么？",
+   "options": [
+    "先确认迁移在他本季度考核里算不算；不算，就去改目标",
+    "绕过他直接去找他的下属，私下请愿意帮忙的工程师抽时间支持",
+    "把他定性为「冻结的中层」上报给共同上级，请上级出面施压",
+    "强调这是公司级战略优先级，用权威让他意识到配合是他的责任"
+   ],
+   "answer": 0,
+   "explanation": "文章认为「冻结的中层」缺乏实证，所谓阻挡多是激励错位下的理性反应：他的考核只计旧指标。用权威压会换来表面同意、派最弱的人；绕过他找下属会失去这条线的非正式信息；贴标签则让目标冲突升级成人格冲突。",
+   "question_en": "You need two of a peer manager's people for a migration, and they say, \"We can't spare anyone this quarter.\" Following the analysis of the so-called frozen middle, what should you do first?",
+   "options_en": [
+    "First check whether the migration counts in their goals this quarter; if not, get the goals changed",
+    "Go around them to their reports and quietly ask willing engineers to carve out time to help",
+    "Label them as part of the frozen middle and escalate to your shared boss, asking for pressure from above",
+    "Stress that this is a company-level strategic priority, using authority to make clear that cooperating is their job"
+   ],
+   "explanation_en": "The piece says the frozen middle lacks evidence; apparent blocking is usually a rational response to misaligned incentives, since their goals still count only old metrics. Pulling rank gets nominal agreement and the weakest engineer; going around them costs you informal information on that line; and the label turns a goal conflict into a personal one."
+  }
+ ]
+}

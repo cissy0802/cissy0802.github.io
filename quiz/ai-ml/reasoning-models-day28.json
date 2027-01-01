@@ -1,0 +1,69 @@
+{
+ "page": "/ai-ml/reasoning-models-day28.html",
+ "title": "AI/ML 详解：推理模型 — Day 28",
+ "page_en": "/ai-ml/reasoning-models-day28.en.html",
+ "title_en": "AI/ML Explained: Reasoning Models — Day 28",
+ "src_hash": "92aada1d1b40",
+ "questions": [
+  {
+   "id": "44cd7fe8b8",
+   "question": "关于推理模型写出的长思维链（CoT），文中主张应当如何看待它？",
+   "options": [
+    "它只是给用户看的装饰，去掉它模型的准确率不会有任何变化",
+    "它是模型内部权重的完整可视化，读懂它就等于理解了模型的全部机制",
+    "信任它的算力价值、怀疑它的自白价值：它确实提供了额外计算空间，但不一定忠实反映模型真实的推理",
+    "它既提升准确率，又忠实记录了模型的真实思考，因此步骤通顺就可作为答案可信的证据"
+   ],
+   "answer": 2,
+   "explanation": "CoT 作为计算载体是真实有效的，去掉它准确率会掉，所以说它只是装饰不对；但作为可解释性窗口不可全信，模型可能先有倾向再编步骤。把通顺的推理链当作置信度证据很危险，因为它常常包着错误答案。",
+   "question_en": "How does the piece say we should regard the long chains of thought (CoT) that reasoning models produce?",
+   "options_en": [
+    "It's mere decoration for users; removing it wouldn't change the model's accuracy at all",
+    "It's a complete visualization of the model's internal weights, so understanding it means understanding the model's whole mechanism",
+    "Trust its computational value but doubt its confessional value: it really provides extra room to compute, but may not faithfully reflect the model's actual reasoning",
+    "It both boosts accuracy and faithfully records the model's real thinking, so fluent steps are evidence that the answer can be trusted"
+   ],
+   "explanation_en": "As a vehicle for computation CoT is real: remove it and accuracy drops, so it isn't decoration. As a window into the model's reasoning it can't be fully trusted, since the model may settle on an answer first and then write the steps. Treating a fluent chain as evidence of confidence is dangerous, because it often wraps a wrong answer."
+  },
+  {
+   "id": "dd5f1212f8",
+   "question": "用 self-consistency 让同一个模型答 100 次再多数投票，为什么对某些错误无能为力？",
+   "options": [
+    "同一模型的多次采样远不独立，若它系统性地犯同一个错，100 个候选会一致地错：投票放大的是共识而非真相",
+    "因为 temperature 设得越高答案越一致，一致性太强反而导致投票失效",
+    "因为多数投票只适用于开放式写作，数学题这类有唯一答案的问题无法投票",
+    "因为采样次数太少，只要把 N 提高到一万次，任何错误都能被投票纠正"
+   ],
+   "answer": 0,
+   "explanation": "孔多塞陪审团定理要求投票者彼此独立，而同一模型的采样共享同样的知识盲区，系统性错误会被一起投出来。加大 N 也不行，成本线性涨、准确率只按对数涨；多数投票其实只对有唯一确定答案的题有效，说它只适用开放写作是把适用范围说反了。",
+   "question_en": "When self-consistency has the same model answer 100 times and takes a majority vote, why is it powerless against some errors?",
+   "options_en": [
+    "Samples from one model are far from independent; if it makes a systematic error, all 100 candidates will be wrong together, since voting amplifies consensus, not truth",
+    "Because higher temperature makes answers more uniform, and too much uniformity makes the vote break down",
+    "Because majority voting only works for open-ended writing, and problems with a single answer like math can't be voted on",
+    "Because the number of samples is too small; raising N to ten thousand would let voting correct any error"
+   ],
+   "explanation_en": "The Condorcet jury theorem needs independent voters, but samples from one model share the same blind spots, so systematic errors get voted in together. Raising N doesn't fix it: cost grows linearly while accuracy grows only logarithmically. Majority voting actually works only when there's a single definite answer, so saying it suits only open-ended writing gets the scope backwards."
+  },
+  {
+   "id": "6641d0a1b6",
+   "question": "要把一封邮件改写得更礼貌、再总结一段会议记录，按文中的判断标准该选哪类模型？",
+   "options": [
+    "同时跑多个推理模型做 Best-of-N 投票：改写类任务最适合多数投票选出唯一正确答案",
+    "普通模型：这类任务不需要打草稿式的多步推演，用推理模型只会更慢更贵，质量未必更高",
+    "推理模型：它在所有任务上都更强，多花的 token 一定能换来更高质量",
+    "推理模型并调到最高 effort：测试时算力越多，改写和总结的效果就越好，没有上限"
+   ],
+   "answer": 1,
+   "explanation": "判断标准是「这题需要打草稿吗」：总结、改写、查事实这类任务脱口而出就行，推理模型可能反而把简单问题想复杂。测试时算力的收益按对数递减且有上限；开放写作也没有唯一答案可投票，Best-of-N 的多数投票在这里用不上。",
+   "question_en": "To rewrite an email more politely and then summarize some meeting notes, which kind of model fits best by the piece's criterion?",
+   "options_en": [
+    "Several reasoning models with a Best-of-N vote: rewriting tasks are ideal for majority voting to find the single correct answer",
+    "A standard model: these tasks don't need draft-style multi-step reasoning, so a reasoning model would just be slower and costlier without necessarily being better",
+    "A reasoning model: it's stronger on every task, so the extra tokens always buy higher quality",
+    "A reasoning model at maximum effort: more test-time compute keeps improving rewriting and summarizing without limit"
+   ],
+   "explanation_en": "The test is whether the task needs scratch work. Summarizing, rewriting and fact lookup can be answered in one go, and a reasoning model may overcomplicate them. Gains from test-time compute diminish logarithmically and have a ceiling, and open-ended writing has no single answer to vote on, so Best-of-N majority voting doesn't apply."
+  }
+ ]
+}

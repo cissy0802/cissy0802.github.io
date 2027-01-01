@@ -7433,6 +7433,141 @@
     "29a700b119",
     "b0d21cd11d"
    ]
+  },
+  "/art-aesthetics/modern-contemporary-art-day15.html": {
+   "t": "艺术与审美：现代与当代艺术",
+   "f": "art-aesthetics/modern-contemporary-art-day15.json",
+   "q": [
+    "015744c008",
+    "ce13eddeb4",
+    "438bbfaaa7"
+   ]
+  },
+  "/psychology/curiosity-boredom-day38.html": {
+   "t": "心理学 Day 38：好奇与无聊 — 注意力的两个信号灯",
+   "f": "psychology/curiosity-boredom-day38.json",
+   "q": [
+    "95df1b5fb7",
+    "e1adfc2999",
+    "ce94b9ed60"
+   ]
+  },
+  "/deep-reading/great-ceo-within-read913.html": {
+   "t": "《The Great CEO Within》— 每日精读 Read 913",
+   "f": "deep-reading/great-ceo-within-read913.json",
+   "q": [
+    "1257424cec",
+    "813d5fd275",
+    "cca817acb8"
+   ]
+  },
+  "/leadership/sponsorship-day70.html": {
+   "t": "领导力 Day 70：赞助不掉线",
+   "f": "leadership/sponsorship-day70.json",
+   "q": [
+    "af5ab59fcf",
+    "933782ea45",
+    "a97ed53e6c"
+   ]
+  },
+  "/thinker-arena/debate.html?d=science-and-ought": {
+   "t": "辩论：科学能告诉我们『应该』怎么做吗？",
+   "f": "thinker-arena/debate-science-and-ought.json",
+   "q": [
+    "c27108501f",
+    "0e87da6918",
+    "511f2f4dff"
+   ]
+  },
+  "/thinker-arena/debate.html?d=truth-vs-harmony": {
+   "t": "辩论：维系和谐，有时是否比说出真相更重要？——家里瞒着病情，会上明知方案不成却人人点头，网上人人都在表演体面。说真话的代价往往由开口的那个人独自付，沉默的代价却由所有人分摊；而伪善究竟是比赤裸的恶更可恨，还是说，那层得体的表演本就是文明的润滑剂？",
+   "f": "thinker-arena/debate-truth-vs-harmony.json",
+   "q": [
+    "f9da75768d",
+    "a79adf39ff",
+    "7b4b29b76f"
+   ]
+  },
+  "/deep-reading/bhagavad-gita-read33.html": {
+   "t": "《薄伽梵歌》— 每日精读 READ 33",
+   "f": "deep-reading/bhagavad-gita-read33.json",
+   "q": [
+    "660202e5ac",
+    "eedd9ff6b8",
+    "3f426a1741"
+   ]
+  },
+  "/investing/tax-accounts-day46.html": {
+   "t": "投资经典：税务与账户结构 — Day 46",
+   "f": "investing/tax-accounts-day46.json",
+   "q": [
+    "b115657f7d",
+    "c85eb55d74",
+    "808ad04610"
+   ]
+  },
+  "/chapter-deepread/gaisdi-ch03-google-translate-book95.html": {
+   "t": "生成式 AI 系统设计面试 第 3 章 · Google 翻译 — 专业书籍精读 Book 95",
+   "f": "chapter-deepread/gaisdi-ch03-google-translate-book95.json",
+   "q": [
+    "f683dd9f95",
+    "ad0cba4035",
+    "eb994f487d"
+   ]
+  },
+  "/psychology/psychotherapy-day27.html": {
+   "t": "心理学 Day 27：心理治疗派别地图 — 上百种疗法，其实只有四个家族",
+   "f": "psychology/psychotherapy-day27.json",
+   "q": [
+    "91050f3902",
+    "fea8c78e55",
+    "2324271198"
+   ]
+  },
+  "/health-longevity/stress-day10.html": {
+   "t": "健康长寿 Day 10 — 压力与自主神经",
+   "f": "health-longevity/stress-day10.json",
+   "q": [
+    "fec118400a",
+    "1b7de32ff0",
+    "cfdaf531b1"
+   ]
+  },
+  "/health-longevity/children-health-day28.html": {
+   "t": "健康长寿 Day 28 — 儿童健康基础",
+   "f": "health-longevity/children-health-day28.json",
+   "q": [
+    "e748c11611",
+    "dac0ac91ff",
+    "f26d0d5bc1"
+   ]
+  },
+  "/ai-ml/reasoning-models-day28.html": {
+   "t": "AI/ML 详解：推理模型 — Day 28",
+   "f": "ai-ml/reasoning-models-day28.json",
+   "q": [
+    "44cd7fe8b8",
+    "dd5f1212f8",
+    "6641d0a1b6"
+   ]
+  },
+  "/biographies/beethoven-day38.html": {
+   "t": "人物传记 · Ludwig van Beethoven · Day 38",
+   "f": "biographies/beethoven-day38.json",
+   "q": [
+    "491f4d20c9",
+    "bbe211bf14",
+    "f707756a86"
+   ]
+  },
+  "/blog-deepread/astral-codex-ten-blog3.html": {
+   "t": "Scott Alexander · Astral Codex Ten — 证据为什么会失效",
+   "f": "blog-deepread/astral-codex-ten-blog3.json",
+   "q": [
+    "1ecf662513",
+    "2a08e7a24e",
+    "f73970b032"
+   ]
   }
  },
  "aliases": {

@@ -1,0 +1,69 @@
+{
+ "page": "/thinker-arena/debate.html?d=truth-vs-harmony",
+ "title": "辩论：维系和谐，有时是否比说出真相更重要？——家里瞒着病情，会上明知方案不成却人人点头，网上人人都在表演体面。说真话的代价往往由开口的那个人独自付，沉默的代价却由所有人分摊；而伪善究竟是比赤裸的恶更可恨，还是说，那层得体的表演本就是文明的润滑剂？",
+ "page_en": "/thinker-arena/debate.en.html?d=truth-vs-harmony",
+ "title_en": "Is keeping the peace sometimes more important than telling the truth? — A family hides a diagnosis; everyone nods at a plan they know is broken; online, everyone performs decency. The cost of speaking up is usually paid alone by whoever speaks, while the cost of silence is spread across everybody. And is hypocrisy more contemptible than open vice, or is that layer of tactful performance precisely what keeps civilisation running?",
+ "src_hash": "145981385aa8",
+ "questions": [
+  {
+   "id": "f9da75768d",
+   "question": "同事看出一个方案会失败，拿不准该不该在会上说。按这场辩论的共识，判断的第一步应当问什么？",
+   "options": [
+    "说出来会不会破坏团队气氛：只要可能引起不快，维持表面和谐就更重要",
+    "这句话是否绝对真实：只要内容属实，就应立即当众说出，不必顾及场合与措辞",
+    "不说的代价落在谁身上：落在无力者身上就该设法说",
+    "自己是否有足够的地位：没有职位保护的人说真话不明智，应等有地位的人开口"
+   ],
+   "answer": 2,
+   "explanation": "共识落在「该说，但时机、分量与渠道可以设计」，而设计的第一步是问代价落在谁身上。句句实话和维持表面和谐都是场上无人辩护的两端；把真话交给有地位的人，恰被指出是一种不出现在账本上的不平等。",
+   "question_en": "A colleague can see a plan is going to fail and isn't sure whether to say so in the meeting. Per the debate's consensus, what should the first question be?",
+   "options_en": [
+    "Whether speaking up will spoil the team's mood: if it might cause discomfort, keeping surface harmony matters more",
+    "Whether the statement is strictly true: if it is, say it publicly right away, regardless of setting or wording",
+    "Who bears the cost of staying silent: if it falls on the powerless, find a way to speak",
+    "Whether you have enough standing: without a protected position it's unwise to speak, so wait for someone senior"
+   ],
+   "explanation_en": "The consensus is that one should speak, with timing, weight and channel designed, and that design starts with who bears the cost. Blunt truth-telling at all costs and preserving surface harmony are the two poles no one defended; leaving truth to those with status is called out as an unrecorded inequality."
+  },
+  {
+   "id": "a79adf39ff",
+   "question": "按辩论中「谁因此拥有行动选择」的重构，哪种情况下隐瞒真相最难以「温柔」为由辩护？",
+   "options": [
+    "这条信息与对方的任何决定都无关，只是一个无伤大雅的客套场合",
+    "这条信息只会让你表达出积压已久的不满，证明自己看得比别人清楚",
+    "这条信息是对方早已知道的事，说出来只是重复确认",
+    "它会影响对方的治疗、签约等决定，隐瞒等于替他选择"
+   ],
+   "answer": 3,
+   "explanation": "真话最硬的伦理基础不是「我有权说」，而是「对方有权据此选择」。会改变对方选择的信息，隐瞒就是在替他决定；只满足自己表达不满、证明清醒的话，反而可能是把情绪包装成诚实，不是最需要说的那类。",
+   "question_en": "Under the reframing \"who gains a choice because of it,\" in which case is withholding the truth hardest to defend as kindness?",
+   "options_en": [
+    "When the information has no bearing on any decision of theirs and the setting is a harmless social pleasantry",
+    "When the information would mainly let you vent a long-held grievance and show you saw things more clearly than others",
+    "When the information is something the other person already knows, so saying it would only repeat a confirmation",
+    "When it bears on their treatment, a contract or similar decisions, so withholding it means choosing for them"
+   ],
+   "explanation_en": "The firmest ethical ground for telling the truth isn't \"I have a right to say it\" but \"they have a right to choose on it.\" Withholding information that would change their choice means deciding for them; words that only vent your frustration or prove your clarity may just be emotion dressed up as honesty."
+  },
+  {
+   "id": "7b4b29b76f",
+   "question": "关于伪善，辩论结论中一个反对「全部戳穿」的观点认为，戳穿时最该避免什么？",
+   "options": [
+    "只批评行为而不批评人品，因为伪善属于人格问题，必须从人品上追责",
+    "顺手嘲笑「做不到还说要做到」的承诺，这会让标准失去落脚处",
+    "戳穿任何人，因为伪善本身就是文明的润滑剂，应一概保留",
+    "放过用道德语言换取实利的人，因为只要标准还在被援引，他们就无害"
+   ],
+   "answer": 1,
+   "explanation": "这一观点认为，假装关心公平等于承认公平值得关心，人们据以指责他的那把尺恰是他亲手承认的。该戳的是用道德语言换取实利的人；若把「做不到的承诺」也一起嘲笑掉，人人索性直说只顾自己，标准就失去了落脚处。",
+   "question_en": "On hypocrisy, one view in the debate's conclusions pushes back against exposing all of it. What does it say we should most avoid when exposing hypocrisy?",
+   "options_en": [
+    "Criticizing behavior rather than character, since hypocrisy is a personality flaw that must be addressed at the level of character",
+    "Mocking promises people can't yet keep, which leaves the standard with nowhere to stand",
+    "Exposing anyone at all, since hypocrisy is itself the lubricant of civilization and should be left intact",
+    "Going after people who use moral language to extract benefits, since as long as the standard is still invoked they are harmless"
+   ],
+   "explanation_en": "The argument is that pretending to care about fairness concedes fairness is worth caring about, and the yardstick used to condemn the hypocrite is one they endorsed. Those trading moral language for gain are fair targets; but mocking unkeepable promises too invites everyone to openly admit pure self-interest, leaving the standard nowhere to stand."
+  }
+ ]
+}
